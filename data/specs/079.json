@@ -1,0 +1,80 @@
+{
+ "lesson_title_en": "Interpreting Remainders in Word Problems",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "You have 23 blocks. If you give each person 7 blocks, how many people get blocks, and how many are left over?",
+   "answer_en": "3 people, and 2 blocks left over",
+   "caption_ar": "خط الأعداد بيوضح 3 نطات كاملة وباقي خطوتين عشان نوصل لـ 23",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 25,
+     "step": 1,
+     "jumps": [
+      [
+       0,
+       7
+      ],
+      [
+       7,
+       14
+      ],
+      [
+       14,
+       21
+      ]
+     ],
+     "marks": [
+      21,
+      23
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "You have 38 tires. Each toy car needs 4 tires. How many complete cars can you make?",
+   "answer_en": "9 cars",
+   "caption_ar": "الـ 2 الباقيين ما يعملوش عربية كاملة، عشان كده هنهمل الباقي ونعمل 9 عربيات",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 9,
+     "per_group": 4,
+     "label": "Tires"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "There are 40 children. Carts hold 6 children each. How many carts are needed for all children to ride?",
+   "answer_en": "7 carts",
+   "caption_ar": "ما ينفعش نسيب 4 أطفال واقفين! لازم عربية زيادة عشان الكل يركب",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "6 Carts",
+       "value": 36
+      },
+      {
+       "label": "Extra Cart",
+       "value": 4
+      }
+     ],
+     "total": 40,
+     "total_label": "Children"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A box holds 8 cupcakes. You have 50 cupcakes. How many boxes do you need to pack all the cupcakes?",
+  "answer_en": "7 boxes (6 full boxes + 1 extra box for the remaining 2 cupcakes)"
+ },
+ "teacher_tip_ar": "دايمًا فكر طلابك يسألوا نفسهم: ينفع الباقي يفضل برة؟ لو إنسان أو رحلة أو كتاب لازم نزود 1، لو رف أو عجل بنرمي الباقي.",
+ "misconception_ar": "الطلبة بتنسى تتأكد إن الباقي أصغر من المقسوم عليه، زي حل 37÷5 بـ 6 والباقي 7 وده غلط لأن 7 أكبر من 5."
+}

@@ -1,0 +1,126 @@
+{
+ "lesson_title_en": "Multiplying by Tens and Hundreds",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Using 7 × 8 = 56, find 7 × 80.",
+   "answer_en": "560",
+   "caption_ar": "القفز بمقدار 80 بيسهل فهم جدول ضرب الـ 80 زي جدول 8 بالظبط.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 560,
+     "step": 80,
+     "jumps": [
+      [
+       0,
+       80
+      ],
+      [
+       80,
+       160
+      ],
+      [
+       160,
+       240
+      ],
+      [
+       240,
+       320
+      ],
+      [
+       320,
+       400
+      ],
+      [
+       400,
+       480
+      ],
+      [
+       480,
+       560
+      ]
+     ],
+     "marks": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      400,
+      480,
+      560
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Find 7 × 40 using vertical multiplication.",
+   "answer_en": "280",
+   "caption_ar": "بنرص الـ 40 فوق والـ 7 تحت، ونضرب الآحاد الأول وبعدين العشرات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 40,
+     "b": 7,
+     "op": "x"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find: One hundred times (5 × 8) = ___",
+   "answer_en": "4,000",
+   "caption_ar": "الـ 5 في 8 بـ 40، ولما نضرب في 100 بنزود صفرين على الـ 40.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "5 × 8 = 40 (Basic Fact)",
+      "One hundred times means: 40 × 100",
+      "Final Answer = 4,000"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "A family of 4 goes to the pool. If admission is 300 EGP per person, find the total cost.",
+   "answer_en": "1,200 EGP",
+   "caption_ar": "شريط بيوضح تقسيم التكلفة لـ 4 أفراد، كل واحد تذكرته 300 جنيه.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "300 EGP",
+       "value": 300
+      },
+      {
+       "label": "300 EGP",
+       "value": 300
+      },
+      {
+       "label": "300 EGP",
+       "value": 300
+      },
+      {
+       "label": "300 EGP",
+       "value": 300
+      }
+     ],
+     "total": 1200,
+     "total_label": "Total Cost"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: One hundred times (5 × 6) = ___",
+  "answer_en": "3,000"
+ },
+ "teacher_tip_ar": "دايمًا فكرهم يكتبوا الصفر تحت خط خفيف عشان يفتكروا إنه بيتنقل للناتج وميتلخبطوش بينه وبين أرقام الحقيقة الأساسية.",
+ "misconception_ar": "الطلبة بتنسى الصفر الأصلي بتاع الـ 5×8=40 فيكتبوا 5×800 = 400. علمهم يكتبوا ناتج الحقيقة الأساسية الأول."
+}

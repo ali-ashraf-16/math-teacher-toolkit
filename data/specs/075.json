@@ -1,0 +1,102 @@
+{
+ "lesson_title_en": "Organizing Data in Two-Way & Complex Tables",
+ "visuals": [
+  {
+   "ex": "Ex 4 (A)",
+   "problem_en": "In Class (1), Boys = 25, Girls = (A), and Total = 45. Find the value of (A).",
+   "answer_en": "(A) = 20 girls",
+   "caption_ar": "لما يكون الإجمالي موجود والجزء ناقص، بنطرح الجزء المعلوم من الإجمالي.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Boys",
+       "value": 25
+      },
+      {
+       "label": "Girls (A)",
+       "value": null
+      }
+     ],
+     "total": 45,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4 (B)",
+   "problem_en": "In Class (2), Boys = 22 and Girls = 23. Find the missing Total (B).",
+   "answer_en": "(B) = 45 students",
+   "caption_ar": "لما الإجمالي يكون ناقص بنجمع كل الأجزاء علشان نجيب المجموع الكلي.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 22,
+     "b": 23,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "A row has a total of 70, with three known parts: 18, 13, and 15. Find the missing fourth category.",
+   "answer_en": "24",
+   "caption_ar": "في الصفوف اللي فيها كذا فئة، بنجمع الأجزاء المعلومة الأول ونطرحها من الكلي.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Part 1",
+       "value": 18
+      },
+      {
+       "label": "Part 2",
+       "value": 13
+      },
+      {
+       "label": "Part 3",
+       "value": 15
+      },
+      {
+       "label": "Missing",
+       "value": null
+      }
+     ],
+     "total": 70,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Find the difference between the numbers of boys (25) and girls (20) in Class (1).",
+   "answer_en": "Difference = 5",
+   "caption_ar": "الفرق يعني دايماً بنطرح العدد الصغير من العدد الكبير.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Boys",
+       "value": 25
+      },
+      {
+       "label": "Girls",
+       "value": 20
+      }
+     ],
+     "unit": "students",
+     "difference_label": "?"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "In Class (3), Total students = 35. If there are 19 boys, find the number of girls (G).",
+  "answer_en": "(G) = 35 - 19 = 16 girls"
+ },
+ "teacher_tip_ar": "خليهم يستخدموا صباعين على السبورة؛ صباع أفقي وصباع رأسي ويحركوهم لحد ما يتقابلوا في الخانة المطلوبة عشان يقروا البيانات صح.",
+ "misconception_ar": "الطلبة بتكتب الرقم بس لما نسألهم عن معنى الخانة. عودهم يدمجوا اسم الصف مع اسم العمود بالكلمات."
+}

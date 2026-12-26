@@ -1,0 +1,91 @@
+{
+ "lesson_title_en": "Finding the Missing Numbers in Multiplication",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find the missing number: 5 × □ = 30",
+   "answer_en": "□ = 6",
+   "caption_ar": "بنط بالخمسات على خط الأعداد لحد ما نوصل 30 ونعد النطات.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 30,
+     "step": 5,
+     "jumps": [
+      [
+       0,
+       5
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       20
+      ],
+      [
+       20,
+       25
+      ],
+      [
+       25,
+       30
+      ]
+     ],
+     "marks": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Solve the balanced equation: □ × 8 = 4 × 6",
+   "answer_en": "□ = 3",
+   "caption_ar": "احسب الطرف الكامل الأول وبعدين هات الرقم الناقص عشان الكفتين يتساووا.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Calculate: 4 × 6 = 24",
+      "Rewrite: □ × 8 = 24",
+      "Think: What × 8 = 24?",
+      "Result: 3 × 8 = 24, so □ = 3"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 12",
+   "problem_en": "There are 4 children, and each child has 10 balloons. What is the total number of balloons?",
+   "answer_en": "4 × 10 = 40 balloons",
+   "caption_ar": "أربع مجموعات في كل منها 10 بالونات، المجموع الكلي هو 40.",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 4,
+     "per_group": 10,
+     "label": "balloons"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve the balanced equation: 3 × 8 = 4 × □",
+  "answer_en": "□ = 6 (since 3 × 8 = 24, and 4 × 6 = 24)"
+ },
+ "teacher_tip_ar": "ارسم كفتين ميزان على السبورة في مسائل التساوي، وفهمهم إن علامة يساوي معناها الطرفين لازم يطلعوا نفس الناتج.",
+ "misconception_ar": "الطلاب بينقلوا الرقم علطول زي ما هو في مسائل التساوي؛ عودهم يحسبوا الكفة الكاملة الأول ويكتبوا الناتج فوقها."
+}

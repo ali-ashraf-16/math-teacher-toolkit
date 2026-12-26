@@ -1,0 +1,83 @@
+{
+ "lesson_title_en": "Comparing & Ordering Big Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Compare: 329,800 ( ) 389,599",
+   "answer_en": "329,800 < 389,599",
+   "caption_ar": "مقارنة شريطية بتوضح إن 389,599 أكبر عشان خانة عشرات الألوف أكبر.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "329,800",
+       "value": 329800
+      },
+      {
+       "label": "389,599",
+       "value": 389599
+      }
+     ],
+     "unit": "units",
+     "difference_label": "59,799"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Compare: Four 100,000s and three 10,000s ( ) 43,000",
+   "answer_en": "430,000 > 43,000",
+   "caption_ar": "جدول القيمة المكانية بيوضح وضع الأصفار في الخانات الفاضية لحفظ قيمتها.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 430000
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Choose: 3,000 + 8,000 > ___ (12,000 or 1,500 or 11,000)",
+   "answer_en": "1,500",
+   "caption_ar": "نجمع الأول رأسي عشان نجيب الناتج قبل ما نقارن مع الاختيارات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 3000,
+     "b": 8000,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 11",
+   "problem_en": "On a farm, there are 48,050 chickens and 48,500 rabbits. Which is fewer?",
+   "answer_en": "Chickens (48,050)",
+   "caption_ar": "مقارنة الأعداد بتوضح إن الفراخ أقل من الأرانب في المئات.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Chickens",
+       "value": 48050
+      },
+      {
+       "label": "Rabbits",
+       "value": 48500
+      }
+     ],
+     "unit": "animals",
+     "difference_label": "450"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Compare: 60,000 + 2,000 ( ) 602,000",
+  "answer_en": "62,000 < 602,000"
+ },
+ "teacher_tip_ar": "علمهم يعدوا الخانات الأول؛ الخانات الكتير بتكسب دايماً من غير ما نبص على أول رقم شمال.",
+ "misconception_ar": "الطلبة بتختار الرقم اللي بيبدأ بـ 9 زي 98,000 وتفتكره أكبر من 102,000 عشان التسعة أكبر من الواحد."
+}

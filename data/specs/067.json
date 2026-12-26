@@ -1,0 +1,75 @@
+{
+ "lesson_title_en": "Division to Compare (How Many Times As Much)",
+ "visuals": [
+  {
+   "ex": "Ex 6",
+   "problem_en": "A blue ribbon is 4 cm and a yellow ribbon is 12 cm. How many times as long as the blue ribbon is the yellow ribbon?",
+   "answer_en": "3 times",
+   "caption_ar": "توضيح المقارنة بين طول الشريط الأصفر والأزرق لمعرفة عدد المرات بالقسمة.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Blue",
+       "value": 4
+      },
+      {
+       "label": "Yellow",
+       "value": 12
+      }
+     ],
+     "unit": "cm",
+     "difference_label": "3 times"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Laila has 3 pencils, and Youssef has 12 pencils. How many times as many pencils as Laila does Youssef have?",
+   "answer_en": "4 times",
+   "caption_ar": "تقسيم أقلام يوسف لمجموعات متساوية كل مجموعة تساوي أقلام ليلى لمعرفة الضعف.",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 4,
+     "per_group": 3,
+     "label": "pencils"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "___ times the number 8 is 24.",
+   "answer_en": "3",
+   "caption_ar": "توضيح أن العدد ٢٤ يحتوي على ٣ مجموعات متساوية من العدد ٨.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "8",
+       "value": 8
+      },
+      {
+       "label": "8",
+       "value": 8
+      },
+      {
+       "label": "8",
+       "value": 8
+      }
+     ],
+     "total": 24,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Mona has 5 sweets, and Ahmed has 20 sweets. How many times as many sweets as Mona does Ahmed have?",
+  "answer_en": "4 times"
+ },
+ "teacher_tip_ar": "علم أولادك يدوروا على الكلمة اللي بعد as many as وهي دي دايماً المقسوم عليه (Divisor) اللي بنقسم عليه الرقم الكبير.",
+ "misconception_ar": "الطلاب بيضربوا لما يشوفوا كلمة times. وضحلهم إن السؤال عن 'how many times' بيعني القسمة مش الضرب."
+}

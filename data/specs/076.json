@@ -1,0 +1,75 @@
+{
+ "lesson_title_en": "Mental Addition Strategies",
+ "visuals": [
+  {
+   "ex": "Ex 3",
+   "problem_en": "Calculate mentally by making a multiple of 10: 47 + 4",
+   "answer_en": "51",
+   "caption_ar": "بنط من ٤٧ لـ ٥٠ بعدين نطوة كمان لـ ٥١ عشان تسهل الجمع.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 45,
+     "end": 52,
+     "step": 1,
+     "jumps": [
+      [
+       47,
+       50
+      ],
+      [
+       50,
+       51
+      ]
+     ],
+     "marks": [
+      47,
+      50,
+      51
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Calculate mentally by splitting one number: 24 + 48",
+   "answer_en": "72",
+   "caption_ar": "بنفكك الـ ٤٨ لعشرات (٤٠) وآحاد (٨) ونجمع العشرات الأول على الـ ٢٤.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Tens",
+       "value": 40
+      },
+      {
+       "label": "Ones",
+       "value": 8
+      }
+     ],
+     "total": 48,
+     "total_label": "Split 48"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Identify the value of '7 ones and 6 tens' to compare it with 19 + 40",
+   "answer_en": "67 (67 > 59)",
+   "caption_ar": "العشرات بتكتب على الشمال والأحاد على اليمين حتى لو الكلمات متبدلة.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 67
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Calculate mentally: 38 + 5. Show how you split 5 to make the next multiple of 10.",
+  "answer_en": "38 + 2 = 40, then 40 + 3 = 43"
+ },
+ "teacher_tip_ar": "خليهم يكتبوا دايرة حولين الرقم اللي هيفككوه عشان عينهم متتشتتش ويجمعوا نفس الرقم مرتين.",
+ "misconception_ar": "الطفل بيفكك الرقم لآحاد وعشرات بس بيجمع الرقم الأساسي مرتين زي 32+10 و 32+3، علمه يكمل من الناتج الوسيط."
+}

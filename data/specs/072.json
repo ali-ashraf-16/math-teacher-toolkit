@@ -1,0 +1,61 @@
+{
+ "lesson_title_en": "Distance, Shortest Distance, and Length Units",
+ "visuals": [
+  {
+   "ex": "Ex 3",
+   "problem_en": "Amgad walks 320 m and 850 m to school. The straight-line distance is 960 m. Find the difference between the distance and shortest distance.",
+   "answer_en": "Distance = 1,170 m, Shortest = 960 m, Difference = 210 m",
+   "caption_ar": "مقارنة شريطية بين المسار الفعلي والخط المستقيم وحساب الفرق بينهم بالمرت.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Distance",
+       "value": 1170
+      },
+      {
+       "label": "Shortest",
+       "value": 960
+      }
+     ],
+     "unit": "m",
+     "difference_label": "Diff: 210 m"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Match each item to its appropriate length: Ruler length, Eraser width, Schoolyard length, Distance between villages using the number 15.",
+   "answer_en": "Eraser = 15 mm, Ruler = 15 cm, Schoolyard = 15 m, Villages = 15 km",
+   "caption_ar": "تمثيل طول المسطرة (15 سم) كمرجع مرئي لتقدير الأطوال المناسبة.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 0,
+     "end": 15,
+     "unit": "cm",
+     "label": "Ruler"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Convert the meter value 8,015 m into kilometers and meters.",
+   "answer_en": "8 km, 15 m",
+   "caption_ar": "جدول القيمة المكانية بيفصل الألوف ككيلومترات وباقي الأرقام كأمتار بدون لغبطة.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 8015
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Samy walked 400 m then 600 m to the park. The straight-line distance from his house to the park is 750 m. Find the total distance and the difference.",
+  "answer_en": "Total Distance = 1,000 m (1 km), Difference = 250 m"
+ },
+ "teacher_tip_ar": "خليهم دايماً يبصوا للرقم والكلمة مع بعض قبل اختيار الوحدة؛ الديسك مش هيكون 60 متر، هو 60 سم!",
+ "misconception_ar": "الطلاب بيكتبوا 8,015 م كـ 8 كم و 150 م. علمهم إن الصفر بيتحفظ قيمته وتتقرأ 15 م."
+}

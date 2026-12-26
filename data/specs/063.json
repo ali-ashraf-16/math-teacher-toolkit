@@ -1,0 +1,73 @@
+{
+ "lesson_title_en": "Time and Duration: Crossing Hours",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Convert 95 minutes into hours and minutes.",
+   "answer_en": "1 hour and 35 minutes",
+   "caption_ar": "بنقسم الـ 95 دقيقة لـ 60 دقيقة كاملة (ساعة) والباقي 35 دقيقة.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "1 hr (60m)",
+       "value": 60
+      },
+      {
+       "label": "35 min",
+       "value": 35
+      }
+     ],
+     "total": 95,
+     "total_label": "95 min"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Emad trained at the club from 4:35 P.M. to 5:55 P.M. How many hours and minutes did he spend training?",
+   "answer_en": "1 hour and 20 minutes",
+   "caption_ar": "بننط من 4:35 للساعة 5:00 الكاملة، وبعدين لـ 5:55 ونجمع القفزات.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "4:35",
+     "end": "5:55"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Find the elapsed time from 7:45 P.M. to 8:25 P.M.",
+   "answer_en": "40 minutes",
+   "caption_ar": "الوقت عبر الساعة 8:00 بس المدة كلها 40 دقيقة، يعني أقل من ساعة.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "7:45",
+     "end": "8:25"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Amgad rode his bicycle from 5:40 P.M. to 7:00 P.M. How many minutes did Amgad spend riding?",
+   "answer_en": "80 minutes",
+   "caption_ar": "طالما طلب الإجابة بالدقائق بس، بنحول الساعة لـ 60 ونجمعها على الدقائق.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "5:40",
+     "end": "7:00"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Soha read her book from 6:50 P.M. to 7:35 P.M. How many minutes did she spend reading?",
+  "answer_en": "45 minutes"
+ },
+ "teacher_tip_ar": "ارسم كوبري على السبورة من وقت البداية للساعة الكاملة اللي بعدها، واجمع القفزات مع الطلاب خطوة بخطوة.",
+ "misconception_ar": "الطلاب بيفكروا إن 90 دقيقة تساوي ساعة و90 دقيقة. فكرهم دايماً إننا بنطرح 60 دقيقة عشان نعمل ساعة كاملة."
+}

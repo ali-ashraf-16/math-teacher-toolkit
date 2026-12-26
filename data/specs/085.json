@@ -1,0 +1,57 @@
+{
+ "lesson_title_en": "Vertical Multiplication (2-Digit & 3-Digit × 1-Digit)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Multiply 49 by 2 vertically.",
+   "answer_en": "98",
+   "caption_ar": "اضرب 2 × 9 بـ 18، اكتب 8 واطلع بالـ 1، واضرب الأول قبل ما تجمع.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 49,
+     "b": 2,
+     "op": "x"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Multiply 509 by 9 vertically.",
+   "answer_en": "4,581",
+   "caption_ar": "الصفر في العشرات بيستقبل الـ carry! اضرب 9 × 0 بـ 0 واجمع الـ 8.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 509,
+     "b": 9,
+     "op": "x"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Use the Distributive Property to solve 258 × 3.",
+   "answer_en": "774",
+   "caption_ar": "نفك الرقم للقيمة المكانية عشان نوضح للطالب إننا مش بنجمع أرقام مجردة.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "258 × 3",
+      "= (200 + 50 + 8) × 3",
+      "= (200 × 3) + (50 × 3) + (8 × 3)",
+      "= 600 + 150 + 24",
+      "= 774"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Multiply 607 by 8 vertically.",
+  "answer_en": "4,856"
+ },
+ "teacher_tip_ar": "رسخ شعار: 'اضرب الأول واجمع الباقي بعدين!' وخلي الفصل كله يرددها بصوت عالي مع كل مسألة.",
+ "misconception_ar": "الطلبة بتجمع الـ carry over قبل الضرب. العلاج: نكرر إن الضرب دائمًا بيتعمل الأول وبعدين نجمع الباقي."
+}

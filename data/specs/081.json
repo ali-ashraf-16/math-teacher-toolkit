@@ -1,0 +1,76 @@
+{
+ "lesson_title_en": "The Structure of Big Numbers (Expanded, Standard & Word Form)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find the number at 5 ticks after 30,000 on a number line where each 10,000 is divided into 10 equal parts.",
+   "answer_en": "35,000",
+   "caption_ar": "كل شرطة على خط الأعداد بـ 1000، هنعد 5 خطوات لقدام بعد الـ 30,000.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 30000,
+     "end": 40000,
+     "step": 1000,
+     "jumps": [
+      [
+       30000,
+       35000
+      ]
+     ],
+     "marks": [
+      30000,
+      35000,
+      40000
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Add mentally: 5,000 + 30,000 = ?",
+   "answer_en": "35,000",
+   "caption_ar": "بنخبي نفس عدد الأصفار من الرقمين (3 أصفار) ونجمع الباقي وبعدين نرجعهم.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "5,000 + 30,000",
+      "Remove 3 zeros from both (lowest count)",
+      "5 + 30 = 35",
+      "Restore 3 zeros -> 35,000"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Gehad saved 720,000 EGP and withdrew 16,000 EGP. How much is left?",
+   "answer_en": "704,000 EGP",
+   "caption_ar": "الكلمات المفتاحية زي withdrew بتعبر عن الطرح، وبنعمل نموذج الشريط عشان نوضح الباقي.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Withdrew",
+       "value": 16000
+      },
+      {
+       "label": "Left over",
+       "value": null
+      }
+     ],
+     "total": 720000,
+     "total_label": "Saved"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A company made 450,000 EGP and spent 20,000 EGP. Write the mathematical sentence and find the left over amount.",
+  "answer_en": "Mathematical sentence: 450,000 - 20,000 = 430,000. Answer: 430,000 EGP."
+ },
+ "teacher_tip_ar": "خليهم يخبوا الأصفار بإيديهم على السبورة عشان يفتكروا دايمًا إننا بنشيل نفس عدد الأصفار من الرقمين مش أكتر.",
+ "misconception_ar": "الطالب بيشيل أصفار مختلفة زي إنه يطير 4 أصفار من رقم و3 من التاني. فكرهم الصغير هو اللي بيحكمنا."
+}

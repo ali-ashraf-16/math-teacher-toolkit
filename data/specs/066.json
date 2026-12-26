@@ -1,0 +1,118 @@
+{
+ "lesson_title_en": "Sharing and Division (Case 1 & Case 2)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Omar wants to share 15 pencils equally among 3 of his friends. How many pencils will each friend get?",
+   "answer_en": "5 pencils",
+   "caption_ar": "بنوزع العدد الإجمالي بالتساوي على 3 مجموعات عشان نعرف نصيب كل واحد.",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 3,
+     "per_group": 5,
+     "label": "pencils"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "There are 24 strawberries. If you give 4 strawberries to each person, how many people can share?",
+   "answer_en": "6 people",
+   "caption_ar": "وزعنا 4 فراولات لكل شخص، فعملنا 6 مجموعات متساوية من الـ 24.",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 6,
+     "per_group": 4,
+     "label": "berries"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "If you cut a 35 cm ribbon into 5 pieces of equal length, how long is each piece in cm?",
+   "answer_en": "7 cm",
+   "caption_ar": "الشريط طوله 35 سم اتقسم لـ 5 قطع متساوية، طول القطعة 7 سم.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "7 cm",
+       "value": 7
+      },
+      {
+       "label": "7 cm",
+       "value": 7
+      },
+      {
+       "label": "7 cm",
+       "value": 7
+      },
+      {
+       "label": "7 cm",
+       "value": 7
+      },
+      {
+       "label": "7 cm",
+       "value": 7
+      }
+     ],
+     "total": 35,
+     "total_label": "35 cm"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "If you cut a 40 cm ribbon into equal pieces of 8 cm each, how many pieces are cut?",
+   "answer_en": "5 pieces",
+   "caption_ar": "قفزنا بـ 8 سم على خط الأعداد لحد ما وصلنا 40 لعدد القطع.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 40,
+     "step": 8,
+     "jumps": [
+      [
+       0,
+       8
+      ],
+      [
+       8,
+       16
+      ],
+      [
+       16,
+       24
+      ],
+      [
+       24,
+       32
+      ],
+      [
+       32,
+       40
+      ]
+     ],
+     "marks": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A ribbon is 18 cm long. If you cut it into pieces of 6 cm each, how many pieces do you get?",
+  "answer_en": "3 pieces"
+ },
+ "teacher_tip_ar": "علم أولادك يبدأوا دايمًا بالعدد الإجمالي (المقسوم) في القسمة، وخليهم يسألوا نفسهم: إحنا بندور على عدد المجموعات ولا نصيب المجموعة الواحدة؟",
+ "misconception_ar": "الطلبة بتفتكر كلمة 'وزع' يعني طرح لما يشوفوا 'وزع وتبقى'. وضح لهم إن القسمة لازم يكون فيها توزيع بالتساوي بالتحديد."
+}

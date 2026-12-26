@@ -1,0 +1,78 @@
+{
+ "lesson_title_en": "Subtracting 3- and 4-Digit Numbers (Across Zeros)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Subtract 7,264 - 839. Align the digits correctly by place value starting from the Ones place.",
+   "answer_en": "6,425",
+   "caption_ar": "ترتيب الخانات صح من اليمين (الآحاد تحت الآحاد) بيمنع لخبطة الطرح.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 7264,
+     "b": 839,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Subtract 6,002 - 1,987 across zeros. Be careful with regrouping and keep the middle zero.",
+   "answer_en": "4,015",
+   "caption_ar": "الاستلاف من الآلاف بيخلي الأصفار اللي في النص تسعات والآحاد تاخد 10.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 6002,
+     "b": 1987,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Subtract 9,000 - 8,435 using the 'Subtract 1 from Both' trick to avoid borrowing.",
+   "answer_en": "565",
+   "caption_ar": "بنطرح 1 من الرقمين عشان نطرح بسهولة من غير أي استلاف خالص!",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "9,000 - 1 = 8,999",
+      "8,435 - 1 = 8,434",
+      "8,999 - 8,434 = 565"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Subtract: 4 thousand - 4 hundred = ___",
+   "answer_en": "3,600",
+   "caption_ar": "حول الكلمات لأرقام قياسية الأول عشان تقدر تطرح بسهولة.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "400",
+       "value": 400
+      },
+      {
+       "label": "?",
+       "value": null
+      }
+     ],
+     "total": 4000,
+     "total_label": "4,000"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Subtract 5,000 - 2,341 using the 'Subtract 1 from Both' trick or standard regrouping.",
+  "answer_en": "2,659 (using trick: 4,999 - 2,340 = 2,659)"
+ },
+ "teacher_tip_ar": "عود طلابك يسألوا نفسهم دايماً في كل خانة: 'هل اللي فوق كافي؟' قبل ما يستلفوا عشان يتجنبوا طرح الصغير.",
+ "misconception_ar": "الطلبة ساعات بيطرحوا الصغير من الكبير بالعكس لو اللي فوق أصغر (زي 2-7 يكتبوها 5). فكرهم دايماً بالاستلاف."
+}

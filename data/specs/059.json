@@ -1,0 +1,80 @@
+{
+ "lesson_title_en": "Distributive Property & Splitting",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Find 7 x 8 by breaking up the number 7 into friendly parts 5 + 2.",
+   "answer_en": "56",
+   "caption_ar": "تقسيم الـ 7 لـ 5 و 2 بيسهل الضرب بمساعدة الأرقام الصديقة وحساب الأجزاء.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "5 x 8",
+       "value": 40
+      },
+      {
+       "label": "2 x 8",
+       "value": 16
+      }
+     ],
+     "total": 56,
+     "total_label": "7 x 8"
+    }
+   }
+  },
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find 5 x 6 by breaking up the multiplicand 5 into 1 + 4.",
+   "answer_en": "30",
+   "caption_ar": "هنا قسمنا الـ 5 مجموعات لمجموعة واحدة و 4 مجموعات من الـ 6 لتبسيط الحل.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 6,
+       "label": "1 x 6"
+      },
+      {
+       "count": 24,
+       "label": "4 x 6"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Complete the comparison pattern: (__) x 8 is 4 more than 4 x 7.",
+   "answer_en": "4",
+   "caption_ar": "المقارنة بتوضح إن زيادة مجموعة واحدة من 4 بتزود الناتج 4 بالظبط.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "4 x 7",
+       "value": 28
+      },
+      {
+       "label": "4 x 8",
+       "value": 32
+      }
+     ],
+     "unit": "units",
+     "difference_label": "4 more"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: 6 x 9 = (6 x 5) + (6 x ___)",
+  "answer_en": "4"
+ },
+ "teacher_tip_ar": "خليهم دايماً يستخدموا الأرقام الصديقة (5، 2، 1) في التقسيم عشان الضرب الذهني يبقى أسهل وأسرع ليهم.",
+ "misconception_ar": "الطلبة بتنسى تضرب الرقم اللي برة القوس في الرقم التاني، فكروهم إنه بيخبط على البابين ويضرب الاتنين!"
+}

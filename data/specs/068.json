@@ -1,0 +1,51 @@
+{
+ "lesson_title_en": "Adding 3- and 4-Digit Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Write the standard form of: 8 + 400 + 7,000. Watch out for the missing Tens place!",
+   "answer_en": "7,408",
+   "caption_ar": "الصفر حارس الخانة الفاضية (العشرات) عشان الرقم يطلع مظبوط",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 7408
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Add vertically: 348 + 725. Start from Ones and carry over 1 when the sum is 10 or more.",
+   "answer_en": "1,073",
+   "caption_ar": "اجمع من اليمين، 8+5=13، نكتب 3 ونرحل الـ 1 للعشرات",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 348,
+     "b": 725,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Add: 5,789 + 420. Align digits carefully starting from the Ones place on the right.",
+   "answer_en": "6,209",
+   "caption_ar": "بنرص الأرقام من اليمين، الـ 4 تحت المئات مش الألوف",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 5789,
+     "b": 420,
+     "op": "+"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Add vertically: 4,095 + 905",
+  "answer_en": "5,000"
+ },
+ "teacher_tip_ar": "ارسم 4 خانات فاضية على السبورة في الممتدة، وخليهم يحطوا الصفر حارس في البيت الغايب.",
+ "misconception_ar": "الطلبة بترص الأرقام من الشمال فبيجمعوا غلط. عودهم يرصوا من اليمين ويبدأوا بالآحاد."
+}

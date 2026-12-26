@@ -1,0 +1,51 @@
+{
+ "lesson_title_en": "Finding Time Before and After",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "What time is shown when the hour hand is between 6 and 7, and the minute hand is on 7?",
+   "answer_en": "6:35",
+   "caption_ar": "عقرب الساعات بين 6 و7 يعني الساعة لسه 6، والدقائق عند 7 يعني 35.",
+   "diagram": {
+    "type": "clock",
+    "params": {
+     "hour": 6,
+     "minute": 35,
+     "label": "6:35"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "What time will it be 50 minutes after 11:45?",
+   "answer_en": "12:35",
+   "caption_ar": "بننط لـ 12:00 الأول (15 دقيقة) ويتبقى 35 دقيقة نزودهم بعد 12.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "11:45",
+     "end": "12:35"
+    }
+   }
+  },
+  {
+   "ex": "Ex 10",
+   "problem_en": "You walked for 40 minutes and reached the club at 6:10. What time did you leave home?",
+   "answer_en": "5:30",
+   "caption_ar": "مسألة قبل مستخبية! بنرجع من 6:10 لورا 40 دقيقة عشان نجيب وقت الخروج.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "5:30",
+     "end": "6:10"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A film starts at 8:45 PM and lasts for 50 minutes. What time does the film end?",
+  "answer_en": "9:35 PM"
+ },
+ "teacher_tip_ar": "علم أولادك فكرة 'جرس الساعة' (الوصول لـ :00) كأسهل وأضمن محطة يريحوا عندها قبل ما يكملوا باقي الدقائق.",
+ "misconception_ar": "الطلبة بتلخبط في عقرب الساعات لما يكون بين رقمين وبيختاروا الأكبر. فكرهم يختاروا الرقم الصغير اللي العقرب عداه."
+}

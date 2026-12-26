@@ -1,0 +1,78 @@
+{
+ "lesson_title_en": "Shorter Time Units (Hours, Minutes, and Seconds)",
+ "visuals": [
+  {
+   "ex": "Ex 3",
+   "problem_en": "Convert 1 minute and 25 seconds into total seconds.",
+   "answer_en": "85 seconds",
+   "caption_ar": "بنقسم الدقيقة لـ 60 ثانية ونجمع عليها الـ 25 ثانية الزيادة عشان نجيب المجموع.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "1 min",
+       "value": 60
+      },
+      {
+       "label": "seconds",
+       "value": 25
+      }
+     ],
+     "total": 85,
+     "total_label": "Total (s)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Who wins the 750m race: Ahmed (115s), Mohamed (110s), Mostafa (95s), Bassem (100s)? Least time wins.",
+   "answer_en": "Mostafa (95 seconds)",
+   "caption_ar": "في سباق الجري، بنحول كل الأوقات لثواني، وصاحب أقل وقت هو الفائز!",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Ahmed",
+       "value": 115
+      },
+      {
+       "label": "Mohamed",
+       "value": 110
+      },
+      {
+       "label": "Mostafa",
+       "value": 95
+      },
+      {
+       "label": "Bassem",
+       "value": 100
+      }
+     ],
+     "unit": "seconds",
+     "difference_label": "Mostafa wins"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Find the elapsed time from 7:40 A.M. to 8:15 A.M.",
+   "answer_en": "35 minutes",
+   "caption_ar": "بنحسب الوقت من 7:40 لحد 8:00 ثم لـ 8:15 لنحصل على 35 دقيقة.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "7:40",
+     "end": "8:15"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "How many total seconds are in 2 minutes and 15 seconds?",
+  "answer_en": "135 seconds (since 2 minutes = 120 seconds, 120 + 15 = 135)"
+ },
+ "teacher_tip_ar": "ابدأ الحصة بلعبة تسقيف أو رمش عين عشان الأولاد يحسوا بالثانية عملياً، واكتب الرقم السحري 60 في برواز كبير على السبورة.",
+ "misconception_ar": "الطلبة بتفتكر إن 105 ثانية تساوي دقيقة و5 ثواني، الصح نطرح 60 فيتبقى دقيقة و45 ثانية."
+}

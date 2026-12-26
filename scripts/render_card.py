@@ -41,11 +41,17 @@ def d_number_line(ax,p):
     n=(b-a)//st
     if n>40: st=max(1,(b-a)//20); n=(b-a)//st
     ax.plot([a,b],[0,0],color=INK,lw=2)
-    for v in range(a,b+1,st):
+    big=max(abs(a),abs(b))>=1000
+    lab_every=1
+    maxlab=7 if max(abs(a),abs(b))>=10000 else (9 if big else 13)
+    while n//lab_every>maxlab: lab_every+=1
+    keep={x for x in (p.get('marks') or [])}|{x for j in (p.get('jumps') or []) for x in j}
+    for k,v in enumerate(range(a,b+1,st)):
         ax.plot([v,v],[-.15,.15],color=INK,lw=1.2)
-        ax.text(v,-.5,str(v),ha='center',va='top',fontsize=7 if n>20 else 8,color=INK)
+        if (k%lab_every==0 and (v==b or b-v>=lab_every*st*0.75)) or v==b:
+            ax.text(v,-.5,f"{v:,}",ha='center',va='top',fontsize=7 if big or n>20 else 8,color=INK)
     for m in p.get('marks',[]) or []:
-        ax.add_patch(Circle((m,0),.12*(b-a)/20+.05,color=ORANGE,zorder=5))
+        ax.plot([m],[0],'o',ms=7,color=ORANGE,zorder=5)
     top=0.6
     for k,(f,t) in enumerate(p.get('jumps',[]) or []):
         f,t=float(f),float(t); c=GREEN if t>f else RED
@@ -284,7 +290,7 @@ def d_rectangle(ax,p):
 def d_bar_chart(ax,p):
     labs=[str(x)[:10] for x in (p.get('labels') or [])]; vals=[float(v or 0) for v in (p.get('values') or [])][:len(labs)]
     ax.set_aspect('auto'); ax.bar(range(len(vals)),vals,color=[BLUE,ORANGE,GREEN,PURPLE,TEAL,RED][:len(vals)]*3)
-    ax.set_xticks(range(len(vals))); ax.set_xticklabels(labs,fontsize=7)
+    ax.set_xticks(range(len(vals))); ax.set_xticklabels(labs,fontsize=6.5 if len(labs)>3 else 7)
     sc=int(p.get('scale',0) or 0) or max(1,int(max(vals+[1])/5))
     ax.set_yticks(range(0,int(max(vals+[1]))+sc+1,sc)); ax.tick_params(axis='y',labelsize=7); ax.grid(axis='y',ls=':',alpha=.6)
     for s in ['top','right']: ax.spines[s].set_visible(False)
@@ -368,6 +374,8 @@ def draw_diagram(ax,dg):
         WARN.append(('diagram_error',t,str(e)[:80]))
         ax.cla(); clean(ax); d_steps(ax,{'lines':p.get('lines',[]) or ['(diagram)']})
     if t=='bar_chart': ax.set_aspect('auto')
+    if t in ('bar_chart',):
+        pos=ax.get_position(); ax.set_position([pos.x0+pos.width*.08,pos.y0+pos.height*.14,pos.width*.88,pos.height*.78])
 
 # ---------------- page ----------------
 def render(spec, meta, out_path, card_no):
@@ -407,7 +415,8 @@ def render(spec, meta, out_path, card_no):
         ax=fig.add_axes([(x+.15)/W,(y+.78)/H,(w-.3)/W,(h-1.55)/H])
         draw_diagram(ax,v.get('diagram'))
         bg.add_patch(FancyBboxPatch((x+.12,y+.44),w-.24,.27,boxstyle='round,pad=0,rounding_size=.08',fc='#e2f4ea',ec=GREEN,lw=1))
-        bg.text(x+.22,y+.575,'Answer: '+str(v.get('answer_en',''))[:int(w*14)],fontsize=8.3,fontweight='bold',color=GREEN,va='center')
+        _a='Answer: '+str(v.get('answer_en','')); _f=8.3 if len(_a)<=int(w*14) else max(6.2,8.3*int(w*14)/len(_a))
+        bg.text(x+.22,y+.575,_a[:int(w*14*8.3/_f)],fontsize=_f,fontweight='bold',color=GREEN,va='center')
         ar_box(x+.15,y+.42,w-.3,.4,v.get('caption_ar',''),8.5,INK)
     # bottom
     y0=.55; bh=bottom_area-.65
@@ -417,7 +426,9 @@ def render(spec, meta, out_path, card_no):
     ar_box(.35+qw-1.4,y0+bh-.06,1.28,.3,'سؤال تحقق سريع',9,PURPLE,True)
     qc=spec.get('quick_check') or {}
     bg.text(.5,y0+bh-.45,wrap(qc.get('question_en',''),int(qw*12.5)),fontsize=8.5,color=INK,va='top',linespacing=1.3)
-    bg.text(.5,y0+.2,'Answer: '+str(qc.get('answer_en',''))[:int(qw*12)],fontsize=8.5,fontweight='bold',color=GREEN,va='center')
+    _q='Answer: '+str(qc.get('answer_en','')); _qf=8.5; _qt=_q
+    if len(_q)>int(qw*12): _qt=wrap(_q,int(qw*14)); _qf=7.4
+    bg.text(.5,y0+.2+.11*_qt.count('\n'),_qt,fontsize=_qf,linespacing=1.15,fontweight='bold',color=GREEN,va='center')
     tx=.35+qw+.15
     box(tx,y0+bh/2+.05,tw,bh/2-.05,'#fff6e8',ORANGE,1.4)
     ar_box(tx+.15,y0+bh-.05,tw-.3,.3,'نصيحة للسبورة',10,ORANGE,True)

@@ -1,0 +1,61 @@
+{
+ "lesson_title_en": "Units of Length & Conversions",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find the length of the pencil on this broken ruler starting at 2 cm and ending at 9 cm.",
+   "answer_en": "7 cm",
+   "caption_ar": "لو المسطرة مكسورة أو مبدأناش من الصفر، بنطرح النهاية ناقص البداية.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 2,
+     "end": 9,
+     "unit": "cm",
+     "label": "Pencil"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Write 7 kilometers and 30 meters in meters.",
+   "answer_en": "7,030 m",
+   "caption_ar": "الـ 30 متر محتاجة صفر في المئات عشان نحجز مكان الـ 3 خانات بتوع الأمتار.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 7030
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Compare 2 km, 220 m and 2,202 m using >, <, or =.",
+   "answer_en": ">",
+   "caption_ar": "حول الكيلومتر لأمتار الأول (2,220 متر) وبعدين قارن الخانات من الشمال لليمين.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "2km 220m",
+       "value": 2220
+      },
+      {
+       "label": "2,202 m",
+       "value": 2202
+      }
+     ],
+     "unit": "m",
+     "difference_label": "18 m"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Convert 9 km, 5 m into meters.",
+  "answer_en": "9,005 m"
+ },
+ "teacher_tip_ar": "علم أولادك يرسموا 3 كراسي فاضية للأمتار على السبورة قبل ما يحولوا الكيلومتر، عشان يفتكروا يحجزوا الخانات الفاضية بالأصفار.",
+ "misconception_ar": "الطلاب بيغلطوا ويقولوا 4km أصغر من 999m عشان الرقم 4 أصغر. علمهم يثبتوا الوحدة للأمتار الأول قبل المقارنة."
+}

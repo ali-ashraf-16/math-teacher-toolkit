@@ -1,0 +1,91 @@
+{
+ "lesson_title_en": "Addition and Subtraction Applications",
+ "visuals": [
+  {
+   "ex": "Ex 5",
+   "problem_en": "A stationery set costs 415 EGP and a soccer ball costs 825 EGP. How much more expensive is the soccer ball?",
+   "answer_en": "410 EGP",
+   "caption_ar": "لما نقارن بين سعرين، بنطرح الصغير من الكبير ونحط علامة الاستفهام للفرق.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Soccer Ball",
+       "value": 825
+      },
+      {
+       "label": "Stationery",
+       "value": 415
+      }
+     ],
+     "unit": "EGP",
+     "difference_label": "Difference (?)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "You bought a stuffed animal for 164 EGP and paid with a 200 EGP bill. How much change do you get back?",
+   "answer_en": "36 EGP",
+   "caption_ar": "استراتيجية العد التصاعدي بتساعد البائع يحسب الباقي بسرعة من 164 لـ 200.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 160,
+     "end": 200,
+     "step": 5,
+     "jumps": [
+      [
+       164,
+       170
+      ],
+      [
+       170,
+       200
+      ]
+     ],
+     "marks": [
+      164,
+      170,
+      200
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "There are 1,000 sheets of drawing paper. If you use 347 sheets, how many sheets are left?",
+   "answer_en": "653 sheets",
+   "caption_ar": "خدعة الـ (1-) بتبسط الطرح من 1000 لـ 999 عشان نتجنب غلطة الاستلاف.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 1000,
+     "b": 347,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "A school library bought 1,250 books in January and 850 books in February. Find the total books bought.",
+   "answer_en": "2,100 books",
+   "caption_ar": "ترتيب الخانات من اليمين بيحمينا من كتابة المئات تحت خانة الألوف بالخطأ.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 1250,
+     "b": 850,
+     "op": "+"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A nursery has 1,000 trees. If they sell 425 trees, how many trees are left in the nursery?",
+  "answer_en": "575 trees"
+ },
+ "teacher_tip_ar": "علم أولادك يدوروا على الكلمة المفتاحية الأول، ويحددوا العملية، ويكتبوا المسألة الرياضية كاملة بالتمييز عشان ما يخسروش درجات.",
+ "misconception_ar": "الطلبة بيطرحوا الصغير ناقص الكبير في مسائل المقارنة لمجرد إنه جه الأول في الكلام. أكد عليهم: الكبير دايماً فوق!"
+}

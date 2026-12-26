@@ -1,0 +1,63 @@
+{
+ "lesson_title_en": "Associative Property & Vertical Multiplication",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find the product in two ways: 4 x 20 x 3",
+   "answer_en": "240",
+   "caption_ar": "تغيير مكان الأقواس مش بيغير الناتج النهائي، بيسهل الحل بس.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Way 1: (4 x 20) x 3 = 80 x 3 = 240",
+      "Way 2: 4 x (20 x 3) = 4 x 60 = 240"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find the product: 135 x 3 x 2",
+   "answer_en": "810",
+   "caption_ar": "اضرب الأرقام الصغيرة الأول (3 × 2 = 6) وبعدين اضرب ضرب رأسي سهل.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 135,
+     "b": 6,
+     "op": "x"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "A cake costs 125 EGP. 4 cakes are in a box. If you buy 2 boxes, what is the total cost?",
+   "answer_en": "1,000 EGP",
+   "caption_ar": "حسبنا تمن علبة واحدة (500 جنيه) وبعدين ضربنا في علبتين عشان نسهل الحساب.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Box 1",
+       "value": 500
+      },
+      {
+       "label": "Box 2",
+       "value": 500
+      }
+     ],
+     "total": 1000,
+     "total_label": "Total Cost"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Rearrange and solve using friendly pairs: 5 x 389 x 2",
+  "answer_en": "(5 x 2) x 389 = 10 x 389 = 3,890"
+ },
+ "teacher_tip_ar": "علم أولادك يدوروا علطول على الأصدقاء اللي بيعملوا 10 زي (2 × 5) عشان يحلوا المسألة بمجرد النظر.",
+ "misconception_ar": "الطلبة بتفتكر إنها لازم تضرب بالترتيب من الشمال لليمين وده بيصعب الحسابات. علمهم يبدلوا الأرقام بذكاء."
+}

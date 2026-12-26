@@ -1,0 +1,68 @@
+{
+ "lesson_title_en": "Using Tally Marks and Frequency Tables",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Write the number represented by 3 bundles of 5 and 2 single lines.",
+   "answer_en": "17",
+   "caption_ar": "كل حزمة مقفولة بـ 5، وبنكمل عد بالواحد بعدهم.",
+   "diagram": {
+    "type": "tally",
+    "params": {
+     "labels": [
+      "Number"
+     ],
+     "values": [
+      17
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Represent the number 19 using tally marks.",
+   "answer_en": "3 bundles of 5 and 4 single lines",
+   "caption_ar": "بنرسم 3 حزم مقفولة، ويتبقى 4 شرط واقفين لوحدهم.",
+   "diagram": {
+    "type": "tally",
+    "params": {
+     "labels": [
+      "19"
+     ],
+     "values": [
+      19
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "In a school survey, 'Other Subjects' combines Music (5) and P.E. (10). Find the value of 'Other Subjects'.",
+   "answer_en": "15",
+   "caption_ar": "خانة أخرى بتجمع كذا مادة مع بعض، مش مادة واحدة.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Music",
+       "value": 5
+      },
+      {
+       "label": "P.E.",
+       "value": 10
+      }
+     ],
+     "total": 15,
+     "total_label": "Other"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A tally chart has 4 bundles of 5 and 3 single lines. What number does this represent?",
+  "answer_en": "23"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يكتبوا فوق كل حزمة مقفولة رقم 5 عشان يتعودوا يجمعوا بالخمسات بسرعة ومن غير لغبطة.",
+ "misconception_ar": "الطلاب بيفتكروا خانة 'أخرى' مادة واحدة عشان رقمها كبير، فكرهم دايماً إنها مادتين أو أكتر متجمعين."
+}

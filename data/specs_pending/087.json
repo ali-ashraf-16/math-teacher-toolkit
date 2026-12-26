@@ -1,0 +1,75 @@
+{
+ "lesson_title_en": "Big Numbers! & Changing Values",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Read the number 7,794,798,739 using the place value chart to identify periods.",
+   "answer_en": "7 milliard, 794 million, 798 thousand, 739",
+   "caption_ar": "جدول القيمة المكانية بيقسم الرقم لعائلات عشان نقرأه بسهولة من الشمال لليمين.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 7794798739
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "In the number 222, do all of the digits have the same value? Explain your answer.",
+   "answer_en": "Disagree. The values are 200, 20, and 2.",
+   "caption_ar": "كل رقم ٢ هنا واقف في خانة مختلفة، فقيمة كل واحد فيهم مش متساوية.",
+   "diagram": {
+    "type": "base_ten",
+    "params": {
+     "thousands": 0,
+     "hundreds": 2,
+     "tens": 2,
+     "ones": 2
+    }
+   }
+  },
+  {
+   "ex": "Ex 6c",
+   "problem_en": "Find the smallest number formed from the digits: 5, 0, 8, and 2.",
+   "answer_en": "2,058",
+   "caption_ar": "الصفر حارس! مينفعش ييجي علشمال عشان قيمته ميتلغيش، فبنحط ٢ الأول وبعدين الصفر.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "2",
+      "0",
+      "5",
+      "8"
+     ],
+     "highlight": 2,
+     "direction": "left"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5b",
+   "problem_en": "Fill in the blank: 750 hundreds = ___ thousands.",
+   "answer_en": "75",
+   "caption_ar": "الكلمة اللي جنب الرقم بتديله أصفار، والكلمة اللي بعد اليساوي بتاخد منه أصفار.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "750 hundreds",
+      "= 750 + 00 (hundreds adds 2 zeros)",
+      "= 75,000",
+      "Convert to thousands (drop 3 zeros)",
+      "= 75 thousands"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "What is the value of the digit 4 in the number 4,500,213?",
+  "answer_en": "4,000,000"
+ },
+ "teacher_tip_ar": "ارسم بيوت العائلات على السبورة وعرفهم إن الكومة هي إشارة المرور اللي بننطق عندها اسم العيلة.",
+ "misconception_ar": "الطلبة بتكتب الصفر الأول في الشمال لتكوين أصغر عدد. علمهم قاعدة حارس الصفر يحط الرقم الصغير الأول."
+}

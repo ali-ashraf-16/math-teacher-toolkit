@@ -1,0 +1,70 @@
+{
+ "lesson_title_en": "Concept of Division & Inverse of Multiplication",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Share 12 apples equally among 3 children. Write the division sentence and find the quotient.",
+   "answer_en": "12 ÷ 3 = 4 (Each child gets 4 apples)",
+   "caption_ar": "بنوزع الـ 12 تفاحة على 3 مجموعات بالتساوي، كل مجموعة فيها 4 تفاحات.",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 3,
+     "per_group": 4,
+     "label": "Apples"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Represent the division sentence 28 ÷ 4 = 7 using a bar model.",
+   "answer_en": "Total is 28, split into 4 equal groups of 7.",
+   "caption_ar": "المقسوم 28 هو الكل فوق، وتحت متقسم لـ 4 مجموعات متساوية كل مجموعة 7.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "7",
+       "value": 7
+      },
+      {
+       "label": "7",
+       "value": 7
+      },
+      {
+       "label": "7",
+       "value": 7
+      },
+      {
+       "label": "7",
+       "value": 7
+      }
+     ],
+     "total": 28,
+     "total_label": "Dividend"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "How many times do we skip count by 3 to reach 12? Use this to solve 12 ÷ 3.",
+   "answer_en": "4 times, so 12 ÷ 3 = 4.",
+   "caption_ar": "بنط بمقدار 3 من الصفر لحد 12، عدد النطات هو خارج القسمة 4.",
+   "diagram": {
+    "type": "skip_count",
+    "params": {
+     "start": 0,
+     "step": 3,
+     "count": 4
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the missing dividend: _ ÷ 5 = 6. Draw or explain how multiplication helps you find it.",
+  "answer_en": "30, because the inverse is 5 × 6 = 30."
+ },
+ "teacher_tip_ar": "خليهم دايمًا يكتبوا مسألة الضرب العكسية الصغيرة فوق مسألة القسمة عشان يربطوا العلاقة بينهم بسهولة.",
+ "misconception_ar": "الطلبة بتلخبط بين 0 ÷ 5 = 0 و 5 ÷ 0 المستحيلة. فهمهم إن مستحيل نوزع حاجة على صفر أشخاص."
+}

@@ -1,0 +1,55 @@
+{
+ "lesson_title_en": "Multiplying by 10 and 0",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Amir has 3 packs of stickers. Each pack has 10 stickers. Find the total number of stickers.",
+   "answer_en": "3 x 10 = 30 stickers",
+   "caption_ar": "3 مجموعات بكل منها 10 ملصقات. الضرب في 10 يعني نضع صفر على اليمين.",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 3,
+     "per_group": 10,
+     "label": "stickers"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Skip count by 10s four times to find the product of 4 x 10.",
+   "answer_en": "40",
+   "caption_ar": "القفز بمقدار 10 لأربع خطوات يسهل استنتاج ناتج جدول 10.",
+   "diagram": {
+    "type": "skip_count",
+    "params": {
+     "start": 0,
+     "step": 10,
+     "count": 4
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Compare using >, <, or = : 13 x 0 [ ] 0 x 15",
+   "answer_en": "=",
+   "caption_ar": "أي عدد في صفر يساوي صفر. احسب الطرفين أولاً قبل وضع علامة المقارنة!",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Left side: 13 x 0 = 0",
+      "Right side: 0 x 15 = 0",
+      "0 = 0"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A bakery has 10 boxes of donuts. Each box contains 12 donuts. What is the total number of donuts?",
+  "answer_en": "10 x 12 = 120 donuts"
+ },
+ "teacher_tip_ar": "فكرهم دايمًا إن الـ 10 كريمة بتدي صفر هدية على اليمين، لكن الصفر طماع بيمسح أي رقم يضرب فيه ويخليه صفر!",
+ "misconception_ar": "الطلاب بيختاروا 13 < 15 في المقارنة وينسوا إن الطرفين ضرب في صفر وبيساووا صفر. عودهم يكتبوا النواتج الأول فوق المسألة."
+}

@@ -1,0 +1,112 @@
+{
+ "lesson_title_en": "Division with a Remainder",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Share 14 apples equally among 3 children. Write the division sentence and name each part.",
+   "answer_en": "4 apples each, 2 leftover (14 ÷ 3 = 4 R 2)",
+   "caption_ar": "توزيع ١٤ تفاحة على ٣ مجموعات بالتساوي، كل طفل هياخد ٤ تفاحات ويتبقى ٢",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Child 1",
+       "value": 4
+      },
+      {
+       "label": "Child 2",
+       "value": 4
+      },
+      {
+       "label": "Child 3",
+       "value": 4
+      },
+      {
+       "label": "Remainder",
+       "value": 2
+      }
+     ],
+     "total": 14,
+     "total_label": "Apples"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Calculate: 23 ÷ 3 = ___ remainder ___",
+   "answer_en": "7 remainder 2",
+   "caption_ar": "بنط لورا بمضاعفات الـ ٣ عشان نوصل لأقرب رقم أصغر من ٢٣ وهو ٢١ والباقي ٢",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 24,
+     "step": 3,
+     "jumps": [
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       15,
+       18
+      ],
+      [
+       18,
+       21
+      ]
+     ],
+     "marks": [
+      23
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Complete the missing dividend: ___ ÷ 6 = 7 remainder 2",
+   "answer_en": "44",
+   "caption_ar": "عشان نجيب المقسوم، بنضرب المقسوم عليه في الناتج ونزود عليهم الباقي في الآخر",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "6 × 7",
+       "value": 42
+      },
+      {
+       "label": "Remainder",
+       "value": 2
+      }
+     ],
+     "total": null,
+     "total_label": "Dividend (?)"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the missing divisor: 27 ÷ ___ = 5 remainder 2",
+  "answer_en": "5"
+ },
+ "teacher_tip_ar": "شبه الباقي بالفكة؛ لو الفكة تكفي تدي الكل بالتساوي مكنتش هتبقى فكة! عشان كده الباقي دايماً أصغر من المقسوم عليه.",
+ "misconception_ar": "الطلبة بتنبهر إن الناتج بيطلع المقسوم بالضرب، وبتنسى تتأكد إن الباقي أصغر من المقسوم عليه زي فخ 15 ÷ 2 = 5 R 5."
+}

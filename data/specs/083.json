@@ -1,0 +1,69 @@
+{
+ "lesson_title_en": "Numbers Multiplied and Divided by 10",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find 49 × 10 using place value shifts.",
+   "answer_en": "490",
+   "caption_ar": "الـ 4 تروح للمئات والـ 9 للعشرات، ونحط صفر في الآحاد الفاضية.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 490
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Compare using >, <, or =: 40 × 100 ___ 40,000 ÷ 10",
+   "answer_en": "=",
+   "caption_ar": "احسب ناتج كل طرف لوحده هتلاقيهم متساويين وقيمتهم 4000.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "40 x 100",
+       "value": 4000
+      },
+      {
+       "label": "40,000 / 10",
+       "value": 4000
+      }
+     ],
+     "unit": "",
+     "difference_label": "Equal"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "If 10 tickets to the Grand Egyptian Museum cost 2,000 EGP, what is the price of one ticket?",
+   "answer_en": "2,000 ÷ 10 = 200 EGP",
+   "caption_ar": "بنقسم الإجمالي على 10 تذاكر، يعني بنطير صفر واحد من الـ 2000.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "1 Ticket",
+       "value": null
+      },
+      {
+       "label": "Other 9",
+       "value": 1800
+      }
+     ],
+     "total": 2000,
+     "total_label": "10 Tickets"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve: 100 × 507 = ___ and 6,300 ÷ 10 = ___",
+  "answer_en": "50,700 and 630"
+ },
+ "teacher_tip_ar": "علم أولادك يرسموا أسهم لليسار في الضرب ولليمين في القسمة على جدول القيمة المكانية عشان يفهموا الحركة مش بس حفظ أصفار.",
+ "misconception_ar": "الطلبة بتطير كل الأصفار لما تقسم على 10. أكد عليهم إننا بنطير صفر واحد بس من على اليمين."
+}

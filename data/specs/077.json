@@ -1,0 +1,105 @@
+{
+ "lesson_title_en": "Mental Subtraction Strategies",
+ "visuals": [
+  {
+   "ex": "Ex 7",
+   "problem_en": "Subtract 100 - 62 mentally using the counting up strategy.",
+   "answer_en": "38",
+   "caption_ar": "ابدأ من 62 ونط لـ 70 (+8) وبعدين لـ 100 (+30)، اجمع النطات.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 60,
+     "end": 100,
+     "step": 5,
+     "jumps": [
+      [
+       62,
+       70
+      ],
+      [
+       70,
+       100
+      ]
+     ],
+     "marks": [
+      62,
+      70,
+      100
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 11",
+   "problem_en": "Find the time that was 30 minutes before 5:20 using mental split strategy.",
+   "answer_en": "4:50",
+   "caption_ar": "رجع الساعة 20 دقيقة لـ 5:00، وبعدين 10 دقايق لـ 4:50.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "4:50",
+     "end": "5:20"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Subtract 42 - 8 mentally by splitting 8 to bridge through 10.",
+   "answer_en": "34",
+   "caption_ar": "قسمنا الـ 8 لـ 2 و 6 عشان نوصل للـ 40 المريحة الأول.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 30,
+     "end": 45,
+     "step": 1,
+     "jumps": [
+      [
+       42,
+       40
+      ],
+      [
+       40,
+       34
+      ]
+     ],
+     "marks": [
+      34,
+      40,
+      42
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Compare mentally: 62 - 30 [?] 9 ones and 3 tens.",
+   "answer_en": "< (32 < 39)",
+   "caption_ar": "احسب الطرفين الأول: الشمال 32 واليمين 39، الـ 32 أصغر.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "62-30",
+       "value": 32
+      },
+      {
+       "label": "9on,3ten",
+       "value": 39
+      }
+     ],
+     "unit": "",
+     "difference_label": "7"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Subtract mentally using Same-Change strategy: 54 - 29",
+  "answer_en": "55 - 30 = 25"
+ },
+ "teacher_tip_ar": "خليهم دايماً يبدأوا بالخانات الكبيرة (العشرات) في الطرح الذهني، ويفكوا المطروح لأرقام سهلة توديهم للمضاعف 10.",
+ "misconception_ar": "الطلبة بتتلخبط في '9 ones and 3 tens' ويقروها 93، علمهم يكتبوا قيم الخانات الأول ويرتبوها صح قبل المقارنة."
+}

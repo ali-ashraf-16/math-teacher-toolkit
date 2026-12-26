@@ -1,0 +1,106 @@
+{
+ "lesson_title_en": "Reading & Drawing Bar Graphs",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "On a vertical axis, the first labeled number is 10. If there are 5 equal spaces between 0 and 10, find the scale.",
+   "answer_en": "Scale = 2",
+   "caption_ar": "علم الطالب يعد المسافات من الصفر للـ 10 ويقسمهم عشان يجيب المقياس.",
+   "diagram": {
+    "type": "skip_count",
+    "params": {
+     "start": 0,
+     "step": 2,
+     "count": 5
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Complete the table if Total = 25, Handball = 3, Basketball = 5, Football = 8, Karate = 6, and Tennis is missing.",
+   "answer_en": "Tennis = 3 students",
+   "caption_ar": "النموذج الشريطي بيساعد يجمع المعروف ويطرحه من المجموع الكلي للمجهول.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Handball",
+       "value": 3
+      },
+      {
+       "label": "B-ball",
+       "value": 5
+      },
+      {
+       "label": "F-ball",
+       "value": 8
+      },
+      {
+       "label": "Karate",
+       "value": 6
+      },
+      {
+       "label": "Tennis",
+       "value": null
+      }
+     ],
+     "total": 25,
+     "total_label": "Total Students"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Draw a bar graph for Orange = 9, Grape = 6, Mango = 10 using a scale of 2.",
+   "answer_en": "Orange bar stops halfway between 8 and 10.",
+   "caption_ar": "للأعداد الفردية زي 9، العمود بيقف في نص المسافة بين 8 و10.",
+   "diagram": {
+    "type": "bar_chart",
+    "params": {
+     "title": "Favorite Juice",
+     "labels": [
+      "Mango",
+      "Orange",
+      "Grape"
+     ],
+     "values": [
+      10,
+      9,
+      6
+     ],
+     "scale": 2
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Convert the tally marks for Red, Blue, Yellow, and Orange into numbers.",
+   "answer_en": "Red = 4, Blue = 8, Yellow = 4, Orange = 5",
+   "caption_ar": "فكرهم إن الحزمة المقفولة بخط مايل بتمثل 5 علامات عد تكرارية.",
+   "diagram": {
+    "type": "tally",
+    "params": {
+     "labels": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Orange"
+     ],
+     "values": [
+      4,
+      8,
+      4,
+      5
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "If a bar graph has a scale of 10 and the bar for Bananas stops halfway between 30 and 40, how many students chose Bananas?",
+  "answer_en": "35 students"
+ },
+ "teacher_tip_ar": "خليهم يستخدموا المسطرة بالعرض من قمة العمود للمحور الرأسي عشان يقروا الرقم صح وميتلخبطوش.",
+ "misconception_ar": "الطلبة بيعدوا خطوط الشبكة بدل المسافات. دربهم ينطوا زي الأرنب من الصفر عشان يحددوا المقياس صح."
+}

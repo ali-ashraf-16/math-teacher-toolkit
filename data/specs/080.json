@@ -1,0 +1,67 @@
+{
+ "lesson_title_en": "Writing and Reading Numbers Bigger than 10,000",
+ "visuals": [
+  {
+   "ex": "Ex 7a",
+   "problem_en": "Write in digits: Five hundred thousand and sixty.",
+   "answer_en": "500,060",
+   "caption_ar": "بنحط صفر مكان المئات الفاضية عشان نحفظ خانتها وما نتلخبطش.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 500060
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Write the number: Four 10,000s and five 100,000s.",
+   "answer_en": "540,000",
+   "caption_ar": "خد بالك من الترتيب المقلوب! بنرتبهم من الكبير للصغير في دماغنا الأول.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "5 Hundred Thousands = 500,000",
+      "4 Ten Thousands = 40,000",
+      "500,000 + 40,000 = 540,000"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 10a",
+   "problem_en": "Find the place value of the digit 0 in 703,245.",
+   "answer_en": "Ten Thousands",
+   "caption_ar": "الـ 0 قاعد في بيت عشرات الألوف، اسمه المكانية. بس قيمته دايماً 0.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 703245
+    }
+   }
+  },
+  {
+   "ex": "Ex 3b",
+   "problem_en": "How many groups of 10,000 make 400,000?",
+   "answer_en": "40",
+   "caption_ar": "خبي 4 أصفار بتوع الـ 10,000 هيتفضل لك 40 علطول!",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "1 group of 10,000 = 10,000",
+      "10 groups of 10,000 = 100,000",
+      "40 groups of 10,000 = 400,000"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Write in digits: Eight hundred thousand and five.",
+  "answer_en": "800,005"
+ },
+ "teacher_tip_ar": "لما تشرح، مثل Digit بصابع إيدك، وPlace value بسقف بيت، وValue بشنطة فلوس فيها أصفار عشان تثبت في دماغهم.",
+ "misconception_ar": "الطلبة بتكتب Five hundred thousand and sixty كدة: 500,60 وينسوا صفر المئات. فكرهم إن عيلة الآحاد لازم تملى 3 كراسي."
+}
