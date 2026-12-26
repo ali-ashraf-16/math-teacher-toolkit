@@ -1,28 +1,61 @@
-# Math Teacher Toolkit
+# Math Teacher Toolkit — مذكرة المعلم للرياضيات (الصفوف 1–4)
 
-بص يا سيدى باختصار انا محتاج منك فقط تضيف للشرح رسومات لاى مسألة محتاجة لدا و لو تقدر تضيف حاجه مفيدة فى شرح كل درس تمام ياريت
+مذكرة تحضير المعلم الشاملة لمنهج الرياضيات من الصف الأول إلى الصف الرابع الابتدائي (Term 1) — إعداد **Mr. Ali Ashraf**.
 
-Context about the attached file (Grades_1_to_4_Math_Teacher_Master_Prep_ALL-_compressed (1).pdf): it is the user's own teacher prep book ("Prepared by Mr. Ali Ashraf"), 250 landscape letter pages, each page a two-page spread. It covers Grades 1–4 math, chapter by chapter and lesson by lesson (e.g. Numbers up to 10, Addition, Subtraction, Clock, Vertical Addition/Subtraction, Multiplication, Division, Time, Length, Capacity, Data, Place Value, Measurement, Area & Perimeter, Factors & Multiples...). Each lesson has: a board explanation order, solution methods, "Unique Lesson Ideas & Examples" boxes (Ex 1, Ex 2 ... with worked answers), "Exam Tricks & Hidden Details", "Teacher's English Board Script", and Key Words. Text is mixed Egyptian Arabic (RTL) and English. Note: the PDF renders slowly with some tools (complex shading); copy it locally before processing.
+## الهدف المطلوب
 
-The deliverable is the updated PDF file, downloadable.
+1. إضافة **رسومات توضيحية** لأي مسألة أو مثال محتاج رسمة (مسائل كلامية، خط الأعداد، الساعة، المساحة والمحيط، القسمة، الرسوم البيانية… إلخ).
+2. إضافة **حاجة مفيدة لشرح كل درس** (بطاقة سبورة / سؤال تحقق سريع / ملاحظة تدريس).
+3. توثيق كل اللي اتعمل واللي لسه ناقص في الملف ده، ورفع كل البيانات على GitHub.
 
-This project was built with [Lovable](https://lovable.dev).
+---
 
-## Build with Lovable
+## ✅ اللي اتنفذ
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/07cb1ccb-f1b3-4049-a118-e85e3ccfa1b9).
+### 1) شغل سابق (قبل الريبو ده)
+- اتعملت نسخة اسمها `Grades 1-4 Math Teacher Master Prep Illustrated Expanded` (314 صفحة):
+  - الصفحات الأصلية 1–250 زي ما هي.
+  - ملحق بصري في الآخر (صفحات 251–314): غلاف + فهرس + بطاقات رسومات للسبورة من 001 لـ 123 (رسمة + مثال محلول + سؤال تحقق + ملاحظة تدريس عربي/إنجليزي).
+- ⚠️ **الملف ده مش موجود في الريبو** — لو عايز نحتفظ بيه، ارفعه في `output/legacy/`.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+### 2) في الريبو ده (26 ديسمبر 2026)
+- [x] رفع الملف الأصلي: `source/Grades_1_to_4_Math_Teacher_Master_Prep_ALL_compressed.pdf` (499 صفحة A4، 19 ميجا).
+- [x] تحليل هيكل الملف كامل:
+  - الصف 1: صفحات 1–115 · الصف 2: 116–225 · الصف 3: 226–343 · الصف 4: 344–499.
+  - **123 درس / مجموعة دروس** و حوالي **765 مثال (Ex)** اترصدوا آليًا.
+  - الملف الأصلي **مفيهوش أي صور** (0 صور في كل الصفحات) — كله نص وأشكال.
+- [x] فهرس الدروس الكامل: [`data/LESSON_INDEX.md`](data/LESSON_INDEX.md) (الصف، الوحدة، الدرس، صفحات الكتاب المدرسي، صفحات المذكرة، عدد الأمثلة).
+- [x] بيانات خام: `data/lessons.json` (كل درس + أمثلته) و `data/pages.json` (بيانات كل صفحة).
+- [x] سكريبتات التحليل: `scripts/01_map_pages.py` و `scripts/02_index_lessons.py`.
 
-## Development
+---
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## ⏳ اللي لسه ناقص (To-Do)
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+| # | المهمة | الحالة |
+|---|---|---|
+| 1 | تحديد الأمثلة اللي محتاجة رسمة في كل درس (123 درس) | ⏳ لسه |
+| 2 | رسم الرسومات (خط أعداد، Ten frames، ساعات، مكعبات العشرات، Bar model، مصفوفات الضرب، مجموعات القسمة، شبكات المساحة والمحيط، مسطرة، مكاييل، رسوم بيانية…) | ⏳ لسه |
+| 3 | إضافة صفحة **«بطاقة السبورة المصوّرة»** بعد كل درس مباشرة (مش في ملحق في الآخر) فيها الرسومات + مثال محلول + سؤال تحقق سريع + ملاحظة تدريس | ⏳ لسه |
+| 4 | مراجعة بصرية كاملة لكل الصفحات الجديدة (نصوص عربي مقطوعة/متداخلة) | ⏳ لسه |
+| 5 | تحديث الفهرس (Bookmarks) عشان يشمل كل درس وبطاقته | ⏳ لسه |
+| 6 | رفع الملف النهائي في `output/` | ⏳ لسه |
+
+### ملاحظات اتلاحظت في التحليل
+- دروس مارصدتش فيها أمثلة بصيغة `Ex n` آليًا (محتاجة مراجعة يدوية): الصف 2 الوحدة 1 درس 3، الصف 3 الوحدة 6 دروس 2 و3، الصف 4 الوحدة 1 دروس 3 و4.
+- ترقيم الصفحات في الفوتر بيبدأ من جديد مع كل صف (Page 1…)، فالفهرس بيستخدم رقم صفحة الـ PDF الفعلي.
+- النص العربي في الـ PDF متخزّن بترتيب بصري، فاستخراجه آليًا بيطلع معكوس — عشان كده الرسومات والشرح العربي الجديد هيتكتب من جديد مش هيتنسخ.
+- نقطة من الشغل السابق: آخر بطاقة كانت 123 مع إن السجل قال 124 — التحليل الحالي بيأكد إن عدد مجموعات الدروس **123**.
+
+---
+
+## هيكل الريبو
+
 ```
+source/   الملف الأصلي
+data/     فهرس الدروس وبيانات التحليل
+scripts/  سكريبتات التحليل والتوليد
+output/   الملف النهائي المصوّر (لسه)
+```
+
+> الريبو مربوط بـ Lovable — أي تعديل هنا بيتزامن مع المشروع.
