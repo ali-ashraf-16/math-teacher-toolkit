@@ -1,0 +1,243 @@
+Prepared by Mr. Ali Ashraf • Page 112
+CHAPTER 9 · OPERATIONS WITH 3 NUMBERS
+Lesson 3
+Book pp. 241–250
+Calculating with Three Numbers (Mixed + and −)
+الت اسع الف صل ، ثالث ال الدرس — ) ةالمخ ت لط والطرح لج مع
+ا تعمليا( أعداد ة ثبث لا بالحسا
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+بتميش األحداث إن يفهم الطالب عشان السبورة عىل بالرسم ومثلها )3 زودنا ،4 دبلت ،وردات 10( الزهور قصة احكي :)Hook( ملموسة بقصة التهيئة .١.1
+.بالرتتيب
+مسألة أي في "ًدايم لليمني الشمال من" قاعدة وعلمهم ،اإلنجلزيي في القراءة باتجاه القصة ترتيب اربط :)Left to Right( الذهبية القاعدة كشف .٢.2
+.)−( و )+( فيها
+التالت الرقم مع يكملوا وبعدين ،تحته الصغري الناتج يكتبوا ،رقمني أول تحت قوس يحطوا د ّبهم :)Bracket Method( القوسني بطريقة المنظم التدريب .٣.3
+.)10 الـ وتكوين الذهين بالحساب يربطوها ثم(
+.الصفر وح الت أرقام 4 الـ مسائل قدم ثم ،Mathematical Sentence لـ القصة يحولوا إزاي ع ّمهم :أرقام 4 الـ وتحدي الكالمية للمسائل النتقال .٤.4
+بتعرب اليل الجملة اختيار أو ،five زي بالحروف المكتوب الرقم أو ،خطوة أول عند التوقف زي( MCQ الـ أفخاخ عىل د ّبهم :المتحان وأسئلة الفخاخ كشف .٥.5
+.)القصة عن
+Rule & Core Focus
+When a mathematical sentence has both addition (+) and subtraction (−), always calculate from LEFT to RIGHT: find the result of
+the first two numbers, then use that result with the next number.
+نحسب :بخطوة خطوة لليمني الشمال من ًدايم بنحل ،بعض مع )−( وطرح )+( جمع فيها مسألة أي في :الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.)موجود لو والرابع( التالت الرقم مع بيه نكمل يطلع اليل والناتج ،األول رقمني أول
+Key Words & Classroom Terms
+Calculate — ًحسابي المسألة يحل / يحسب
+.الناتج نطلع عشان نطرح أو نجمع يعين إنها وقولهم )cal-cu-late( بوضوح انطقها
+From left to right — اليمني إىل اليسار من
+كتابة اتجاه زي لليمني الشمال من بإيدك شاور !كله الدرس في عبارة أهم
+.اإلنجلزيي
+Mathematical sentence — الحسابية المسألة( رياضية جملة
+)كاملة
+)− أو +( وعالمات أرقام فيها يكون الزم Mathematical sentence الـ إن فهمهم
+.)=( وعالمة
+Result / Answer — النهائية اإلجابة / الناتج
++ الرقم( Answer و )المجردة المسائل في النهائي الرقم( Result بني ف ّق
+.)الكالمية المسائل في 9 flowers زي التميزي
+Wither — )−( طرح >- )للزهور الكالمية المسألة في( يذبل
+.ًفور بالطرح الكلمة يربطوا عشان ،ووقعت دبلت الوردة كأن بإيدك م ّلها
+Got off / Get off — )−( طرح >- )السيارة/األتوبيس من( يزنل
+. Subtract بـ اربطها ،وأوىل تانية امتحانات في متكررة كلمة
+Got on / Get on — )+( جمع >- يصعد / يركب
+.األتوبيس جوا بزتيد الناس ألن Add بـ اربطها ؛Got off عكس
+Left / Remain — )المسألة نهاية في( الباقي / يتبقى
+.والجمع الطرح بعد فضل اليل بنحسب إننا يعرفوا السؤال في يشوفوها لما
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Imagine we have 10 flowers in a vase. 4 flowers wither, then we add 3
+new flowers. Let's write the story in numbers: 10 - 4 + 3.
+حصل اليل إيه :واسألهم ،السبورة عىل بسيط Hook كـ الورد بقصة ابدأ 🎯
+من بالحل الزمين الرتتيب يربطوا عشان بعده؟ حصل اليل وإيه األول؟
+.لليمني الشمال
+🗣️ Rule of the day: When we see both plus (+) and minus (−), we
+ALWAYS go from LEFT to RIGHT, just like reading English!
+الشمال اتجاه عىل بإيدك وأ ّد السبورة عىل الكبرية القاعدة اكتب 🎯
+.األول اآلخر في اليل الرقمني عىل ًأبد ينطوش ما إنهم حذرهم .لليمني
+🗣️ Step 1: Look at the first two numbers on the left: 10 - 4 = 6. Keep 6
+in your pocket! Step 2: Bring down + 3. Now solve 6 + 3 = 9. So the
+answer is 9 flowers!
++ ن ّل وبعدين ، 6 تحتها واكتب 10 - 4 تحت )bracket( قوس ارسم 🎯
+.ًجد منظم الطفل تفكري بيخيل ده . = 9 واكتب 3
+🗣️ In word problems, be a math detective! Look for action words: 'eat',
+'wither', 'got off' mean MINUS (−). 'Get more', 'come', 'got on' mean
+PLUS (+).
+من )−( و )+( إشارات يطلعوا د ّبهم ،الكالمية للمسائل توصل لما 🎯
+.أرقام أي يكتبوا ما قبل األول األفعال
+All Possible Solution Methods (الممكنة الحل طرق كل)
+
+Prepared by Mr. Ali Ashraf • Page 113
+⚡ Two-Step Bracket Method (Left-to-Right)
+)للكتاب األساسية الطريقة( بخطوة خطوة القوسني طريقة :األوىل الطريقة
+.ًبرصي "لليمني الشمال من" قاعدة تثبت عشان البداية في ًوخصوص ،الدرس مسائل كل مع ُستخدم نستخدمها؟ إمىت
+1. Draw a bracket under the first two numbers on the left. 2. Solve
+the first operation and write the mini-answer underneath. 3. Bring
+down the sign and the third number. 4. Solve the new two-number
+problem to get the final answer.
+الشمال من رقمني أول نوصل :المعارص كتاب في الرسمية الطريقة دي
+نزنل وبعدين ،صغرية دايرة أو مربع في تحتهم ونكتبه ناتجهم نطلع ،بقوس
+.اليمني من يبدأ أو يتلخبط الطالب بتمنع .ونكمل التالت والرقم العالمة
+⚡ Make-10 / Strip-to-10 Mental Strategy
+)الرسيع الذهين الحساب( العرشات تفكيك أو العرشة تكوين اسرتاتيجية :الثانية الطريقة
+.) 16 - 6 زي( آحاده منه بنطرح رقمني من مكون عدد أو 10 الـ أصحاب يكونوا الشمال من رقمني أول لما نستخدمها؟ إمىت
+1. Look at the first two numbers on the left. 2. Check if they make
+10 (e.g., 6 + 4 = 10) or strip down to 10 (e.g., 17 - 7 = 10). 3. Use 10
+as a friendly bridge to add or subtract the last number mentally.
+. 6 + 4 - 2 أو 17 - 7 + 2 زي دي للطريقة مصممة مسائل مليان الكتاب
+الرقم" أو "العرشة أصحاب" يلمح بنعلمه ،صوابعه عىل يعد الطالب ما بدل
+.ثانية في التالت الرقم يطرح أو يجمع وبعدين ،"10 للـ بيزنلنا اليل
+⚡ Draw & Cross-Out Visual Method
+)البرصي والطرح للجمع( والشطب بالرسم التمثيل :الثالثة الطريقة
+.الذهين الطرح في بيتلخبط اليل الطالب مع أو الكالمية المسائل مع نستخدمها؟ إمىت
+1. Draw circles/dots for the starting number. 2. If the next sign is
+(+), draw more circles. If it is (-), cross out that many circles. 3.
+Repeat for the third number from left to right. 4. Count the
+remaining uncrossed circles.
+المسائل في ًوخصوص ،ملموسة حاجة بيحتاجوا لسه اليل للطالب ًجد ممتازة
+لو ،دواير نزود جمع لو ،األول للعدد دواير برنسم .)البيزتا ،التفاح ،الورد( الكالمية
+.اآلخر في الباقي ونعد ،الدواير عىل نشطب طرح
+⚡ Number Line Hopping Method
+)للطرح ًويسار للجمع ًيمين القفز( األعداد خط :الرابعة الطريقة
+.لليمني الشمال من متصلة بحركة وربطها والطرح الجمع اتجاه عىل الطالب لتدريب نستخدمها؟ إمىت
+1. Start at the first number on the number line. 2. Jump forward
+(right) for (+) or backward (left) for (-). 3. From where you landed,
+jump again for the third number. 4. The landing number is your final
+answer.
+نرجع )-( لو ،)يمني( لقدام ننط )+( لو :األعداد خط عىل األول الرقم عند بنقف
+عبقرية طريقة .التانية النطة بنعمل فيه وقفنا اليل المكان من .)شمال( لورا
+.لألول برنجع مش الناتج من بنكمل إننا لتوضيح
+⚡ Cancel-Out / Same-Number Shortcut
+)للمتفوقني ذكية مالحظة( وعكسه العدد اختصار :الخامسة الطريقة
+.األساسية الطريقة إتقان بعد Choose والـ Match الـ أسئلة في والرسعة للتفوق نستخدمها؟ إمىت
+1. Check if the same number is added and subtracted right after
+(e.g., + 6 - 6) or subtracted then added (- 4 + 4). 2. Notice that
+adding and subtracting the same amount leaves the starting
+number unchanged. 3. Always verify left-to-right to be 100% sure!
+6 زودنا إننا بيالحظ الذكي الطالب ، 7 - 4 + 4 أو 4 + 6 - 6 زي مسائل في
+نأكد الزم بس !األول الرقم لنفس فبرنجع ،)ورجعناهم 4 نقصنا أو( 6 ونقصنا
+.مختلف الرتتيب لو نغلطش ما عشان لليمني الشمال من نتحقق إننا
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)لليمني الشمال من األساسية القاعدة( جمع ثم طرح .١ 💡
+Ex 1
+10 - 3 + 1 = ...
+10 - 3 = 7 -> 7 + 1 = 8
+Answer: 8
+الفخ ده !األول 3 + 1 يجمعش وما 10 - 3 بـ يبدأ إنه الطالب عىل أ ّد ⚠️
+.الدرس في 1 رقم
+)المعكوس الرتتيب( طرح ثم جمع .٢ 💡
+Ex 2
+3 + 5 - 7 = ...
+3 + 5 = 8 -> 8 - 7 = 1
+Answer: 1
+. 7 نطرح وبعدين 3 + 5 = 8 فبنجمع ،األول جه الجمع هنا ⚠️
+)Double Subtraction( متتاليتني مرتني طرح .٣ 💡
+Ex 3
+19 - 9 - 2 = ...
+19 - 9 = 10 -> 10 - 2 = 8
+Answer: 8
+.التانية الخطوة في ًجد 2 الـ طرح بتسهل 19 - 9 = 10 إن يالحظوا خليهم ⚠️
+)Make/Strip to 10( 10 للـ التفكيك اسرتاتيجية .٤ 💡
+Ex 4
+16 - 6 + 2 = ...
+16 - 6 = 10 -> 10 + 2 = 12
+Answer: 12
+المكون العدد من اآلحاد نطرح لما :الذهين الحساب لتنشيط ذهبية فرصة ⚠️
+.ًفور 10 للـ برنجع رقمني من
+
+Prepared by Mr. Ali Ashraf • Page 114
+)Number Chain & Zero-4( بالصفر تنتهي أرقام 4 من مسألة .٥ 💡Ex 5
+1 + 9 - 3 - 7 = ...
+1 + 9 = 10 -> 10 - 3 = 7 -> 7 - 7 = 0
+Answer: 0
+لما بنخاف ومش ،الرابع الرقم لحد بنكمل :واحدة مسألة في فكرتني ⚠️
+. 0 يطلع الناتج
+)Cancel-Out( العدد نفس وطرح إضافة .٦ 💡
+Ex 6
+4 + 6 - 6 = ...
+4 + 6 = 10 -> 10 - 6 = 4 (Notice: +6 and -6 cancel out!)
+Answer: 4
+6 وشيلنا 6 زودنا :الذكي الرس قولهم وبعدين ،األول بالخطوات ارشحها ⚠️
+!4 للـ رجعنا يبقى
+)Adding 10( الثانية الخطوة في 10 إضافة .٧ 💡
+Ex 7
+4 - 3 + 10 = ...
+4 - 3 = 1 -> 1 + 10 = 11
+Answer: 11
+.العرشات في 1 الـ بنحط 10 + رقم وأي ، 4 - 3 = 1 نعمل لما ًجد سهلة ⚠️
+)أتوبيس :ونزول ركوب( كالمية مسألة .٨ 💡
+Ex 8
+There were 7 people on the bus. 4 people got off. Then 3
+people got on. How many people are on the bus now?
+Mathematical sentence: 7 - 4 + 3 = 6 (7 - 4 = 3 -> 3 + 3 = 6)
+Answer: 6 people
+جنب ) people ( التميزي ويكتب كاملة الرياضية الجملة يكتب الطالب ع ّم ⚠️
+.اإلجابة
+Word Number( بالحروف المكتوب الرقم بفخ كالمية مسألة .٩ 💡
+)Trap
+Ex
+9
+There are 4 people in the car. 3 more get on, then five
+people get off. How many people remain in the car now?
+Convert 'five' -> 5. Sentence: 4 + 3 - 5 = 2 (4 + 3 = 7 -> 7 - 5 = 2)
+Answer: 2 people
+ما عشان ًفور 5 فوقها ويكتبوا five كلمة عىل دايرة يحطوا نبههم ⚠️
+.ينسوهاش
+)؟7 الناتج تعطي جملة أي( العكيس الختياري سؤال .٠١ 💡
+Ex 10
+Which mathematical sentence gives a result of 7? A. 14-
+4+1 B. 12+3-5 C. 8+2-3 D. 7-4+3
+A = 11, B = 10, C = 10 - 3 = 7 (Correct!), D = 6
+Answer: C. 8 + 2 - 3
+ما قبل بالرصاص جنبه الناتج ويكتب برسعة اختيار كل يحل الطالب الزم ⚠️
+.يختار
+Situation to( موقف عن المعربة الرياضية الجملة اختيار .١١ 💡
+)Equation
+Ex
+11
+There are 7 people in the car, 4 people got off, then 4
+people got on. Which sentence expresses this? A. 7-4-4
+B. 4+7+4 C. 7-4+4 D. 4+4+7
+Start with 7 -> got off (- 4) -> got on (+ 4) => 7 - 4 + 4
+Answer: C. 7 - 4 + 4
+!الصح بالرتتيب الصح العالمات اختيار المطلوب ،الناتج مطلوب مش هنا ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 115
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Adding before subtracting from the right (e.g., doing 4 + 3 first in 10 - 4 + 3)
+غلط وده( 10 - 7 = 3 يعملوا وبعدين ،أسهل الجمع عشان األول 4 + 3 = 7 بيجمعوا كتري أطفال ، 10 - 4 + 3 يشوفوا لما !الدرس في غلطة أكرب
+.اإلنجلزيي بنقرأ ما زي الشمال من بنبدأ ًدايم إننا تحذرهم الزم .)!ًتمام
+⭐ Stopping after the first step in Multiple Choice (e.g., choosing 10 for 6 + 4 - 2)
+10 بيختار المترسع الطالب .) 4 - 2 ناتج( 2 اختيار وتاني )!بس األوىل الخطوة ناتج وده( 10 بيكون اختيار أول ، 6 + 4 - 2 = ... الختياري سؤال في
+.المسألة بقية يكمل وينىس
+⭐ Number written as a word inside a word problem ("five people get off")
+هياخد مش أو 5 الـ هينىس ،بس بعينه األرقام عىل بيدور الطالب لو !بالحروف five كاتب وبعدين ،باألرقام 3 و 4 كاتب :)244 ص( العربية مسألة في
+.خط تحتها ويحطوا الرقمية الكلمات يقرأوا د ّبهم .منها باله
+⭐ Confusing action verbs in word problems (got off / went home / wither vs. got on / come)
+.)طرح فيها المسألة يعين( الباقي عن بنسأل معناها "?How many are left / remain" لكن ،)3+( معناها "more cats come 3" :الطالب بتخدع الكلمة ًأحيان
+،)ركب( got on ، gives you ، get ، add أما .)−( طرح معناها كلها )البيت روح( went home ،)نزل( got off ،)يأكل( eat ،)تذبل( wither زي وأفعال
+.)+( جمع معناها )جاء( come
+⭐ Getting 0 as the final answer (e.g., 9 - 1 - 8 = 0 or 1 + 9 - 3 - 7 = 0)
+لما ًجد طبيعي ناتج الصفر إن طمنهم !غلطوا إنهم وبيفتكروا 0 طلع الناتج إن بيستغربوا األطفال ، 9 - 1 - 8 = 0 أو 1 + 9 - 3 - 7 = 0 زي أسئلة في
+.يخلص معانا اليل كل
+⭐ 4-number chains disguised in a 3-number lesson (e.g., 8 - 2 + 3 - 4)
+خطوة يمشوا د ّبهم !الرابع الرقم ينىس ممكن خطوتني عىل اتعود اليل الطالب . 8 - 2 + 3 - 4 زي ،بس 3 مش أرقام 4 فيها مسائل فيه 243 ص في
+.األرقام كل يخلصوا ما لحد خطوة
+⭐ Matching columns without writing intermediate answers first
+ما عشان ،يوصل ما قبل بالرصاص تحتها أو فوقها الصغري الناتج ويكتب األول العمودين في مسألة كل يحل الطالب الزم ،)التوصيل( Match الـ أسئلة في
+.المتشابهة النواتج بني يتوهش
+✏️ Note: Follow the English reading direction: ALWAYS calculate from LEFT to RIGHT, step by step, and carry the mini-answer forward!
+.بخطوة خطوة المسألة بباقي كمل وبعدين ،ناتجهم طلع ،رقمني أول خد !لليمني الشمال من ًدايم :اإلنجلزيي القراءة اتجاه في مايش أنت 💡
+
+Grade 2 · Teacher's Master Prep Edition
+Grade 2 Math Teacher's Master
+Prep
+Every rule, hidden detail, solution method, board script & exam trick
+CHAPTER 1 · GRAPHS AND CHARTS
+CHAPTER 2 · VERTICAL ADDITION
+CHAPTER 3 · VERTICAL SUBTRACTION
+CHAPTER 4 · TIME AND DURATION
+CHAPTER 5 · UNITS OF LENGTH
+CHAPTER 6 · NUMBERS BIGGER THAN 100
+CHAPTER 7 · UNITS OF CAPACITY
+CHAPTER 8 · VERTICAL ADDITION & SUBTRACTION
+CHAPTER 9 · MENTAL MATH STRATEGIES
+وحدة/درس 26( للمعلم شامل تحضري — )Term 1( البتدائي الثاني الصف — المعلم تحضري مذكرة
+)فكرة أي حذف بدون
+Prepared by Mr. Ali Ashraf

@@ -1,0 +1,258 @@
+Prepared by Mr. Ali Ashraf • Page 103
+CHAPTER 9 · NUMBERS BIGGER THAN 10,000
+Lesson 4
+Book pp. 229–237
+Numbers Multiplied by 10 and Divided by 10 (Place Value
+Shift)
+) ةالمكان ي ةالق ي م حري ك
+ت
+( 10 على ةوالمق سوم 10 ي
+ف
+ ةالمض روب الأ عداد :الرا ب ع الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+ناحية واحدة خانة رقم كل بيحرك 10 في الرضب إن للطلبة ونوضح 35 زي بسيط بعدد نبدأ :)Place Value Chart( المكانية القيمة بجدول البرصي التمهيد .1 .1
+.0 فيها ونحط بتفىض اآلحاد فخانة ،الشمال
+، 400 × 10 نفسها هي 10 × 400 إن وننبه ،)00 نحط( لليسار خانتني رقم كل بيحرك 100 في الرضب إن نوضح :اإلبدال خاصية + 100 في للرضب التوسع .2 .2
+.الجديدة األصفار نزود وبعدين األول بأصفارها بنكتبها ) 305 × 100 أو 50 × 10 زي( ًأص أصفار فيها اليل األرقام وإن
+فقط واحد صفر نشيل( اليمني ناحية واحدة خانة رقم كل بتحرك 10 عىل القسمة إن ونوضح ،بالرضب القسمة نربط :)10 عىل القسمة( العكيس النتقال .3 .3
+. 80,000 ÷ 10 زي أرقام في األصفار كل مسح من الشديد التحذير مع ،)اليمني من
+والمقارنة )Missing factor/divisor( الناقص العدد وأسئلة "...The number made by multiplying/dividing" أسئلة نحل :والمقارنات الذهين التطبيق .4 .4
+.لوحده طرف كل حساب بعد ) = , < , > (
+توزيع( القسمة ومسألة )سعر إجمايل / تجميع( الرضب مسألة بني يفرق الطالب نع ّم :الرتاكمي ومراجعة )Word Problems( اللفظية المسائل .5 .5
+.بالتميزي اإلجابة ثم )Mathematical sentence( الرياضية الجملة بكتابة اللزتام مع ،)الواحدة القطعة سعر / بالتساوي
+Rule & Core Focus
+• Multiplying by 10: Put one zero "0" to the right end of the number (each digit shifts 1 place to the left). • Multiplying by 100:
+Put two zeros "00" to the right end of the number (each digit shifts 2 places to the left). • Dividing by 10 (when the Ones digit is
+0): Remove one zero "0" from the right end of the number (each digit shifts 1 place to the right).
+Place Value( المكانية القيمة تحريك هي الحقيقية الفكرة ،"صفر نشيل أو صفر نزود" مجرد مش األساسية القاعدة :مسرت يا إيه عىل نركز 🎯
+كل فبزتحزح 10 عىل القسمة أما ،لليسار خانتني بزيحزحه 100 في والرضب ،)أضعاف 10 فيكرب( لليسار واحدة خانة رقم كل بزيحزح 10 في الرضب :)Shift
+.)اآلحاد من واحد صفر ونشيل قيمته فبتصغر( لليمني واحدة خانة رقم
+📐 Place Value Blocks (H · T · O)واآلحاد والعرشات بالمئات المكانية القيمة تمثيل
+Hundreds (100s)
+200
+Tens (10s)
+Ones (1s)
+Hundreds + 3 Tens + 5 Ones = 200 + 30 + 5 2 = 235
+Key Words & Classroom Terms
+Place Value — المكانية القيمة
+.Ones, Tens, Hundreds, Thousands :الخانات أسماء برسعة نراجع
+Digit — )9لـ 0 من واحدة خانة( رقم
+.)كله العدد( Number و )واحد رقم( Digit بني ف ّق
+Shift Left / Shift Right — لليمني يتحرك / لليسار يتحرك
+.Right بيتحرك 10 ÷ نقسم ولما ،Left بيتحرك 10 × نرضب لما
+Multiply by 10 / 100 — 100 في يرضب / 10 في يرضب
+.الكالمية األسئلة في بتتكرر ألنها multiplied by 10 / 100 نطق عىل نأكد
+Divide by 10 — 10 عىل يقسم
+.القسمة عىل بتدل divided among أو shared equally كلمة
+Factor / Product — الرضب ناتج / الرضب عامل
+.switch the two factors to get the same product :اإلبدال خاصية مع نستخدمها
+Dividend / Divisor / Quotient — ناتج / عليه المقسوم / المقسوم
+القسمة
+.Quotient اسمه الناتج إن يفهموا بس ،صم التعريفات يحفظوا الزم مش الطلبة
+Mathematical Sentence — )المعادلة( الرياضية الجملة
+ما قبل = بالـ الحسابية العملية اكتب يعين :اللفظية المسائل في ًجد مهمة
+.التميزي تكتب
+
+Prepared by Mr. Ali Ashraf • Page 104
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ "Look at the number 35. Where is the 3? In the Tens place! Where is
+the 5? In the Ones place! Now, what happens when we multiply 35 by
+10?"
+القيمة جدول من بسيط بمثال السبورة عىل رسيع بتسخني ابدأ 🎯
+.فات باليل الدرس تربط عشان المكانية
+🗣️ "When we multiply by 10, EVERY digit shifts ONE place to the left!
+The 3 moves from Tens to Hundreds, the 5 moves from Ones to Tens,
+and we put one zero '0' in the empty Ones place. So 35 × 10 = 350!"
+األحمر باللون 0 وحط ،للعرشات 5الـ ومن للمئات 3الـ من سهم ارسم 🎯
+.اآلحاد خانة في
+🗣️ "Now what if we multiply 35 by 100? 100 has TWO zeros, so each
+digit shifts TWO places to the left, and we put TWO zeros '00' at the
+right end: 35 × 100 = 3,500."
+بني الفرق يالحظوا الطلبة وخيل 100 في للرضب جديد جدول ارسم 🎯
+.وخانتني واحدة خانة
+🗣️ "Watch out! What about 10 × 400? Remember: we can switch the two
+factors! 10 × 400 is the exact same as 400 × 10. Copy 400, add one zero
+-> 4,000!"
+جت 10الـ لو ماذا :تصحصحهم عشان تكمل ما قبل فخ سؤال اسألهم 🎯
+األول؟ في
+🗣️ "Now let's go backwards! Dividing by 10 is the opposite. Look at 430
+÷ 10. Each digit shifts ONE place to the right, so we remove ONE zero
+from the right end: 430 ÷ 10 = 43!"
+ناحية دي المرة السهم وارسم ،10 عىل القسمة واكتب الرضب امسح 🎯
+.اليمني
+🗣️ "Careful! In 400 ÷ 10, do we erase ALL the zeros? NO! Divide by 10
+removes ONLY ONE zero. So 400 ÷ 10 = 40!"
+.الكتري األصفار عن كبري بخط السبورة عىل مهم بتحذير اختم 🎯
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Place Value Shift Method (Conceptual Core)
+)المفاهيمي األساس( المكانية القيمة تحريك طريقة
+.)Write the missing numbers in the chart( المكانية القيمة جدول أسئلة وفي ،الدرس رشح بداية في نستخدمها؟ إمىت
+1. Write the number inside a Place Value Chart (Thousands |
+Hundreds | Tens | Ones). 2. For × 10: shift EVERY digit 1 place to the
+LEFT, and put 0 in the empty Ones place. 3. For × 100: shift EVERY
+digit 2 places to the LEFT, and put 00 in the empty Tens and Ones
+places. 4. For ÷ 10 (when Ones digit is 0): shift EVERY digit 1 place
+to the RIGHT (the trailing 0 drops off).
+مجرد مش صفر نشيل أو صفر بزنود *ليه* الطالب بتفهم اليل الطريقة دي
+)اآلحاد في 5و العرشات في 3( المكانية القيمة جدول في 35 معانا لو .حفظ
+المئات تروح 3الـ :الشمال ناحية واحدة خانة بيزتحزح رقم كل ،10 في ورضبنا
+وفي .350 فتبقى 0 فيها فنحط فاضية تفضل واآلحاد ،العرشات تروح 5والـ
+.اليمني ناحية واحدة خانة رقم كل بزنحزح :العكس بنعمل 10 عىل القسمة
+⚡ Zero-Shortcut Method (Appending / Removing Trailing Zeros)
+)الحل في الرسعة( األصفار اختصار طريقة
+.والمقارنة الختيار وأسئلة )Find the product / Find the quotient( الرسيع الحساب مسائل في نستخدمها؟ إمىت
+1. Multiply by 10: copy all digits of the original number (including
+any zeros it already has!), then append ONE 0 to the right. 2.
+Multiply by 100: copy all digits of the original number, then append
+TWO 0s to the right. 3. Divide by 10: remove ONLY ONE 0 from the
+right end of the number. 4. Re-place the thousands comma (every 3
+digits from the right).
+الرضب في :الرسيع الختصار بنعلمه ،الخانات تحريك فكرة يفهم الطالب ما بعد
+100 × في .اليمني عىل زيادة 0 وحط )!بأصفاره( هو ما زي الرقم اكتب 10 ×
+من فقط واحد 0 شيل 10 ÷ القسمة في .اليمني عىل 00 وحط الرقم اكتب
+وحط اليمني من أرقام 3 عد اآلخر وفي .)!األصفار كل مش( اليمني عىل
+.الفاصلة
+⚡ Commutative Property Method (Switching Factors)
+)العوامل تبديل( اإلبدال خاصية طريقة
+.) 100 × 60 أو 10 × 380 مثل( الرضب عالمة قبل تيجي 100الـ أو 10الـ لما نستخدمها؟ إمىت
+1. If 10 or 100 comes FIRST (e.g., 10 × 400 or 100 × 60), switch the
+two factors mentally: 400 × 10 or 60 × 100. 2. Apply the zero-
+shortcut rule: 400 + one 0 = 4,000; 60 + two 0s = 6,000.
+يلخبط عشان 10 × 400 زي األول في 100الـ أو 10الـ يجيب الكتاب ساعات
+فنكتب ، 400 × 10 نفسها هي 10 × 400 :إبدايل الرضب إن بنفكره .الطالب
+.4,000 فتبقى صفر لها ونزود 400الـ
+
+Prepared by Mr. Ali Ashraf • Page 105
+⚡ Inverse Check Method (Checking Division with Multiplication)
+)القسمة عكس الرضب( العكيس التحقق طريقة
+.)Missing number( الناقص العدد إيجاد أسئلة وفي ،القسمة نواتج صحة من والتأكد للمراجعة نستخدمها؟ إمىت
+1. After solving Dividend ÷ 10 = Quotient (e.g., 4,800 ÷ 10 = 480).
+2. Check by multiplying: Quotient × 10 = Dividend (480 × 10 =
+4,800). 3. For missing factor/divisor equations (e.g., 800 ÷ ___ =
+80), compare the zeros: 800 has one more 0 than 80, so the divisor
+is 10.
+الكبرية األرقام في ًخصوص( القسمة في صح إجابته إن يتأكد الطالب عشان
+األصيل للرقم رجع لو :10 × الناتج يرضب خليه ،) 80,000 ÷ 10 = 8,000 زي
+. 800 ÷ ... = 80 زي النقط مسائل في بنستخدمها وكمان !صح يبقى
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)لليسار الخانات تحريك( المكانية القيمة جدول 💡
+Ex 1
+49 × 10 = ___ (Fill in Hundreds, Tens, Ones chart)
+1. Start with 4 in Tens and 9 in Ones. 2. Shift each digit 1 place left: 4
+moves to Hundreds, 9 moves to Tens. 3. Put 0 in the empty Ones place.
+Answer: Hundreds: 4, Tens: 9, Ones: 0 -> 490
+لـ Ones ومن Hundreds لـ Tens من بنفسه األسهم يرسم الطالب خيل ⚠️
+.الفكرة تثبت عشان Tens
+100 × بأصفار بينتهي عدد رضب 💡
+Ex 2
+Find the product: 500 × 100 = ___
+1. Keep the original number 500 (do NOT drop its two zeros!). 2.
+Append two zeros "00" for × 100 -> 50000. 3. Place the comma 3 digits
+from the right: 50,000.
+Answer: 50,000
+هزنود ولسه ،حقها دي 500الـ بتاعة األصفار" :عليهم أكد !ًجد شائع فخ ⚠️
+."!100الـ بتوع صفرين لها
+)األول في 100( اإلبدال خاصية 💡
+Ex 3
+100 × 60 = ___
+1. Switch the factors: 100 × 60 = 60 × 100. 2. Copy 60, then append two
+zeros "00" -> 6,000.
+Answer: 6,000
+.صفرين له وزود التاني الرقم خد ،بيفرق مش الرتتيب الرضب في :قولهم ⚠️
+10 عىل كتري أصفار فيه كبري عدد قسمة 💡
+Ex 4
+Find the quotient: 80,000 ÷ 10 = ___
+1. Dividing by 10 removes ONLY ONE zero from the right end of
+80,000. 2. 80,000 had 4 zeros -> now it has 3 zeros: 8,000. 3. Check
+inversely: 8,000 × 10 = 80,000.
+Answer: 8,000
+3 يفضل ،واحد شيلنا ،أصفار 4 عندنا كان :وبعد قبل األصفار يعدوا نبههم ⚠️
+.أصفار
+والقسمة للرضب اللفظية الصيغة 💡
+Ex 5
+Write the number made by multiplying 470 by 100.
+1. Translate words to math: 470 × 100. 2. Copy 470, append "00" ->
+47,000.
+Answer: 47,000
+"...The number made by multiplying/dividing" جملة ترجمة عىل د ّبهم ⚠️
+.طول عىل معادلة إىل
+الناقص عليه المقسوم أو العامل إيجاد 💡
+Ex 6
+5,000 × ___ = 50,000 and 800 ÷ ___ = 80
+1. Compare 5,000 (3 zeros) and 50,000 (4 zeros): 1 zero was added ->
+× 10. 2. Compare 800 (2 zeros) and 80 (1 zero): 1 zero was removed ->
+÷ 10.
+Answer: 10
+× يبقى صفرين زاد ،10 × يبقى صفر زاد :"األصفار ّع" لعبة هنا اللعبة ⚠️
+.10 ÷ يبقى صفر قل ،100
+)التساوي خدعة( حسابيني تعبريين مقارنة 💡
+Ex 7
+Compare using (> , < or =): 40 × 100 ___ 40,000 ÷ 10
+1. Evaluate the left side: 40 × 100 = 4,000. 2. Evaluate the right side:
+40,000 ÷ 10 = 4,000. 3. Compare: 4,000 = 4,000.
+Answer: = (4,000 = 4,000)
+الشمال وناتج اليمني ناتج نطلع الزم !بالنظر المقارنة عالمة نحط ممنوع ⚠️
+.األول طرف كل فوق
+)السعر إجمايل( رضب — لفظية مسألة 💡
+Ex 8
+A merchant sold 100 pens. If the price of each pen was
+24 EGP, what was the total price of the pens? Write the
+mathematical sentence and the answer.
+1. Identify repeated equal cost (24 EGP for each of 100 pens) ->
+Multiplication. 2. Mathematical sentence: 24 × 100 = 2,400. 3. Answer
+with unit: 2,400 EGP.
+Answer: Mathematical sentence: 24 × 100 = 2,400 Answer:
+2,400 EGP.
+.total price / each ... costs / in 100 days :للرضب مفتاحية كلمات ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 106
+)الواحدة التذكرة سعر( قسمة — لفظية مسألة 💡
+Ex 9
+If 10 tickets to the Grand Egyptian Museum cost 2,000
+EGP, what was the price of one ticket? Write the
+mathematical sentence and the answer.
+1. Total cost of 10 equal tickets is given, and we want the price of ONE
+ticket -> Division. 2. Mathematical sentence: 2,000 ÷ 10 = 200. 3.
+Answer with unit: 200 EGP.
+Answer: Mathematical sentence: 2,000 ÷ 10 = 200 Answer:
+200 EGP.
+سعر عىل ويسأل حاجات 10الـ سعر يديك لما :ميتلخبطش الطالب عشان ⚠️
+!بنقسم ،)one ticket( الواحدة الحاجة
+بباقي قسمة — )Sheet 26( تراكمية مراجعة 💡
+Ex 10
+You have 47 apples. If you place 8 apples on each plate,
+how many plates do you need, and how many apples will
+be left over?
+1. Divide 47 by 8: 8 × 5 = 40 (closest multiple ≤ 47). 2. Subtract: 47 -
+40 = 7 (check: 7 < 8). 3. Mathematical sentence: 47 ÷ 8 = 5 remainder
+7. 4. Answer: 5 plates, and 7 apples left over.
+Answer: Mathematical sentence: 47 ÷ 8 = 5 remainder 7
+Answer: 5 plates, and 7 apples will be left over.
+how many plates and how many left" سأل السؤال لو :معاهم ركز ⚠️
+كم سألت اليل p.229 الكتاب مسألة بعكس( .7 والباقي أطباق 5 بنكتب "over
+.)للباقي يوم فزودنا كله الكتاب إلنهاء يوم
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Dividing multiples of 100 or 1,000 by 10 (e.g., 400 ÷ 10 or 80,000 ÷ 10)
+صفر بتشيل 10 عىل القسمة إن نأكد الزم . 8 أو 4 ويكتبوا األصفار *كل* بيشيلوا 80,000 ÷ 10 أو 400 ÷ 10 يشوفوا لما !الطلبة عند غلطة أشهر
+.) 80,000 ÷ 10 = 8,000 ، 400 ÷ 10 = 40 ( اليمني من فقط واحد
+⭐ Multiplying a number that already ends in zero(s) (e.g., 50 × 10, 870 × 10, 500 × 100)
+الرقم انسخ" :الحل . 500 بدل 50 ويكتب األصيل الصفر ينىس ممكن الطالب ، 500 × 100 أو 50 × 10 زي ،ات ني أو صفر آخره يكون نفسه الرقم لما
+."100الـ صفرين أو 10الـ صفر زود وبعدين ،بأصفاره األول هو ما زي
+⭐ Keeping internal zeros when multiplying by 100 (e.g., 305 × 100 = 30,500)
+و 30,500 :اليمني من أرقام 3 بعد بتتحط والفاصلة ،مكانه يفضل الزم )العرشات في( النص في اليل الصفر ، 801 × 100 أو 305 × 100 زي أرقام في
+. 80,100
+⭐ Comparing two expressions before evaluating both sides (e.g., 40 × 100 ___ 40,000 ÷ 10)
+، 4,000 بيساووا الطرفني :األول لوحده طرف كل نحسب الزم !أكرب ًدايم الرضب إن ويفتكروا 40,000 ÷ 10 و 40 × 100 يشوفوا لما بيترسعوا الطلبة
+! = هي فالعالمة
+⭐ Word problems requiring BOTH Mathematical Sentence AND Answer with Unit
+24 × 100 = زي( الرياضية الجملة :السطرين يكتب الطالب الزم ،"Write the mathematical sentence and the answer" طلب لو ،اللفظية المسائل في
+سعر أو بالتساوي توزيع فيها اليل والمسألة )رضب( اإلجمايل عايزة اليل المسألة بني يفرق وكمان .) 30 eggs أو 2,400 EGP ( بالتميزي واإلجابة ،)2,400
+.)قسمة( الواحدة الحاجة
+⭐ Cumulative Sheet 26 Traps: Remainder (R < D) & Elapsed Time Backwards
+إلنهاء ًيوم كم" سأل ولو .) R < Divisor ( عليه المقسوم من أصغر يكون الزم الباقي ًدايم :قسمة باقي مسألة في لو ،)الرتاكمي( Sheet 26 مراجعة في
+كما والباقي العدد بنكتب ) 47 ÷ 8 = 5 R 7 ( "يتبقى وكم ًممتلئ ًطبق كم" سأل لو أما ، 7 days فتبقى للباقي يوم بزنود ) 45 ÷ 7 = 6 R 3 ( "الكتاب
+.) 7:20 ( لورا برنجع يعين "minutes before 8:10 50" ،الساعة وفي .هما
+✏️ Note: Multiplying by 10 or 100 shifts digits LEFT (making numbers bigger); dividing by 10 shifts digits RIGHT (making numbers smaller).
+Always keep the original zeros first, then add or remove only what 10 or 100 asks for!
+الرقم انسخ يمني؛ وتزحزحه بتص ّره 10 عىل والقسمة ،شمال ويزحزحه الرقم ببيك رّ 100 أو 10 في الرضب :ًدايم طالبك دماغ في دي القاعدة خيل 💡
+!القد عىل شيل أو زود وبعدين ،األول األصلية بأصفاره

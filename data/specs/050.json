@@ -1,0 +1,90 @@
+{
+ "lesson_title_en": "Deciliter (dL) and Capacity",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "You fill a 1 dL measuring cup 4 times to fill a bottle completely. What is the capacity of the bottle?",
+   "answer_en": "4 dL",
+   "caption_ar": "الزجاجة بتاخد 4 كوبايات كل كوباية 1 ديسيلتر، يعني سعتها 4 ديسيلتر.",
+   "diagram": {
+    "type": "containers",
+    "params": {
+     "items": [
+      {
+       "label": "Bottle",
+       "amount": 4,
+       "max": 4
+      }
+     ],
+     "unit": "dL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Container A holds 12 dL and Container B holds 7 dL. What is the difference between the two amounts?",
+   "answer_en": "5 dL",
+   "caption_ar": "مقارنة السعة بين الوعاء أ والوعاء ب وحساب الفرق بطرح الصغير من الكبير.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Container A",
+       "value": 12
+      },
+      {
+       "label": "Container B",
+       "value": 7
+      }
+     ],
+     "unit": "dL",
+     "difference_label": "Diff: 5 dL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Bottle A holds 6 dL, Bottle B holds 3 dL, and Bottle C holds 9 dL. Arrange the bottles from greatest to least.",
+   "answer_en": "C, A, B",
+   "caption_ar": "ترتيب الزجاجات من الأكثر سعة للأقل سعة: زجاجة ج، ثم أ، ثم ب.",
+   "diagram": {
+    "type": "bar_chart",
+    "params": {
+     "title": "Bottle Capacities",
+     "labels": [
+      "A",
+      "B",
+      "C"
+     ],
+     "values": [
+      6,
+      3,
+      9
+     ],
+     "scale": 3
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "A library has 92 books. 36 books were sold. How many books are left?",
+   "answer_en": "56 books",
+   "caption_ar": "طرح بالاستلاف عشان نحسب الكتب الباقية في المكتبة بعد البيع.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 92,
+     "b": 36,
+     "op": "-"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "You fill a 1 dL cup 8 times to fill a jug. What is the capacity of the jug?",
+  "answer_en": "8 dL"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يمسكوا زجاجة حقيقية وكوباية ديسيلتر ويرسموا dL بخط كبير، عشان يفتكروا دايمًا إنها وحدة سوائل مش أطوال.",
+ "misconception_ar": "الطلاب بيختاروا cm بدل dL لما يشوفوا رقم زي 4، فكرهم دايمًا إن السوائل ليها وحدة سعة مخصوصة."
+}

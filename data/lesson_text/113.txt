@@ -1,0 +1,290 @@
+Prepared by Mr. Ali Ashraf • Page 111
+UNIT 6 · FACTORS AND MULTIPLES
+Lessons 4 & 5
+Book pp. 218–225
+Identifying Multiples & Common Multiples (L.C.M Intro)
+)أ.م.م ةمق دم( ةالمش ترك توالمض اعف ا تالمض اعف ا ت حد يد
+ :5 و 4 الدروس · 6 ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+,1 ,0( الصحيحة األعداد في العدد رضب ناتج هو المضاعف إن ونوضح ،Multiply بكلمة Multiple كلمة نربط :)?What is a Multiple( والمفهوم التمهيد .1 .1
+.نهائية ال المضاعفات وإن األعداد لكل مضاعف الصفر إن لحظة أول من التأكيد مع )...3 ,2
+)ج( ،الصفر من األعداد خط عىل القفز )ب( ،المتكرر الرضب )أ( :بالرتتيب السبورة عىل عمل ًا نرشحها :)Strategies 3( المضاعفات إليجاد الثالث الطرق .2 .2
+.)بالصفر مبتبدأش 100 الـ لوحة إن تنبيه مع( األنماط الكتشاف 100 الـ لوحة عىل التلوين
+أسئلة بيه بنحل اليل وده — ٍبا بدون األصيل العدد عىل القسمة يقبل )الصفر غري( مضاعف أي إن نوضح :)Divisibility Link( القسمة بقابلية الربط .3 .3
+.برسعة و الختياري "Circle the multiples"
+األرقام ونستخرج ،أعداد 3 ثم لعددين )األعداد خط عىل قفزتني أو( قائمتني لمقارنة ننتقل :)Common Multiples & L.C.M Intro( المشرتكة المضاعفات .4 .4
+غري واحد أصغر داي ًا مش بس( مشرتك مضاعف داي ًا )a × b( العددين رضب حاصل وإن ،األعداد لجميع المشرتك المضاعف هو 0 إن إبراز مع ،المشرتكة
+.)الصفر
+،)تهاني ميش( والباقي المحطات ومسائل )مايو في نجوى زيارة( التقويم بمسائل نختم :)Word Problems & Traps( المتحانات وخدع الحياتية التطبيقات .5 .5
+.المحافظات امتحانات في المتكررة الفخاخ ونلخص
+Rule & Core Focus
+A multiple of a number is the product of that number and any whole number (0, 1, 2, 3, ...). A common multiple is a number that
+is a multiple of two or more numbers. Every non-zero multiple of a number is divisible by it, and 0 is a common multiple of all
+numbers.
+مضاعفات قائمة في يظهر عدد هو المشرتك المضاعف .)...3 ،2 ،1 ،0( صحيح عدد أي في العدد رضب ناتج هو المضاعف :مسرت يا إيه عىل نركز 🎯
+.ٍبا بدون عليه القسمة وتقبل نهائية ال الصفر غري عدد أي ومضاعفات ،األعداد لجميع المشرتك المضاعف هو الصفر .أكرث أو عددين
+Key Words & Classroom Terms
+Multiple — )صحيح عدد أي في العدد رضب ناتج( مضاعف
+رضب ناتج — "!Multiply: "Multiple comes from Multiplication بكلمة نربطها
+...3 ,2 ,1 ,0 في العدد
+Whole number — )... ،3 ،2 ،1 ،0( الصحيح العدد
+في داي ًا بيه بنبدأ كده وعلشان ،Whole Numbers الـ تبع 0 الـ إن نوضح ج ًا مهم
+.المضاعفات
+Skip-counting — القفزي ّالع / بالقفز ّالع
+"..8 ,6 ,4 ,2 ,0" :األعداد خط عىل أو إيديه عىل واحد بصوت ّيع كله الفصل نخيل
+Divisible by — )ٍبا بدون( عىل القسمة يقبل
+ده ."is a multiple of 2" = "10 is divisible by 2 10" :السبورة عىل الجملة نعكس
+!الختياري أسئلة حل مفتاح
+Common multiple — أو عددين قوائم في موجود( مشرتك مضاعف
+)أكرث
+العدد وبيت األول العدد بيت في ظاهر اليل الرقم :مشرتكني بأصدقاء نش ّهها
+.الوقت نفس في التاني
+Endless / Infinite — ينتهي ال / نهائي ال
+إن للداللة "and so on" أو ".." نستخدم محدد؛ عدد ليها اليل Factors عكس
+.مبتخلصش المضاعفات
+
+Prepared by Mr. Ali Ashraf • Page 112
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are learning about Multiples! Look at the word 'Multiple'
+— it sounds like 'Multiply', because multiples are simply the answers in
+a multiplication table, starting from times zero!
+جدول واكتب ، لأص اً عارفينه هما اليل الرضب بجدول الدرس بربط ابدأ 🎯
+.الجديد السم رهبة يشيلوا عشان بسيط رضب
+🗣️ When I multiply 2 by 0, 1, 2, 3, and so on, the products 0, 2, 4, 6, 8...
+are called the multiples of 2. Notice we can go on forever — multiples
+are endless!
+عىل دايرة وحط 6=3×2 ,4=2×2 ,2=1×2 ,0=0×2 :السبورة عىل اكتب 🎯
+.6 ,4 ,2 ,0 النواتج
+🗣️ Watch out! What is any number times zero? Zero! That means 0 is
+a multiple of EVERY number. And every non-zero multiple of 2 can be
+divided by 2 with no remainder — we say it is divisible by 2.
+السبورة؛ جنب عىل ذهبية كمالحظة وس ّله فو ًا الصفر حاجز اكرس 🎯
+.الختياري في بتوقعهم نقطة أكرت دي ألن
+🗣️ Now let's put the multiples of 2 and the multiples of 3 side by side.
+Which numbers appear in BOTH lists? 0, 6, 12, 18... These shared
+numbers are called Common Multiples!
+لوخ يّ ،3 الـ ومضاعفات 2 الـ مضاعفات :بعض جنب عمودين اعمل 🎯
+.العمودين في ظهرت اليل األرقام يل ّن يطلع طالب
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Multiplying by Whole Numbers (0, 1, 2, 3, ...)
+)0 من بداية( الصحيحة األعداد في الرضب
+.معني رقم لحد مضاعفات أو المضاعفات من محدد عدد يطلب لما خاصة ،برسعة عدد أي مضاعفات إليجاد األساسية الطريقة نستخدمها؟ إمىت
+1. Take the given number n. 2. Multiply n by 0, 1, 2, 3, 4, ... in order.
+3. Write the products as a list: 0, n, 2n, 3n, ... 4. Stop at the
+requested count (e.g., 5 multiples) or before exceeding the given
+limit (e.g., up to 20).
+...3 ،2 ،1 ،0 في بالرتتيب ونرضبه العدد نمسك .المتحان في طريقة وأدق أرسع
+up to" قال لو ونقف؛ نواتج 5 نكتب "List 5 multiples" قال لو .النواتج ونكتب
+.30 يساوي أو من أقل ناتج آلخر نوصل ما لحد رضب نك ّل "30
+⚡ Skip-Counting on a Number Line
+)Skip-Counting on a Number Line( األعداد خط عىل القفز
+.المدريس الكتاب في المبارشة األعداد خط وألسئلة الفصل في البرصي للرشح ممتازة نستخدمها؟ إمىت
+1. Start at 0 on the number line. 2. Jump forward by equal steps of
+size n (e.g., +2 or +5). 3. Record every landing point. 4. For common
+multiples of A and B: draw jumps of A above the line and jumps of B
+below the line; circle every number where both jumps land.
+عايزين ولو .المطلوب العدد بطول متساوية قفزات وننط ،الصفر عند نقف
+التاني وقفزات الخط فوق األول قفزات نرسم ،لعددين مشرتكة مضاعفات
+المضاعفات هي بعض مع يلمسوها القفزتني اليل األرقام الخط؛ تحت
+.المشرتكة
+⚡ 100 Chart / Multiplication Table Patternالرضب وجدول )Chart 100( المائة لوحة عىل بالقفز ّالع
+.المضاعفات بني البرصي التميزي عىل الطالب وتدريب العددية األنماط الكتشاف نستخدمها؟ إمىت
+1. On a 100 Chart, start at n and count forward by n (color each
+landing square). 2. Notice the visual pattern (e.g., multiples of 10
+form the last column; multiples of 9 form a diagonal). 3. For
+common multiples: color multiples of A in one color and B in
+another; squares with both colors are common multiples (excluding
+0, since the 100 chart starts at 1).
+زي( بنفسه النمط يكتشف الطالب عشان 100 الـ لوحة عىل المضاعفات نل ّن
+،وللمشرتك .)بالورب ماشية 9 الـ ومضاعفات ،داي ًا عمود آخر 10 الـ مضاعفات
+في ظاهر مش 0 الـ إن التذكري مع( باللو ني اتلونت اليل المربعات بنشوف
+.)مشرتك مضاعف لكنه 100 الـ لوحة
+⚡ Listing Multiples & Circling Common Ones
+)Listing & Matching( والمطابقة القوائم رسد
+.)up to 50 مثل( معني رقم لحد أعداد 3 أو لعددين المشرتكة المضاعفات يطلب لما نستخدمها؟ إمىت
+1. List the multiples of the first number (starting from 0) up to the
+given limit. 2. List the multiples of the second (or third) number up
+to the same limit. 3. Circle all numbers that appear in EVERY list.
+4. Write the circled numbers as the common multiples.
+نحط وبعدين ،)الصفر من ًبداي( لوحده سطر في عدد كل مضاعفات نكتب
+إليجاد طريقة أنسب دي .السطور كل في المتكررة األرقام عىل دايرة
+."up to 50" زي معني سقف لحد أو أعداد 3 لـ المشرتكة المضاعفات
+
+Prepared by Mr. Ali Ashraf • Page 113
+⚡ Direct Product Shortcut (a × b) for a Common Multipleالمشرتك للمضاعف )Shortcut: a × b( المبارش الرضب اختصار
+.)Find two common multiples of 5 and 7 مثل( محدد سقف بدون برسعة ات ني أو واحد مشرتك مضاعف إيجاد يطلب لما نستخدمها؟ إمىت
+1. To quickly find ONE non-zero common multiple of a and b,
+multiply them: a × b. 2. To find more common multiples, multiply (a
+× b) by 2, 3, ... (or remember 0 is always one!). 3. Caution: a × b is
+ALWAYS a common multiple, though it is not always the smallest
+non-zero one (e.g., for 6 and 8, 6 × 8 = 48 is common, while 24 is
+smaller).
+حل أرسع ،سقف تحديد غري من "Find a common multiple" طلب السؤال لو
+الرضب حاصل إن الطالب ننبه بس .)!0 نكتب أو( بعض في العددين نرضب إننا
+مشرتك مضاعف أصغر ،8و 6 زي( الصفر غري مشرتك مضاعف أصغر داي ًا مش
+.)48 مش 24 هو الصفر غري
+⚡ Divisibility / Times-Table Check for MCQsو الختياري العكسية لألسئلة )Divisibility Check( القسمة قابلية اختبار
+.ال أم مضاعف هو هل كبري رقم تحديد أو "...Which is NOT a multiple of" وأسئلة )MCQs( متعدد من الختيار أسئلة في نستخدمها؟ إمىت
+1. Remember: "M is a multiple of n" means "M is divisible by n" (M ÷
+n has no remainder). 2. For multiple-choice questions ("Which is a
+multiple of n?" or "Which is NOT...?"), test each choice by dividing
+by n or checking quick rules (multiples of 2 are even; multiples of
+5 end in 0 or 5; multiples of 10 end in 0). 3. For common multiples
+of a and b, the number MUST be divisible by BOTH a and b.
+،)"..لـ مشرتك مضاعف" أو "..لـ مضاعف اآلتي من يٌّ
+أ"( الختياري أسئلة في
+العدد عىل القسمة يقبل الرقم هل :القسمة لقابلية السؤال بنعكس
+.بعض مع الت ني عىل القسمة يقبل الزم ،مشرتك ولو باقي؟ غري من المطلوب
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+— )Skip-Counting on Number Line( األعداد خط عىل القفز 💡
+1س 222ص
+Ex
+1
+Use skip-counting on the number line starting at 0 to
+find the multiples of 2 up to 20.
+1. Start at 0 on the number line. 2. Draw equal arcs jumping +2 each
+time: 0 → 2 → 4 → 6 → 8 → 10 → 12 → 14 → 16 → 18 → 20. 3.
+Write down every landing number.
+Answer: 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20
+.متساوية القفزات وإن ،2 من مش 0 من البداية إن نأكد ⚠️
+222ص — )Chart Patterns 100( األنماط واكتشاف المائة لوحة 💡
+2س
+Ex
+2
+Color the multiples of 9 and the multiples of 10 on a 100
+Chart and describe each pattern.
+1. For 9: color 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99 (forms a diagonal
+pattern; digits sum to 9, except 99 sums to 18). 2. For 10: color 10, 20,
+30, ..., 100 (forms the entire rightmost column; all end in 0).
+Answer: Multiples of 9: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99.
+Multiples of 10: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.
+خانة :اإلجابة "؟10 الـ مضاعفات كل بني المشرتك إيه" :الطالب اسأل ⚠️
+.0 داي ًا اآلحاد
+)Identifying / NOT a Multiple( القسمة وقابلية الرسيع التميزي 💡
+225ص و 223ص و 219ص —
+Ex
+3
+a) Circle the multiples of 3: 12, 17, 6, 22, 18, 27. b)
+Which is a multiple of 5? A. 55 B. 503 C. 326 D. 124
+a) Test each number for divisibility by 3 (or 3 times table): 12=3×4,
+6=3×2, 18=3×6, 27=3×9. (17 and 22 are not divisible by 3). b)
+Multiples of 5 must end in 0 or 5. Only 55 ends in 5.
+Answer: 12, 6, 18, 27 (multiples of 3) | Choice A: 55 (multiple
+of 5)
+بقواعد األول الغلط اإلجابات يستبعد الطالب نع ّم ،الختياري أسئلة في ⚠️
+.)0 :10 ،5 أو 0 :5 ،زوجي :2( اآلحاد
+— )List N vs. Up to X( "محدد سقف" و "محدد عدد" بني الفرق 💡
+4س 223ص
+Ex
+4
+a) List 5 multiples of 7. b) List the multiples of 3 up to
+20.
+a) Multiply 7 by 0, 1, 2, 3, 4 → 0, 7, 14, 21, 28. b) Multiply 3 by 0, 1, 2,
+3, 4, 5, 6 → 0, 3, 6, 9, 12, 15, 18 (stop before 3×7=21 because 21 > 20).
+Answer: 5 multiples of 7: 0, 7, 14, 21, 28 | Multiples of 3 up to
+20: 0, 3, 6, 9, 12, 15, 18
+!21 نكتب ممنوع "up to 20" لو :السؤال في كلمة آخر يقرأوا ن ّههم ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 114
+5س 223ص — )Missing Multiples( النمط إكمال 💡
+Ex 5
+Find the missing multiples: a) ..., 16, 24, ... b) 36, ..., 54,
+63
+a) Difference between 16 and 24 is +8 → step is 8. Subtract 8 from 16
+(8) and add 8 to 24 (32). b) Difference between 54 and 63 is +9 → step
+is 9. Add 9 to 36 (45).
+Answer: 8, 16, 24, 32 | 36, 45, 54, 63
+!بكام بننط إحنا نعرف عشان بعض ورا رقمني أي نطرح داي ًا ⚠️
+Common Multiples of 2( لعددين المشرتكة المضاعفات 💡
+2 مثال 221ص — )Numbers
+Ex
+6
+Find the multiples of 4 and 6 up to 50, then find the
+common multiples between them.
+1. Multiples of 4 up to 50: 0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48. 2.
+Multiples of 6 up to 50: 0, 6, 12, 18, 24, 30, 36, 42, 48. 3. Numbers in
+both lists: 0, 12, 24, 36, 48.
+Answer: Common multiples of 4 and 6 up to 50: 0, 12, 24, 36,
+48
+,12 ,0( 12 رضب بجدول ماشية نفسها المشرتكة المضاعفات إن الحظ ⚠️
+.قدام L.C.M لدرس هيم ّد ده !)48 ,36 ,24
+Calendar Periodic( الدورية واأليام التقويم :كالمية مسألة 💡
+8س 224ص — )Problem
+Ex
+7
+Nagwa plans to visit her grandparents every fourth day in
+May. Her first visit will be May 4. How many times will
+she visit during May?
+1. May has 31 days. 2. Visits occur on multiples of 4 starting at May 4
+up to 31: 4, 8, 12, 16, 20, 24, 28. 3. Next multiple is 32, which is past
+May 31. 4. Count the visits: 7 times.
+Answer: 7 times (May 4, 8, 12, 16, 20, 24, 28)
+مفيش عشان صوابعنا عىل التواريخ ّونع ،يوم 31 مايو شهر إن نف ّرهم ⚠️
+.يسقط يوم
+Multiples + Remaining( والباقي المضاعفات :كالمية مسألة 💡
+9س 224ص — )Distance
+Ex
+8
+Tahani's bus stops every 4 km from school. She lives 18
+km from school. How far does she have to walk home
+from the bus stop?
+1. List the bus stops (multiples of 4): 4 km, 8 km, 12 km, 16 km, 20
+km... 2. 20 km is past her house (18 km), so the closest stop before
+her house is 16 km. 3. Remaining distance to walk: 18 − 16 = 2 km.
+Answer: 2 km (Bus stops at 16 km; 18 − 16 = 2 km)
+هتالقي ،18 عند تهاني بيت وحط ،20 لـ 0 من رسيع أعداد خط ارسم ⚠️
+.ج ًا واضحة 16 عند المحطة
+Number Common-3( أعداد 3 لـ المشرتكة المضاعفات :تح ّي 💡
+10س 224ص — )Multiples
+Ex
+9
+a) Find two common multiples of 2, 3, and 5. b) Find
+two common multiples of 6, 4, and 10.
+a) 0 is always a common multiple. For a non-zero one: 2 × 3 × 5 = 30.
+So 0 and 30 (or 30 and 60). b) 0 is one. List multiples of the largest
+number (10): 10, 20, 30, 40, 50, 60... Test which is divisible by BOTH 6
+and 4: 60 ÷ 6 = 10 and 60 ÷ 4 = 15! So 0 and 60 (or 60 and 120).
+Answer: a) 0 and 30 (or 60) | b) 0 and 60 (or 120)
+العددين عىل ونختربه )10 الـ( عدد أكرب بمضاعفات ّنع داي ًا ،أعداد 3 في ⚠️
+!طويلة قوائم 3 كتابة من بكتري أرسع — التانيني
+Reverse( "لمني؟ مشرتك مضاعف X العدد" :عكيس سؤال 💡
+11س 225ص — )Common Multiple MCQ
+Ex
+10
+The number 36 is a common multiple of ___? A. 9 and 5
+B. 6 and 4 C. 5 and 3 D. 10 and 2
+1. 36 must be divisible by BOTH numbers in the pair. 2. Check A (9 and
+5): 36 is not divisible by 5 (doesn't end in 0 or 5). ✗ 3. Check B (6 and
+4): 36 ÷ 6 = 6 and 36 ÷ 4 = 9. ✓ 4. Check C (5 and 3): fails 5. ✗ 5.
+Check D (10 and 2): fails 10. ✗
+Answer: B. 6 and 4
+عىل القسمة يقبل الرقم الزم يعين "لالت ني مشرتك مضاعف" إن نع ّمهم ⚠️
+.فو ًا الختيار نلغي بس واحد في فشل لو الت ني؛
+
+Prepared by Mr. Ali Ashraf • Page 115
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Zero (0) is a multiple of EVERY number — and the common multiple for ALL numbers (vs. 1 is the common factor for all
+numbers).
+The" بني يف ّق الطالب الزم .األعداد لجميع المشرتك المضاعف هو وبالتايل ،)0 = 0 × عدد أي ألن( األعداد لكل مضاعف الصفر !المتحانات في فخ أشهر
+."The common factor for all numbers is 1" وبني "common multiple for all numbers is 0
+⭐ The number of multiples of any non-zero number is ENDLESS (infinite).
+."and so on" أو )...( نقط بنحط الكتاب في كده عشان !نهاية ملهاش )الصفر غري( عدد أي مضاعفات ،محدود عددها اليل )Factors( العوامل عكس
+⭐ The 100 Chart omits 0 (starts at 1), so don't forget 0 when listing multiples manually.
+.100 الـ لوحة يستخدم لما "multiples of 2 (except zero)" بيقول الكتاب كده عشان فيها؛ موجود مش فالصفر ،100 عند وتنتهي 1 من بتبدأ 100 الـ لوحة
+!بإيدينا القائمة نكتب لما الصفر نر ّع مننساش
+⭐ "List N multiples" vs. "List multiples up to X" (strict ceiling).
+18 عند يقف الزم "List multiples of 3 up to 20" في أما ،)28 ,21 ,14 ,7 ,0 زي( مضاعفات 5 أي يكتب حر الطالب "List 5 multiples of 7" سؤال في
+!20 الـ وميع ّيش
+⭐ Calendar word problem trap: May has 31 days, and "every 4th day starting May 4" means multiples of 4 ≤ 31.
+وخالص 4÷31 بنقسم ومش ،)30 مش( يوم 31 مايو شهر إن الخدعة .مايو 4 زيارة أول ،مايو شهر في أيام 4 كل جدتها بزتور :)p.224 Q8( نجوى مسألة في
+.مرات 7 = )28 ,24 ,20 ,16 ,12 ,8 ,4( :31 لحد 4 الـ مضاعفات ّبنع —
+⭐ Bus stop / remainder trap: Stop at the greatest multiple ≤ total distance (16 km, not 20 km), then subtract (18 − 16 = 2 km).
+18 من أقل 4 للـ مضاعف أكرب هي طول عىل بيتها قبل اليل المحطة .كم 18 ُعد عىل وبيتها كم 4 كل بيقف األتوبيس :)p.224 Q9( تهاني مسألة في
+.)!غلط ويطرحوا 20 بيختاروا ساعات الطالب( .كم 2 = 16 − 18 = هتمشيها اليل فالمسافة ،)كم 16 وهي(
+⭐ For "common multiple of A and B", failing EVEN ONE of the two numbers disqualifies the choice.
+.)العكس أو( B لـ مضاعف ومش بس A لـ مضاعف يكون ممكن الخطأ الرقم ،"?Which is NOT a common multiple of A and B" يسأل لما ،الختياري في
+!م ًا العددين عىل القسمة اختبار في ينجح الزم
+✏️ Note: Factors are finite (1 to the number itself), while Multiples are infinite (starting at 0 and going on forever)! Zero is the common
+multiple of all numbers, just as 1 is the common factor of all numbers.
+لجميع المشرتك المضاعف هو والصفر !لألبد وتمتد )0( بالصفر تبدأ نهائية ال فـ المضاعفات أما ،نفسه بالعدد وتنتهي 1 بـ تبدأ محدودة العوامل 💡
+.األعداد لجميع المشرتك العامل هو الواحد أن كما ،األعداد

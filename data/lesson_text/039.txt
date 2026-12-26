@@ -1,0 +1,229 @@
+Prepared by Mr. Ali Ashraf • Page 31
+CHAPTER 3 · VERTICAL SUBTRACTION
+Lesson 5
+Book pp. 79–89
+The Relation Between Subtraction and Addition (Fact
+Families)
+)2027 المعاصر( ي
+ئ
+الاب ت دا ي
+ن
+الث ا فالص — )لج مع
+ب ا ق
+لت حق
+وا ق
+ئ
+الحق ا تعائ لا( لج مع
+وا الطرح ب ين ة قالعلا
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+إن الطالب ليفهم )10 = 3 + 7 إذن ،7 = 3 - 10 مثل( صغرية أرقام أو بالمحسوسات بسيط بمثال نبدأ :)Fact Family( الواحدة العائلة بمفهوم التمهيد .1 .1
+.Minuend، Subtrahend، Difference :باإلنجلزيية الثالثة األجزاء أسماء ُع ّف ثم ،واحدة لعملة وجهان والطرح الجمع
+الطالب ونع ّد ،)الصفر مع 51 - 90و ،26 - 54( باستالف ثم )20 - 46( استالف بدون بمسائل نبدأ :)Check( بالجمع التحقق + واألفقي الرأيس الطرح .2 .2
+.Sum = Minuend أن ويتأكد ،Check عمود وبجانبه Subtraction عمود يكتب
+بالجمع التحقق استخدام ثم ،لها المناسبة الجمع بمسألة طرح مسألة كل لربط ننتقل :)الناقص والمربع الخطأ واكتشف توصيل( العكسية المهارة .3 .3
+.الجزأين بجمع )28 = 34 - ] [( المجهول منه المطروح إيجاد ًوأخري ،)Error Analysis( خطأ المحلولة المسائل لكشف
+وكتابة ،)األسفل في والجزآن ،األعىل في Total( النموذج دوائر ملء عىل الطالب ند ّب :)Part-Part-Whole( والجزء الكل ونموذج الكالمية المسائل .4 .4
+.Difference when the smaller number comes first كلمة فخ عىل التنبيه مع ،بالجمع التحقق ثم ،Mathematical sentence
+Rule & Core Focus
+Minuend - Subtrahend = Difference --> Check by Addition: Difference + Subtrahend = Minuend. To find a missing Minuend ([ ] -
+Part = Part), add the two parts!
+Difference +( الصغريين الرقمني بنجمع نتأكد نيجي ولما ،)Minuend( بالكبري بنبدأ الطرح في :للدرس الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.نجيبه عشان عندنا اليل الرقمني بنجمع برضه ،األول في ناقص اليل هو نفسه الكبري ولو !صح الحل يبقى الكبري نفس طلعوا لو )Subtrahend
+Key Words & Classroom Terms
+Minuend — )منه بنطرح اليل الكل / الكبري الرقم( منه المطروح
+رقم أول أو ،الرأيس الطرح في فوق مكانه ًدايم — "The Big Boss" للطلبة س ّيه
+.األفقي الطرح في الشمال عىل
+Subtrahend — )بنطرحه أو بنشيله اليل الجزء( المطروح
+.اترصف أو ميش اليل الجزء ده مبارشة؛ )-( عالمة بعد جاي اليل الرقم
+Difference — )المتبقي الجزء( الفرق / الطرح ناتج
+ناقص الكبري اطرح :ًفور معناها الكالمية المسائل في Difference كلمة إن نبههم
+!الصغري
+Sum — )الجمع ناتج( المجموع
+.صح إجابتك يبقى Minuend الـ قد طلع Sum الـ لو :التحقق خطوة في بنستخدمه
+Check — )الجمع باستخدام( اإلجابة من التحقق
+.ورقته ينظم عشان الجمع يحل ما قبل :Check كلمة يكتب يتعود الطالب لخ يّ
+Fact Family / Relation — العكسية العالقة / الحقائق عائلة
+.)العيلة نفس( جمع ومسألة طرح مسألة بيعملوا أرقام 3 الـ نفس
+Mathematical Sentence — )المعادلة( الرياضية الجملة
+Write the mathematical :بيطلب السؤال ألن الكالمية المسائل في مهمة
+.sentence and the answer
+
+Prepared by Mr. Ali Ashraf • Page 32
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, champions! Today we are learning a superpower: how
+to be your own teacher and check your subtraction using addition!
+الجمع إن تث ّت عشان األرقام قبل السبورة عىل رسيعة بقصة ابدأ 🎯
+.بعض عكس والطرح
+🗣️ Look at 64 - 13 = 51. The big number on top is the Minuend. The
+number we take away is the Subtrahend. And the answer is the
+Difference.
+باسمه رقم كل عىل وشاور السبورة عىل 51 = 13 - 64 اكتب 🎯
+.مختلف بلون اإلنجلزيي
+🗣️ Now, let's check! Put the Difference and the Subtrahend together
+and add: 51 + 13 = 64. Did we get the Minuend back? Yes! So our
+subtraction is 100% correct!
+Check: 51 + 13 = واكتب اليمني ناحية 13 والـ 51 الـ من سهم ارسم 🎯
+.معاك الجملة يرددوا خليهم .64
+🗣️ What if the Big Boss—the Minuend—is missing? Look at [ ] - 12 =
+47. Don't subtract! To find the biggest number, we ADD the two parts: 47
++ 12 = 59!
+اسألهم .47 = 12 - ] [ :األول في الناقص المربع فكرة ق ّم دلوقيت 🎯
+الصغري؟ وال الكبري ناقص؟ اليل مني
+🗣️ Be careful! In word problems like '42 boys and 53 girls, what is the
+difference?', the bigger number MUST go first: 53 - 42, NOT 42 - 53!
+الصغري لما "Difference" فيها اليل الكالمية المسائل بفخ ف ّرهم 🎯
+.األول يتكتب
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Subtraction + Inverse Addition
+Check
+Fact Family( العكيس بالجمع التحقق + القياسية الرأسية الطريقة
+)Inverse
+."الخطأ اكتشف" ومسائل واألفقي الرأيس الطرح مسائل لكل األساسية الطريقة نستخدمها؟ إمىت
+1. Write Minuend on top and Subtrahend below, aligning Ones under
+Ones and Tens under Tens. 2. Subtract Ones first (borrow 1 Ten =
+10 Ones if top digit < bottom digit). 3. Subtract Tens to get the
+Difference. 4. Check: Write Difference + Subtrahend vertically and
+add. If the sum equals the Minuend, your answer is 100% correct!
+اليل لو ونستلف( اآلحاد نطرح ،العرشات تحت والعرشات اآلحاد تحت اآلحاد برنتب
++ )Difference( الناتج نجمع ،نتأكد علشان .العرشات وبعدين ،)أصغر فوق
+،)Minuend( فوق اليل الكبري الرقم نفس طلع لو ؛)Subtrahend( المطروح
+.ًتمام صح ح ّنا يبقى
+⚡ Fact Family Triangle / Part-Part-Whole Diagram
+)Part-Part-Whole( والجزء الكل نموذج / الحقائق عائلة مثلث
+.)p.81 & p.85( والجزء الكل دوائر فيها اليل الكالمية والمسائل )Missing Minuend( الناقصة المربعات مسائل في ًجد ممتاز نستخدمها؟ إمىت
+1. Put the Total (Minuend) at the top of the triangle or diagram. 2.
+Put the two Parts (Subtrahend and Difference) at the bottom. 3.
+Moving down (Total - Known Part) gives the Missing Part. 4. Moving
+across/up (Part + Part) gives the Total (Minuend).
+جزء ناقص لو .الجزأين بنحط وتحت ،)Total / رقم أكرب( الكل بنحط خالص فوق
+بنجمع )28 = 34 - ] [ زي( الكل ناقص ولو ،)الموجود الجزء - الكل( بنطرح
+.بعينه بالجمع الطرح عالقة يشوف الطالب بيخيل ده .بعض مع الجزأين
+⚡ Mental Math: Counting Up from Subtrahend to Minuend
+)Adding On / Counting Up( التصاعدي ّالع :الذهين الحساب
+.أصفار فيها أو قريبة تكون األرقام لما الرسيع Quiz والـ )Matching( التوصيل مسائل في ًجد مفيد نستخدمها؟ إمىت
+1. Start at the Subtrahend (smaller number). 2. Jump by 1s to reach
+the next Ten, then jump by 10s (or vice versa) until you reach the
+Minuend. 3. Add all your jumps together — that sum is the
+Difference! 4. Notice how this naturally proves Difference +
+Subtrahend = Minuend.
+من بنبدأ ،)7 - 40 أو 68 - 71 زي( بعض من قريبني الرقمني لو نطرح ما بدل
+3 وأكيد ،3 الناتج يبقى ،3 محتاجني :)71( للكبري نوصل ما لحد ونعد )68( الصغري
+.71 = 68 +
+⚡ Place Value Blocks (Tens & Ones Regrouping)العرشة فك مع )واآلحاد العرشات( المكانية القيمة مكعبات
+.10 بزتيد واآلحاد 1 بتقل العرشات من بنستلف لما ليه يفهم الطالب عشان الحصة بداية في التمهيد في نستخدمها؟ إمىت
+1. Draw Tens rods and Ones cubes for the Minuend. 2. If you don't
+have enough Ones to cross out, trade 1 Ten rod for 10 Ones cubes.
+3. Cross out the Subtrahend's Ones and Tens; count what remains
+(Difference). 4. Combine the crossed-out blocks and remaining
+blocks to verify you get back the original Total.
+،مكفية مش اآلحاد لو .الكبري للرقم اآلحاد ومكعبات العرشات أعمدة برنسم
+هو الباقي .المطروح ونشطب ،آحاد مكعبات 10 لـ واحد عرشة عمود بنفك
+.األصيل للرقم نرجع الباقي + المشطوب جمعنا ولو ،الناتج
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 33
+)p.79( بالجمع التحقق + باستالف رأيس طرح .1 💡
+Ex 1
+Subtract, then check your answer using addition: 54 - 26
+1. Subtraction: In Ones, 4 < 6, so borrow 1 Ten from 5 (becomes 4), 4
+becomes 14. 14 - 6 = 8. In Tens, 4 - 2 = 2 -> Difference = 28. 2. Check:
+28 + 26. Ones: 8 + 6 = 14 (write 4, carry 1). Tens: 1 + 2 + 2 = 5 -> Sum
+= 54 (equals Minuend).
+Answer: 28 (Check: 28 + 26 = 54)
+،"طرحه اليل" + "طلعله اليل" بيجمع إنه بيتحقق وهو الطالب عىل أكد ⚠️
+.العرشات فوق يكتبه الزم الجمع في )Carry 1( حمل احتاج ولو
+)اآلحاد في الصفر من الستالف( العرشة مضاعفات من الطرح .2 💡
+)p.82(
+Ex
+2
+A book has 90 pages. Bassem read 51 pages. How many
+pages are left? Check using addition.
+1. Subtraction: 90 - 51. Ones: 0 < 1, borrow 1 Ten from 9 (becomes 8),
+0 becomes 10. 10 - 1 = 9. Tens: 8 - 5 = 3 -> 39 pages. 2. Check: 39 +
+51. Ones: 9 + 1 = 10 (0, carry 1). Tens: 1 + 3 + 5 = 9 -> 90.
+Answer: 39 pages (Check: 39 + 51 = 90)
+Zero can't give" :ًدايم ف ّره ! 0 - 1 = 1 يكتب الطالب إن هنا غلطة أكرت ⚠️
+"!1, knock on the 9
+)اإلبدال خاصية مع( المناسبة الجمع بمسألة الطرح توصيل .3 💡
+)p.80(
+Ex
+3
+Join 71 - 68 to the addition problem that helps you
+check your answer (Options: 33+7, 3+68, 56+9, 40+15).
+1. Find the difference first: Count up from 68 to 71 -> 3 (so 71 - 68 =
+3). 2. Look for Difference + Subtrahend: 3 + 68.
+Answer: 3 + 68
+يدوروا وبعدين ،)3( المسألة فوق خفيف بخط األول الطرح يحلوا ع ّمهم ⚠️
+.) 68 + 3 أو 3 + 68 ( بعض مع الصغريين الرقمني عىل
+p.80 &( )Missing Minuend( المجهول منه المطروح إيجاد .4 💡
+)p.87
+Ex
+4
+Complete to get a correct subtraction sentence: [ ] - 34
+= 28
+1. The missing number is the Minuend (the Total / biggest number). 2.
+To get the Minuend, add Difference + Subtrahend: 28 + 34. 3. Ones: 8 +
+4 = 12 (2, carry 1). Tens: 1 + 2 + 3 = 6 -> 62. Check: 62 - 34 = 28.
+Answer: 62
+وقولهم تاج الفايض المربع فوق لهم ارسم !مضمونة امتحان فكرة دي ⚠️
+."!نجمع الزم نجيبه وعشان ،الكبري الملك هو الناقص قبل اليل"
+p.84 &( )Error Analysis( جمع بجملة وإثباته الخطأ اكتشاف .5 💡
+)p.86
+Ex
+5
+A student thinks that 31 - 27 = 14. What is the addition
+sentence that shows that his answer is incorrect? (A.
+14+14=28, B. 14+31=45, C. 14+27=41, D. 31+27=58)
+1. To check a subtraction answer, add (Student's Difference) +
+(Subtrahend). 2. 14 + 27 = 41. 3. Since 41 ≠ 31 (the Minuend), this
+addition sentence proves 14 is incorrect.
+Answer: C. 14 + 27 = 41
+المطروح + )14( الغلط الناتج فيها اليل الجمع جملة يختاروا إنهم نبههم ⚠️
+!دماغهم في المسألة يصححوا مش ،)27(
+Part-Part-Whole( والجزء الكل بمخطط كالمية مسألة .6 💡
+)p.81 & p.85( )Diagram
+Ex
+6
+Hanan took 32 photos. She deleted some and kept 14
+photos. Fill the diagram, find deleted photos, and check.
+1. Diagram: Total = 32 photos (top), Kept = 14 photos (known part),
+Deleted = ? (unknown part). 2. Mathematical sentence: 32 - 14 = 18
+photos. 3. Check: 18 + 14 = 32 (Difference + Subtrahend = Minuend).
+Answer: Deleted = 18 photos (Check: 18 + 14 = 32)
+الجملة كتابة قبل األول المخطط ملء خطوة عىل بريكز المعارص ⚠️
+.تحت Parts والـ فوق Total الـ يكتبوا فد ّبهم ،الرياضية
+)p.86( لألرقام خادع ترتيب مع "بني الفرق" مسألة .7 💡
+Ex 7
+There are 42 boys and 53 girls in grade 2. What is the
+difference between the number of boys and the number
+of girls? Check using addition.
+1. "Difference between" means subtract (Larger - Smaller). 2. Put 53
+first (even though 42 came first in the text): 53 - 42 = 11. 3. Check: 11
++ 42 = 53.
+Answer: 11 (53 - 42 = 11; Check: 11 + 42 = 53)
+المسألة يكتب ما قبل األول األكرب الرقم عىل دايرة يحط الطالب لخ يّ ⚠️
+! 42 - 53 يكتبش ما عشان
+
+Prepared by Mr. Ali Ashraf • Page 34
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Missing Minuend Trap: [ ] - 16 = 58 (Distractor: 42 instead of 74)
+عالمة قبل اليل :ثابتة قاعدة نعلمه الزم .)!الختيارات في وموجود( 42 ويختار 58 - 16 = 42 طارح فيقوم )-( عالمة يشوف الطالب !المتحان في فخ أشهر
+. 58 + 16 = 74 :نجمع الزم الكبري نجيب وعشان ،)الكل( الكبري هو الطرح
+⭐ Wrong Pair in Addition Check: Checking 28 - 6 = 22 with 22 + 28 or 28 + 6
+وإحنا ،الكريس عىل بره مستين بيفضل )Minuend( الكبري :ًدايم ف ّره !) 28 + 6 ( الطرح طرفي يجمع أو ) 22 + 28 ( الكبري الرقم مع الناتج بيجمع كتري طالب
+. 22 + 6 = 28 :جوه اليل الصغريين بنجمع
+⭐ Proving an Error with Addition: 31 - 27 = 14 -> Check sentence is 14 + 27 = 41
+الغلط الناتج بتاخد اإلجابة غلط؟ الحل إن بتثبت اليل الجمع جملة إيه ويسألك 31 - 27 = 14 غلط محلولة مسألة يديك :)p.86 Q2 زي( Quiz الـ أسئلة في
+.)!غلط الحل يبقى ،31 ≠ 41 ألن( 14 + 27 = 41 :المطروح مع وتجمعه
+⭐ Commutative Order in Matching: Difference + Subtrahend vs. Subtrahend + Difference
+إبدايل الجمع ألن ) 68 + 3 ( بالعكس تيجي وممكن ، 56 + 9 بـ متوصلة 65 - 9 = 56و ، 3 + 68 بـ متوصلة 71 - 68 = 3 :)p.80( التوصيل أسئلة في
+.بيفرق مش الجمع في الصغريين الرقمني ترتيب إن األوالد نبه .)Commutative(
+⭐ Word Order Trap in "Difference between": Smaller number mentioned first (42 boys and 53 girls)
+في إن نأكد الزم ! 42 - 53 بتكتب طلبة ففي ،األول الجملة في جه 42 رقم "?boys and 53 girls... What is the difference 42" :الكالمية المسألة في
+. 53 - 42 = 11 :األول بيتحط اليل هو ًدايم )53( الكبري الطرح
+⭐ Regrouping / Zero Traps: 67 - 18 = 59 or 51, and subtracting from multiples of 10 (90 - 51)
+مع يتلخبط أو ،) 59 ( 6 فتفضل ينقصها وينىس 6 الـ من يستلف أو ،)51 فتطلع 8 - 7 = 1 ( اآلحاد يعكس الطالب إما يا : 90 - 51 أو 67 - 18 طرح عند
+!ًفور الغلطتني بيكشف ) 59 + 18 = 77 ≠ 67 ( بالجمع التحقق . 90 في الصفر
+✏️ Note: Subtraction and addition are inverse twins: Big minus Small equals Small, so Small plus Small must always bring back the Big!
+Difference +( الصغريين الرقمني بنجمع ،للتحقق الجمع وفي األول؛ بيجي )Minuend( الكبري ،الطرح في :العيلة نفس في أخوات والجمع الطرح 💡
+!للكبري نرجع عشان )Subtrahend

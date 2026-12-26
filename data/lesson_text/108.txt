@@ -1,0 +1,244 @@
+Prepared by Mr. Ali Ashraf • Page 91
+UNIT 5 · MULTIPLICATION AS A RELATIONSHIP
+Lessons 2 & 3
+Book pp. 173–181
+Creating & Solving Multiplicative Comparison Equations
+Creating & Solving Multiplicative( بالض ر ب است خ دام ة نالمق ار تمعادلا وحل ت كوين :و٣ ٢ الدرسان
+)Comparison Equations
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+المربع بدل إن ونفهمهم ،بسيط Bar Model باستخدام السبورة عىل والكنغر الزرافة بقصة نبدأ :)المجهول وتركزي الرشائط نموذج( البرصية التهيئة .١.1
+.المجهول عن للتعبري ) n , a , x ( حرف نستخدم بقينا الفايض
+الغلطة عىل ًفور التنبيه مع ، × معناها timesو ، = معناها is :"الرتجمة مفتاح" عىل ند ّبهم :)للمعادلة الجملة من( المبارشة الرتجمة .٢.2
+.) 12 = 3 × a بدل 12 × 3 = a زي غلط مكان في المجهول وضع( الشائعة
+أحد المجهول ولو ،نرضب ) Product ( الكبري الناتج هو المجهول لو :للحل الذهبية القاعدة نرشح :)Product vs. Factor( والقسمة الرضب بني التميزي .٣.3
+.) 14 = 7 × n ، a × 3 = 15 ، y = 5 × 10 ( مختلفة أماكن في فيها المجهول معادالت ونجرب ،الصغري عىل الكبري نقسم ) Factor ( العاملني
+بالحروف المكتوبة واألرقام ،) × 2 ( twice زي المخفية الكلمات يصطادوا ونع ّمهم الكالمية للمسائل ننتقل :القراءة ومصائد الكالمية المسائل .٤.4
+.التكرار معامل هو المجهول فيها بيكون اليل ) How many times as many ( "مرة كم" وأسئلة ،) four , thirty-five (
+بني بتجمع اليل( الخطوتني ذات التحدي ومسألة بيانات جدول قراءة بمسألة نختم :)الخطوتني ذات والمسائل البيانات جداول( والربط التحدي .٥.5
+.العميق الفهم لتثبيت ) fewer than والطرح بالرضب المقارنة
+Rule & Core Focus
+In a multiplicative comparison equation (`Product = Factor × Factor`): - Translate **"is / equals"** as `=`, **"times / times as
+many"** as `×`, and use a **letter** (variable) for the unknown. - **If the unknown is the Product** (alone on one side):
+**Multiply** the two factors. - **If the unknown is a Factor** (multiplied by another number): **Divide** the product by the
+known factor.ً
+وثاني ،المجهول مكان حرف باستخدام رضب لمعادلة المقارنة جملة نحول ًأو :واضحتني خطوتني عىل مبين كله الدرس :مسرت يا إيه عىل نركز 🎯
+.المعلوم العامل عىل الناتج نقسم ) Factor ( العاملني أحد هو ولو ،نرضب ) Product ( الكبري الناتج هو لو :المجهول مكان نحدد
+📐 Bar Model & Variable Equationوالمعادالت الرشيطي النموذج
+Total (Whole) = 850
+Known Part = 520
+? = Variable x
+Rule: Whole on Top → ADD parts | Part Missing → SUBTRACT (x = 850 − 520 = 330)
+
+Prepared by Mr. Ali Ashraf • Page 92
+Key Words & Classroom Terms
+Multiplicative Comparison Equation — بالرضب مقارنة معادلة
+.متعادلني وطرفني = يساوي عالمة فيها يكون الزم معادلة أي إن أكد
+Unknown (Variable / Letter) — مكان حرف( المتغري / المجهول
+)الناقص الرقم
+النقط أو الفايض المربع بدل ) x, a, n, y ( حرف نكتب وبقينا كربنا إننا لهم ارشح
+. ___
+Times / Times as many as — رضب عملية معناها( مرات / أضعاف
+)`×`
+times as many أو times يشوفوا ما أول !للدرس المفتاحية الكلمة دي
+. × عالمة فوقها يحطوا
+Twice — )`2 ×` معناها( ِعف / مرتني
+. × 2 = 2 times = twice :اسمهم زي تتحفظ الزم
+Product & Factor — األرقام( والعوامل )الكبري الناتج( الرضب نواتج
+)المرضوبة
+- Factor هو المجهول نرضب؛ >- Product الـ هو المجهول :بالقاعدة اربطها
+.نقسم >
+Solve the equation — )الحرف قيمة إيجاد( المعادلة َّ
+"وحل اكتب"و ) Write an equation ( "فقط المعادلة اكتب" بني لهم فرق
+.) Write and solve (
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are at the zoo! A kangaroo is 2 meters tall, and a giraffe
+is 3 times as tall as the kangaroo. Instead of drawing a blank box, in
+Grade 4 we use a letter like x to represent the unknown height!
+للكنغر صغري مستطيل وارسم ،السبورة عىل بالواقع الدرس بربط ابدأ 🎯
+.بعينهم المقارنة يشوفوا عشان للزرافة زيه مستطيالت 3 وتحته )m 2(
+🗣️ Watch this magic translation trick: "is" means equals (`=`), and
+"times" means multiply (`×`). So "x is 3 times 2" becomes the equation:
+`x = 3 × 2`. Since x is the product, we multiply: `x = 6` meters!
+تحتها واكتب is كلمة عىل دايرة وحط السبورة عىل الجملة اكتب 🎯
+بصوت معاك يقولوها خليهم . × تحتها واكتب times عىل ودايرة ، =
+.عايل
+🗣️ Be careful! Look at: "12 is 3 times a number a." Does it say `12 × 3
+= a`? NO! "12 is" means `12 =`, and "3 times a" means `3 × a`. So the
+equation is `12 = 3 × a`. Now `a` is a factor, not the product—so how do
+we find `a`? We divide: `a = 12 ÷ 3 = 4`!
+12 × 3 = a بـ وقارنها 12 = 3 × a اكتب !الذهبية اللحظة بقى هنا 🎯
+.ًجد بدري الشائعة الغلطة تمنع عشان
+🗣️ Always check the unknown's job: Unknown Product -> Multiply!
+Unknown Factor -> Divide!
+عينيهم قدام يفضل عشان السبورة جنب عىل برواز في القاعدة اكتب 🎯
+.الحصة طول
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Direct Keyword Translation (Statement to Equation)
+)للمعادلة الجملة من( المقارنة لكلمات المبارشة الرتجمة طريقة
+.متعدد من الختيار ومسائل الكالمية والمسائل المبارشة الجمل مسائل كل في ُستخدم نستخدمها؟ إمىت
+1. Read the comparison sentence carefully. 2. Replace "is" / "equals"
+with `=`. 3. Replace "times" / "times as many as" / "times as tall as"
+with `×`. 4. Use a letter (variable like `x`, `a`, `n`) for the unknown
+("what number" / "a number" / blank). 5. Solve: if the unknown is
+the product, multiply; if the unknown is a factor, divide `Product ÷
+Known Factor`.
+الجملة يرتجم الطالب :الختياري ومسائل الكالمية المسائل في طريقة أرسع
+times وكلمة ، = معناها is كلمة !لليمني الشمال من بكلمة كلمة
+ما بعد .) n أو x أو a ( حرف مكانها نحط مجهولة حاجة وأي ، × معناها
+لوحده أو = بعد( الكبري الناتج هو لو :الحرف مكان عىل يبص المعادلة يكتب
+،بعض في المرضوبني الصغريين الرقمني من واحد هو ولو ،يرضب )طرف في
+!الصغري عىل الكبري يقسم
+⚡ Comparison Bar Model (Tape Diagram)
+)Bar Model( للمقارنة الرشائط نموذج طريقة
+.المجهول تحديد في لخبطة فيها اليل الكالمية المسائل ولحل )والكنغر الزرافة قصة( مرة ألول المفهوم رشح في ُستخدم نستخدمها؟ إمىت
+1. Draw 1 unit bar for the smaller (base) quantity and label its value
+(or a letter if unknown). 2. Draw `k` equal bars for the larger
+quantity (where `k` is "how many times"). 3. Label the total value of
+the larger bars. 4. Write the equation: `Larger = k × Smaller`. 5.
+Multiply to find the larger total, or divide `Total ÷ number of bars`
+to find one bar's value.
+الكبري مني اتلخبط طالب لو أو الحصة أول في الفهم لتأسيس ًجد ممتازة
+قده ونرسم ،)األساس( الصغرية للكمية واحد مستطيل نرسم !الصغري ومني
+بيتقسم الكبري إن بعينه يشوف الطالب كده .الكبرية للكمية المرات عدد
+نعوز لما وبنقسم الكبري نعوز لما بنرضب ليه فيفهم ،متساوية لمجموعات
+!الصغري
+
+Prepared by Mr. Ali Ashraf • Page 93
+⚡ Fact Family / Product-Factor Rule
+)Product vs. Factor( الحقائق عائلة مثلث طريقة
+.المعادلة في مكانه كان ًأي المجهول قيمة وإيجاد لحلها المعادلة كتابة بعد ُستخدم نستخدمها؟ إمىت
+1. Identify the parts of the equation: `Product = Factor × Factor`. 2.
+Put the Product at the top of the triangle and the two Factors at
+the bottom corners. 3. Cover the unknown letter: - If the top
+(Product) is covered -> Multiply the two bottom factors. - If a
+bottom corner (Factor) is covered -> Divide the top (Product) by
+the other bottom factor.
+الرضب معادلة في إن الطالب نع ّم !غلط بدون الرسيع للحل سحرية طريقة
+المجهول لو .)صغريين عاملني( Factorsو )الكبري الناتج( Product فيه ًدايم
+>- Factors الـ من واحد المجهول لو .) × ( نرضب >- Product الـ هو
+يرضب الطالب إن غلطة ًتمام بيمنع ده .الصغري عىل الكبري ) ÷ ( نقسم
+! 24 = 4 × h زي مسألة في الرقمني
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)Product( الناتج هو المجهول :مبارشة جملة .١ 💡
+Ex 1
+Write an equation and solve: What number is 3 times the
+number 7?
+1. Translate: "What number" -> `m`, "is" -> `=`, "3 times 7" -> `3 × 7`.
+2. Equation: `m = 3 × 7`. 3. Unknown is the product -> Multiply: `m =
+21`.
+Answer: `m = 21`
+في أو ) m = 3 × 7 ( الشمال في يكون ممكن الحرف إن لهم وضح ⚠️
+.ًتمام صح و الت ني ) 3 × 7 = m ( اليمني
+)Factor( العاملني أحد المجهول :مبارشة جملة .٢ 💡
+Ex 2
+Write an equation and solve: 24 is 4 times a number.
+What is this number?
+1. Translate: "24 is" -> `24 =`, "4 times a number" -> `4 × h`. 2.
+Equation: `24 = 4 × h`. 3. Unknown is a factor -> Divide: `h = 24 ÷ 4 =
+6`.
+Answer: `h = 6`
+هيقولوا "أصغر؟ وال 24 من أكرب عليه بندور اليل الرقم هو" :الفصل اسأل ⚠️
+!نرضب مش نقسم الزم فبالتايل ،أصغر
+)How many times( "المرات عدد" هو المجهول .٣ 💡
+Ex 3
+27 is ___ times the number 9. (Write an equation and
+solve for the unknown.)
+1. Let the unknown number of times be `k`. 2. Equation: `27 = k × 9`. 3.
+Unknown is a factor -> Divide: `k = 27 ÷ 9 = 3`.
+Answer: `k = 3` (3 times)
+Rana has 6 :بصيغة الكالمية المسائل في بتيجي الفكرة نفس ⚠️
+mangoes. Sherif has 18. How many times of mangoes does Sherif
+. 18 = k × 6 >- have?
+المجهول مكان اختالف مع فقط المعادلة كتابة .٤ 💡
+Ex 4
+Write an equation based on the comparison statement
+(do not solve): 6 times the number ___ is 48.
+1. Use a letter (e.g., `b`) for the blank. 2. Translate directly: `6 × b =
+48`. 3. Stop here because the question says "You do not have to solve
+the equations."
+Answer: `6 × b = 48` (Do not solve)
+"فقط المعادلة اكتب" قال لو :كويس السؤال رأس يقرأوا ن ّههم ⚠️
+.طلب لو إال زيادة نكتبه أو الحل في وقت منضيعش
+)2 × = ِعف( "twice" كلمة فيها كالمية مسألة .٥ 💡
+Ex 5
+Farmer Wael has 20 sheep. He has twice the number of
+sheep as farmer Sameh. What is the number of sheep of
+farmer Sameh?
+1. "Twice" means 2 times (`× 2`). Let Sameh's sheep be `s`. 2. Wael (20)
+is 2 times Sameh (`s`) -> `20 = 2 × s`. 3. Divide to find the factor: `s =
+20 ÷ 2 = 10`.
+Answer: `s = 10` sheep
+هنا >- Hany is twice as old as his brother (8) :Hany بمسألة قارنها ⚠️
+يحدد الطالب الزم . a = 2 × 8 = 16 فهتبقى )الكبري( هاني هو المجهول
+!مسألة كل في الكبري مني
+للمعطيات معكوس ترتيب + بالحروف مكتوبة أرقام .٦ 💡
+Ex 6
+Nora had four times as many Pounds as her sister. Her
+sister has three Pounds. How much money does Nora
+have?
+1. Convert number words to digits: "four" -> 4, "three" -> 3. 2. Notice
+the base amount (sister = 3) is in the second sentence! 3. Equation: `n
+= 4 × 3` -> `n = 12` Pounds.
+Answer: `n = 12` Pounds
+) three , four ( أرقام عىل بتدل اليل الكلمات عىل يحوطوا ع ّمهم ⚠️
+.الحل يبدأوا ما قبل فوقها الرقم ويكتبوا
+
+Prepared by Mr. Ali Ashraf • Page 94
+10 الـ مضاعفات أو رقمني من بأعداد مقارنة .٧ 💡
+Ex 7
+There are 4 bicycles on a road, and 14 times as many
+cars as bicycles. How many cars are on the road?
+1. Let the number of cars be `c`. 2. Equation: `c = 14 × 4`. 3. Multiply
+(e.g., `10 × 4 + 4 × 4 = 40 + 16 = 56`).
+Answer: `c = 56` cars
+10 × 13 = >- 10 times the number 13 :الختياري في تاني سؤال في ⚠️
+.)10 في للرضب رسيعة مراجعة( 130
+)طرح + رضب( الخطوتني ذات التحدي مسألة .٨ 💡
+Ex 8
+Bassem sold 9 chocolate bars. Marwan sold three times
+as many as Bassem. Esslam sold 9 fewer than Marwan.
+How many bars did Esslam sell?
+1. Step 1 (Multiplicative comparison): Marwan sold 3 times Bassem ->
+`m = 3 × 9 = 27` bars. 2. Step 2 (Subtractive comparison): Esslam
+sold 9 fewer than Marwan -> `e = 27 − 9 = 18` bars.
+Answer: Esslam sold `18` bars
+كلمة إن بنفهمهم !والعادي المتفوق الطالب بني التميزي مسألة دي ⚠️
+.) −( طرح معناها fewer than لكن ،) × ( رضب معناها times as many
+للمقارنة بيانات جدول من المعطيات استخراج .٩ 💡
+Ex 9
+Using a transportation table (Motorcycle = 2 seats, Car
+= 6 seats): How many times as many seats are in a car
+than on a motorcycle?
+1. Read the table carefully to find the two numbers: Car = 6,
+Motorcycle = 2. 2. Write the comparison equation: `6 = k × 2`. 3. Solve
+by dividing: `k = 6 ÷ 2 = 3`.
+Answer: `k = 3` (3 times as many)
+ما عشان بس الجدول في المطلوبني الصفني عىل صباعهم يحطوا د ّبهم ⚠️
+.بالغلط تانية مواصالت وسيلة رقم ياخدوش
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Putting the unknown in the wrong position (`12 × 3 = a` instead of `12 = 3 × a`)
+الحرف ويحط بيتلخبط ، Hany is twice as old as his brother (8) أو 12 is 3 times the number a زي جملة الطالب يشوف لما !المتحان في غلطة أشهر
+. × عالمة يحط ما قبل األول = لـ is يرتجم يتدرب الزم ! 2 × a = 8 أو 12 × 3 = a فيكتب الناتج مكان
+⭐ Hidden number word: "twice" means `× 2`
+.) Hany is twice as old as his brother أو Farmer Wael has twice the number of sheep مسألة زي( بالضبط × 2 يعين مرتني معناها twice كلمة
+!فني الرقم عارفة ومابتبقاش المتحان في دي الكلمة قدام بتقف كتري طالب
+⭐ Numbers written in words instead of digits
+نن ّه الزم . three Pounds , twenty-five , four steaks , eight times , seven , thirty-five :زي ،باألرقام مش بالحروف األرقام بيكتب المتحانات في
+.المعادلة يك ّن ما قبل الرصاص بالقلم ًفور بالرقم لفوقها رقم كلمة كل يح ّل الطالب
+⭐ "How many times as many..." means the multiplier factor is unknown (`Larger = k × Smaller`)
+Write an يقول وساعات ،)تحلها وال فقط المعادلة اكتب( Write an equation... You do not have to solve the equations :يقول السؤال ساعات
+،نفسه التكرار معامل هو المجهول وهنا ) How many times as many... ( "المرات عدد تجد كيف" يطلب تانية مسائل وفي .equation and then solve it
+! 27 × 9 = k مش 27 = k × 9 يعين
+⭐ Reversed sentence order & Two-step problems mixing "times as many" (`×`) with "fewer than" (`−`)
+ييجي أو Nora had four times as many Pounds as her sister. Her sister has three Pounds. :زي !األوىل مش التانية الجملة في يتقال األساس ممكن
+هنا Marwan sold 3 times as many as Bassem. Esslam sold 9 fewer than Marwan. :الطرح مع بالرضب المقارنة يدمج )Challenge( خطوتني من سؤال
+!قسمة وال رضب مش ) −( طرح معناها fewer than
+⭐ MCQ distractors using `+` or `−` instead of `×`, and 2-digit multiplication (`10 × 13`, `4 × 14`)
+اليل يوقع عشان 7 + 3 = A و 7 − 3 = A الختيارات في تالقي 3 times the number 7 السؤال لو :ذكية مشتتات بيحط )MCQ( الختياري أسئلة في
+جنب الذهين الرضب يخترب عشان )56 =( 4 × 14 أو )130 =( 10 times 13 زي رقمني من أرقام بيجيب وكمان .) × ( رضب معناها times إن بينىس
+.المعادالت
+✏️ Note: Translate "is" to `=` and "times" to `×` first—then check the unknown's job: unknown Product means Multiply (`×`), unknown Factor
+means Divide (`÷`)!
+هو( لوحده المجهول لو ! × هي times وكلمة ، = هي is كلمة" :معاك الفصل يرددها واحدة جملة في كله ده الدرس رس ،عيل مسرت يا 💡
+مكان في يتلخبط مستحيل ،دي الجملة افتكر الطالب ولو "!الصغري عىل الكبري نقسم )صغري عامل هو( الرضب في الزق المجهول ولو ،نرضب )الكبري الناتج
+.يقسم ما بدل يرضب أو الحرف

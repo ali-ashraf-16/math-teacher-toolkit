@@ -1,0 +1,100 @@
+{
+ "lesson_title_en": "Adding & Subtracting up to 20",
+ "visuals": [
+  {
+   "ex": "Ex 6",
+   "problem_en": "Solve 13 + 4 by splitting into 10 and ones.",
+   "answer_en": "13 + 4 = 17",
+   "caption_ar": "بنملى إطار كامل بـ 10، والإطار التاني فيه 3 ونزود عليهم 4.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      10,
+      3
+     ],
+     "added": [
+      0,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Solve 17 - 4 using the number line.",
+   "answer_en": "17 - 4 = 13",
+   "caption_ar": "بنقفز للخلف 4 خطوات على خط الأعداد للشمال بداية من الـ 17.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 10,
+     "end": 20,
+     "step": 1,
+     "jumps": [
+      [
+       17,
+       13
+      ]
+     ],
+     "marks": [
+      13,
+      17
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 10",
+   "problem_en": "Amir caught 13 fish and Tamer caught 6 fish. How many fish did they catch in total?",
+   "answer_en": "13 + 6 = 19 fish",
+   "caption_ar": "نموذج الشريط بيوضح جمع جزأين عشان نجيب المجموع الكلي للسمك.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Amir",
+       "value": 13
+      },
+      {
+       "label": "Tamer",
+       "value": 6
+      }
+     ],
+     "total": null,
+     "total_label": "Total (?)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 11",
+   "problem_en": "You have 18 notebooks. You used 6 of them. How many notebooks are left?",
+   "answer_en": "18 - 6 = 12 notebooks",
+   "caption_ar": "المجموع الكلي 18، والـ 6 هما الجزء المستعمل والباقي هو المجهول.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Used",
+       "value": 6
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": 18,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Youssef has 15 sweets. He gives 3 to his sister. How many sweets are left with Youssef?",
+  "answer_en": "15 - 3 = 12 sweets"
+ },
+ "teacher_tip_ar": "خليهم يحطوا الـ 10 في جيبهم ويشتغلوا على الآحاد بس بصوابعهم، وبعدين يرجعوا الـ 10 للناتج.",
+ "misconception_ar": "الطلاب في الطرح زي 4 - 17 بيطرحوا الـ 10 في الآخر بدل ما يجمعوها. فكرهم الـ 10 دايماً بتتجمع."
+}

@@ -1,0 +1,208 @@
+Prepared by Mr. Ali Ashraf • Page 47
+CHAPTER 4 · ADDITION AND SUBTRACTION
+Lessons 2 & 3
+Book pp. 115–122
+Subtracting 3- and 4-Digit Numbers (Parts 1 & 2,
+Across Zeros)
+)الأ صف ار وعبر فب الاست لا الطرح :2 و 1 الج ز ء( أرق ام 4 و 3 من ةالمكون الأ عداد طرح
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+عدد اختالف عند خاصة )اآلحاد تحت اآلحاد( اليمني من الخانات وترتيب ،تحت والصغري فوق الكبري الرقم بكتابة رسيع تذكري :الرسيعة والمراجعة التمهيد .1 .1
+.)92 - 418 مثل( األرقام
+الرتكزي مع )1,737 - 6,324 و 385 - 627 مثل( أصفار بدون أكرث أو واحد استالف مع الرأيس الطرح خطوات رشح :)الستالف مع عادي طرح( األول الجزء .2 .2
+."يكفي؟ فوق اليل هل" سؤال عىل
+الستالف الطالب ليمارس )1,652 - 7,409 مثل( المئات أو العرشات في فقط واحد صفر بها مسألة عرض :)النص في واحد صفر( لألصفار الذكي النتقال .3 .3
+.المتتالية األصفار عىل ندخل ما قبل الصفر من
+ثالثة ثم )الشمال عىل األصفار وحذف 1,954 - 2,009( النص في صفرين :بالتدريج حالتني رشح :)Across Zeros - أصفار عدة عرب الستالف( الثاني الجزء .4 .4
+."الرقمني من 1 طرح" أو "األصفار تغليف" طريقة باستخدام )8,435 - 9,000( النهاية في أصفار
+التحقق عىل الطالب وتعويد ،والطرح الجمع بني المقارنة ومسائل )thousand - 4 hundred 4( اللفظية الصيغة مسائل حل :ب المتحان والربط التحديات .5 .5
+.بالجمع
+Rule & Core Focus
+Write the greater number on top and the smaller number below it, aligned by place value from right to left. Start subtracting
+from the Ones place. If the top digit is smaller than the bottom digit, regroup (borrow) 1 from the next left place value; if that
+place is 0, keep moving left to the first non-zero digit and pass 1 back so every middle 0 becomes 9 and the needing place gains
+10.
+عىل اليل الخانة من 1 بنستلف أصغر فوق اليل الرقم ولو اآلحاد؛ من والبدء )اآلحاد تحت اآلحاد( اليمني من الخانات ترتيب :مسرت يا إيه عىل نركز 🎯
+.)عليه بنعدي لما 9 لـ بيتحول النص في والصفر( الشمال
+Key Words & Classroom Terms
+Subtract / Subtraction — يطرح / الطرح
+.بنقلل أو بناخد وإننا )-( بعالمة نربطها ،األساسية الكلمة
+Vertical Method — الرأسية الطريقة
+.اآلحاد تحت اآلحاد ،بعض فوق الرقمني نكتب يعين
+Place Value — )ألوف ،مئات ،عرشات ،آحاد( المكانية القيمة
+.Ones, Tens, Hundreds, Thousands :الصح الرتتيب أساس
+Regrouping / Borrowing — الستالف / التجميع إعادة
+كلمة يعرفوا مهم بس ،"take 1 from the next place value" بيستخدم الكتاب
+.Regrouping / Borrowing
+Greater Number / Smaller Number — )منه المطروح( الكبري الرقم
+)المطروح( الصغري والرقم
+.الطرح في فوق بيتكتب Greater number الـ إن نأكد ًدايم
+Difference / Result — )الفرق( الطرح ناتج
+.)=( عالمة بعد النهائية النتيجة
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Rule number one in subtraction: Write the greater number on top,
+and line up Ones under Ones, Tens under Tens, Hundreds under
+Hundreds, and Thousands under Thousands!
+الخانات ترحيل أخطاء نمنع عشان السبورة عىل الرتتيب بقاعدة بنبدأ 🎯
+.دقيقة أول من
+🗣️ Start at the Ones place. Ask yourself: Is the top digit big enough?
+If yes, subtract! If no, knock next door and take 1!
+غلطة نمنع عشان نطرح ما قبل خانة كل في الذهيب السؤال نسألهم 🎯
+.الطرح عكس
+🗣️ Uh-oh! Ones needs help, but Tens has 0 and Hundreds has 0! Zero
+has nothing to give, so we walk all the way to Thousands, take 1, and
+every zero we pass becomes a 9!
+إن فكرة نرشحلهم ،1,987 - 6,002 زي أصفار فيها لمسألة نوصل لما 🎯
+.بعده ليل فبرنوح "مفلس" الصفر
+🗣️ Never guess if you're right—check with addition! Add your answer
+to the bottom number; if you get the top number back, you nailed it!
+.إجابته في ثقة الطالب عند نزرع عشان بالجمع بالتحقق ًدايم نختم 🎯
+
+Prepared by Mr. Ali Ashraf • Page 48
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Method (Regrouping / Borrowing)
+)المجاورة الخانة من الستالف( القياسية الرأسية الطريقة
+.الطرح مسائل لكل الطالب كراسة في المطلوبة الحل وخطوات المتحانات في الرسمية الطريقة نستخدمها؟ إمىت
+1. Line up digits by place value (Ones under Ones, Tens under Tens,
+etc.), with the greater number on top. 2. Start at the Ones place. If
+top digit < bottom digit, borrow 1 from the next left place value
+(reduce it by 1, add 10 to current place). 3. If the next left place is
+0, keep moving left until you find a non-zero digit, then pass 1 back
+step-by-step (each 0 becomes 9, and the starting place gets +10).
+4. Subtract each column from right to left.
+والصغري فوق الكبري الرقم برنتب .المعارص كتاب في األساسية الطريقة دي
+من أصغر فوق اليل لو .)اآلحاد( اليمني من وبنبدأ ،اآلحاد تحت اآلحاد بحيث تحت
+وإحنا 1 بينقص يعين( 1 منه ناخد الشمال عىل اليل الجار عىل بنخبط ،تحت اليل
+غري رقم نالقي ما لحد بعده اليل للخانة بنكمل ،صفر ده الجار ولو .)10 نزيد
+محتاجة كانت اليل والخانة ،9 بيبقى النص في صفر كل :نوزع وبرنجع ،الصفر
+.10 الـ بتاخد
+⚡ Box-the-Zeros Method (Place-Value Grouping)
+)الواحد البلوك استالف( "األصفار تغليف" حيلة
+.)6,002 أو 9,000 زي( األصفار عرب المتسلسل الستالف في بيتلخبطوا اليل للطلبة ًجد ممتازة نستخدمها؟ إمىت
+1. When subtracting across zeros (e.g., 9,000 - 8,435), draw a box
+around all digits from the first non-zero digit up to the tens place
+(900). 2. Think of 9,000 as 900 tens and 0 ones. 3. Borrow 1 ten
+from 900 tens -> 900 becomes 899, and 0 ones becomes 10 ones. 4.
+Now subtract normally: 10 - 5 = 5, 9 - 3 = 6, 9 - 4 = 5, 8 - 8 = 0 ->
+565.
+عىل "صندوق" بنعمل ،لصفر صفر من بيستلف وهو يتلخبط الطالب ما بدل
+:1,987 - 6,002 في ًمث .العرشات خانة لحد رقم فيها خانة أول من الرقم
+!12 تبقى 2 واآلحاد ،599 فتبقى 1 ونقللها )عرشة 600 هي اليل( 600 بناخد
+.ًتمام األصفار غلطات وبتمنع ًجد سهلة واحدة خطوة كده
+⚡ Constant Difference Trick ("Subtract 1 from Both")
+)الرقمني من 1 اطرح( الذهين التعويض طريقة
+.األصفار مسائل في الحل صحة من الرسيع وللتأكد ،والمقارنات )MCQ( متعدد من الختيار أسئلة في نستخدمها؟ إمىت
+1. For numbers ending in multiple zeros (e.g., 9,000 - 8,435 or 4,000
+- 2,539), subtract 1 from BOTH numbers. 2. 9,000 - 1 = 8,999, and
+8,435 - 1 = 8,434. 3. Now subtract without ANY borrowing: 8,999 -
+8,434 = 565!
+بني المسافة :للوالد بنقول ،2,539 - 4,000 زي أصفار كلها المسألة لو
+4,000 الـ من 1 نطرح !رقم كل من واحدة خطوة نزلنا لو مبتتغريش الرقمني
+أي غري من نطرح دلوقيت .2,538 تبقى 2,539 الـ من 1 ونطرح ،3,999 تبقى
+!ثانيتني في 1,461 الناتج >- 1=2-3 ،4=5-9 ،6=3-9 ،1=8-9 :خالص استالف
+⚡ Inverse Operation Check (Addition Check)
+)الجمع( العكسية بالعملية التحقق
+.النهائية الدرجة لضمان المتحان أو الواجب في طرح مسألة كل بعد نستخدمها؟ إمىت
+1. Take your answer (Difference) and add it to the smaller number
+(Subtrahend). 2. Difference + Subtrahend MUST equal the original
+top number (Minuend). 3. Example: If 6,002 - 1,987 = 4,015, check:
+4,015 + 1,987 = 6,002 (Correct!).
+اليل الصغري الرقم مع طلع اليل الناتج يجمع الطالب بنعلم ،الطرح نخلص ما بعد
+محتاج ومش %100 صح حله يبقى فوق اليل الكبري الرقم طلعله لو تحت؛
+.المدرس تصحيح يستىن
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)أصفار بدون( واحد باستالف أرقام 3 طرح 💡
+Ex 1
+627 - 385 = ___
+1. Ones: 7 - 5 = 2. 2. Tens: Can't do 2 - 8 -> borrow 1 from Hundreds
+(6 becomes 5, 2 becomes 12). 12 - 8 = 4. 3. Hundreds: 5 - 3 = 2.
+Answer: 242
+خطأ فيه النهائي الناتج سطر ،بالكتاب 115 صفحة في :مهمة ملحوظة ⚠️
+في الحظها حد لو صححها أو الطلبة نبه—242 بدل 216 مكتوب مطبعي
+!الكتاب
+)الرتتيب فخ( خانات 4 من رقم من خانات 3 من رقم طرح 💡
+Ex 2
+7,264 - 839 = ___
+1. Align 839 under 264 (leave Thousands under 7 empty / 0). 2. Ones:
+14 - 9 = 5 (6 becomes 5). 3. Tens: 5 - 3 = 2. 4. Hundreds: 12 - 8 = 4 (7
+becomes 6). 5. Thousands: 6 - 0 = 6.
+Answer: 6,425
+يرصش ما عشان 7 الـ تحت خفيف )0( أو )x( عالمة يحط الطالب خيل ًدائم ⚠️
+.بالغلط تحتها 8 الـ
+
+Prepared by Mr. Ali Ashraf • Page 49
+)الصفر من ثم للصفر الستالف( المنتصف في واحد صفر 💡
+Ex 3
+7,409 - 1,652 = ___
+1. Ones: 9 - 2 = 7. 2. Tens: 0 - 5 can't -> borrow from Hundreds (4
+becomes 3, 0 becomes 10). 10 - 5 = 5. 3. Hundreds: 3 - 6 can't ->
+borrow from Thousands (7 becomes 6, 3 becomes 13). 13 - 6 = 7. 4.
+Thousands: 6 - 1 = 5.
+Answer: 5,757
+يفهم الطالب عشان المتكررة األصفار مسائل قبل تمهيدي كجرس ممتازة ⚠️
+.رقم أي زي عادي 10 بياخد 0 الـ إن
+اليسار عىل األصفار حذف + المنتصف في صفرين 💡
+Ex 4
+2,009 - 1,954 = ___
+1. Ones: 9 - 4 = 5. 2. Tens: 0 - 5 can't -> box 200 -> 199 (Thousands 2-
+>1, Hundreds 0->9, Tens 0->10). 10 - 5 = 5. 3. Hundreds: 9 - 9 = 0. 4.
+Thousands: 1 - 1 = 0. Drop leading zeros -> 55.
+Answer: 55
+ملوش الشمال عىل الصفر ألن ،بس 55 تتكتب 0055 إن الوالد عىل أكد ⚠️
+.قيمة
+لالستالف ًأيض اآلحاد يحتاج عندما صفرين عرب الستالف 💡
+Ex 5
+6,002 - 1,987 = ___
+1. Ones: 2 - 7 can't! Tens is 0, Hundreds is 0 -> borrow from Thousands
+(6 becomes 5, Hundreds 0->9, Tens 0->9, Ones 2->12). 2. Ones: 12 - 7
+= 5. 3. Tens: 9 - 8 = 1. 4. Hundreds: 9 - 9 = 0 (keep this middle zero!).
+5. Thousands: 5 - 1 = 4.
+Answer: 4,015ً
+جد مهم فرق !نحذفه فمينفعش )النص في( المئات في طلع الصفر هنا ⚠️
+.قبله اليل المثال عن
+)9,000( النهاية في أصفار ثالثة 💡
+Ex 6
+9,000 - 8,435 = ___
+Method A (Box): 900 tens -> 899 tens, 0 ones -> 10 ones. Then 10-5=5,
+9-3=6, 9-4=5, 8-8=0 -> 565. Method B (Subtract 1 from both): 8,999 -
+8,434 = 565.
+Answer: 565
+األرسع يختاروا وخليهم )الرقمني من 1 وطرح التغليف( الطريقتني وريهم ⚠️
+.المراجعة في
+)الكلمات فخ( اللفظية بالصيغة األعداد طرح 💡
+Ex 7
+4 thousand - 4 hundred = ___
+1. Convert words to standard numbers: 4 thousand = 4,000; 4 hundred
+= 400. 2. Subtract: 4,000 - 400 = 3,600.
+Answer: 3,600
+ألرقام الكلمات يحول نيس الطالب لو !121 ص Quiz في كالسيكي فخ ⚠️
+.صفر هيكتب
+)للعالمة النتباه( وجمع طرح ناتج بني المقارنة 💡
+Ex 8
+9,005 - 2,899 ___ 3,876 + 2,230
+1. Left side (subtract): 9,005 - 2,899 = 6,106. 2. Right side (add): 3,876
++ 2,230 = 6,106. 3. Compare: 6,106 = 6,106.
+Answer: = (6,106 = 6,106)
+يحطوا ما قبل واضح بخط تحته الناتج ويكتبوا لوحده جنب كل يحلوا دربهم ⚠️
+.المقارنة عالمة
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Misaligning Numbers with Different Digit Counts (e.g., 7,264 - 839 or 418 - 92)
+!فايض اآلحاد وتسيب )اآلالف في( 7 الـ تحت 8 الـ برتص كتري طلبة ،)839 - 7,264 زي( خانات 4 من رقم من خانات 3 من رقم بنطرح لما أو األفقية الكتابة في
+.صفر نعتربها الشمال عىل الفاضية والخانة )اآلحاد تحت اآلحاد( اليمني من ًدايم برنص إننا نأكد الزم
+⭐ Leading Zeros vs. Middle Zeros (2,009 - 1,954 = 55, NOT 0055; 6,002 - 1,987 = 4,015)
+النهائي الناتج في تتمسح والزم قيمة ملهاش )0055 أو 0565( خالص الشمال عىل بتطلع اليل األصفار ،1,954 - 2,009 أو 8,435 - 9,000 زي مسائل في
+!ًتمام هيتغري الرقم اتمسح ولو أسايس ده 4,015 زي النص في اليل الصفر أما .)55 و 565(
+⭐ Forgetting to Reduce the Leftmost Non-Zero Digit When Borrowing Across Zeros
+هي ما زي 4 الـ يسيب 2,539 - 4,000 في ًمث( نفسه األوالني الرقم ينقص وينىس 10 و 9 لـ األصفار بيحول الطالب :المتحانات في بتتكرر غلطة أكرت
+.)!121 ص الكويز اختيارات في ًفع موجود وده — 1,461 بدل 2,461 فيطلعله
+⭐ Word-Form Place Value Trap (e.g., "4 thousand - 4 hundred" or "5 thousand - 1,790")ً
+أو يحولها الزم ! 4 - 4 = 0 بيطرح المترسع الطالب . 5 thousand - 1,790 = ___ و 4 thousand - 4 hundred = ___ جايب )121 ص( الكويز مسائل في
+.) 5,000 - 1,790 = 3,210 و 4,000 - 400 = 3,600 ( قياسية ألرقام
+⭐ Operation Sign Trap in MCQs & Comparisons (Adding Instead of Subtracting)
+في ًوخصوص ،يحل يبدأ ما قبل ) + وال - ( العالمة عىل يبص الطالب الزم .)!الرقمني مجموع( 763 بيبقى اختيار أول ،)231 - 532 زي( الختيارات في
+. 9,005 - 2,899 ___ 3,876 + 2,230 زي والطرح الجمع بتدمج اليل المقارنة مسائل
+⭐ Top-Bottom Flip Error ("Smaller on Top" -> Doing 7 - 2 instead of Borrowing)
+تحت اليل" :ًدايم نكرر !برسعة تخلص عشان 7 - 2 = 5 وتقول بتعكسها ًأحيان الطلبة ،)تحت 7 و فوق 2 زي( فوق بيبقى العمود في الصغري الرقم لما
+"!أصغر فوق اليل لو نستلف الزم ،فوق اليل يطرح مينفعش
+✏️ Note: Line up from the Ones, ask "Is the top bigger?", box the zeros when they block you, and always check back with addition!
+وخد كلها غلفها أصفار قابلت ولو ،عمود كل في "أكرب؟ فوق اليل" اسأل ،اليمني من خاناتك رتب !وأمانة ترتيب لعبة الطرح ،رسعة سباق مش الطرح 💡
+!بطل إنك تتأكد عشان ناتجك اجمع وبعدين ...1 منها

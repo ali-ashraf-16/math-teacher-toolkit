@@ -1,0 +1,110 @@
+{
+ "lesson_title_en": "What Makes 6 & What Makes 7?",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "There are 4 stars drawn. Draw the missing stars to make 6.",
+   "answer_en": "Draw 2 more stars.",
+   "caption_ar": "بنرسم نجوم زيادة فوق الـ 4 ونعد لحد ما نوصل لـ 6.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 4,
+       "label": "stars"
+      },
+      {
+       "count": 2,
+       "label": "new"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Draw 7 circles. Color 3 circles. Count the rest to complete: 3 and ___ make 7.",
+   "answer_en": "4",
+   "caption_ar": "لوّنّا 3 باللون الأول، يتبقى 4 عشان نوصل للـ 7.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      3
+     ],
+     "added": [
+      4
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "If you have 5 cars, how many more do you need to have 7 cars?",
+   "answer_en": "2 cars",
+   "caption_ar": "المجموع الكلي 7 سيارات، معانا 5، يتبقى 2 عشان نوصل للكل.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Have",
+       "value": 5
+      },
+      {
+       "label": "Need",
+       "value": null
+      }
+     ],
+     "total": 7,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Complete: Three and ___ make 7.",
+   "answer_en": "4",
+   "caption_ar": "حط الـ 3 في مخك ونط على خط الأعداد لحد الـ 7.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 8,
+     "step": 1,
+     "jumps": [
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "marks": [
+      3,
+      7
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: ___ and 5 make 7.",
+  "answer_en": "2"
+ },
+ "teacher_tip_ar": "علِّم الأولاد يدوّروا على كلمة make ويكتبوا فوقها '=' والعدد اللي بعدها هو الهدف الإجمالي عشان ما يتلخبطوش.",
+ "misconception_ar": "الطلاب بيجمعوا الرقمين لو الفراغ في الأول. وضّح إن الفراغ في الأول معناه جزء ناقص وبنعد تصاعدي للكل."
+}

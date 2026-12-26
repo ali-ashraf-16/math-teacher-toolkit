@@ -1,0 +1,85 @@
+{
+ "lesson_title_en": "Units of Length & Conversions",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "A pencil starts at 2 cm and ends at 9 cm on a ruler. Find its length.",
+   "answer_en": "7 cm",
+   "caption_ar": "المسطرة المكسورة: بنطرح نقطة النهاية ناقص نقطة البداية (9 - 2 = 7 سم)",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 2,
+     "end": 9,
+     "unit": "cm",
+     "label": "Pencil"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Complete: 2 cm, 4 mm = ___ mm",
+   "answer_en": "24 mm",
+   "caption_ar": "بنحول السنتيمترات لمليمترات (2 سم = 20 مم) ونضيف عليها المليمترات الباقية",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "2 cm",
+       "value": 20
+      },
+      {
+       "label": "4 mm",
+       "value": 4
+      }
+     ],
+     "total": 24,
+     "total_label": "Total mm"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Which is shorter: 5 cm, 4 mm or 45 mm?",
+   "answer_en": "45 mm",
+   "caption_ar": "حولنا الـ 5 سم و 4 مم لـ 54 مم عشان نعرف نقارنها بـ 45 مم",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "5cm 4mm",
+       "value": 54
+      },
+      {
+       "label": "45 mm",
+       "value": 45
+      }
+     ],
+     "unit": "mm",
+     "difference_label": "9 mm diff"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Find the elapsed time from 6:00 to 6:30.",
+   "answer_en": "30 minutes",
+   "caption_ar": "حساب الوقت المنقضي بين الساعتين لمعرفة المدة بالدقائق",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "6:00",
+     "end": "6:30"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Which is longer: 4 cm or 38 mm?",
+  "answer_en": "4 cm"
+ },
+ "teacher_tip_ar": "خليهم دايماً يستخدموا صوابعهم عشان يفرقوا بين السم (عرض صباعهم) والملي (سمك ضفرهم) والمسطرة تبدأ من الصفر.",
+ "misconception_ar": "الطلاب بيقارنوا الأرقام فوراً من غير ما يحولوا الوحدات، فبيفتكروا إن 10 مليمتر قد 10 سنتيمتر."
+}

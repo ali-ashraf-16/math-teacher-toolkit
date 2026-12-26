@@ -1,0 +1,103 @@
+{
+ "lesson_title_en": "Milliliter and Capacity Conversions",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Express 3 full 1-dL cups and 1 cup filled to 20 mL in mL.",
+   "answer_en": "320 mL",
+   "caption_ar": "بنعد الكوبايات السليمة بالديسيلتر، والكوباية الناقصة بنعد شرطها بالمليلتر",
+   "diagram": {
+    "type": "containers",
+    "params": {
+     "items": [
+      {
+       "label": "Cup 1",
+       "amount": 100,
+       "max": 100
+      },
+      {
+       "label": "Cup 2",
+       "amount": 100,
+       "max": 100
+      },
+      {
+       "label": "Cup 3",
+       "amount": 100,
+       "max": 100
+      },
+      {
+       "label": "Cup 4",
+       "amount": 20,
+       "max": 100
+      }
+     ],
+     "unit": "mL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Convert 204 mL to dL and mL.",
+   "answer_en": "2 dL, 4 mL",
+   "caption_ar": "خانة المئات هي الديسيلتر، والآحاد والعشرات بيفضلوا مليلتر",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 204
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Who has more juice: Amal (31 dL) or Ayman (1 L, 3 dL)?",
+   "answer_en": "Amal (31 dL > 13 dL)",
+   "caption_ar": "لازم نوحد الوحدات الأول قبل المقارنة، حولنا لتر لـ ديسيلتر",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Amal",
+       "value": 31
+      },
+      {
+       "label": "Ayman",
+       "value": 13
+      }
+     ],
+     "unit": "dL",
+     "difference_label": "18 dL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Mahmoud has 10 L, 8 dL of oil. He used 7 L. How much is left?",
+   "answer_en": "3 L, 8 dL",
+   "caption_ar": "بنطرح اللتر من اللتر والديسيلتر بيفضل زي ما هو",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Used (L)",
+       "value": 7
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": null,
+     "total_label": "10 L, 8 dL"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Soha has 506 mL of water. Convert this capacity into dL and mL.",
+  "answer_en": "5 dL, 6 mL"
+ },
+ "teacher_tip_ar": "عود الطلاب يرسموا نموذج شريطي في المسائل الكلامية عشان يفصلوا اللتر عن الديسيلتر ويسهلوا الطرح والجمع.",
+ "misconception_ar": "الطلبة بيفتكروا 204 مليلتر بتساوي 2 ديسيلتر و40 مليلتر، نبههم إن الصفر في العشرات معناه 4 مليلتر بس."
+}

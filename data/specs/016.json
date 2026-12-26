@@ -1,0 +1,100 @@
+{
+ "lesson_title_en": "Subtraction: Counting Back & Crossing Out",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "There were 8 carrots. The bunny ate 2 carrots. How many carrots are left?",
+   "answer_en": "6 carrots",
+   "caption_ar": "الكل 8 جزر، نشطب على 2 اللي الأرنب أكلهم، يتبقى 6 جزر.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 8,
+       "label": "carrots"
+      }
+     ],
+     "op": "-",
+     "crossed": 2
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Write the subtraction sentence for 7 birds on a branch where 3 birds fly away.",
+   "answer_en": "7 - 3 = 4",
+   "caption_ar": "نبدأ بالعدد الكلي 7 طيور، نشطب 3 طاروا، الباقي 4 طيور.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 7,
+       "label": "birds"
+      }
+     ],
+     "op": "-",
+     "crossed": 3
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Hany has 3 marbles. Mai gives him 4 more. How many marbles does Hany have now?",
+   "answer_en": "3 + 4 = 7 marbles",
+   "caption_ar": "فخ الجمع! كلمة gives more تعني زيادة، نجمع المجموعتين ليكونوا 7 ماربلز.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 3,
+       "label": "Hany"
+      },
+      {
+       "count": 4,
+       "label": "Mai"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Find the result of 9 - 7 using the counting up method.",
+   "answer_en": "2",
+   "caption_ar": "لما الرقمين يكونوا قريبين، بنعد تصاعدي من الصغير 7 لحد الكبير 9.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 5,
+     "end": 10,
+     "step": 1,
+     "jumps": [
+      [
+       7,
+       8
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "marks": [
+      7,
+      9
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 9 apples. Adam ate 3 of them. How many apples are left? Write the subtraction sentence and unit.",
+  "answer_en": "9 - 3 = 6 apples"
+ },
+ "teacher_tip_ar": "عود طلابك دايمًا يقروا الكلمات المفتاحية زي ate و gives more عشان يحددوا العملية الحسابية صح قبل ما يكتبوا الحل.",
+ "misconception_ar": "الطلاب بيبدأوا الطرح بالرقم الصغير أو ينسوا يكتبوا الكلمة التمييزية في الآخر. فكرهم دايمًا: الكل أولًا ثم الجزء."
+}

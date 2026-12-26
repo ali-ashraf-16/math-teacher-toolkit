@@ -1,0 +1,74 @@
+{
+ "lesson_title_en": "What Makes 8, 9 & 10? (Friends of 10!)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Color 5 circles, then count the rest to make 8. 5 and ___ make 8.",
+   "answer_en": "3",
+   "caption_ar": "إطار العشرة بيورّينا إن الـ 5 والـ 3 مع بعض بيكملوا الـ 8.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      5
+     ],
+     "added": [
+      3
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "We have 5 dots. Draw more dots to make 9. How many more dots do we need?",
+   "answer_en": "4",
+   "caption_ar": "بنكمّل رسم فوق الـ 5 لحد ما نوصل 9، ونعد النقط الجديدة.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 5,
+       "label": "Given"
+      },
+      {
+       "count": 4,
+       "label": "Added"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Target is 8. You have 5 marbles in your left hand. How many are hidden in your right hand?",
+   "answer_en": "3",
+   "caption_ar": "نموذج الشريط بيوضح الكل (8) والجزء المعطى (5) عشان نجيب الجزء المستخبي.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Left Hand",
+       "value": 5
+      },
+      {
+       "label": "Right Hand",
+       "value": null
+      }
+     ],
+     "total": 8,
+     "total_label": "Target"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Write the missing number: ___ and 3 make 10.",
+  "answer_en": "7"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يرفعوا صوابعهم الـ 10، ويتنوا منهم الجزء المعروف (3)، الصوابع اللي لسه واقفة (7) هي الحل السريع!",
+ "misconception_ar": "الطلبة بتتلخبط وتطرح لما الفراغ ييجي في الأول، فكرهم إن '___ and 4' هي نفسها '4 and ___' والهدف لسه ثابت."
+}

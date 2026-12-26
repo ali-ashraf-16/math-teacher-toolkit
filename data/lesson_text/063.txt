@@ -1,0 +1,244 @@
+Prepared by Mr. Ali Ashraf • Page 24
+CHAPTER 2 · TIME AND DURATION
+Lesson 2
+Book pp. 60–67
+Finding Time Before and After (Part 2): Crossing Hours
+& A.M./P.M.
+)Elapsed Time( ةالمن ق ض ي ةالمد بوحسا ،ق
+ئ
+والدق ا تالساعا ب ين الت حويل ، تالساعا عبور :) ي
+ن
+الث ا الج ز ء( و ب عد بل
+ق
+ ت قالو إ ي ج اد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+60 بطرح ودقائق ساعات إىل )60 >( دقائق ومن ،)الدقائق + 60( دقائق إىل ودقائق ساعات من :التجاهني في والتحويل دقيقة 60 الـ قاعدة تأسيس .1 .1
+.)ساعتني = دقيقة 120 حالة عىل التنبيه مع(
+.دقائق والباقي كاملة كساعة دقيقة 60 نسحب 60 عن المجموع زاد وإذا ،ًأو الدقائق نجمع :الناتج وتحويل بالدقائق زمنيتني مدتني جمع .2 .2
+ثم ،End Time إىل ثم ،كاملة ساعة ألقرب Start Time من القفز :األعداد خط عىل "الكاملة للساعة الجرس" واسرتاتيجية Elapsed Time مفهوم تقديم .3 .3
+.القفزتني جمع
+وعبور ساعة من أكرث عبور )ب( ،)دقيقة 40 = 8:25 إىل 7:45 مثل( دقيقة 60 من أقل المدة بقاء مع الساعة عبور )أ( :الساعات لعبور الخاصة الح الت .4 .4
+.).P.M 2:35 إىل .P.M 12:55 مثل( 12 الساعة
+فخ وتفادي )والدقائق بالساعات أم فقط بالدقائق( السؤال لصيغة و النتباه ،Elapsed Time لحساب )Analog Clock( العقرب الساعة من الوقت قراءة .5 .5
+.دقيقة 100 الـ
+Rule & Core Focus
+1 hour = 60 minutes. To convert minutes (> 60) into hours and minutes, subtract 60 minutes (1 hour) and keep the remainder as
+minutes. To find Elapsed Time across hours, bridge from the Start Time to the next whole hour, then from the whole hour to the
+End Time, add both jumps, and regroup every 60 minutes into 1 hour.
+،ودقائق ساعات إىل 60 من أكرب دقائق من التحويل عند .)!100 وليس( دقيقة 60 = الساعة أن هي األساسية القاعدة :مسرت يا إيه عىل نركز 🎯
+وقت من األعداد خط عىل نقفز ،الساعة عرب )Elapsed Time( المنقضية المدة حساب وعند .دقائق والباقي واحدة ساعة لتصبح دقيقة 60 نطرح
+.)ساعة إىل دقيقة 60 كل تحويل مع( القفزتني ونجمع ،النهاية وقت إىل الكاملة الساعة من ثم ،كاملة ساعة أقرب إىل البداية
+📐 Analog Clock Reading & Elapsed Timeالزمنية المدة وحساب الساعة قراءة
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+)Short=Hour, Long=Min( 3:00
+hr 30 min 1 +
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+)Half Past / Elapsed( 4:30
+Key Words & Classroom Terms
+1 hour = 60 minutes — دقيقة 60 = واحدة ساعة
+.الساعة عىل الكاملة الدقائق عقرب بدورة اربطها للدرس؛ الذهبية القاعدة
+Elapsed Time — المستغرق الوقت / المنقضية المدة
+.النهاية ولحظة البداية لحظة بني الزمنية المسافة
+Start Time / End Time — النهاية وقت / البداية وقت
+.الساعة أو األعداد خط عىل والنهاية البداية نقطتا
+Number Line — األعداد خط
+.الساعة عبور وتوضيح الزمنية القفزات لجمع األساسية األداة
+A.M. / P.M. — ًمسا / ًصباح
+.الليل منتصف قبل حىت الظهر من .P.M و ،الظهر قبل حىت الليل منتصف من .A.M
+Interval — )لحظتني بني( زمنية فرتة
+في اليل المدة" تعين أنها وضح ،Elapsed Time لـ الكتاب تعريف في تظهر كلمة
+."النص
+
+Prepared by Mr. Ali Ashraf • Page 25
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Remember: One full turn of the minute hand equals 60 minutes,
+which is 1 hour. So, 1 hour = 60 minutes—never 100!
+واإلشارة رسيعة ساعة دائرة برسم السبورة عىل القاعدة بتثبيت ابدأ 🎯
+.ساعة ليكمل رشطة 60 يلف الدقائق عقرب أن إىل
+🗣️ To change 1 hour and 25 minutes into minutes, trade 1 hour for 60
+minutes: 60 + 25 = 85 minutes. Going backwards, 80 minutes is 60 + 20,
+which gives 1 hour and 20 minutes.
+الطالب من واطلب السبورة عىل التجاهني في للتحويل ًمثا اكتب 🎯
+.ٍعا بصوت الخطوة نطق
+🗣️ Elapsed time is the time between the start time and the end time.
+Let's bridge to the next whole hour! From 4:35 to 5:00 is 25 minutes.
+From 5:00 to 5:55 is 55 minutes. Now add them: 25 + 55 = 80 minutes,
+which equals 1 hour and 20 minutes.
+Open( مفتوح أعداد خط وارسم ببساطة Elapsed Time مصطلح ع ّف 🎯
+.P.M 5:55 إىل .P.M 4:35 بمثال )Number Line
+🗣️ Watch the question carefully! If it asks 'How many minutes?', give
+the total in minutes only—like 80 minutes, not 1 hour and 20 minutes.
+ال ،فقط بالدقائق اإلجابة طلب السؤال لو :الفخ عىل هنا الطالب ن ّه 🎯
+.والدقائق بالساعات نرتكها
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ 60-Base Conversion (Hours & Minutes ↔ Total Minutes)
+)دقائق ↔ ودقائق ساعات( 60 الـ بقاعدة الطرح أو بالجمع التحويل
+.دقيقة 60 من أكرب مجموعهما زمنيتني مدتني جمع بعد أو ،و الختياري األكمل أسئلة في المبارش التحويل عند نستخدمها؟ إمىت
+1. Hours & Minutes → Minutes: Replace 1 hour with 60 minutes, then
+add the extra minutes (60 + m). 2. Minutes (> 60) → Hours &
+Minutes: Split the total into 60 + remainder (or subtract 60 to find
+leftover minutes). 3. If the remainder is 60 (total = 120), regroup
+it into 2 hours.
+ونجمع دقيقة 60 لـ ساعة كل بنفك :لدقائق ودقائق ساعات من نحول لما
+:ودقائق لساعات 60 من أكرب دقائق من نحول ولما .الباقية الدقائق عليها
+= دقيقة 85 :مثال .دقائق يفضل والباقي )ساعة 1 تساوي( دقيقة 60 بنسحب
+.دقيقة 25و ساعة 1 = 25 + 60
+⚡ Number Line "Bridge to the Hour" Method (Elapsed Time)المنقضية المدة لحساب )الكاملة للساعة الجرس( األعداد خط طريقة
+.المتحان في األعداد خط رسم أو كاملة ساعة عبور عند ًوخصوص ،وقتني بني Elapsed Time حساب مسائل جميع في نستخدمها؟ إمىت
+1. Mark the Start Time and End Time on an open number line. 2.
+Jump forward from Start Time to the next whole hour (e.g., 4:35 →
+5:00 = 25 min, counting by 10s and 5s if needed). 3. Jump from that
+whole hour to the End Time (e.g., 5:00 → 5:55 = 55 min). 4. Add the
+two jumps: 25 + 55 = 80 minutes. 5. Convert to hours and minutes
+if asked: 80 = 60 + 20 = 1 hour and 20 minutes.
+البداية وقت من ونقفز أعداد خط بنعمل :المنهج في األساسية الطريقة دي
+من وبعدين ،)دقيقة 25 = 5:00 إىل 4:35 من ًمث( كاملة ساعة أقرب لحد
+نجمع وبعدين ،)دقيقة 55 = 5:55 إىل 5:00 من( النهاية لوقت الكاملة الساعة
+.)دقيقة 20و ساعة = دقيقة 80 = 55 + 25( القفزتني
+⚡ Hour-by-Hour Jump + Minutes Adjustment
+)12 الـ عبور أو ساعة من أكرث لعبور( الدقائق تعديل ثم الكاملة بالساعات القفز
+.الرسيع الذهين للحل أو ،)2:35 إىل 12:55 مثل( 12 الساعة تعرب أو ساعة من أكرث تعرب المدة لما نستخدمها؟ إمىت
+1. Start at Start Time and jump by full 1-hour (60-minute) steps
+until you reach the hour just before End Time (remember: after 12
+comes 1!). 2. If you haven't reached End Time yet, bridge to the
+next hour or add/subtract the remaining minutes. 3. Combine the
+whole hours and leftover minutes (regrouping if minutes ≥ 60).
+إىل .P.M 12:55 من زي ،12 الساعة بيعرب أو كبري الفرق يكون لما ًجد ممتازة
+35 ثم ،2:00 لـ )دقيقة 60( كاملة ساعة ثم ،1:00 لـ دقائق 5 نقفز :.P.M 2:35
+.دقيقة 100 أو )دقيقة 40 = 35 + 5(و ساعة 1 :المجموع .2:35 لـ دقيقة
+⚡ Vertical Time Subtraction (Borrowing 1 Hour = 60 Minutes)
+)الرسيع للتحقق( دقيقة 60 بـ الستالف مع للوقت الرأيس الطرح
+.رسم بدون الرسيعة المسائل في أو األعداد خط ناتج صحة من للتأكد نستخدمها؟ إمىت
+1. Write End Time on top and Start Time below (hours under hours,
+minutes under minutes). 2. If End Minutes < Start Minutes, borrow 1
+hour from End Hours and add 60 to End Minutes. 3. Subtract
+minutes from minutes, then hours from hours. (Note: If crossing
+12:00, convert 1:00 P.M. → 13:00, 2:00 P.M. → 14:00 only for
+teacher/quick check).
+وقت نطرح :حله صحة من يتأكد )المدرس أو( الطالب عشان ممتازة طريقة
+1 نستلف ،البداية دقائق من أصغر النهاية دقائق لو .النهاية وقت من البداية
+.)!10 وليس( الدقائق خانة عىل دقيقة 60 ونزودها الساعات خانة من ساعة
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 26
+دقيقة 60 حالة( دقائق إىل ودقائق ساعات من التحويل 💡
+)إضافية
+Ex
+1
+1 hour and 60 minutes = ___ minutes.
+1 hour = 60 minutes. Add the extra 60 minutes: 60 + 60 = 120 minutes.
+Answer: 120 minutes (= 2 hours)
+120 الناتج إذن ،ثانية ساعة تساوي اإلضافية دقيقة 60 أن الطالب ن ّه ⚠️
+.بالضبط ساعتني = دقيقة
+ودقائق ساعات إىل )60 >( دقائق من العكيس التحويل 💡
+Ex 2
+95 minutes = ___ hour and ___ minutes.
+Split 95 into 60 + 35 (or subtract: 95 − 60 = 35). 60 minutes = 1 hour,
+leaving 35 minutes.
+Answer: 1 hour and 35 minutes
+اطلب دقيقة؛ 50و ساعة 1 أو دقائق 5و ساعة 1 الطالب يكتب أن احذر ⚠️
+.100 أو 90 وليس 60 طرح ًدائم منه
+ودقائق لساعات الناتج وتحويل زمنيتني مدتني جمع 💡
+Ex 3
+Karim swam for 55 minutes in the morning and 45
+minutes in the evening. How many hours and minutes did
+he spend swimming?
+Add minutes: 55 + 45 = 100 minutes. Regroup: 100 = 60 + 40 = 1 hour
+and 40 minutes.
+Answer: 1 hour and 40 minutes
+100 أن لتوضيح ممتازة فرصة — بالضبط دقيقة 100 المجموع هنا ⚠️
+!دقيقة 40و ساعة بل ،واحدة ساعة ≠ دقيقة
+60 من أكرب( واحدة ساعة لعبور )Elapsed Time( المنقضية المدة 💡
+)دقيقة
+Ex
+4
+Emad trained at the club from 4:35 P.M. to 5:55 P.M. How
+many hours and minutes did he spend training?
+Bridge to 5:00: 4:35 → 5:00 = 25 min. From 5:00 → 5:55 = 55 min.
+Total = 25 + 55 = 80 min = 60 + 20 = 1 hour and 20 minutes.
+Answer: 1 hour and 20 minutes
+)10 + 10 + 5 مثل( وخمسات بعرشات القفزات ّم
+وق األعداد خط ارسم ⚠️
+.ًذهني 35 − 60 حساب عليه صعب الطالب لو
+)دقيقة 60 <( ساعة من أقل المدة لكن الساعة عبور 💡
+Ex 5
+Find the elapsed time from 7:45 P.M. to 8:25 P.M.
+Bridge to 8:00: 7:45 → 8:00 = 15 min. From 8:00 → 8:25 = 25 min.
+Total = 15 + 25 = 40 minutes.
+Answer: 40 minutes
+نكتب فال ،دقيقة 60 من أقل المدة ذلك ومع 8:00 الساعة عربنا أننا أكد ⚠️
+.اإلجابة في ساعات
+كاملة ساعة من وأكرث 12 الساعة عبور 💡
+Ex 6
+Find the elapsed time from 12:55 P.M. to 2:35 P.M.
+12:55 → 1:00 = 5 min. 1:00 → 2:00 = 1 hour (60 min). 2:00 → 2:35 =
+35 min. Total = 1 hour and (5 + 35) = 1 hour and 40 minutes.
+Answer: 1 hour and 40 minutes
+وليس 1:00 عىل بتدخل 12:55 بعد الساعة أن األعداد خط عىل ّح
+و ⚠️
+.13:00
+ساعات وليس( فقط بالدقائق المدة تطلب كالمية مسألة 💡
+)ودقائق
+Ex
+7
+Amgad rode his bicycle from 5:40 P.M. to 7:00 P.M. How
+many minutes did Amgad spend riding?
+5:40 → 6:00 = 20 min. 6:00 → 7:00 = 60 min. Total = 20 + 60 = 80
+minutes.
+Answer: 80 minutes
+ما عشان السؤال في "minutes" كلمة تحت خط يحطوا الطالب لخ يّ ⚠️
+."hour and 20 minutes 1" عند يوقفوش
+)ربط/مراجعة( للخلف الساعة عبور مع )Before( قبل الوقت إيجاد 💡Ex 8
+What time was it 25 minutes before 8:10?
+Jump back to the whole hour: 8:10 − 10 min = 8:00. Remaining minutes
+to go back: 25 − 10 = 15 min. Jump back from 8:00: 60 − 15 = 45, so
+7:45.
+Answer: 7:45
+.األعداد خط عىل للخلف بالرجوع لكن الكاملة للساعة الجرس فكرة نفس ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 27
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The Base-100 / Place-Value Trap (e.g., 75 min ≠ 1 hr 5 min, 90 min ≠ 1 hr 50 min)
+بيفصل( دقائق 5و ساعة 1 = دقيقة 75 أو ،دقيقة 50و ساعة 1 = دقيقة 90 فيكتب !دقيقة 100 = الساعة يفتكر الطالب إن الثالث الصف في غلط أشهر
+!100 ومش 70 مش ،كاملة 60 اسحب :ًدايم نؤكد الزم .)وخالص اآلحاد عن العرشات
+⭐ Crossing an Hour Does NOT Always Mean ≥ 1 Hour (e.g., 4:50 P.M. to 5:20 P.M. = 30 min)
+30 = 20 + 10 لكن !اإلجابة في "hour 1" فيه يكون الزم يبقى ).P.M 5:20 إىل .P.M 4:50 في 5 إىل 4 من ًمث( اتغريت الساعة طالما إن بيفتكروا الطالب
+.)ساعة من أقل يعين ،دقيقة 60 من أقل( فقط دقيقة
+⭐ Unit Trap in Word Problems ("How many minutes?" vs "How many hours and minutes?")
+الطالب لو ."?How many hours and minutes" مش "?How many minutes did he/she spend" :بتسأل وباسم وسارة أمجد زي أسئلة ،66و 65 صفحة في
+.)minutes 80( لدقائق كلها يحولها الزم ينقص؛ ممكن كده وسابها hour and 20 minutes 1 حسبها
+⭐ Crossing 12:00 Noon/Midnight Wrap-Around (12:55 P.M. to 2:35 P.M.)
+لـ وترجع بتلف 12 بعد الساعة إن نوضح الزم األعداد خط عىل .بيتلخبط 2 من 12 طرح لو الطالب .P.M 2:35 إىل .P.M 12:55 من :64 صفحة )10( مثال في
+.)13 وليس( 2:00 ثم 1:00
+⭐ The "1 hour and 60 minutes" Edge Case (= 120 minutes = 2 hours)
+الزم ،باقية دقيقة 60 فيه سؤال جه لو .)hours 2 تساوي وهي( دقيقة 120 اإلجابة "hour and 60 minutes = ___ minutes 1" :62 صفحة تدريبات في
+.دقيقة 60 نسيبها مش إضافية كساعة نجمعها
+⭐ Checking A.M. and P.M. Labels
+ده .P.M لـ .A.M من اتغريت لو لكن ،الفرتة نفس .A.M 11:55 إىل .A.M 10:50 من ألن ،المسألة ونهاية بداية في .P.M و .A.M عىل يبص الطالب نعلم الزم
+.الظهر 12 الساعة عربنا إننا معناه
+✏️ Note: Time lives in Base-60, never Base-100! To find Elapsed Time without errors, build a bridge to the next whole hour, add the two jumps,
+and trade every 60 minutes for 1 hour.
+اليل الدقائق احسب ،جاية اليل الكاملة للساعة "كوبري" اعمل :تغلط ما غري من Elapsed Time تحسب عايز ولو !100 بـ مش 60 بـ بتعد ًدايم الساعة 💡
+!بساعة 60 كل ب ّل ،60 ع ّوا ولو — واجمعهم ،بعدها اليل والدقائق قبلها

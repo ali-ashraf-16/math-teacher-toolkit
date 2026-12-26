@@ -1,0 +1,103 @@
+{
+ "lesson_title_en": "The Relation Between Subtraction and Addition",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Subtract 54 - 26, then check your answer using addition.",
+   "answer_en": "28 (Check: 28 + 26 = 54)",
+   "caption_ar": "بنجمع ناتج الطرح مع الرقم المطروح الصغير عشان نتأكد إننا رجعنا للكبير صح.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 28,
+     "b": 26,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find the difference 71 - 68 by counting up from the smaller number.",
+   "answer_en": "3",
+   "caption_ar": "ابدأ من الرقم الصغير ونط لحد ما توصل للكبير عشان تجيب الفرق بسهولة!",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 65,
+     "end": 75,
+     "step": 1,
+     "jumps": [
+      [
+       68,
+       69
+      ],
+      [
+       69,
+       70
+      ],
+      [
+       70,
+       71
+      ]
+     ],
+     "marks": [
+      68,
+      71
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Complete to get a correct subtraction sentence: [ ] - 34 = 28",
+   "answer_en": "62",
+   "caption_ar": "لما يكون الكبير (الكل) ناقص، بنجمع الجزئين الصغيرين مع بعض عشان نجيبه!",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Subtrahend",
+       "value": 34
+      },
+      {
+       "label": "Difference",
+       "value": 28
+      }
+     ],
+     "total": null,
+     "total_label": "Minuend (?)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Hanan took 32 photos. She deleted some and kept 14. Fill the diagram to find the deleted photos.",
+   "answer_en": "18 photos",
+   "caption_ar": "بنحط الكل فوق والجزأين تحت، ونطرح عشان نجيب الجزء الناقص.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Kept",
+       "value": 14
+      },
+      {
+       "label": "Deleted",
+       "value": null
+      }
+     ],
+     "total": 32,
+     "total_label": "Total Photos"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve [ ] - 25 = 48 and check your answer using addition.",
+  "answer_en": "73 (Check: 48 + 25 = 73)"
+ },
+ "teacher_tip_ar": "خلّي الطلاب يرسموا تاج فوق المربع الفاضي الأولاني دايماً عشان يفتكروا إنه الملك الكبير، وعشان نجيبه لازم نجمع الوزيرين الصغيرين!",
+ "misconception_ar": "الطلاب بيطرحوا أول ما يشوفوا علامة الطرح حتى لو الأولاني هو اللي ناقص. فكرهم دايماً: الكل ناقص يبقى نجمع!"
+}

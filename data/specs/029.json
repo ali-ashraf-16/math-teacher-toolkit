@@ -1,0 +1,91 @@
+{
+ "lesson_title_en": "Adding Three Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "First, 4 birds are on a tree. Then 2 birds come. Then 5 more birds come. How many birds in total?",
+   "answer_en": "11 birds",
+   "caption_ar": "بنط لليمين خطوة بخطوة بالترتيب: 4 ثم 2 ثم 5 عشان نوصل لـ 11.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 12,
+     "step": 1,
+     "jumps": [
+      [
+       0,
+       4
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "marks": [
+      0,
+      4,
+      6,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find the sum using the Make-10 shortcut: 8 + 2 + 4 = ?",
+   "answer_en": "14",
+   "caption_ar": "بنجمع 8 و 2 الأول عشان نقفل إطار العشرة كامل، وبعدين نزود الـ 4.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      10,
+      4
+     ],
+     "added": [
+      2,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "There are 6 people on a bus. 4 more get on, then 3 more get on. How many people now?",
+   "answer_en": "13 people",
+   "caption_ar": "النموذج الشريطي بيقسم الركاب لثلاث أجزاء (6 و 4 و 3) ومجموعهم الكلي 13.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Bus",
+       "value": 6
+      },
+      {
+       "label": "Get on",
+       "value": 4
+      },
+      {
+       "label": "Get on",
+       "value": 3
+      }
+     ],
+     "total": 13,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve using the Make-10 shortcut: 7 + 5 + 3 = ?",
+  "answer_en": "15 (Since 7 + 3 = 10, then 10 + 5 = 15)"
+ },
+ "teacher_tip_ar": "خليهم يرسموا قوس V تحت أول رقمين يجمعوهم ويكتبوا ناتجهم الصغير تحت القوس عشان ميرجعوش يجمعوه تاني أو ينسوا الرقم الثالث.",
+ "misconception_ar": "الطفل ممكن يجمع أول رقمين (زي 8+2=10) ويقف عند الـ 10 وينسى يجمع الرقم الثالث. عوده يشطب ع الأرقام اللي استخدمها."
+}

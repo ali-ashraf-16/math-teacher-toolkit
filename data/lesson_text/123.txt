@@ -1,0 +1,278 @@
+Prepared by Mr. Ali Ashraf • Page 153
+UNIT 8 · ORDER OF OPERATIONS
+Lessons 1 & 2
+Book pp. 292–308
+Order of Operations & Story Problems (PEMDAS Basics)
+PEMDAS تأساسيا — ة يالكلام والمسائل ة ي بالحسا تالعمليا ب ي تتر :)2 و 1 الدرسان( 8 ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+Order of( "الماث مرور قواعد" ونقدم ،مختلفتني إجابتني يطلع القواعد غياب إن للطلبة نثبت :)2 ÷ 2 − 6 :وباسم سارة مشكلة( اإلجابتني برصاع التمهيد .1 .1
+.وحيد كحل )Operations
+و +( ثم ،القسمة عىل للرضب تفضيل بدون لليمني الشمال من )÷ و ×( ثم ،)VIP( باألقواس نبدأ :"لليمني الشمال" قاعدة + الثالثي األولويات ُّم رشح .2 .2
+.)Underline & Bring Down( "الباقي وإنزال التسطري" طريقة عىل التدريب مع ،لليمني الشمال من )−
+2 ÷ 6 + 8 مثل( األقواس وجود في ومختلفني األرقام في متطابقني تعبريين مقارنة :)األوىل الخطوة وتحديد األقواس تأثري( العميق والتفكري المقارنة .3 .3
+.األوىل الخطوة وتحديد )?Who is Correct( الخطأ اكتشاف مسائل وحل ،)2 ÷ )6 + 8( و
+،الطرح/الجمع لحماية األقواس نحتاج لمىت و النتباه ،واحد ريايض لتعبري القصة ترجمة عىل الطلبة تدريب :)Story Problems( الكالمية للمسائل النتقال .4 .4
+.)Remainder( الباقي وتفسري "every day for 2 weeks" و "twice" مثل المخادعة األلفاظ وفهم
+من رسيعة اختيارات نماذج حل ثم ،4 ÷ )36 − 50( مثل جاهز لتعبري قصة يكتب الطالب :)المتحانات تحدي + بنفسك مسألتك اكتب( تطبيقي ختام .5 .5
+.المحافظات امتحانات
+Rule & Core Focus
+Order of Operations: 1. Perform any operations inside Parentheses ( ) first. 2. Multiply and Divide (×, ÷) from LEFT to RIGHT. 3.
+Add and Subtract (+, −) from LEFT to RIGHT.
+:بالرتتيب أدوار 3 في كله الرس :مسرت يا إيه عىل نركز 🎯
+.)− أو +( جواها كان مهما األول تتعمل — الملك هي ) ( األقواس )1
+.األول يتنفذ األول لليمني الشمال من ييجي اليل — الدور نفس في )÷ و ×( والقسمة الرضب )2
+.لليمني الشمال من برضه — األخري الدور في )− و +( والطرح الجمع )3
+.) ( أقواس جوه نحبسهم الزم ،نقسم أو نرضب ما قبل نطرح أو نجمع محتاجة القصة لو :الكالمية المسائل وفي
+📐 Bar Model & Variable Equationوالمعادالت الرشيطي النموذج
+Total (Whole) = 850
+Known Part = 520
+? = Variable x
+Rule: Whole on Top → ADD parts | Part Missing → SUBTRACT (x = 850 − 520 = 330)
+Key Words & Classroom Terms
+Order of Operations — الحسابية العمليات ترتيب
+.الناتج نفس نطلع كلنا عشان الماث بتاعة "المرور قواعد" دي إن للطالب أكد
+Expression — )يساوي عالمة بدون رياضية جملة( عددي تعبري
+.)= فيها( Equation و )= بدون( Expression بني الفرق وضح
+Parentheses ( ) — األقواس
+.تانية عملية أي قبل بيدخل اليل "الحامي الدرع" أو "VIP الـ" للطلبة س ّيها
+Evaluate / Find the value — )الناتج إيجاد( التعبري قيمة حساب
+."...Which is the first step in evaluating" زي الختيارات أسئلة في كتري بتيجي كلمة
+From left to right — اليمني إىل اليسار من
+عشان )− , +( وفوق )÷ , ×( فوق لليمني الشمال من السبورة عىل كبري سهم ارسم
+.دماغهم في يثبت
+Share equally — بالتساوي القسمة / بالتساوي
+.)Divide( ÷ معناها الكالمية المسائل في مفتاحية كلمة
+Twice that distance / amount — )2 في الرضب( الكمية ضعف
+.2 × معناها )4 مثال( الكالمية المسائل في مفتاحية كلمة
+
+Prepared by Mr. Ali Ashraf • Page 154
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at this expression on the board: 6 − 2 ÷ 2. Sara subtracted
+first and got 2. Bassem divided first and got 5. Can one math problem
+have two different correct answers? No! In math, we have traffic rules
+called the Order of Operations so everyone gets the exact same
+answer.
+)وباسم سارة مشكلة( الدرس بداية في اليل التحدي بسؤال ابدأ 🎯
+إجابتني يطلع مينفعش الماث إن وتثبت فضول عندهم تخلق عشان
+.المسألة لنفس
+🗣️ Rule number 1: Parentheses ( ) always go first—they are the VIP!
+Rule number 2: Multiply and Divide from left to right. Remember,
+multiplication is NOT stronger than division; whichever comes first on
+the left goes first! Rule number 3: Add and Subtract from left to right.
+Let's underline one step at a time and bring everything else down.
+واستخدم واضح بخط السبورة عىل التالتة الخطوات أو الهرم اكتب 🎯
+.لليمني الشمال من أسهم
+🗣️ Compare these two: 15 + 24 ÷ 8 − 2 versus 15 + 24 ÷ (8 − 2). Same
+numbers, same signs! Why are the answers 16 and 19? Because
+parentheses force us to subtract (8 − 2) first, changing the whole path!
+من والتاني بأقواس واحد بس األرقام نفس فيهم تعبريين بني قارن 🎯
+."?Why are the values different" فكرة ترشح عشان ،أقواس غري
+🗣️ When we turn a story into an expression, ask yourself: Which step
+happens FIRST in real life? If we have 86 people and 9 are coaches, we
+must subtract 9 FIRST before dividing into teams of 11. So we protect
+(86 − 9) with parentheses! And watch out for the word 'every day for 2
+weeks'—how many days are in 2 weeks? 14 days, NOT 2!
+كل" وفخ "األقواس فخ" عىل ركز ،الكالمية المسائل عىل تدخل لما 🎯
+."أسبوعني لمدة يوم
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Order of Operations (PEMDAS with Left-to-Right Tie-
+Breaking)
+من العمليات ترتيب / PEMDAS( القياسية األولويات طريقة
+)لليمني اليسار
+.)First Step( األوىل الخطوة تحديد وأسئلة ،"الناتج أوجد" أسئلة ،المبارشة العددية القيم مسائل كل في ُستخدم نستخدمها؟ إمىت
+1. Parentheses ( ) first: Solve everything inside brackets before
+touching anything outside. 2. Multiply & Divide (× / ÷) next: Work
+strictly from LEFT to RIGHT. Neither × nor ÷ beats the other. 3. Add
+& Subtract (+ / −) last: Work strictly from LEFT to RIGHT. Neither
++ nor − beats the other. 4. Rewrite the whole expression after each
+single step, bringing down untouched numbers and signs in their
+exact positions.
+الرضب وبعدين ،باألقواس نبدأ .عددي تعبري أي لحل األساسية الطريقة دي
+الجمع ًوأخري ،)األول يتعمل األول ييجي اليل( لليمني الشمال من والقسمة
+كل بعد :يتلخبطش ما الطالب عشان رس أهم .لليمني الشمال من والطرح
+ما لحد جديد سطر في بالضبط هي ما زي والعالمات األرقام باقي يزنل ،خطوة
+.واحد لرقم يوصل
+⚡ Underline & Funnel Method (Visual Step-by-Step Tracking)األخطاء لمنع )المقلوب المثلث / التسطري( البرصي التتبع طريقة
+.)3 ÷ 15 + 60 − 73 زي( عمليات 4 أو 3 فيها اليل الطويلة المسائل في بيتلخبطوا اليل للطالب ممتازة نستخدمها؟ إمىت
+1. Scan the entire expression and underline ONLY the single
+highest-priority operation (e.g., inside parentheses, or the
+leftmost ×/÷). 2. Write its result directly underneath the
+underlined part. 3. Bring down all other numbers and operations
+unchanged to form a shorter line. 4. Repeat until a single number
+remains (forming a funnel/inverted triangle shape).
+تحت خط يشد بنعلمه ،رقم أو إشارة وينىس دماغه في يحل الطالب ما بدل
+.هو ما زي الباقي ويزنل ،تحتها ناتجها يكتب ،بس الدور عليها اليل العملية
+خطأ بيمنع وده ،المقلوب المثلث أو القمع زي عامل بيبقى النهائي الشكل
+.عملية نسيان أو "الطرح أماكن تبديل"
+⚡ Story-to-Expression Translation (Read → Plan → Parentheses
+Check → Solve)
+تعبري إىل القصة من( الكالمية المسائل ترجمة اسرتاتيجية
+)بأقواس عددي
+."المعطى التعبري تمثل كالمية مسألة اكتب" ومسائل )Story Problems( الكالمية المسائل كل في نستخدمها؟ إمىت
+1. Read & Identify the Action: Determine what happens first in the
+story (e.g., finding a remaining amount, combining two groups, or
+finding a daily total). 2. Write the raw operations in order of the
+story. 3. Parentheses Check: Ask "Does my first story step (+ or −)
+normally lose to × or ÷?" If YES, wrap that + or − in parentheses ( )
+so it happens first! 4. Solve using the Order of Operations and label
+the unit (km, L.E., teams, microbuses, muffins).
+،القصة ترتيب حسب والعالمات األرقام بيكتب الطالب ،الكالمية المسائل في
+األول تحصل المفروض اليل الحاجة هل" :ذهيب سؤال نفسه يسأل وبعدين
+نحط الزم ،أيوة لو "قسمة؟ أو رضب وبعدها ،طرح أو جمع هي القصة في
+الباقي زي( األول يتعمل ونخليه الطرح أو الجمع نحمي عشان ًفور األقواس
+5 في هيترضب اليل والمواصالت الميش دقايق مجموع أو هيتقسم اليل
+.)أيام
+
+Prepared by Mr. Ali Ashraf • Page 155
+⚡ Efficient Rewriting Method (Repeated Operations → Multiplication)
+)Number Talk( بكفاءة الكتابة وإعادة التبسيط طريقة
+.Number Talk ("Solve, then rewrite each problem more efficiently") مسائل في نستخدمها؟ إمىت
+1. Look for repeated addition of the same number (e.g., 20 + 20 +
+20) or repeated subtraction. 2. Replace the repeated addition with
+multiplication (e.g., 20 × 3). 3. Evaluate the shorter, cleaner
+expression using the standard order of operations.
+نفسه عىل بيتجمع رقم في لو يشوف الطالب بنعلم ،Number Talk فقرة في
+بني بريبط ده .الحل في وأسهل أقرص يبقى التعبري عشان لرضب يحوله مرة كذا
+.العمليات ترتيب وبني متكرر كجمع الرضب
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)أقواس بدون األولويات تعارض( البداية تحدي .1 💡
+Ex 1
+6 − 2 ÷ 2 = ? (Compare Sara's subtraction-first vs.
+Bassem's division-first)
+1. No parentheses. 2. Divide before subtracting: 2 ÷ 2 = 1. 3. Bring
+down: 6 − 1 = 5. (Sara's 2 is wrong because she subtracted first).
+Answer: 5
+.الطرح تسبق القسمة ليه بيوضح الحصة؛ لفتح ده المثال استخدم ⚠️
+والعالمات األرقام نفس عىل األقواس تأثري .2 💡
+Ex 2
+Compare the values of: a) 15 + 24 ÷ 8 − 2 and b) 15 +
+24 ÷ (8 − 2)
+a) Divide first: 24 ÷ 8 = 3 → 15 + 3 − 2 → Left to right: 18 − 2 = 16. b)
+Parentheses first: (8 − 2) = 6 → 15 + 24 ÷ 6 → Divide: 24 ÷ 6 = 4 →
+15 + 4 = 19.
+Answer: 16 (without parentheses) vs. 19 (with parentheses)
+إزاي بعينه يشوف الطالب عشان "Talk About Math" ألسئلة ًجد مهم ⚠️
+.بالكامل المسألة غريت األقواس
+)× قبل ÷( لليمني اليسار من التعادل كرس .3 💡
+Ex 3
+6 − 4 ÷ 2 × 1 or 4 ÷ 2 × 2 = ? (PDF p.293 Ex 1f: ÷ and ×
+from left to right)
+1. For 4 ÷ 2 × 2: No parentheses. 2. ÷ and × are on the same level, so
+go LEFT to RIGHT: 4 ÷ 2 = 2. 3. Multiply: 2 × 2 = 4. (If you multiplied
+first, you'd wrongly get 4 ÷ 4 = 1!).
+Answer: 4
+والشمال الدور نفس في الت ني ؛÷ من أقوى مش × إن الطلبة نبه ⚠️
+!يكسب
+)ًمع وقسمة وجمع طرح( الخطوات متعددة مسألة .4 💡
+Ex 4
+73 − 60 + 15 ÷ 3 = ?
+1. Divide first: 15 ÷ 3 = 5 → 73 − 60 + 5. 2. Add/Subtract LEFT to
+RIGHT: 73 − 60 = 13 → 13 + 5 = 18. (Do NOT add 60 + 5 first!).
+Answer: 18
+وده ،8 = 65 − 73 ويطرحوا األول 5 + 60 بيجمعوا الطلبة :ًجد مشهور فخ ⚠️
+!الجمع قبل الشمال عىل جه الطرح ألن غلط
+)المتحانات تحدي( جمع + رضب + أقواس .5 💡
+Ex 5
+7 + 12 × (4 + 6) = ?
+1. Parentheses first: (4 + 6) = 10 → 7 + 12 × 10. 2. Multiply next: 12 ×
+10 = 120 → 7 + 120. 3. Add: 127.
+Answer: 127
+.القوس يفك ما بعد األول 12 + 7 يجمعش ما الطالب إن بيخترب ⚠️
+القسمة قبل الطرح لحماية أقواس تحتاج كالمية مسألة .6 💡
+Ex 6
+There were 86 people on the pitch. 9 were coaches, and
+the rest wanted to play football in teams of 11. How
+many teams could they form?
+1. Subtract coaches first (must use parentheses): (86 − 9) ÷ 11. 2.
+Parentheses: 86 − 9 = 77. 3. Divide: 77 ÷ 11 = 7 teams.
+Answer: 7 teams
+؟11 عىل 9 نقسم ينفع ،11 ÷ 9 − 86 وكتبنا األقواس نسينا لو :اسألهم ⚠️
+.األقواس رضورة لوحدهم هيستنتجوا
+أقواس بدون طرح ثم )"Twice"( رضبية بمقارنة كالمية مسألة .7 💡Ex 7
+Mohammed ran 8 km on Saturday and twice that
+distance on Sunday. He ran 6 km less on Monday than on
+Sunday. How many km did he run on Monday?
+1. Sunday = twice Saturday = 8 × 2. 2. Monday = 6 less than Sunday =
+8 × 2 − 6. 3. Multiply first: 16 − 6 = 10 km. (No parentheses needed
+because × naturally comes before −).
+Answer: 10 km
+الرضب ألن أقواس محتاجني مش هنا :السابق المثال مع ذكية مقارنة ⚠️
+.الطرح بيسبق طبيعي
+)أليام األسابيع تحويل( "أسبوعني لمدة يوم كل" فخ .8 💡
+Ex 8
+Noha walked 10 kilometers every day for 2 weeks. The
+next week, she walked 60 kilometers. How many
+kilometers did she walk over those 3 weeks?
+1. Convert 2 weeks to days: 2 × 7 = 14 days. 2. Expression: 10 × 14 +
+60. 3. Multiply first: 140 + 60 = 200 km. (Trap answer 10 × 2 + 60 = 80
+km is wrong!).
+Answer: 200 km
+)300 ،299 ،297 ص( و المتحانات الدرس في مرات 3 اتكررت دي المسألة ⚠️
+!منها وتتحذر السبورة عىل تتحل الزم —
+
+Prepared by Mr. Ali Ashraf • Page 156
+لحماية أقواس( متكررتني خطوتني بمجموع كالمية مسألة .9 💡
+)الرضب قبل الجمع
+Ex
+9
+Ashraf takes 27 minutes by bus to the bus stop, then
+walks 12 minutes to work. How many minutes does he
+spend going to work during a 5-day week?
+1. One day's commute: (27 + 12) minutes. 2. Multiply by 5 days: (27 +
+12) × 5. 3. Parentheses first: 39 × 5 = 195 minutes.
+Answer: 195 minutes
+مع تحطها وتنىس الطرح مع األقواس تحط متعودة الطلبة ألن مهم ⚠️
+.الرضب قبل الجمع
+)الباقي تفسري( قسمة باقي مع كالمية مسألة .10 💡
+Ex 10
+Sita buys 198 berries, eats 17 on the way home, and puts
+6 berries in each muffin. How many muffins can she
+make?
+1. Remaining berries: (198 − 17) ÷ 6. 2. Parentheses: 181 ÷ 6. 3. Divide:
+181 ÷ 6 = 30 R 1. Since 1 berry cannot make a full muffin, she can make
+30 muffins.
+Answer: 30 muffins (with 1 berry left over)
+Interpretation of( بباقي القسمة بدرس العمليات ترتيب برتبط ⚠️
+.)Remainder
+كالمية مسألة كتابة + "األوىل؟ الخطوة هي ما" سؤال .11 💡
+جاهز تعبري من
+Ex
+11
+a) Which is the first step in evaluating 18 − 15 ÷ 3? b)
+Write a story problem represented by (50 − 36) ÷ 4.
+a) No parentheses, and ÷ beats −, so the first step is 15 ÷ 3. b) Sample
+story: "Ali had 50 L.E. He spent 36 L.E. on a book and shared the
+remaining money equally among 4 friends. How much did each friend
+get?" (Result: 14 ÷ 4, or if 50 − 34 = 16 ÷ 4 = 4 L.E.; note the textbook
+expression is (50 − 36) ÷ 4 so we focus on the structure: start with 50,
+take away 36, divide equally by 4).
+Answer: 15 ÷ 3 (Option B)
+الطالب هل :العكيس الفهم بيقيس الكالمية المسألة كتابة سؤال ⚠️
+؟"بالتساوي قسمنا وبعدين ،أخذنا/طرحنا ًأو" معناه القوس إن فاهم
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The "Every Day for 2 Weeks" Time-Unit Trap (e.g., 10 km every day for 2 weeks + 60 km)
+وده ،20 = 2 × 10 بيرضب المترسع الطالب .")every day for 2 weeks( أسبوعني لمدة يوم كل كم 10" تقول المسألة !ابتدائي رابعة امتحانات في فخ أشهر
+في ًدايم موجود بيبقى )60 + 2 × 10 عن الناتج( كم 80 الختيار إن الحظ .كم 200 = 60 + 14 × 10 = المسافة إذن .)7 × 2( يوم 14 = األسبوعني !غلط
+!كفخ الختيارات
+⭐ Left-to-Right Tie-Breaking Trap (Thinking × always beats ÷, or + always beats −)
+نفس في )÷ و ×( إن نأكد الزم .PEMDAS كلمة في الحروف ترتيب لمجرد الطرح من أقوى الجمع أو ،القسمة من أقوى الرضب إن بيفتكروا الطلبة من كتري
+!الرضب مش ،)6 = 2 × 3( األول فتتعمل الشمال عىل القسمة ،2 × 2 ÷ 6 في :مثال .)− و +( مع الكالم ونفس ،يتنفذ األول الشمال من ييجي واليل الدور
+!الجمع مش ،)18 = 5 + 13( األول فيتعمل الشمال عىل الطرح ،5 + 60 − 73 وفي
+⭐ Missing Parentheses in Story Problems (Grouping Trap)
++ أتوبيس دقيقة 27 :أو ،11 ÷ )9 − 86( :11 من فرق يتقسم والباقي مدربني 9 منهم شخص 86 :زي( رضب أو قسمة وبعدين جمع أو بطرح تبدأ القصة لما
+!ًتمام القصة معىن هيبوظ وده األول هيتعملوا الرضب أو القسمة ،األقواس نيس الطالب لو .)5 × )12 + 27( :أيام 5 لمدة ميش دقيقة 12
+⭐ Interpreting Remainders & Hidden People in Story Problems (e.g., Sita's muffins & Tour guides + Tourists)
+مافن هتكمل مش الباقية الحبة .1 والباقي 30 = 6 ÷ 181 = 6 ÷ )17 − 198( :"حبات 6 يحتاج مافن وكل ،17 أكلت ،توت حبة 198 اشرتت" زي مسائل في
+÷ 180 = 9 ÷ )8 + 172( :بالكتاب األتوبيسات مسألة في( .زيادة أتوبيس بنحتاج باقي في لو األتوبيسات مسائل عكس !31 مش muffins 30 فاإلجابة ،كامل
+.)!األول السياح مع المرشدين يجمع الطالب الزم لكن ،باقي بدون 20 = 9
+⭐ Reversing Subtraction Order After Solving a Right-Side Operation
+الـ تزنل الصح !24 − 3 تكتبش ما ،3 = 2 ÷ 6 حسبت لو ،2 ÷ 6 − 24 في :مثال .اليمني عىل اليل الجزء حساب بعد الطرح في األرقام أماكن تبديل ًتمام ممنوع
+.21 = 3 − 24 وتكتب الشمال عىل مكانها في 24
+⭐ "First Step" & "Same Numbers, Different Value" Conceptual Questions
+ده ،الناتج بيحسب بس مش الطالب ،"?Which Does Not Belong" أسئلة أو )?Which is the first step in evaluating 18 − 15 ÷ 3 :زي( الختيارات أسئلة في
+مقابل 11 = 2 ÷ 6 + 8 زي( موجودة والعالمات األرقام نفس لو حىت الناتج بيغري األقواس وجود ليه ويفرس ،)3 ÷ 15 هنا( بالضبط األوىل العملية يحدد الزم
+.)7 = 2 ÷ )6 + 8(
+✏️ Note: Parentheses ALWAYS go first! Then × and ÷ from LEFT to RIGHT (first come, first served), and finally + and − from LEFT to RIGHT. In
+story problems, if + or − must happen first, protect it with parentheses!
+المسائل وفي .لليمني الشمال من والطرح الجمع ًوأخري ،)يكسب األول يوصل اليل( لليمني الشمال من والقسمة الرضب بعدها !ًأو ًدايم األقواس 💡
+!باألقواس احميهم ،األول تطرح أو تجمع محتاج لو :الكالمية

@@ -1,0 +1,72 @@
+{
+ "lesson_title_en": "What's the Position? (Ordinal Numbers 1st-10th)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Identify the 3rd duck from the Front (left) of the row.",
+   "answer_en": "Only the 3rd duck",
+   "caption_ar": "الترتيب بيشاور على بطة واحدة بس، مش تلات بطات مع بعض.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "1st Duck",
+      "2nd Duck",
+      "3rd Duck",
+      "4th Duck",
+      "5th Duck"
+     ],
+     "highlight": 3,
+     "direction": "left"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Ahmed, Yara, Khaled, Sally, and Ali are in line. How many children are in front of Sally (4th)?",
+   "answer_en": "3 children",
+   "caption_ar": "لما نعد اللي قدام سالي، مش بنحسب سالي معانا في العد.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "Ahmed",
+      "Yara",
+      "Khaled",
+      "Sally",
+      "Ali"
+     ],
+     "highlight": 4,
+     "direction": "left"
+    }
+   }
+  },
+  {
+   "ex": "Ex 1",
+   "problem_en": "With Front on the right, Lion is 4th from the front. What is its position from the back (left)?",
+   "answer_en": "3rd from the back",
+   "caption_ar": "الأسد ترتيبه بيتغير لما نعد من البداية اليمين أو النهاية الشمال.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "Bear",
+      "Deer",
+      "Lion",
+      "Frog",
+      "Cat",
+      "Dog"
+     ],
+     "highlight": 3,
+     "direction": "right"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Line from Front (left): Cat, Dog, Rabbit, Fox. What is the position of the Rabbit from the back (right)?",
+  "answer_en": "2nd"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يمثلوا طابور بنفسهم، وحددلهم البداية مرة يمين ومرة شمال عشان يفهموا إن الترتيب بيتغير حسب نقطة البداية.",
+ "misconception_ar": "الطلبة بتعد الشخص نفسه لما نسأل عن اللي قدامه. نبههم يحطوا إيدهم عليه ويعدوا اللي قبله بس."
+}

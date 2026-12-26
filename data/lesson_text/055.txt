@@ -1,0 +1,266 @@
+Prepared by Mr. Ali Ashraf • Page 97
+CHAPTER 8 · VERTICAL ADDITION & SUBTRACTION
+Lesson 6
+Book pp. 235–245
+Vertical Addition & Subtraction (Part 6): Missing Digits
+& Word Problems
+ة يالكلام والمسائل ةالكب ير الأ عداد — )السادس الج ز ء( يالرأس والطرح لج مع
+ا :)8 الف صل( 6 الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+مع ) 14 + 538 و 346 + 56 مثل( رقم أو رقمني من عدد مع أرقام 3 من لعدد الرأيس بالجمع نبدأ :)Right-Alignment( الخانات رص ومراجعة التمهيد .1 .1
+.) 385 + 15 = 400 ( اآلحاد أو العرشات في لصفر والوصول مرتني التجميع إعادة عىل الرتكزي
+) 430 - 72 ( اآلحاد في صفر وجود وهي األهم الحالة إىل التدرج مع ،) 215 - 7 ثم 917 - 83 ( للطرح ننتقل :المئات من التجميع وإعادة الرأيس الطرح .2 .2
+.) 800 - 36 ( صفرين عرب الستالف ثم
+الطرفني احسب" قاعدة بتطبيق ) = و < و > ( المقارنة ومسائل ،متساوية نواتج بني التوصيل مسائل نحل :والتوصيل والمقارنة التفكري مهارات .3 .3
+.متعدد من الختيار أسئلة في األخطاء واكتشاف ،"تقارن ما قبل األول
+points /( التميزي مع كاملة الرياضية الجملة وكتابة والطرح للجمع المفتاحية الكلمات استخراج عىل الطالب ندرب :)Word Problems( الكالمية المسائل .4 .4
+.)pounds / students / pages
+وحدات ،المكانية القيمة ،.A.M./P.M ،الحقائق عائلة ،اإلبدال خاصية( سبقه بما الدرس نربط :)Cumulative Assessment( الشامل الرتاكمي التقييم .5 .5
+.)بالمسطرة والقياس ،mL/L السعة
+Rule & Core Focus
+When adding or subtracting large numbers vertically: (1) Align digits from right to left (Ones under Ones, Tens under Tens,
+Hundreds under Hundreds). (2) Always start from the Ones place. (3) In addition, regroup 10 of a place as 1 of the next higher
+place. (4) In subtraction, if the top digit is smaller than the bottom digit, regroup (borrow) 1 from the next higher place as 10 of
+the current place.
+أو( مرتني أو مرة التجميع إعادة مع )رقمني أو رقم( أصغر أرقام مع أرقام 3 من المكونة لألعداد الرأيس والطرح الجمع :مسرت يا إيه عىل نركز 🎯
+.الرتاكمي والتقييم الكالمية والمسائل والمقارنة التوصيل مسائل في ذلك وتطبيق ،)الصفر عرب الستالف
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+
+Prepared by Mr. Ali Ashraf • Page 98
+Key Words & Classroom Terms
+Vertical Method — )بعض تحت الطرح/الجمع( الرأسية الطريقة
+عكس ،بعض فوق مرصوصة األرقام معناها Vertical كلمة إن داي ًا نأكد
+.)بعض جنب( Horizontal
+Regrouping — )الستالف / التحميل( التجميع إعادة
+10 تبديل معناها المعارص؛ منهج في "borrow"و "carry" بدل الرسمية الكلمة دي
+.العكس أو عرشة 1 بـ آحاد
+Place Value (Ones, Tens, Hundreds) — - آحاد( المكانية القيمة
+)مئات - عرشات
+Ones under Ones, Tens under Tens, Hundreds under :صح المسألة رص أساس
+.Hundreds
+Mathematical Sentence — )المعادلة( الرياضية الجملة
+.)423 = 87 + 336 :مثل( النهائي الناتج قبل كالمية مسألة كل في مطلوبة
+In total / Were added — / اإلجمايل( للجمع مفتاحية كلمات
+)ُضيف
+.)+( جمع عملية إنها فو ًا يعرف الكالمية المسألة في يشوفها الطالب لما
+Left / Gave / Absent — / أعطى / المتبقي( للطرح مفتاحية كلمات
+)غائب
+عدد لحساب "absent" خاصة ،)-( طرح عملية إنها يعرف يشوفها الطالب لما
+.)attended/present( الحارضين
+Milliliter / Liter — )السعة وحدات( لرت / مليلرت
+.liter بالـ الكبرية والزجاجة ،milliliter بالـ الصغرية الدواء زجاجة :الرتاكمي للتقييم
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Let's stack 346 + 56 vertically! Remember the golden rule: Ones
+under Ones, Tens under Tens, Hundreds under Hundreds. Start at the
+Ones: 6 + 6 = 12. Write 2, regroup 1 ten! Next, Tens: 1 + 4 + 5 = 10.
+Write 0, regroup 1 hundred! Finally, Hundreds: 1 + 3 = 4. So 346 + 56 =
+402!
+التجميع وإعادة الخانات رص تراجع عشان للجمع التمهيد بمثال ابدأ 🎯
+.بوضوح H | T | O األعمدة واكتب ،مرتني
+🗣️ Watch out for 14 + 538! Does 14 have any Hundreds? No! So never
+push 14 to the left. Align 4 under 8 (Ones), and 1 under 3 (Tens). Now
+add: 4 + 8 = 12, regroup 1! 1 + 1 + 3 = 5. Bring down 5 Hundreds.
+Answer: 552!
+قبل )538 + 14 زي( كبري رقم مع صغري رقم رص فخ عىل الضوء س ّط 🎯
+.لوحدهم يحلوه ما
+🗣️ Now let's subtract 917 - 83. Ones: 7 - 3 = 4, easy! Tens: 1 - 8...
+wait, 1 is smaller than 8! Never flip it! Knock on the Hundreds: 9
+becomes 8, and gives 10 tens to the Tens place, so 1 becomes 11. Now 11
+- 8 = 3, and 8 Hundreds stays 8. Answer: 834! Now what if we have 800 -
+36? Ones is 0, Tens is 0! Knock on 8 Hundreds: 8 becomes 7, Tens
+becomes 10, then lends 1 to Ones so Tens becomes 9 and Ones becomes
+10! 10 - 6 = 4, 9 - 3 = 6, 7 stays 7. Answer: 764!
+العرشات لما المئات من الستالف وارشح الرأيس للطرح انتقل 🎯
+.)36 - 800( الصفر عرب الستالف ثم )83 - 917( متكفيش
+🗣️ In word problems, be a detective! Look for clue words. 'In total' or
+'were added' means PLUS (+). 'How much is left' or 'absent' means
+MINUS (-). Always write two things: the Mathematical Sentence (like
+360 - 98 = 262) and the Answer with the unit (262 pounds)!
+األول المفتاحية الكلمة يطلعوا ع ّدهم ،الكالمية المسائل في 🎯
+.بالوحدة كاملة الرياضية الجملة يكتبوا وبعدين
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Method (with Regrouping)
+)التجميع إعادة مع( القياسية الرأسية الطريقة
+.الصفر عرب استالف أو تجميع إعادة في يكون لما ًا
+وخصو ،)رقمني أو رقم مع أرقام 3( الرأيس والطرح الجمع مسائل كل في نستخدمها؟ إمىت
+1. Stack numbers by place value: Ones under Ones, Tens under
+Tens, Hundreds under Hundreds (right-aligned!). 2. Start from the
+Ones column. 3. Addition: If sum >= 10, write the ones digit and
+carry (regroup) 1 to the next column. 4. Subtraction: If top digit <
+bottom digit, borrow 1 from the next column (add 10 to current
+column). If the next column is 0, borrow across zero (e.g., 800 -> 7
+hundreds, 9 tens, 10 ones).
+لليسار اليمني من األرقام نرص حاجة أهم .المنهج في األساسية الطريقة دي
+أكرت أو 10 الناتج لو الجمع في .اآلحاد خانة من داي ًا ونبدأ ،)اآلحاد تحت اآلحاد(
+فوق اليل لو الطرح وفي ،بعدها اليل للخانة بالعرشة ونطلع اآلحاد بنكتب
+.جنبها اليل الخانة من بنستلف تحت اليل من أصغر
+
+Prepared by Mr. Ali Ashraf • Page 99
+⚡ Place Value Chart / Base-Ten Blocks
+)والمئات والعرشات اآلحاد( المكانية القيمة مخطط
+.و الستالف التجميع إعادة معىن في بيتلخبطوا اليل الطالب مع أو مرة ألول المفهوم رشح عند نستخدمها؟ إمىت
+1. Draw H | T | O columns and represent the numbers using squares
+(Hundreds), rods (Tens), and dots (Ones). 2. Addition: Combine
+dots; bundle every 10 dots into 1 rod, and every 10 rods into 1
+square. 3. Subtraction: Cross out rods/dots to subtract. Trade 1
+square for 10 rods or 1 rod for 10 dots when needed.
+أو 1 بـ بنطلع *ليه* يفهم الطالب عشان السبورة عىل التمهيد في ج ًا ممتازة
+،10 = العمود ،100 = المربع .بيحفظها خطوات مجرد ومش ،10 بنستلف
+.1 = النقطة
+⚡ Mental Compensation Strategy
+)عرشة ألقرب التقريب( الذهين التعويض
+.)29 ،19 ،99 ،98 مثل( العرشة مضاعفات من قريب الرقمني أحد يكون لما )Quiz( متعدد من الختيار مسائل في أو الناتج من الرسيع للتحقق نستخدمها؟ إمىت
+1. Round a number close to a multiple of 10 (e.g., 98 -> 100, or 19 ->
+20). 2. Perform the easier addition/subtraction. 3. Adjust the
+result back (if you subtracted 2 extra, add 2 back; if you added 1
+extra, subtract 1). Example: 360 - 98 -> 360 - 100 = 260 -> 260 + 2
+= 262.
+الـ أو 10 الـ من قريبة أرقام فيها اليل المسائل في ج ًا وذكية رسيعة طريقة
+وبعدين 20 نجمع أو ،2 الـ نر ّع وبعدين 100 بنطرح .29 أو 19 أو 98 زي 100
+!ثواني في الرأيس حله من يتحقق الطالب بتساعد .1 ننقص
+⚡ Fact Family / Inverse Operation Checkالعكسية والعملية الحقائق عائلة
+.الرتاكمي التقييم في الحقائق عائلة إكمال أسئلة ولحل ،الطرح ناتج صحة من للتأكد نستخدمها؟ إمىت
+1. Remember: Part + Part = Whole, and Whole - Part = Part. 2. To
+check subtraction (A - B = C), add C + B and verify it equals A. 3.
+To solve missing-part problems like 125 - 75 = 50 -> 50 + 75 =
+125, use the same three numbers without recalculating.
+360 - 98 = طرحت لو .)واحدة عائلة( إخوات والطرح الجمع إن الطالب نع ّم
+أسئلة بيحل ده وكمان . 360 يديك الزم 262 + 98 اجمع تتأكد عشان ،262
+!حساب غري من فو ًا 50 + 75 = 125 يبقى 125 - 75 = 50 زي الرتاكمي
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)أصفار إنتاج( مرتني التجميع بإعادة الجمع 💡
+Ex 1
+Add using vertical method: 385 + 15 = ?
+1. Align 15 under 85 (Tens & Ones). 2. Ones: 5 + 5 = 10 -> write 0,
+carry 1 to Tens. 3. Tens: 1 + 8 + 1 = 10 -> write 0, carry 1 to Hundreds.
+4. Hundreds: 1 + 3 = 4.
+Answer: 400
+10 الـ والعرشات؛ اآلحاد في األصفار يكتبوا ينسوش ما إنهم الطالب ن ّه ⚠️
+!1 بـ وتطلع 0 بتسيب
+)المحاذاة فخ( أرقام 3 من عدد + رقمني من عدد جمع 💡
+Ex 2
+Add using vertical method: 14 + 538 = ?
+1. Write 14 on top and 538 below, aligning 4 under 8 (Ones) and 1 under
+3 (Tens). 2. Ones: 4 + 8 = 12 -> write 2, carry 1. 3. Tens: 1 + 1 + 3 = 5.
+4. Hundreds: 0 + 5 = 5.
+Answer: 552
+خاصية باستخدام )تحت 14و فوق 538( الرتتيب يب ّلوا عليهم تقرتح تقدر ⚠️
+!لعينهم أسهل يكون الرص عشان اإلبدال
+الصفرين عرب ب الستالف الطرح 💡
+Ex 3
+Subtract using vertical method: 800 - 36 = ?
+1. Align 36 under 00. 2. Ones: 0 - 6 is not enough; Tens is 0 so borrow
+from Hundreds: 8 Hundreds becomes 7. 3. Tens becomes 10, then lends
+1 to Ones -> Tens becomes 9, Ones becomes 10. 4. Ones: 10 - 6 = 4.
+Tens: 9 - 3 = 6. Hundreds: 7 - 0 = 7.
+Answer: 764
+لقاها العرشات عىل خبط اآلحاد :"الجريان عىل الخبط" بقصة ارشحها ⚠️
+1 اآلحاد إ ّت وبعدين ،10 وأخدت المئات عىل خبطت فالعرشات ،)0( مفلسة
+!9 هي وبقيت
+)= ,< ,>( حسابيتني عمليتني بني المقارنة 💡
+Ex 4
+Find the result, then compare using >, < or =: 867 + 17 (
+) 893 - 19
+1. Solve the left side: 867 + 17 = 884. 2. Solve the right side: 893 - 19
+= 874. 3. Compare the two results: 884 > 874.
+Answer: > (884 > 874)
+.األول تحته أو فوقه طرف كل ناتج نكتب الزم !بالنظر العالمة نحط ممنوع ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 100
+المتساوية النواتج بني التوصيل 💡
+Ex 5
+Find the result, then match the equal results: 529 + 14
+vs. 604 - 61
+1. Calculate 529 + 14 = 543. 2. Calculate 604 - 61 = 543. 3. Both equal
+543, so match them together.
+Answer: Mathematical sentence: 529 + 14 = 543 and 604 - 61
+= 543 (they match!)
+وبعدين ،األول العمودين في مسألة كل جنب الناتج يكتب الطالب لنخ يّ ⚠️
+.ومضمونة سهلة لعبة بيكون التوصيل
+)الشائعة األخطاء صيد( الصحيحة المسألة اكتشاف 💡
+Ex 6
+Which of the following problems is correct? A. 678 + 12
+= 680 B. 956 - 61 = 895 C. 437 - 28 = 411 D. 749 + 23
+= 972
+1. Check A: 678 + 12 = 690 (forgot carried 1 ten) -> Wrong. 2. Check
+B: 956 - 61 -> Ones 6-1=5, Tens 15-6=9, Hundreds 8 -> 895 -> Correct!
+3. Check C: 437 - 28 = 409 (411 subtracted 8-7 upwards!) -> Wrong. 4.
+Check D: 749 + 23 = 772 (972 added 2 to Hundreds instead of Tens!) -
+> Wrong.
+Answer: B. 956 - 61 = 895
+ما عشان غلط التانية اختيارات التالت ليه وريهم !تدر يب كزن ده السؤال ⚠️
+.الفخاخ نفس في يقعوش
+من و الستالف )والحارض الغائب( الطرح عىل كالمية مسألة 💡
+العرشات
+Ex
+7
+A school has 960 students. 6 students were absent. How
+many students attended? Write the mathematical
+sentence and the answer.
+1. Identify operation: 'absent' -> subtract to find attended: 960 - 6. 2.
+Ones: 0 - 6 not enough -> borrow 1 ten from 6 tens (6 becomes 5, 0
+becomes 10). 3. 10 - 6 = 4; Tens stays 5; Hundreds stays 9. 4. Write
+mathematical sentence and answer with unit.
+Answer: Mathematical sentence: 960 - 6 = 954. Answer: 954
+students.
+خطأ ظهر ) 336 + 87 ( 3 مثال في ،بالكتاب 237 صفحة في :مالحظة ⚠️
+80 + 300 إن الطالب نبه . 423 هو والصحيح ، 923 كـ OCR الـ في مطبعي
+!)الناتج معقولية تقدير( 900 مش 400 من قريبة
+،المكانية القيمة ،التوقيت ،10+ ،اإلبدال( الرتاكمي التقييم 💡
+)السعة ،الحقائق عائلة
+Ex
+8
+Solve cumulative items: (1) 136 + 45 = 45 + ___ (2) 497
++ 10 = ___ (3) Doaa eats lunch at 3 (A.M. or P.M.) (4)
+5 in Tens and 1 in Hundreds is ___ (5) 125 - 75 = 50
+then 50 + 75 = ___ (6) Capacity of a medicine bottle is
+(liter or milliliter)
+1. Commutative property: 136 + 45 = 45 + 136. 2. Add 10 crossing
+hundred: 497 + 10 = 507 (9 tens + 1 ten = 10 tens -> 1 hundred). 3.
+Lunch time at 3 is afternoon -> P.M. 4. Place value: H=1, T=5, O=0 ->
+150. 5. Fact family inverse: 125 - 75 = 50, so 50 + 75 = 125. 6. Small
+container (medicine bottle) -> milliliter.
+Answer: (1) 136 (2) 507 (3) P.M. (4) 150 (5) 125 (6) milliliter
+الفاضية اآلحاد خانة إن وفكرهم ،10 بالقفز بالعد 497 + 10 = 507 اربط ⚠️
+! 15 مش 150 بقى كده عشان 0 فيها بنحط المكانية القيمة لغز في
+
+Prepared by Mr. Ali Ashraf • Page 101
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Misaligned Digits Trap (14 + 538 or 215 - 7)
+:نؤكد الزم .)الشمال من( 3 والـ 5 الـ تحت 14 بيكتب الطالب ، 215 - 7 أو 14 + 538 زي مسألة نكتب لما !البتدائي الثاني الصف في خطأ أشهر
+.صفر كأنها العرشات أو المئات في الفاضية واألماكن ،)اآلحاد تحت اآلحاد( اليمني من داي ًا الرص
+⭐ Borrowing Across Zero (800 - 36)
+تدي ،) 7 تبقى 8 ( المئات عىل نخبط فالزم ،صفر ألنها العرشات من يستلف ميعرفش الطالب . 0 والعرشات 0 اآلحاد ، 800 - 36 زي مسائل في
+. 7 آحاد 10 ،عشرات 9 ،مئات لـ بتتفك 800 :الذهبية القاعدة ! 9 هي وتبقى 1 اآلحاد تدي العرشات وبعدين ، 10 العرشات
+⭐ Subtracting Upwards Error (437 - 28 = 411)
+الزم .)Quiz 4 في الخطأ سؤال في جه ما زي( ! 411 ويكتب 8 - 7 = 1 طارح فيقوم تحت 8و فوق 7 يشوف الطالب ، 437 - 28 زي مسائل في
+."جنبه اليل من استلف !تقلبه اوعى ،أصغر فوق اليل لو" :نغنيها
+⭐ Spotting Regrouping Without Full Calculation
+أو( اآلحاد عىل يبص بس كلها؛ المسألة يحل محتاج مش الطالب ،) 578 - 72 مقابل 58 + 36 مثل( "تجميع؟ إعادة تحتاج مسألة أي" سؤال في
+!تجميع إعادة محتاجة يبقى ،الطرح في تحت اليل من أصغر فوق اليل أو ،الجمع في أكرت أو 10 اآلحاد مجموع لو :)العرشات
+⭐ Comparing Expressions Trap (Solve Both Sides First!)
+867 + 17 = ألن غلط وده !فو ًا < ويحط ) 867 < 893 ( الشمال من رقمني أول بيقارن المترسع الطالب ، 867 + 17 ( ) 893 - 19 زي المقارنة مسائل في
+.األول الطرفني نحسب الزم ! > هي الصح فاإلجابة ، 893 - 19 = 874 بينما 884
+⭐ Double Regrouping & Crossing a Hundred (385 + 15 = 400, 497 + 10 = 507)
+الطالب نن ّه .للمئات تاني تجميعها ف ُعيد 10 لـ توصل العرشات بتخيل اآلحاد في التجميع إعادة ، 894 + 7 = 901 أو 385 + 15 = 400 زي مسائل في
+.) 4107 خطأ من نحذر( 497 + 10 = 507 في وكمان .) 40 مش 400 ( العرشات في بينتج اليل الصفر في يركزوا
+⭐ Cumulative & Word Problem Traps (Absent vs. Present, A.M./P.M., mL vs. L, Ruler Start at 0)
+وكلمة .) present/attended ( الحارضين نجيب عشان هنطرح معناها )غائب( "absent" كلمة :الرتاكمي وفي )Word Problems( الكالمية المسائل في
+0 الصفر عند من بادئني إننا نتأكد ،بالمسطرة نقيس ولما . liter مش milliliter بالـ الدواء زجاجة وسعة . A.M. مش P.M. معناها "lunch at 3"
+!المسطرة طرف من مش
+✏️ Note: Mr. Ali, the secret to mastering Lesson 6 is two words: **Right-Alignment** and **Double-Checking**. Once students align Ones
+under Ones automatically, treat borrowing across zero as turning 0 into 9, and solve both sides before comparing expressions, they will ace both
+vertical operations and word problems with complete confidence!
+من الستالف إن وفهم ،صح اآلحاد تحت اآلحاد رص الطالب لو .الذكي والتحقق اليمني من المحاذاة :كلمتني في دي الحصة نجاح رس ،عيل مسرت يا 💡
+من وواثق مستمتع وهو الرتاكمي والتقييم الدرس هيقفل ،األول الناحيتني من تتحل الزم عمليتني بني مقارنة مسألة أي وإن ،9 الصفر بيخيل الصفر
+!نفسه

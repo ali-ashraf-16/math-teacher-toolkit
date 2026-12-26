@@ -1,0 +1,237 @@
+Prepared by Mr. Ali Ashraf • Page 99
+CHAPTER 9 · NUMBERS BIGGER THAN 10,000
+Lesson 3
+Book pp. 222–228
+Comparing & Ordering Big Numbers
+ي
+ئ
+الاب ت دا ثالث ال فالص - )Comparing & Ordering Big Numbers( ةالكب ير الأ عداد ب ي توتر ةمق ارن
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+.األكرب ناحية المفتوح "التمساح/السمكة فم" بفكرة )= ,< ,>( لمعىن رسيعة مراجعة :العالمات وتذكري التهيئة .١.1
+.الكبري األول الرقم خدعة لكرس )أرقام 5 > أرقام 6( ًدائم األكرب هو األكرث الخانات صاحب العدد أن إثبات :)الخانات ّع( األوىل الذهبية القاعدة .٢.2
+.مختلفتني خانتني أول نجد حىت ًيمين ونتحرك األلوف مئات من نبدأ ،الخانات عدد تساوي عند :)اليسار من المقارنة( الثانية الذهبية القاعدة .٣.3
+النتباه مع ،العالمة وضع قبل ًأو والطرح الجمع وحساب الوحدات/اللفظية الصيغة تحويل عىل الطالب تدريب :)والعمليات التحويل( األعىل التحدي .٤.4
+.الخانة حفظ ألصفار
+برتكزي لفظية مسائل وحل )Descending( ًوتنازلي )Ascending( ًتصاعدي األعداد لرتتيب الخانات فرز اسرتاتيجية تطبيق :الكالمية والمسائل بالرتتيب التتويج .٥.5
+.Fewer و More كلميت عىل
+Rule & Core Focus
+To compare big numbers: (1) First simplify any operations or unit forms into standard form. (2) Count the digits—the number
+with more digits is always greater. (3) If they have the same number of digits, compare digit by digit from the left (starting at
+Hundred Thousands) until you find two different digits.
+!بخانة خانة لليمني الشمال من قارن ،متساوية الخانات لو >- الخانات ُّ >- األول واحسب ُّ :للمقارنة الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+📐 Place Value Blocks (H · T · O)واآلحاد والعرشات بالمئات المكانية القيمة تمثيل
+Hundreds (100s)
+200
+Tens (10s)
+Ones (1s)
+Hundreds + 3 Tens + 5 Ones = 200 + 30 + 5 2 = 235
+Key Words & Classroom Terms
+Greater than / More than (>) — من أكرب
+.التمساح بفم نربطها الكبري؛ العدد ناحية مفتوح ًدايم العالمة بق
+Less than / Fewer (<) — من أصغر
+.األصغر العدد عىل ًدايم بيشاور المقفول/الضيق الطرف
+Equal to (=) — يساويً
+مث( مختلف الشكل لو حىت ًتمام متطابقة الطرفني في القيمة إن معناها
+.)10,000 + 8,000 = 18,000
+Ascending order — )لألكرب األصغر من( تصاعدي ترتيب
+.Least to Greatest :لفوق تحت من السلم بنطلع ما زي
+Descending order — )لألصغر األكرب من( تنازيل ترتيب
+.Greatest to Least :)لتحت نازلني( Down زي D حرف
+Hundred Thousands — األلوف مئات خانة
+6 من عددين أي مقارنة عند البداية نقطة وهي ،دلوقيت لحد منهجنا في خانة أكرب
+.أرقام
+
+Prepared by Mr. Ali Ashraf • Page 100
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we will compare and order big numbers up to 6 digits!
+Remember: the sign > or < is like a hungry mouth—it always opens
+toward the greater number.
+أول من العالمات اتجاه نثبت عشان البسيطة التمساح فم بفكرة نبدأ 🎯
+.دقيقة
+🗣️ Rule 1: Always count the digits first! Look at 194,000 and 98,000.
+194,000 has 6 digits, while 98,000 has 5 digits. More digits means a
+greater number, so 194,000 > 98,000.
+الـ مثال عىل ونطبقها ممزي بلون السبورة عىل األوىل القاعدة نكتب 🎯ً
+دايم 9 بـ بيبدأ اليل الرقم إن وهم نكرس عشان خانات 5 الـ ضد خانات 6
+.أكرب
+🗣️ Rule 2: What if both numbers have 6 digits, like 329,800 and
+389,599? We compare from the left! Hundred Thousands: 3 equals 3.
+Move right to Ten Thousands: 2 is less than 8. Stop! So 329,800 <
+389,599.
+أو المكانية القيمة جدول ونرسم الخانات تساوي لحالة بعدها ننقل 🎯
+.لليمني الشمال من ونميش بعض تحت العددين نكتب
+🗣️ Rule 3: Never compare before solving! If you see 5,000 + 6,000 vs.
+100,000 - 2,000, find each result first: 11,000 < 98,000. And if you see
+words like 'Seven 10,000s and three 100s', write 70,300 with zero
+placeholders first!
+قبل ألرقام الكلمات وتحويل العمليات حل قاعدة عىل ننبههم 🎯
+.السبورة عىل مثال قدامهم ونحل ،المقارنة
+🗣️ Finally, ordering numbers: Descending means going Down from
+Greatest to Least. Ascending means going Up from Least to Greatest.
+Group the numbers by digit count first so you never make a mistake!
+و Ascending بني الفرق نرشح ،الحصة من األخري الجزء في 🎯
+.)السلم نازل / السلم طالع( اإليد حركة باستخدام Descending
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Digit-Count Method (Different Number of Digits)
+)الطول مختلفة لألرقام( الخانات ّع طريقة
+.مختلف الخانات عدد لو ًفور المسألة وبتحسم ،مقارنة ألي ًدايم خطوة أول نستخدمها؟ إمىت
+1. Count the total number of digits in each number. 2. Do NOT look
+at the value of the first digit yet. 3. The number with MORE digits is
+ALWAYS greater. Example: Compare 194,000 and 98,000 -> 194,000
+(6 digits) > 98,000 (5 digits).
+لو .عدد كل خانات بنعد :رقم ألي نبص ما قبل ًدايم بيها نبدأ طريقة أرسع دي
+،ًفور األكرب هو أكرت خانات عنده اليل ،خانات 5 فيه وعدد خانات 6 فيه عدد
+.98,000 و 194,000 زي !9 بـ بدأ والتاني 1 بـ بدأ لو حىت
+⚡ Place-Value Alignment (Left-to-Right Digit Scan)لليمني اليسار من والمقارنة المكانية القيمة جدول طريقة
+.)5 قدام 5 أو ،خانات 6 قدام خانات 6 ًمث( بالظبط الخانات عدد نفس ليهم العددين يكون لما نستخدمها؟ إمىت
+1. Confirm both numbers have the same number of digits. 2. Stack
+them vertically or place them in a Place Value Chart (H.Th | T.Th |
+Th | H | T | O). 3. Start at the leftmost place (greatest value). 4. If
+the digits are equal, cross or check them off and move one place to
+the right. 5. Stop at the FIRST place where the digits differ; the
+greater digit makes the greater number. Example: 329,800 vs
+389,599 -> H.Th: 3 = 3; T.Th: 2 < 8 -> 329,800 < 389,599.
+القيمة جدول في أو بعض تحت الرقمني برنص ،الخانات عدد يتساوى لما
+ننط ،بعض قد لو .)األلوف مئات( الشمال عىل خانة أكرب من ونبدأ ،المكانية
+نحكم وهنا ،مختلفتني خانتني أول نالقي ما لحد اليمني عىل بعدها اليل للخانة
+.ًفور
+⚡ Standard-Form & Evaluate-First Methodًأو العمليات وحل القياسية للصيغة التحويل طريقة
+.)- أو +( حسابية عمليات أو )Four 100,000s زي( كلمات/وحدات صيغة فيها يكون المقارنة لما نستخدمها؟ إمىت
+1. If a side is written in Unit/Word Form (e.g., "Seven 10,000s and
+three 100s"), write its Standard Form using zero placeholders
+(70,300). 2. If a side is an addition or subtraction expression (e.g.,
+100,000 - 2,000), calculate the result first (98,000). 3. Write both
+simplified standard-form numbers clearly underneath, then
+compare using Digit-Count or Left-to-Right scan.
+الزم !وطرح جمع عملية فيه أو بالكلمات مكتوب لسه والعدد نقارن ممنوع
+حفظ مع( القياسية بالصيغة ألرقام الكلمات نحول أو األول المسألة نحل
+عادي نقارن وبعدين ،طرف كل تحت الناتج نكتب ،)باألصفار الفاضية الخانات
+.ًجد
+
+Prepared by Mr. Ali Ashraf • Page 101
+⚡ Group-by-Length Sorting (for Ordering 4+ Numbers)والتنازيل التصاعدي للرتتيب المجموعات فرز طريقة
+.)Descending( والتنازيل )Ascending( التصاعدي الرتتيب مسائل جميع في نستخدمها؟ إمىت
+1. Count the digits of every number in the list and group them (e.g.,
+5-digit group vs. 6-digit group). 2. Order each group internally
+using Left-to-Right comparison. 3. For Ascending (Least ->
+Greatest): write the 5-digit group (smallest to largest) followed by
+the 6-digit group. 4. For Descending (Greatest -> Least): write the
+6-digit group (largest to smallest) followed by the 5-digit group. 5.
+Count the numbers in your final answer to make sure none were
+missed.
+األول بنقسمهم ،أرقام 5 أو 4 بني يتوه الطالب ما بدل ،الرتتيب مسائل في
+كل نرتب .)خانات 6 الـ ومجموعة خانات 5 الـ مجموعة( الخانات عدد حسب
+الصغري من تصاعدي( المطلوب حسب نضمهم وبعدين ،لوحدها مجموعة
+ما إننا نتأكد عشان نعدهم اآلخر وفي ،)للصغري الكبري من تنازيل أو ،للكبري
+.رقم نسيناش
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)األول الرقم وهم كرس( الخانات عدد في مختلفة أعداد مقارنة 💡
+Ex 1
+Compare: 194,000 ( ) 98,000
+194,000 has 6 digits; 98,000 has 5 digits -> 6 digits > 5 digits.
+Answer: 194,000 > 98,000
+يبص ما قبل )digits vs 5 digits 6( عايل بصوت الخانات يعد الطالب خيل ⚠️
+.9 والـ 1 الـ عىل
+)األلوف مئات في التساوي( أرقام 6 من عددين مقارنة 💡
+Ex 2
+Compare: 329,800 ( ) 389,599
+Both have 6 digits. H.Th: 3 = 3. Move to T.Th: 2 < 8.
+Answer: 329,800 < 389,599
+يتعود الطالب عشان الرقمني فوق لليمني الشمال من سهم نعمل ⚠️
+.اختالف أول عند يوقف
+)برصية خدعة( األصفار أماكن اختالف مع األرقام نفس 💡
+Ex 3
+Compare: 405,000 ( ) 40,500
+405,000 has 6 digits; 40,500 has 5 digits.
+Answer: 405,000 > 40,500
+.األول الخانات عدد تحت خط يحطوا علمهم المتحان؛ خدع أشهر من دي ⚠️
+حفظ أصفار مع( القياسية بالصيغة الوحدات صيغة مقارنة 💡
+)الخانة
+Ex
+4
+Compare: Four 100,000s and three 10,000s ( ) 43,000
+Convert unit form: 400,000 + 30,000 = 430,000 (6 digits) vs. 43,000
+(5 digits).
+Answer: 430,000 > 43,000
+رشط 6 نرسم الزم بالغلط؛ 43,000 فيكتبوها "3 و 4" يقرأوا إنهم حذرهم ⚠️
+!للخانات
+)واألصفار الخانات تبديل( وحدات صيغة مع جمع عملية مقارنة 💡Ex 5
+Compare: 30,000 + 700 ( ) Seven 10,000s and three 100s
+Left: 30,000 + 700 = 30,700. Right: 70,300. Compare T.Th: 3 < 7.
+Answer: 30,700 < 70,300
+.العالمة بق نفتح ما قبل بوضوح طرف كل تحت الناتجني نكتب ⚠️
+متكافئتني وجمع طرح عمل يت مقارنة 💡
+Ex 6
+Compare: 20,000 - 2,000 ( ) 8,000 + 10,000
+Left: 20,000 - 2,000 = 18,000. Right: 8,000 + 10,000 = 18,000. Both
+are equal.
+Answer: 18,000 = 18,000 (Equal =)
+رغم القيمة نفس يدوا العمليتني لما كتري بتيجي )=( عالمة إن نبههم ⚠️
+.األرقام اختالف
+)الفراغات ملء( متصلة متباينات سلسلة 💡
+Ex 7
+Place in the correct spots: 100,000, 900,050, 99,999,
+900,500 in ( ___ < ___ < ___ < ___ )
+99,999 (5 digits) < 100,000 (smallest 6-digit) < 900,050 (5 Tens) <
+900,500 (5 Hundreds).
+Answer: 99,999 < 100,000 < 900,050 < 900,500
+في 5( 900,500 و )العرشات في 5( 900,050 بني الفرق يالحظوا علمهم ⚠️
+.)المئات
+حسابية عملية بعد صارمة متباينة يحقق عدد اختيار 💡
+Ex 8
+Choose: 3,000 + 8,000 > ___ (options: 12,000 or 1,500 or
+11,000)
+3,000 + 8,000 = 11,000. We need 11,000 > ___, so the number must be
+strictly smaller than 11,000. 11,000 is equal, not smaller; 12,000 is
+larger; only 1,500 works.
+Answer: 1,500 (since 11,000 > 1,500)
+،صح الناتج طلعوا إنهم فرحوا ألنهم 11,000 بيختاروا الطالب !شائع فخ ⚠️
+.)>( عالمة يقرأوا وينسوا
+
+Prepared by Mr. Ali Ashraf • Page 102
+الخانات ومتساوية األرقام متشابهة ألعداد تنازيل ترتيب 💡
+Ex 9
+Order descending: 850,700 , 780,500 , 570,800 , 758,000
+All have 6 digits. Compare H.Th: 8 > 7 = 7 > 5. Between 780,500 and
+758,000, T.Th: 8 > 5.
+Answer: 850,700 , 780,500 , 758,000 , 570,800
+و 7( يتعادلوا رقمني ولما ،األلوف مئات خانة تحت خفيفة خطوط نستخدم ⚠️
+.األلوف لعرشات نبص )7
+خانات 6 و خانات 5 بني يجمع تصاعدي ترتيب 💡
+Ex 10
+Order ascending: 800,920 , 982,000 , 92,800 , 98,200
+5-digit group: 92,800 < 98,200. 6-digit group: 800,920 < 982,000.
+Combine Least to Greatest.
+Answer: 92,800 , 98,200 , 800,920 , 982,000
+.لخبطة أي بيمنع )خانات 6 ثم خانات 5( لمجموعتني الفرز ⚠️
+في الصفر فخ مع )Fewer( األقل عن تسأل كالمية مسألة 💡
+المئات
+Ex
+11
+On a farm, there are 48,050 chickens and 48,500 rabbits.
+Which is fewer in number?
+Both have 5 digits and start with 48. Compare Hundreds: 0 < 5, so
+48,050 < 48,500. Chickens are fewer.
+Answer: Chickens (48,050 < 48,500)
+األكرب يختارش ما عشان fewer كلمة حوالني دايرة يحط الطالب نخيل ⚠️
+!ًتلقائي
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Leading Digit Illusion: 98,000 vs. 194,000 (5 digits starting with 9 vs. 6 digits starting with 1)
+.األلوف مئات في 0 فيها 98,000 إن نأكد الزم !أكرب 9 إن وبيظن ،)194,000 زي( 1 بـ بيبدأ رقم قدام )98,000 زي( 9 بـ بيبدأ رقم يشوف لما بيتلخبط الطالب
+⭐ Same Digits, Shifted Zeros: 405,000 vs. 40,500 and 280,070 vs. 287,000
+العني .مختلفة أماكن في بأصفار بس )7 و 8 و 2 أو ،5 و 4( الصفرية غري األرقام نفس بتستخدم 287,000 و 280,070 أو 40,500 و 405,000 زي أرقام
+.بالرتتيب خانة كل ومقارنة الخانات عد هو والحل ،فيها بتغلط الرسيعة
+⭐ Missing Zero Placeholders in Unit Form: "Seven 10,000s and three 100s" = 70,300 (not 7,300)
+وكمان .70,300 إنها الصح !واآلحاد والعرشات األلوف خانة أصفار وينىس 7,300 أو 73 بيكتب الطالب ،"Seven 10,000s and three 100s" زي جمل في
+.43,000 مش Four 100,000s and three 10,000s" = 430,000"
+⭐ Operation Sign Trap & Strict Inequality: 400,000 - 70,000 vs. 470,000, and 11,000 > 11,000 is FALSE
+رغم ___ > 8,000 + 3,000 متباينة في 11,000 يختار أو ،يطرح ما بدل دماغه في بيجمع المترسع الطالب ،vs. 470,000 70,000 - 400,000 زي مسائل في
+.)≥ مش صارمة > العالمة( 11,000 من أصغر مش 11,000 إن
+⭐ Word Problem Reversal: "More" vs. "Fewer" (p.227)
+الطالب الزم .)األصغر/األقل( "?Which is fewer" بيسأل تحته اليل والسؤال ،)األكرب( "?Who scored more" بيسأل سؤال ،)227 ص( الكالمية المسائل في
+.يجاوب ما قبل المفتاحية الكلمة يحدد
+⭐ Ascending vs. Descending Confusion
+:لتحت فوق من بنزنل( D = Down بـ اربطها .)لألصغر األكرب من :تنازيل( Descending و )لألكرب األصغر من :تصاعدي( Ascending معىن بيعكس ًأحيان الطالب
+.)للصغري الكبري من
+✏️ Note: Before you place a sign: (1) Convert words & solve operations first, (2) Count the digits, (3) If tied, scan from left to right!
+!بخانة خانة لليمني الشمال من ِام ،اتساووا لو )3( ،األول الخانات ُد )2( ،العمليات واحسب الكلمات ُك )1( :المقارنة عالمة تحط ما قبل 💡

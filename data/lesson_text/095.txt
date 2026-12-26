@@ -1,0 +1,207 @@
+Prepared by Mr. Ali Ashraf • Page 35
+UNIT 2 · ADDITION & SUBTRACTION STRATEGIES
+Lesson 4
+Book pp. 77–84
+Bar Models, Variables and Story Problems
+ة يالكلام والمسائل توالمت غ يرا ة يالش ر ي ط جالنماذ :الرا ب ع الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+)كام؟ هيتبقى ،جنيه 90 بـ رشاب واشرتيت جنيه 225 معاك( بسيط حياتي بموقف نبدأ :)Equation & Variable( والمتغري المعادلة بمفهوم التمهيد .1 .1
+.متساويني الكفتني إن معناها المعادلة وإن ،عليه بندور لرقم فايض مكان مجرد )n( الحرف إن يفهموا عشان
+الكل نجيب عشان نجمع :القاعدتني ونثبت )تحت Part + Partو ،فوق Whole( المستطيل نرسم :الذهبية وقواعده )Bar Model( الرشيط نموذج ترشيح .2 .2
+.)Subtract to find a part( الجزء نجيب عشان ونطرح ،)Add to find the whole(
+الرتكزي مع ،والطرح الجمع ح الت في Bar Model الـ في والحرف األرقام وضع عىل ندربهم :)!الطرح فخ ًخصوص( المتغري أوضاع بجميع المعادالت حل .3 .3
+.)الكل( Whole الـ ًدايم هو الطرح عالمة قبل رقم أول إن عىل الشديد
+يتجاهلوا ،)جزء؟ وال الكل عايز( المطلوب يكتشفوا ،القصة يقرأوا نعلمهم :)Main Idea( األساسية الفكرة وتحديد )Story Problems( الكالمية المسائل .4 .4
+.)Fact Family( الحقائق بعائلة ويتحققوا يحلوا وبعدين ،بالمتغري المعادلة يكتبوا ،المشتتة األرقام
+Rule & Core Focus
+In a Bar Model, the Whole sits on top and the two Parts sit on the bottom. Add the parts to find the Whole (Whole = Part + Part);
+subtract the known part from the Whole to find a missing Part (Part = Whole − Part). In any subtraction equation (A − B = C),
+the first number A is ALWAYS the Whole.
+والـ ،فوق يكون )الكبري الرقم/الكل( Whole الـ بحيث )Bar Model( الرشيط نموذج برنسم :الدرس في األساسية القاعدة :مسرت يا إيه عىل نركز 🎯
+:عليها نركز نقطة وأهم .الكل من المعلوم الجزء نطرح )جزء( تحت المجهول ولو ،الجزئني نجمع )الكل( فوق المجهول لو .تحت يكونوا )الجزئني( Parts
+.Whole الـ ًدايم هو الناقص عالمة قبل األول الرقم ،طرح معادلة أي في
+📐 Bar Model & Variable Equationوالمعادالت الرشيطي النموذج
+Total (Whole) = 850
+Known Part = 520
+? = Variable x
+Rule: Whole on Top → ADD parts | Part Missing → SUBTRACT (x = 850 − 520 = 330)
+Key Words & Classroom Terms
+Bar Model — )والجزء الكل نموذج( الرشيط نموذج
+للـ ات ني مقسوم تحت واليل Whole للـ كبري فوق اليل :دورين من مستطيل ارسم
+.Parts
+Variable — )المجهول الحرف( المتغري
+.نكتشفه بنحاول رقم جواه مستخيب )x, n, m, y( إنجلزيي حرف أي إنه ّح
+و
+Equation / Number Sentence — عددية جملة / معادلة
+.المزيان كفتني زي متعادلني والطرفني )=( يساوي عالمة فيها يكون الزم
+Whole — )الكيل المجموع( الكل
+)-( عالمة قبل أو ،Bar Model الـ في فوق اليل الدور في مكانه ،رقم أكرب هو ًدايم
+.الجمع في )=( عالمة بعد أو ،الطرح في
+Part — الجزء
+.Bar Model الـ في تحت اليل الدور في مكانه ،الكل يساوي أو من أصغر
+Main Idea — للمسألة األساسية الفكرة
+وال نجمع بيحدد اليل ده ناقص؟ جزء عىل وال الكل عىل بندور إحنا :الطالب نسأل
+.نطرح
+Fact Family — الحقائق عائلة
+عشان نجمع ،نحل عشان طرحنا لو :)Check( الحل من نتحقق عشان نستخدمها
+.نتأكد
+
+Prepared by Mr. Ali Ashraf • Page 36
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at this equation: 90 + n = 225. An equation is like a balanced
+scale where both sides are equal, and the letter 'n' is a variable—it's
+just a mystery box holding a missing number!
+صندوق مجرد ده الحرف :بسيط بتشبيه والمعادلة المتغري بتعريف ابدأ 🎯
+.رقم جواه مستخيب مقفول
+🗣️ Let's draw a Bar Model! The top bar is the Whole—always the
+biggest amount. The two bottom bars are the Parts. Remember our two
+golden rules: Add to find the Whole, Subtract to find a Part.
+القاعدتني عىل خط وشد السبورة عىل قدامهم Bar Model الـ ارسم 🎯
+.الذهبيتني
+🗣️ Watch out for this trap: d - 8 = 6. Many students see a minus sign
+and want to subtract 8 - 6. STOP! In subtraction, the number at the
+very front is ALWAYS the Whole. Since 'd' is the Whole on top, we ADD
+the two parts: d = 8 + 6 = 14!
+الكبري الرقم مني واسألهم d - 8 = 6 اكتب !ًجد مهمة دي الوقفة 🎯
+.يحلوا ما قبل
+🗣️ One Bar Model can give us different equations—like 3,491 + x =
+5,526, or x + 3,491 = 5,526, or 5,526 - 3,491 = x. They all belong to the
+same fact family and give the exact same answer for x!
+أسئلة عشان صح معادلة كذا لها نكتب ممكن الرسمة نفس إن ّح
+و 🎯
+.الختياري
+🗣️ For story problems, follow 4 steps: find the Main Idea (Whole or
+Part?), pick the operation, write the equation with a variable, then solve
+and check with the fact family!
+.والتحقق المعادلة كتابة عىل وأكد الكالمية المسألة بخطوات اختم 🎯
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Bar Model Strategy (Part–Part–Whole)
+)والجزء الكل( الرشيط نموذج طريقة
+.والطرح الجمع بني اللخبطة تمنع أساسية برصية كأداة الكالمية والمسائل المعادالت مسائل كل في ُستخدم نستخدمها؟ إمىت
+1. Draw a rectangle split into a top bar (Whole) and two bottom bars
+(Parts). 2. Place the largest/total amount in the top bar (Whole)
+and the two smaller amounts in the bottom bars (Parts). 3. If the
+top bar (Whole) is unknown → ADD the two parts. 4. If one bottom
+bar (Part) is unknown → SUBTRACT the known part from the
+whole.
+اليل والدور ،)الكل( Whole للـ فوق اليل الدور :دورين مقسوم مستطيل برنسم
+فوق اليل لو :بسيطة ذهبية قاعدة الطالب بنعلم .)الجزئني( Parts للـ تحت
+اليل هي )الجزء( تحت اليل من حتة ولو ،الجزئني نجمع ناقص اليل هو )الكل(
+.الكل من المعلوم الجزء نطرح ناقصة
+⚡ Fact Family & Inverse Operation Methodالعكسية والعملية الحقائق عائلة طريقة
+.)Check your answer( الحل صحة من وللتحقق )MCQ( متعدد من الختيار أسئلة في الرسيع للحل ُستخدم نستخدمها؟ إمىت
+1. Identify the roles in the equation: in Addition (Part + Part =
+Whole), the sum is the Whole; in Subtraction (Whole − Part = Part),
+the first number is ALWAYS the Whole. 2. Rewrite the equation using
+the related fact-family operation to isolate the variable on one
+side. 3. Calculate the value of the variable, then plug it back into
+the original equation to check both sides are equal.
+اليل هو الكبري الجمع في :رسم غري من Parts الـ وفني Whole الـ فني بنحدد
+بعد .الناقص عالمة قبل رقم أول هو )الكل( الكبري الطرح وفي ،اليساوي بعد
+بالناتج ونعوض ،لوحده variable الـ نخيل عشان العكسية المعادلة بنكتب كده
+.للتأكد األصلية المعادلة في
+⚡ 4-Step Story Problem Strategyالكالمية للمسائل األربع الخطوات اسرتاتيجية
+.النهائي الناتج كتابة مجرد مش الحل قبل المعادلة كتابة بتطلب اليل )Story Problems( الكالمية المسائل في ُستخدم نستخدمها؟ إمىت
+1. Identify the Main Idea: Decide if the problem is looking for the
+Whole (total) or a missing Part (what is left / difference). 2.
+Choose the Operation: Add to find the Whole, or Subtract to find a
+Part. 3. Write the Equation: Use a letter (variable) to represent the
+unknown and build a number sentence. 4. Solve & Check: Find the
+variable's value and verify reasonableness with the story.
+عايز( األساسية الفكرة نحدد :بالرتتيب خطوات 4 بنميش الكالمية المسائل في
+حرف باستخدام المعادلة نكتب ،)طرح وال جمع( العملية نختار ،)جزء؟ وال الكل
+.القصة مع منطقي الرقم إن ونتأكد نحل وبعدين ،للمجهول
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 37
+)Part + Part = Whole( جمع معادلة في المجهول الكل إيجاد .1 💡Ex 1
+Solve using a bar model: 34,500 + 55,200 = y
+1. Both 34,500 and 55,200 are Parts (bottom bars); y is the Whole (top
+bar). 2. Add to find the Whole: y = 34,500 + 55,200 = 89,700.
+Answer: y = 89,700
+اليل هو الجمع في اليساوي بعد اليل يكون لما :مبارش مثال أوضح ⚠️
+.الجزئني ونجمع Bar Model الـ في فوق نحطه ،ناقص
+)Part + Variable = Whole( جمع معادلة في مجهول جزء إيجاد .2 💡Ex 2
+Solve using a bar model: 74,562 + m = 125,708
+1. In addition, the sum 125,708 is the Whole (top bar). 2. 74,562 and m
+are the Parts (bottom bars). 3. Subtract to find a Part: m = 125,708 -
+74,562 = 51,146. 4. Check: 74,562 + 51,146 = 125,708.
+Answer: m = 51,146
+Bar Model الـ !هيجمع إنه يفتكر فممكن )+( عالمة بيشوف هنا الطالب ⚠️
+.فنطرح ،ناقص اليل هو والجزء موجود Whole الـ إن ًفور له بيكشف
+)Variable − Part = Part( طرح معادلة في المجهول الكل إيجاد .3 💡
+]!فخ أهم[
+Ex
+3
+In the equation b - 4,358 = 3,422, find the value of b.
+1. In subtraction, the first number (b) is ALWAYS the Whole (top bar).
+2. 4,358 and 3,422 are the two Parts (bottom bars). 3. Add to find the
+Whole: b = 4,358 + 3,422 = 7,780.
+Answer: b = 7,780
+األول في جاي المتغري :عليهم أكد !الفصل نص بيوقع اليل السؤال ده ⚠️
+!نجمع = )الكل( الكبري هو = الناقص قبل
+)Whole − Variable = Part( طرح معادلة في مجهول جزء إيجاد .4 💡Ex 4
+Solve using a bar model: 76,450 - m = 15,412
+1. The first number 76,450 is the Whole (top bar). 2. m and 15,412 are
+the Parts (bottom bars). 3. Subtract to find a Part: m = 76,450 -
+15,412 = 61,038. 4. Check: 61,038 + 15,412 = 76,450.
+Answer: m = 61,038ً
+ففع ،جزء الناقص بعد واليل ،الناقص قبل موجود )76,450( الكل هنا ⚠️
+.الكل من المعلوم الجزء بنطرح
+)Distractors( مشتتة بيانات فيها كالمية مسألة .5 💡
+Ex 5
+Soccer Gear Sale: Soccer socks 90 L.E., Goalie gloves 120
+L.E., Shinguards 225 L.E. Suppose you have 225 L.E. to
+spend. How much money will you have left if you bought
+the soccer socks?
+1. Ignore unused items (goalie gloves 120 L.E. and shinguards 225 L.E.).
+2. Main Idea: Whole = 225 L.E., Known Part = 90 L.E. (socks), Unknown
+Part = n (money left). 3. Equation: 90 + n = 225. 4. Solve: n = 225 -
+90 = 135 L.E. 5. Check: 90 + 135 = 225.
+Answer: 135 L.E. left
+طلبتهاش ما المسألة اليل األسعار عىل الرصاص بالقلم يشطبوا دربهم ⚠️
+.يتشتتوش ما عشان
+الكالمية المسألة لنفس مكافئة معادلة من أكرث كتابة .6 💡
+Ex 6
+There are 5,526 bees in a hive. In this hive 3,491 are
+males and the rest are females. How many females are
+in this hive?
+1. Whole = 5,526; Parts = 3,491 (males) and x (females). 2. Equivalent
+equations: 3,491 + x = 5,526 OR x + 3,491 = 5,526 OR 5,526 - 3,491 = x
+OR 5,526 - x = 3,491. 3. Solve: x = 5,526 - 3,491 = 2,035 females.
+Answer: x = 2,035 female bees
+Bar Model الـ نفس من ألنها %100 صح دي المعادالت كل إن لهم ارشح ⚠️
+.x قيمة نفس وبتطلع
+)MCQ( ًمبارش والجزء الكل جدول أو الرشيط نموذج قراءة .7 💡
+Ex 7
+From the bar model (Top bar: 600; Bottom bars: m and
+350), find the value of m.
+1. Top bar = Whole = 600. 2. Bottom bars = Parts = m and 350. 3.
+Subtract to find the missing part: m = 600 - 350 = 250.
+Answer: m = 250
+عىل ًفور تروح الطالب عني ،الجاهز Bar Model الـ أو الجداول أسئلة في ⚠️
+.يطرح مليانة لو ،يجمع فاضية لو :فوق اليل الخانة
+
+Prepared by Mr. Ali Ashraf • Page 38
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Variable at the start of subtraction (x − Part = Part) requires ADDITION, not subtraction!
+هو الطرح عالمة قبل رقم أول إن نأكد الزم .2 = 6 - 8 ويطرح بيترسع d - 8 = 6 زي معادلة في )-( ناقص عالمة يشوف لما الطالب !المتحان في فخ أشهر
+.d = 8 + 6 = 14 :الجزئني بنجمع الكل نجيب وعشان ،)الكل( Whole الـ
+⭐ Distractor numbers in tables or menus (e.g., Soccer Gear Sale items not bought).
+حاجة عن بتسأل المسألة ،)225 بـ ساق واقي ،120 بـ جوانيت ،90 بـ رشاب :77 ص الكرة أدوات مسألة زي( أسعار جدول فيها اليل الكالمية المسائل في
+.الحساب في مطلوبة مش أرقام يدخلش وما كويس المطلوب يقرأ الطالب الزم .)Distractors( مشتتة كبيانات األسعار باقي وبتحط )الرشاب( بس واحدة
+⭐ Multiple valid equations represent the exact same Bar Model and give the same variable value.
+أو x = 3,491 - 5,526 أو x + 3,491 = 5,526 أو x = 5,526 + 3,491 ًمث( صحيحة معادلة من أكرت له يتكتب Bar Model الـ نفس أو المسألة نفس ممكن
+متعود اليل غري معادلة شكل شاف لو يتخضش ما الطالب عشان الختياري أسئلة في ًجد مهم ده .x قيمة نفس وبيدوا صح وكلهم ،)x = 3,491 - 5,526
+.عليه
+⭐ Writing only the final numeric answer without an equation containing a variable loses marks.
+درجات بينقص ،)variable( حرف فيها معادلة غري من فقط النهائي الناتج الطالب وكتب ،الحل مع "number sentence / equation" كتابة بتطلب المسألة لو
+.الحل وبعدين األول بالمتغري المعادلة يكتب الزم .المتحان في
+⭐ Regrouping across zeros in large multi-digit subtraction (e.g., 12,000 − 2,500).
+ما الطالب عشان )الستالف( Regrouping الـ في تركزي بيحتاج )725,625 - 935,075 أو 2,500 - 12,000 زي( أرقام 6 من كبرية أعداد أو أصفار من الطرح
+.صح المعادلة فهم يكون ما بعد الحساب في يغلطش
+✏️ Note: Top is the Whole (always the biggest); Bottom has two Parts. Missing Top → ADD the parts. Missing Bottom → SUBTRACT the known
+part from the top. And in any subtraction (A − B = C), A is ALWAYS the boss at the top!
+أوضتني فيه تحت اليل والدور ،المسألة في رقم أكرب وده )Whole - الكل( اسمه فوق اليل الدور دورين؛ من مكون البيت :للسبورة قصرية قصة 💡
+.فوق اليل الدور من المليانة األوضة اطرح ،فاضية تحت اليل من أوضة لو .تحت اليل األوضتني اجمع ،فايض فوق اليل الدور لو .)Parts - الجزئني( اسمهم
+!فوق ساكن اليل البيت صاحب هو الناقص قبل رقم أول إن افتكر ،بالذات الطرح وفي

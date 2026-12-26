@@ -1,0 +1,67 @@
+{
+ "lesson_title_en": "Time and Duration: A.M., P.M. and Elapsed Time",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Complete using A.M. or P.M., then draw the hands of the clock: I eat dinner at 6:35 ___.",
+   "answer_en": "6:35 P.M.",
+   "caption_ar": "العقرب الصغير بعد الـ 6 بشوية، والكبير على الـ 7 عشان 35 دقيقة.",
+   "diagram": {
+    "type": "clock",
+    "params": {
+     "hour": 6,
+     "minute": 35,
+     "label": "Dinner"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Eating lunch is at 1:00 P.M. and back home is at 6:00 P.M. Find the duration.",
+   "answer_en": "5 hours",
+   "caption_ar": "لما نكون في نفس الفترة (P.M.)، بنطرح النهاية ناقص البداية علطول.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "1:00",
+     "end": "6:00"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Leaving home is at 9:00 A.M. and going home is at 4:00 P.M. Find the duration.",
+   "answer_en": "7 hours",
+   "caption_ar": "بنط لحد الظهر (12) وبعدين نكمل لـ 4 العصر ونجمع الساعات.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 9,
+     "end": 16,
+     "step": 1,
+     "jumps": [
+      [
+       9,
+       12
+      ],
+      [
+       12,
+       16
+      ]
+     ],
+     "marks": [
+      9,
+      12,
+      16
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the duration from 10:00 A.M. to 2:00 P.M.",
+  "answer_en": "4 hours"
+ },
+ "teacher_tip_ar": "ارسم خط بسيط وحط الظهر 12 في النص، ده هيسهل عليهم نطات الوقت من الصبح للليل.",
+ "misconception_ar": "الطلبة بتطرح لما تبدأ من 12! فهمهم إن البداية من 12 الظهر يعني بنعد الساعات الجديدة علطول."
+}

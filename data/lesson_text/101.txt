@@ -1,0 +1,298 @@
+Prepared by Mr. Ali Ashraf • Page 62
+UNIT 3 · CONCEPTS OF MEASUREMENT
+Lesson 6
+Book pp. 122–128
+Applications of Measurement 1
+)2027 المعاصر( ي
+ئ
+الاب ت دا الرا ب ع فالص — )والطرح لج مع
+ا( 1 الق ياس تت طب ي ق ا
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+طرح أو جمع ممنوع :الذهبية القاعدة عىل والتأكيد )والوقت ،السعة ،الكتلة ،الطول( األساسية الوحدات تحويالت مراجعة :)دقائق 3( رسيعة تهيئة .1 .1
+.أختها تحت وحدة كل فصل أو توحيدها بدون مختلفة وحدات
+أو ،المتشابهة الوحدات تجميع :طريقتني إلظهار الرتزي ومسألة )مرجعي كرقم g = 1 kg 1,000 تكوين( عبري بمسألة نبدأ :)والكتلة الطول( الجمع مسائل .2 .2
+.)Break up and Bridge( التفكيك واستخدام األصغر للوحدة التحويل
+عرض مع ،)L - 23 L 92( الماء وخزان )3,530 - 8,250( السمك مسألة في "اطرح ثم ًأو ح ّل" قاعدة نطبق :)الماء وخزان السمك( والباقي الطرح مسائل .3 .3
+.للطرح ذكي كبديل )Add to subtract( التصاعدي العد اسرتاتيجية
+المدد ومقارنة ،)100 وليس( دقيقة 60 = ساعة 1 استالف فخ إبراز مع السبورة عىل وسارة أحمد مسألة رشح :دقيقة 60 الـ واستالف الوقت مسائل .4 .4
+.للدقائق التحويل بعد
+من أقل" أو ،لرت 2 × زجاجات 4 :مثل( الخفية الخطوة اكتشاف عىل الطالب تدريب :)Hidden Questions( المتحان وفخاخ الخطوات متعددة المسائل .5 .5
+.)m, 7 cm = 907 cm 9( التحويل في الناقص الصفر وفخ ،)"g 1,075 بـ البطاطس
+Rule & Core Focus
+To add or subtract measurements (Length, Mass, Capacity, Time), either convert all values to the same requested unit first, or
+group like units together and regroup using unit relationships (1 km = 1,000 m, 1 m = 100 cm, 1 cm = 10 mm, 1 kg = 1,000 g, 1 L
+= 1,000 mL, 1 hr = 60 min, 1 week = 7 days).
+في ًخصوص األضمن الطريقة وهي( ًأو الوحدة نوحد أن إما !مبارشة مختلفة بوحدات قياسات طرح أو جمع يمكن ال :مسرت يا إيه عىل نركز 🎯
+الستالف عند 100 وليس دقيقة 60 = الساعة أن النتباه مع ،أكرب وحدة اكتمال عند )Regrouping( الرتحيل مع المتشابهة الوحدات نجمع أو ،)الطرح
+.الوقت مسائل في
+📐 Metric Conversion Ladder
+)سعة · كتلة · طول( المرتية التحويالت ُّم
+)أكرب( km
+1,000 ×
+m
+10 ×
+dm
+10 ×
+cm
+10 ×
+mm
+Big → Small: MULTIPLY (×) | Small → Big: DIVIDE (÷) | 1 L = 1,000 mL | 1 kg = 1,000 g
+Key Words & Classroom Terms
+Convert measurement units first — ًأو الوحدات تحويل
+يبقوا لما غري g مع kg نجمع مينفعش إننا للطالب نأكد الدرس؛ في خطوة أهم
+.لوحدها وحدة كل نرص أو بعض شبه
+Hidden question — مخفية خطوة / خفي سؤال
+زي( األسايس السؤال عىل نجاوب ما قبل األول نحسبه الزم مبارش غري مطلوب
+.)الكيل اللرتات عدد أو األول البصل وزن حساب
+Benchmark number — )1,000 أو 100 مضاعفات( مرجعي رقم
+.g = 1 kg 1,000 = 225 + 275 + 500 زي ،كاملة وحدة نقفل بيساعدنا سهل رقم
+Add to subtract strategy — للطرح اإلضافة اسرتاتيجية
+لتسهيل عرشة ألقرب القفز طريق عن للكبري الصغري الرقم من التصاعدي العد
+.الطرح
+Break up and Bridge strategy — )التجزئة( والجرس التفكيك
+.لوحدها خانة كل وجمع وآحاد وعرشات لمئات العدد تفكيك
+Elapsed time / Duration — الزمنية المدة / المنقيض الوقت
+.دقيقة 60 = الساعة قاعدة فيه وبنستخدم ،البداية ووقت النتهاء وقت بني الفرق
+
+Prepared by Mr. Ali Ashraf • Page 63
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Rule #1 of Measurement: Can we add kilograms directly to grams,
+or meters to centimeters? NO! They don't speak the same language.
+First, we must make them speak the same language—convert to the
+same unit, or group like units together!
+األرقام جمع تمنع عشان مسألة أي قبل الذهبية القاعدة بتثبيت ابدأ 🎯
+.العمياني
+🗣️ When we add friendly numbers like 500 g + 275 g + 225 g, look for
+a benchmark! 275 + 225 = 500, and 500 + 500 = 1,000 g, which jumps
+right up to 1 kg! But when we subtract, converting everything to the
+smaller unit first is our safest shield.
+رسيع جمع( المسألة نوع حسب األسهل السرتاتيجية بنختار إزاي ارشح 🎯
+.)طرح vs
+🗣️ Watch out for the Time Trap! In 6 hr 15 min − 4 hr 30 min, 15 is
+smaller than 30. We borrow 1 hour from 6 (it becomes 5), and how many
+minutes does 1 hour give us? 60 minutes! Not 100! So 15 + 60 = 75
+minutes. Now 75 − 30 = 45 minutes!
+األحمر باللون السبورة عىل دقيقة 60 الـ استالف حركة عىل ًجد ركز 🎯
+.الطالب بتوقع نقطة أكرت ألنها
+🗣️ Zero Placeholder Alert! 9 m and 7 cm is NOT 97 cm and NOT 970
+cm. Since 1 m = 100 cm, we need two digits for centimeters: 907 cm!
+،لجرام كيلو أو لسنتيمرت مرت من نحول لما الخادع الصفر عىل نبههم 🎯
+.السبورة جنب عىل واكتبها
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Convert Measurement Units First + Standard Algorithm )ًأمان األكرث( المعيارية الخوارزمية ثم ًأو الوحدات توحيد :األوىل الطريقة
+.محددة واحدة بوحدة الناتج السؤال يطلب عندما أو ،مختلفـة أو مختلطة الوحدات تكون وعندما ،الستالف ذات الطرح مسائل في ًدائم ُستخدم نستخدمها؟ إمىت
+1. Read the target unit asked in the question (e.g., g, cm, mL, L,
+min). 2. Convert all compound or mixed measurements into that
+single smaller (or requested) unit. 3. Add or subtract using the
+standard vertical algorithm, aligning place values carefully. 4.
+Convert back to compound units if the question asks for it.
+وجود عند أو الطرح في ًخصوص ،الطالب كل مع أوىل أمان كخطة نستخدمها
+لنفس المعطيات كل نحول .)cm مع m أو g مع kg زي( مختلفة وحدات
+kg, 3 :ًمث .ًجد عادي بشكل ًرأسي نطرح أو نجمع وبعدين ،المطلوبة الوحدة
+.g 4,720 = 3,530 - 8,250 نطرح ثم ،g 3,530 تصبح 530 g
+⚡ Group Like Units & Make a Benchmark Number (Commutative
+& Associative)
+مرجعي رقم وتكوين المتشابهة الوحدات تجميع :الثانية الطريقة
+)واإلبدال الدمج(
+.)Benchmark numbers( 1,000 أو 100 تك ّن أو سهلة األعداد تكون عندما الجمع مسائل في ُستخدم نستخدمها؟ إمىت
+1. Group larger units together and smaller units together using
+Commutative & Associative properties. 2. Look for compatible
+numbers that add up to a benchmark (e.g., 1,000 g = 1 kg, 100 cm =
+1 m, 1,000 mL = 1 L). 3. Regroup any extra benchmark into the
+larger unit and write the final sum.
+مع والجرامات بعض مع الكيلوجرامات نجمع !الرسيع الجمع في ًجد ممتازة
+1,000 كملت الجرامات ولو .بعض مع والسنتيمرتات بعض مع األمتار أو ،بعض
+g = 1 1,000 = 225 + 275 + 500 :عبري مسألة زي( زيادة kg 1 كـ ًفور نر ّلها
+.)kg
+⚡ Break Up and Bridge Strategy
+)Break Up and Bridge( والجرس التفكيك :الثالثة الطريقة
+.الذهين الحساب لتعزيز أرقام 3 من األعداد ذات الجمع مسائل في ُستخدم نستخدمها؟ إمىت
+1. Convert compound numbers to the smaller unit (e.g., 1 m 35 cm
+= 135 cm; 2 m 15 cm = 215 cm). 2. Decompose each number by
+place value (Hundreds + Tens + Ones). 3. Add each place value
+separately, then combine the totals.
+عرشات + مئات( الممتدة لصيغته عدد كل نفكك ،األصغر للوحدة التحويل بعد
+ثم ،اآلحاد مع واآلحاد العرشات مع والعرشات المئات مع المئات نجمع ،)آحاد +
+.الطالب عند الذهين الحساب بتنمي .النواتج نجمع
+⚡ Add to Subtract Strategy (Counting Up)
+)Add to Subtract( التصاعدي العد / للطرح اإلضافة :الرابعة الطريقة
+.الباقي حساب عند أو البسيطة األرقام ذات الطرح مسائل في ُستخدم نستخدمها؟ إمىت
+1. Convert to the same unit (e.g., 92 L - 23 L). 2. Start at the
+smaller number (23) and jump to friendly tens/hundreds until
+reaching the larger number (23 + 7 = 30; 30 + 60 = 90; 90 + 2 =
+92). 3. Add all the jumps together (7 + 60 + 2 = 69).
+10 الـ مضاعفات ألقرب ونقفز الصغري العدد من نبدأ ،ب الستالف الطرح بدل
+الطالب عىل ًجد سهلة .القفزات كل نجمع وبعدين ،الكبري للعدد نوصل ما لحد
+.الستالف في بيتلخبطوا اليل
+
+Prepared by Mr. Ali Ashraf • Page 64
+⚡ Time Addition & Subtraction (60-Minute
+Regrouping)
+60 = الساعة استالف مع( المنقيض والوقت الزمن حساب :الخامسة الطريقة
+)دقيقة
+.)مدتني بني والمقارنة ،النتهاء وقت ،المدة حساب( الوقت مسائل جميع في ُستخدم نستخدمها؟ إمىت
+1. Set up two columns: hr. and min. 2. For elapsed time: End Time −
+Start Time. 3. If the top minutes are smaller than the bottom
+minutes, borrow 1 hour (add +60 to minutes, NOT +100). 4. To
+compare two durations in minutes, convert hours to minutes (× 60)
+and subtract.
+بداية - الوقت نهاية( الطرح في .للدقائق وعمود للساعات عمود نكتب
+خانة من ساعة 1 نستلف ،تحت الدقائق من أصغر فوق الدقائق لو ،)الوقت
+تصبح 6:15 ًمث .)!ًأبد 100 مش( دقيقة 60 بـ الدقائق لخانة وتزنل ،الساعات
+.hr 45 min 1 النتيجة فتكون 4:30 نطرح ثم ،5:75
+⚡ Multi-Step & Hidden Question Strategy (Bar Model /
+Equation)
+الخفي السؤال وإيجاد الخطوات متعددة المسائل :السادسة الطريقة
+)Hidden Question(
+.)التحدي ومسائل ،less than بـ المقارنة ،المتعدد الرشاء ،الزجاجات مسائل مثل( المركبة الكالمية المسائل في ُستخدم نستخدمها؟ إمىت
+1. Read carefully to spot hidden operations (e.g., "four 2-liter
+bottles" -> 4 × 2 = 8 L, or "1,075 g less than potatoes"). 2. Solve
+the hidden question first (Step 1). 3. Use the result to answer the
+main question (Step 2), checking the required unit at the end.
+السؤال" يكتشف الزم الطالب .واحدة خطوة من بتطلع مش اإلجابة هنا
+لما البصل وزن حساب أو ،سعتها في الزجاجات عدد رضب زي( األول "الخفي
+.المطلوب الطرح أو الجمع يكمل وبعدين ،)بكذا البطاطس من أقل يقول
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)طرح ثم تحويل( مفردة وحدة من مركبة وحدة طرح 💡
+Ex 1
+The two fish have a total mass of 8,250 g. Giovanni's fish
+is 3 kg, 530 g. What is the mass of Ali's fish?
+1. Convert Giovanni's fish to grams: 3 kg, 530 g = 3,530 g. 2. Subtract
+from total: 8,250 - 3,530 = 4,720 g. 3. Optional compound form: 4 kg,
+720 g.
+Answer: 4,720 g (or 4 kg, 720 g)
+الجرام( للحل األسهل الوحدة وتحديد المطلوب قراءة الطالب من اطلب ⚠️
+.)بكتري أسهل هنا
+)g = 1 kg 1,000( مرجعي رقم تكوين + الوحدات تجميع 💡
+Ex 2
+Abeer bought 7 kg sugar, 10 kg flour, 500 g cocoa, 275 g
+pecans, and 225 g coconut. Find total mass in kg.
+1. Group kg: 7 + 10 = 17 kg. 2. Group g: 500 + (275 + 225) = 500 +
+500 = 1,000 g. 3. Convert 1,000 g = 1 kg. 4. Total = 17 kg + 1 kg = 18
+kg.
+Answer: 18 kg
+عشان األول 1,000 أو 500 أو 100 بتقفل اليل األرقام عىل يدوروا علمهم ⚠️
+.ثانية في بعنيهم يحلوا
+Break up & التفكيك vs الوحدات تجميع( بطريقتني المسألة حل 💡
+)Bridge
+Ex
+3
+A tailor used 1 m, 35 cm for a shirt and 2 m, 15 cm for
+trousers. Find total length in cm.
+Method A: (1 + 2) m + (35 + 15) cm = 3 m + 50 cm = 350 cm. Method
+B: 135 cm + 215 cm -> (100+200) + (30+10) + (5+5) = 300 + 40 + 10
+= 350 cm.
+Answer: 350 cm (3 m, 50 cm)
+اختلفت مهما واحد الناتج إن يدرك الطالب عشان الطريقتني بني اربط ⚠️
+.السرتاتيجية
+)cm = 1 m 100( الرتحيل مع الطول وحدات جمع 💡
+Ex 4
+Two wooden planks of lengths 12 m, 60 cm and 18 m, 63
+cm are glued together. Find total length.
+1. Add cm: 60 + 63 = 123 cm = 1 m, 23 cm. 2. Add m: 12 + 18 + 1
+(regrouped) = 31 m. 3. Total = 31 m, 23 cm.
+Answer: 31 m, 23 cm
+برتحل 100 الـ السنتيمرت؛ خانة في تفضل مينفعش cm 123 الـ إن نبههم ⚠️
+.واحد مرت
+)m = 100 cm 1 استالف( صحيح عدد من مركبة وحدة طرح 💡
+Ex 5
+Sameh has 63 m of ribbon. He cuts 56 m, 21 cm from it.
+What length is left?
+1. Rewrite 63 m as 62 m, 100 cm (or 6,300 cm). 2. Subtract: 62 m − 56
+m = 6 m, and 100 cm − 21 cm = 79 cm. (Or 6,300 − 5,621 = 679 cm).
+Answer: 6 m, 79 cm (679 cm)
+لسنتيمرت كلها يحولوها الضعاف الطالب شجع ،الستالف ألخطاء ًتجنب ⚠️
+.)5,621 - 6,300(
+)cm = 10 mm 1( المليمرت مع السنتيمرت جمع 💡
+Ex 6
+Ant line A is 30 cm long, and ant line B is 500 mm long.
+How many centimeters long are they together?
+1. Convert 500 mm to cm: 500 ÷ 10 = 50 cm. 2. Add: 30 cm + 50 cm =
+80 cm.
+Answer: 80 cm
+.)يطري واحد صفر( فقط مليمرت 10 فيه الواحد السنتيمرت إن ذكرهم ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 65
+)Add to Subtract( التصاعدي العد مع السعة طرح 💡
+Ex 7
+A 92 L fish tank has 23,000 mL of water. How many
+more liters are needed to fill it?
+1. Convert 23,000 mL = 23 L. 2. Add to subtract: 23 + 7 = 30; 30 + 60
+= 90; 90 + 2 = 92. 3. Total added = 7 + 60 + 2 = 69 L.
+Answer: 69 L
+L 92 الـ تحول ما بدل للرت mL 23,000 الـ حول ،باللرت المطلوب إن بما ⚠️
+!األرقام وتكرب لمليلرت
+والمقارنة دقيقة 60 باستالف المنقيض الوقت حساب 💡
+Ex 8
+Ahmed studied 3:15 to 4:45. Sarah studied 4:30 to 6:15.
+Who studied longer and by how much?
+1. Ahmed: 4:45 − 3:15 = 1 hr 30 min = 90 min. 2. Sarah: 6:15 − 4:30 ->
+borrow 1 hr -> 5:75 − 4:30 = 1 hr 45 min = 105 min. 3. Difference: 105
+− 90 = 15 min.
+Answer: Sarah studied longer by 15 min.
+60 إن وأكد )75 بدل 73( مطبعي خطأ الكتاب في شافوا لو للطالب صحح ⚠️
+.75 = 15 +
+)خفي سؤال( "less than" كلمة مع خطوتني ذات مسألة 💡
+Ex 9
+Potatoes weigh 2 kg, 920 g. Onions weigh 1,075 g less
+than potatoes. Total weight of both?
+1. Convert potatoes: 2,920 g. 2. Hidden step (Onions): 2,920 − 1,075 =
+1,845 g. 3. Total: 2,920 + 1,845 = 4,765 g (4 kg, 765 g).
+Answer: 4,765 g (4 kg, 765 g)
+الزم اليل الخفي السؤال ده يبقى ،أل البصل؟ وزن نعرف هل" :اسألهم ⚠️
+"!األول نجيبه
+الباقي طرح ثم )لرت 2 × زجاجات 4( خفية رضب خطوة ذات مسألة 💡Ex 10
+Mr. Emad bought four 2-liter bottles of soda. If 2 L and
+829 mL remained, how many mL did students drink?
+1. Hidden step (Total soda): 4 × 2 L = 8 L = 8,000 mL. 2. Remaining: 2
+L, 829 mL = 2,829 mL. 3. Drank: 8,000 − 2,829 = 5,171 mL.
+Answer: 5,171 mL
+!بس لرت 2 مش لرت 8 = 2 × 4 معناها "four 2-liter bottles" إن نبههم ⚠️
+)week = 7 days 1( باأليام األسابيع مقارنة 💡
+Ex 11
+A pharaoh ant grows in 45 days. A carpenter ant grows
+in 12 weeks. Which takes longer and by how much?
+1. Convert weeks to days: 12 × 7 = 84 days. 2. Compare & subtract: 84
+− 45 = 39 days.
+Answer: Carpenter ant by 39 days
+.)7 ×( للصغري الكبري ويحول ،أيام 7 = األسبوع إن حافظ يكون الطالب الزم ⚠️
+m, 9( الناقص الصفر فخ + أجزاء 3 مجموع طرح :التحدي مسألة 💡
+)7 cm
+Ex
+12
+Amal has 40 m of rope. She gave 12 m 53 cm, 18 m 35
+cm, and 9 m 7 cm away. What is left?
+1. Convert all to cm: 40 m = 4,000 cm; 1,253 cm; 1,835 cm; 9 m 7 cm =
+907 cm. 2. Add given parts: 1,253 + 1,835 + 907 = 3,995 cm. 3.
+Subtract: 4,000 − 3,995 = 5 cm.
+Answer: 5 cm
+ويطلع 97 هيجمع الصفر نيس لو !m, 7 cm = 907 cm 9 هو هنا فخ أكرب ⚠️
+.غلط الناتج
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Time Regrouping Trap: Borrowing 1 hr = 60 min (NOT 100!)
+= 10 - 60 وبعدين ،4:60 فتبقى ساعة بتستلف 5:00 الـ ،4:10 - 5:00 تطرح لما .100 مش دقيقة 60 فيها الساعة ،الوقت في !المتحان في غلطة أشهر
+.1:45 = 4:30 - 5:75 تبقى 4:30 - 6:15 في وكذلك !ًتمام غلط وده 90 هيطلع )410 - 500( عادية كأرقام طرحها الطالب لو .دقيقة 50
+⭐ Whole minus Compound Unit: 63 m − 56 m, 21 cm
+cm لـ الكل يحول أو ،m, 100 cm 62 فتبقى cm 100 لـ m 1 يفك الزم الطالب ،)m - 56 m, 21 cm 63 زي( صحيح عدد من مركبة وحدة طرح يطلب لما
+!هي ما زي cm 21 الـ يزنل مينفعش .(6,300 - 5,621 = 679 cm = 6 m, 79 cm)
+⭐ Missing Zero Placeholder Trap: 9 m, 7 cm = 907 cm (NOT 970 or 97!)
+في وبالمثل .)للسنتيمرت خانتني فالزم ،cm 100 = المرت ألن( cm 97 وال cm 970 وليس cm 907 تساوي m, 7 cm 9 !التحويل عند الخانات لصفر انتبه
+.kg, 50 g = 3,050 g 3 :األصغر للوحدة خانات 3 الزم واللرت الكيلوجرام
+⭐ Hidden Multiplication Step: "four 2-liter bottles" / "2 bags, each 1 kg 300 g"
+الزم !بس L 2 يستخدم أو 4 + 2 بيجمع المترسع الطالب :"bags, each 1 kg 300 g 2" أو "cartons of 2 liters each 3" أو "four 2-liter bottles" زي مسائل
+.المتبقي يطرح ما قبل )L = 8,000 mL 8 = 2 × 4( األول يرضب
+⭐ "Less Than" Two-Step Trap: "1,075 g less than the potatoes"
+:نركز الزم !1,075 + 2,920 يجمع أو ،ويقف بيطرح المترسع الطالب .البطاطس "من أقل" g 1,075 وزنه البصل :)126 ص( والبصل البطاطس مسألة في
+.البصل + البطاطس نجمع 2 والخطوة ،)g 1,845 = 1,075 - 2,920( البصل وزن نجيب 1 الخطوة
+⭐ Secondary Unit Conversions: cm ↔ mm (×10) and weeks ↔ days (×7)
+hr = 60 1 و ،week = 7 days (12 weeks = 84 days) 1 و ،)mm = 50 cm 500 ًمث( cm = 10 mm 1 :المتحان في بتيجي بس ًتكرار أقل تحويالت فيه الدرس
+.دقيقة في السبورة عىل نراجعهم الزم .min (9 hours = 540 min)
+⭐ "1 year ago" & "per week for 2 weeks" Word Cues
+مسألة في "each week for 2 weeks" وكلمة ،)cm - 10 cm = 96 cm 106( الحايل طوله من الطرح تعين طاهر مسألة في )سنة منذ( "year ago 1" كلمة
+.kg 104 لتصبح kg 105 من طرحها ثم )g × 2 = 1,000 g = 1 kg 500( األول 2 في الخسارة رضب تعين بيرت
+
+Prepared by Mr. Ali Ashraf • Page 66
+✏️ Note: Golden Rule: Never add or subtract mixed units directly—either convert to the same unit first or align like units, and ALWAYS
+remember: 1 hr = 60 min (not 100)!
+أو 100 بـ التحويالت كل :ًدايم وافتكر ،)أختها تحت وحدة كل رص أو( األول الوحدة و ّد !ًأبد مختلفني وحدتني تطرح أو تجمع أوعى :الذهبية القاعدة 💡
+.)أيام 7 = واألسبوع ،دقيقة 60 = الساعة( والوقت ،)10( المليمرت عدا ما 1,000

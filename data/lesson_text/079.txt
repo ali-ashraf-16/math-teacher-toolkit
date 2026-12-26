@@ -1,0 +1,245 @@
+Prepared by Mr. Ali Ashraf • Page 87
+CHAPTER 8 · DIVISION WITH REMAINDERS
+Lessons 3 & 4
+Book pp. 198–205
+Using Division with a Remainder (Interpreting Remainder
+in Word Problems)
+)الث امن الف صل( 4 و 3 الدروس — ) ةالكلامي المسائل ي
+ف
+ ةالق سم ي
+ق
+ب ا ت ف سير( ي
+ق
+ب با ةالق سم است خ دام
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+أخطاء كشف مع )Q × D + R = Dividend و R < D( التحقق وطريقة بباقي القسمة حساب مراجعة :)Sheet 21 من Warm-up( رسيعة ومراجعة تهيئة .1 .1
+.R 5 5 = 7 ÷ 37 و R 3 4 = 6 ÷ 23 زي شائعة
+تقريب ،الباقي تجاهل ،الباقي تقديم( األرقام نفس عىل جنب إىل ًجنب الثالثة الح الت مقارنة :)R 2 3 = 5 ÷ 17( المرساة بمثال المحورية الفكرة عرض .2 .2
+.)1+ القسمة خارج
+)الباقي ُهمل → السيارات إطارات ،الكتب ،الرف( "الناقصة واألجزاء المحدودة المساحة" مسائل بني التميزي :الممزية الحياتية السياقات عىل التطبيق .3 .3
+.)1 نزود → بالكامل كتاب قراءة إنهاء ،الرحالت ،الكرايس( "المهمة وإتمام الكل" ومسائل
+.)الوقت وتحويل ،أصفار من والطرح ،الختياري في R ≥ D فخ ًخصوص( Sheet 22 و Quiz أسئلة عىل التدريب :الرتاكمية والمراجعة المتحان أفخاخ صيد .4 .4
+Rule & Core Focus
+First divide: Dividend ÷ Divisor = Quotient (Q) remainder Remainder (R), where R < Divisor. Then interpret R based on the
+question: (1) State Q and R if asked "how many left over?"; (2) Use Q only (ignore R) for exact full groups, shelf space, or
+complete items; (3) Use Q + 1 (round up) when all items/people must be included or an entire task must be finished.
+عن سأل لو ."إيه؟ عايز السؤال" حسب بتتغري اإلجابة لكن ،)2 والباقي 3 = 5 ÷ 17( واحدة القسمة :للدرس الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+)قراءة أيام ،كرايس ،عربيات( الكل احتياج عن سأل ولو ،الباقي نرمي المحدودة المساحة أو بالظبط المليان عن سأل لو ،الت ني نكتب والباقي الكامل
+.القسمة خارج عىل 1 نزود
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+Key Words & Classroom Terms
+Dividend — )نقسمه الذي الكبري العدد( المقسوم
+مع خاصة ،الرياضية الجملة في عليه المقسوم وبني بينه يفرق الطالب أن تأكد
+.Sheet 21 في الختياري أسئلة
+Divisor — )المجموعات عدد أو المجموعة حجم( عليه المقسوم
+.عليه المقسوم من أصغر ًدائم يكون الزم الباقي :الفصل في الذهيب الرشط
+Quotient — )الصحيح القسمة ناتج( القسمة خارج
+في إيه نعمل نقرر ما قبل الكاملة المجموعات عدد بيمثل ده ،التفسري مسائل في
+.الباقي
+Remainder — التوزيع بعد المتبقية الكمية( القسمة باقي
+)بالتساوي
+مجموعة؟ نزودله وال ،نرميه وال ،هنكتبه هل :النهارده الدرس بطل هو
+Mathematical sentence — )القسمة معادلة( الرياضية الجملة
+Dividend ÷ Divisor = Quotient :بالصيغة كالمية مسألة كل في تتكتب الزم
+.remainder Remainder
+Exactly / Contain exactly — بالضبط ... عىل يحتوي / بالضبط
+)الباقي تجاهل(
+ارمي ،كاملة مجموعة يعمل ميكفيش الباقي :للطالب بتقول مفتاحية كلمة
+.بس Quotient الـ وخد الباقي
+Needed for all / Entire — عىل 1 زود( الكل إلكمال / للكل مطلوب
+)القسمة خارج
+،بره باقي نسيب مينفعش :والكتب والعربيات الكرايس مسائل في مفتاحية كلمة
+.Quotient + 1 يبقى
+Left over — )ًمع والباقي القسمة خارج اكتب( فائض / متبقي
+الـ نكتب معناها )"?and how many are left over"( السؤال آخر في تيجي لما
+.اإلجابة في Remainder والـ Quotient
+
+Prepared by Mr. Ali Ashraf • Page 88
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Before we start today's story problems, look at the board: 23 ÷ 6 =
+4 R 3. Is this correct? No! Because 4 × 6 = 24, which is bigger than 23!
+And what about 37 ÷ 5 = 6 R 7? Wrong! Because the remainder 7 is
+bigger than the divisor 5! Remember: R must ALWAYS be less than the
+divisor.
+عشان القسمة من التحقق عىل Sheet 21 من رسيعة بمراجعة ابدأ 🎯
+.عليه المقسوم من أصغر الباقي :األهم بالرشط تفكرهم
+🗣️ Look at these three problems. All of them have the exact same
+math sentence: 17 ÷ 5 = 3 remainder 2. Now watch how the question
+changes the final answer!
+كل في 5 ،بونبوني 17( الكتاب من األساسية المسألة نفس اكتب 🎯
+يشوف الطالب عشان السبورة عىل بعض جنب مختلفة أسئلة 3 بـ )كيس
+.بعينه الفرق
+🗣️ Case 1: How many bags have 5 candies, and how many candies are
+left over? Here the question asks for BOTH. So we write: 3 bags, and 2
+candies are left over.
+.بعض مع والباقي الكامل عن بيسأل السؤال :األوىل الحالة ارشح 🎯
+🗣️ Case 2: How many bags contain EXACTLY 5 candies? Can 2 leftover
+candies make a full bag of 5? No! So we IGNORE the remainder. The
+answer is just 3 bags. Same thing if you have 38 tires and a car needs 4
+tires: 38 ÷ 4 = 9 R 2. You can only make 9 cars!
+الرف زي( المحدودة المساحة أو "exactly" كلمة :الثانية الحالة ارشح 🎯
+.)العربية وإطارات
+🗣️ Case 3: How many bags are needed to put ALL the candies? Can we
+leave 2 candies on the floor? No! We need 1 extra bag for them: 3 + 1 =
+4 bags. Just like 40 children riding carts of 6: 40 ÷ 6 = 6 R 4. Those 4
+children cannot walk! So we need 6 + 1 = 7 carts.
+م ّلها .)all / entire( "الكل" نقرأ أو نشيل نحتاج لما :الثالثة الحالة ارشح 🎯
+.العربية في 6و طالب 40 بـ
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Closest Smaller Multiple (Multiplication Fact Method)
+)واألصغر األقرب( والقسمة الرضب حقائق طريقة
+.الكالمية المسألة في الباقي تفسري قبل برسعة والباقي القسمة خارج لحساب البسيطة القسمة مسائل كل في ُستخدم نستخدمها؟ إمىت
+1. Look at the divisor (D) and dividend (A). 2. Recite the
+multiplication table of D to find the largest multiple ≤ A. 3. That
+multiplier is the Quotient (Q). 4. Subtract: Remainder (R) = A − (Q
+× D). 5. Verify R < D.
+× كام" الطالب بنسأل :الثالث الصف منهج في األساسية الطريقة ديً
+مث ."يساويه؟ أو منه أصغر بس المقسوم من قريب رقم يدينا عليه المقسوم
+.)مينفعش أكرب( 42=7×6و )40 من أصغر( 36=6×6 فيه 6 جدول :6 ÷ 40 في
+.6 < 4 إن ونتأكد ،4 = 36 - 40 والباقي 6 القسمة خارج يبقى
+⚡ Inverse Check Method: (Q × D) + R = A and R < D
+)الخطأ اكتشاف( العكيس التحقق طريقة
+.ًفور الخاطئة اإلجابات لتصفية متعدد من و الختيار )Check if correct( التصويب مسائل في ُستخدم نستخدمها؟ إمىت
+1. First check: Is Remainder < Divisor? If R ≥ D, the answer is
+automatically WRONG. 2. Second check: Multiply Quotient × Divisor,
+then add Remainder. 3. Compare the result with the Dividend. If it
+matches and R < D, the division is correct.
+)Check the division result( "القسمة صحة من تحقق" ألسئلة ًجد ممتازة
+نبص ًأو :بالرتتيب خطوتني الطالب بنعلم .Sheet 22 و Sheet 21 في الموجودة
+5 ÷ 37 زي( ًفور غلط يبقى عليه المقسوم يساوي أو من أكرب لو ،الباقي عىل
+يبقى المقسوم ≠ R + )Q × D( لو :ونجمع نرضب ًثاني .)5 > 7 ألن غلط ،R 7 6 =
+.)80 مش 71 = 8+9×7 بس 9 < 8 هنا ،R 8 7 = 9 ÷ 80 زي( غلط
+⚡ 3-Case Remainder Interpretation Matrix
+)الكالمية للمسائل الحاسمة الخطوة( الباقي تفسري مصفوفة
+.الرياضية الجملة كتابة بعد لإلجابة النهائية الصيغة لتحديد )Lessons 3 & 4( الكالمية المسائل جميع في ُستخدم نستخدمها؟ إمىت
+1. Solve the division sentence: Dividend ÷ Divisor = Q R R_val. 2.
+Read the question's exact target: - Case A (Keep Q & R): Asks for
+BOTH groups and leftover → Answer: "Q [unit], and R [unit] left
+over". - Case B (Drop R / Quotient only): Asks for "exact full
+groups", "complete items made", or "fitting into fixed space" →
+Answer: Q. - Case C (Round Up / Q + 1): Asks to "fit/carry/finish
+ALL" (people in carts/tables, packing all items, days to finish a
+book) → Answer: Q + 1.
+السؤال" :نفسه ويسأل ثانية يقف بنخليه ،صح القسمة يحل الطالب ما بعد
+حاجات عن سأل لو .الت ني نكتب "يتبقى؟ وكم" سأل لو ."الباقي؟ من إيه عايز
+لو .ميكفيش ألنه الباقي نرمي )عربية إطارات ،رف( محددة مساحة أو كاملة
+نزود )الكرات كل بنع يّ ،كله الكتاب نخلص ،يركبوا األوالد كل( "الكل" عن سأل
+.بره ميتسابش الباقي عشان القسمة خارج عىل 1
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 89
+)أطوال أو أشياء توزيع( ًمع والباقي القسمة خارج ذكر :1 الحالة 💡Ex 1
+You have 23 blocks. If you give each person 7 blocks, how
+many people can you give them to, and how many blocks
+are left over? (Also covers equal length sharing like 26
+cm ÷ 8 people)
+Mathematical sentence: 23 ÷ 7 = 3 remainder 2 Since the question
+asks for both how many people and how many left over, keep both
+numbers.
+Answer: 3 people, and 2 blocks are left over.
+and how many are" بعبارة بتنتهي اليل التوزيع مسائل كل إن الطالب نبه ⚠️
+.رقم لكل المختلفة بالوحدات الرقمني فيها بنكتب "?left over
+أو طول( المحدودة الرف مساحة — الباقي تجاهل :أ2 الحالة 💡
+)عرض
+Ex
+2
+A shelf is 75 cm high. If you stack boxes that are each 9
+cm high, how many boxes can you stack? (Same logic as
+26 cm shelf with 3 cm books)
+Mathematical sentence: 75 ÷ 9 = 8 remainder 3 The remaining 3 cm is
+not enough space for another 9 cm box, so ignore the remainder.
+Answer: 8 boxes.
+بدخول هتسمح مش الفاضلة سم 3 الـ إن ّح
+وو السبورة عىل رف ارسم ⚠️
+.الباقي فبرنمي ،تاني صندوق
+أجزاء من كاملة أشياء تكوين — الباقي تجاهل :ب2 الحالة 💡
+)السيارات إطارات(
+Ex
+3
+You are making toy cars. You have 38 tires. One car
+needs 4 tires. How many cars can you make?
+Mathematical sentence: 38 ÷ 4 = 9 remainder 2 2 leftover tires
+cannot make a complete car, so ignore the remainder.
+Answer: 9 cars.
+2 الـ يبقى !أل بس؟ عجلتني فيها بعربية نميش ينفع :بضحك اسألهم ⚠️
+.عربية ميعملوش الباقيني
+أو األشخاص جميع استيعاب — القسمة لخارج 1 إضافة :أ3 الحالة 💡
+)رحالت/صناديق/طاوالت/عربات( األشياء
+Ex
+4
+There are 40 children. They will ride in carts that hold 6
+children each, how many carts are needed for all the
+children to ride? (Same logic as tables, seats, trips,
+packing all bottles/cakes)
+Mathematical sentence: 40 ÷ 6 = 6 remainder 4 The remaining 4
+children need 1 extra cart so everyone can ride: 6 + 1 = 7.
+Answer: 7 carts.
+واقفني أطفال 4 نسيب مينفعش :"everyone" أو "ALL" بكلمة اربطها ⚠️
+.زيادة عربية الزم ،بره
+كتاب/قصة قراءة إتمام — القسمة لخارج 1 إضافة :ب3 الحالة 💡
+)شائع فخ( بالكامل
+Ex
+5
+A story has 60 pages. If you read 7 pages a day, how
+many days will it take to finish reading the entire story?
+Mathematical sentence: 60 ÷ 7 = 8 remainder 4 After 8 days, 4 pages
+remain. You need 1 more day to finish reading the entire story: 8 + 1 =
+9.
+Answer: 9 days.
+الباقيني 4 الـ هتقرا ،صفحات 7 فيه تقرأ الزم مش التاسع اليوم إن أكد ⚠️
+.كلها القصة تخلص عشان كامل يوم محسوب لكنه ،بس
+يساوي أو من أكرب القسمة باقي :متعدد من الختيار فخ 💡
+عليه المقسوم
+Ex
+6
+Choose the correct answer: You have 21 notebooks. If you
+share them equally among 5 people. How many notebooks
+does each person get, and how many are left over? A. 21
+÷ 5 = 3 remainder 6 | B. 21 ÷ 5 = 4 remainder 1 | C. 21
+÷ 5 = 4 remainder 4 | D. 21 ÷ 5 remainder 4
+Check A: 3 × 5 + 6 = 21, BUT 6 > 5 (Remainder cannot be ≥ Divisor!).
+Check B: 4 × 5 + 1 = 21 and 1 < 5. Correct!
+Answer: B. 21 ÷ 5 = 4 remainder 1
+يوقع عشان مخصوص معمول A الختيار :204ص Quiz في فخ أهم ده ⚠️
+.R < D رشط وينىس )21=6+5×3( بيجمع اليل الطالب
+)Sheet 22 خطأي مقارنة( القسمة صحة من التحقق 💡
+Ex 7
+Check each division result, if correct write (✓), if
+incorrect write the correct answer: (1) 37 ÷ 5 = 6 R 7
+(2) 80 ÷ 9 = 7 R 8
+(1) 7 > 5 (R ≥ D) → Wrong! Correct: 37 ÷ 5 = 7 R 2. (2) 8 < 9, but 7 ×
+9 + 8 = 71 ≠ 80 → Wrong! Correct: 80 ÷ 9 = 8 R 8.
+Answer: (1) Incorrect: 7 R 2 | (2) Incorrect: 8 R 8
+)R < D( رشط بتخترب األوىل الحصة؛ ختام في بعض جنب دول المسألتني حط ⚠️
+.)Q × D + R = Dividend( رشط بتخترب والتانية
+
+Prepared by Mr. Ali Ashraf • Page 90
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Trap 1: Validating Remainder without checking R < Divisor (e.g., 21 ÷ 5 = 3 R 6 or 37 ÷ 5 = 6 R 7)
+الباقي إن الذهيب الرشط لكن !صح فيفتكرها 21 هيالقيها 6+5×3 رضب لو التلميذ ،)R 7 6 = 5 ÷ 37( 205ص Sheet 22و )R 6 3 = 5 ÷ 21( 204ص Quiz في
+.1 ويتبقى 5 من زيادة مجموعة نعمل نقدر ،6 الباقي لو .)R < D( عليه المقسوم من أصغر يكون الزم
+⭐ Trap 2: Checking R < D only and forgetting (Q × D) + R = Dividend (e.g., 80 ÷ 9 = 7 R 8)
+≠ 71 = 8 + 9 × 7 :والجمع بالرضب التحقق يكمل الزم !صح ويفتكرها يتخدع الطالب فممكن ،9 من أصغر 8 الباقي ،R 8 (Sheet 22) 7 = 9 ÷ 80 مسألة في
+.R 8 8 هو الصح .80
+⭐ Trap 3: "Finish the entire book/story" means Round Up (Q + 1), NOT Drop Remainder
+معناها R 4 8 = 7 ÷ 60 إن نوضح !الباقي ويرموا الرف مسائل زي ويفتكروها الطالب بتلخبط )اليوم في صفحات 7 ،صفحة 60( بالكامل كتاب قراءة مسائل
+.)Q + 1( أيام 9 اإلجابة إذن .تاسع يوم في يقرأ الزم )entire story( "كله" الكتاب يخلص وعشان ،صفحات 4 فاضل لسه أيام 8 بعد
+⭐ Trap 4: Physical space limits & incomplete parts (Shelves & Tires) ALWAYS Drop Remainder (Q only)
+إطارات/ومسامري )سم 9 وصندوق سم 75 ارتفاعه رف أو ،سم 3 سمكه وكتاب سم 26 عرضه رف( األرفف مسائل في :ًتمام الكتاب مسألة عكس
+.فقط Q ونأخذ الباقي نرمي هنا !بإطارين عربية نعمل أو الرف نكرس ومينفعش كاملة حاجة بيه ميتعملش الباقي ،)إطارات 4 والسيارة إطار 38( السيارات
+⭐ Trap 5: Forgetting to write BOTH the Mathematical Sentence and the Answer with Units
+اإلجابة في يكتب أو ،العكس أو Mathematical sentence (40 ÷ 6 = 6 remainder 4) الـ يكتب وينىس )carts 7 ًمث( صح النهائية اإلجابة يكتب الطالب ًأحيان
+.بالوحدة اإلجابة ثم كاملة الرياضية الجملة كتابة عىل نؤكد الزم .)carts( وحدة غري من 7 = 1 + 6
+⭐ Spiral Review Traps: Borrowing across zeros, Time conversion (1 hr = 60 min), and Elapsed time crossing the hour
+95 أو hr 25 min = 85 min 1( لدقائق الساعات وتحويل ،)5,973 = 2,027 - 8,000( األصفار من ب الستالف الطرح :)Sheets 21 & 22( الرتاكمية المراجعة في
+.)P.M. to 3:00 P.M. = 1 hr 5 min 1:55( الساعة عرب المنقيض الوقت وحساب ،)min = 1 hr 35 min
+✏️ Note: Always solve the division first, check R < D, then ask: "Can the remainder be left behind?" — If NO (people, trips, finishing a book,
+packing all), use Q + 1. If YES (incomplete bags, shelf space, car tires), use Q only. If asked "how many left over?", state both Q and R.
+كل ببتع يّ أو كتاب بتخلص أو ركاب عىل بتوزع لو معانا؟ يتاخد الزم وال بره يتساب الباقي هل :واحد سؤال نفسك اسأل القسمة تخلص ما بعد ،بطل يا 💡
+اتبقى سألك السؤال ولو .فرتميه ميكفيش الباقي ،بالظبط كاملة حاجة عايز أو عربيات برتكب أو رف بتمىل لو .1 فزتود يتساب مينفعش الباقي ،الحاجة
+!الت ني اكتب ،كام

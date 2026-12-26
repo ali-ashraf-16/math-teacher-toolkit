@@ -1,0 +1,70 @@
+{
+ "lesson_title_en": "Numbers Bigger Than 100: Ordering & Forming",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Solve: 170 - 90 = ___",
+   "answer_en": "80",
+   "caption_ar": "بنطرح العشرات كأنها أرقام صغيرة وننط لورا على خط الأعداد بمقدار 90",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 70,
+     "end": 180,
+     "step": 10,
+     "jumps": [
+      [
+       170,
+       80
+      ]
+     ],
+     "marks": [
+      80,
+      170
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Reham has 1,000 EGP. She bought a toy for 400 EGP. How much money does she have left?",
+   "answer_en": "600 EGP",
+   "caption_ar": "النموذج الشريطي بيوضح الكل والأجزاء، بنطرح الجزء المعروف عشان نجيب الباقي",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Toy",
+       "value": 400
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": 1000,
+     "total_label": "Total (EGP)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Write in standard form: 900 + 3 = ___",
+   "answer_en": "903",
+   "caption_ar": "الصفر بيحفظ خانة العشرات عشان الـ 3 تروح لخانة الآحاد ومتبقاش 93",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 903
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve: 800 + 200 = ___ and 500 + 7 = ___",
+  "answer_en": "1,000 and 507"
+ },
+ "teacher_tip_ar": "فكرهم دايمًا إن الصفر في خانة العشرات هو الحارس اللي بيحمي مكانها لما نجمع مئات مع آحاد.",
+ "misconception_ar": "الطلبة بتكتب 900 + 3 = 93. علمهم يرسموا جدول القيمة المكانية ويحطوا الصفر لحفظ خانة العشرات."
+}

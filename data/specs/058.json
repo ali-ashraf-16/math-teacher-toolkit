@@ -1,0 +1,75 @@
+{
+ "lesson_title_en": "Properties of Multiplication (Commutative & Neighbor Rules)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Given 4 × 5 = 20, find: 5 × 4 = ___",
+   "answer_en": "20",
+   "caption_ar": "خاصية الإبدال: لما بنبدل ترتيب الأرقام، الناتج بيفضل متساوي ومبيتغيرش.",
+   "diagram": {
+    "type": "array",
+    "params": {
+     "rows": 4,
+     "cols": 5
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Complete the equation: 5 × 10 = 5 × 9 + ___",
+   "answer_en": "5",
+   "caption_ar": "لما بنزود 1 على الـ multiplier، بنزود قيمة الرقم الثابت (5) على الناتج.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "5 × 9",
+       "value": 45
+      },
+      {
+       "label": "5",
+       "value": 5
+      }
+     ],
+     "total": 50,
+     "total_label": "5 × 10"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Given 4 × 6 = 24, use properties to find 4 × 7.",
+   "answer_en": "28",
+   "caption_ar": "من الـ 24 بنط ومبنبدأش من الأول، بنزود قفزة واحدة بمقدار الرقم الثابت (4).",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 32,
+     "step": 4,
+     "jumps": [
+      [
+       0,
+       24
+      ],
+      [
+       24,
+       28
+      ]
+     ],
+     "marks": [
+      24,
+      28
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: 7 × 8 is ___ more than 7 × 7",
+  "answer_en": "7"
+ },
+ "teacher_tip_ar": "دايمًا خليهم يحوطوا الرقم الثابت اللي مبيتغيرش، ده هو المفتاح اللي هيزودوه أو ينقصوه من الناتج.",
+ "misconception_ar": "الطلبة بتكتب 1 بدل الرقم الثابت في معادلات الجمع والطرح، فكرهم بنزود مجموعة كاملة مش رقم 1."
+}

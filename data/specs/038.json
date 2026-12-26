@@ -1,0 +1,100 @@
+{
+ "lesson_title_en": "Vertical Subtraction with Regrouping",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Subtract using the vertical method: 42 - 25",
+   "answer_en": "17",
+   "caption_ar": "لما الآحاد اللي فوق يكون صغير، بنستلف ١ عشرة ونفكها ١٠ آحاد.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 42,
+     "b": 25,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Subtract by counting up: 98 - 89",
+   "answer_en": "9",
+   "caption_ar": "لما الأعداد تكون قريبة من بعض، العد لفوق على خط الأعداد بيكون أسهل.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 85,
+     "end": 100,
+     "step": 1,
+     "jumps": [
+      [
+       89,
+       90
+      ],
+      [
+       90,
+       98
+      ]
+     ],
+     "marks": [
+      89,
+      90,
+      98
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "A box contains 60 balls. 24 are blue and the rest are red. Find the number of red balls.",
+   "answer_en": "36 red balls",
+   "caption_ar": "نموذج الشريط بيوضح الكل والجزء، وبنطرح لما نكون محتاجين نجيب الجزء الناقص.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Blue",
+       "value": 24
+      },
+      {
+       "label": "Red",
+       "value": null
+      }
+     ],
+     "total": 60,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Bassem saw 23 birds, and Eman saw 7 birds. How many more birds did Bassem see than Eman?",
+   "answer_en": "16 birds",
+   "caption_ar": "بنقارن بين باسم وإيمان برسم العواميد عشان نعرف باسم يزيد كام عن إيمان.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Bassem",
+       "value": 23
+      },
+      {
+       "label": "Eman",
+       "value": 7
+      }
+     ],
+     "unit": "birds",
+     "difference_label": "More"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve vertically: 51 - 36 = ...",
+  "answer_en": "15"
+ },
+ "teacher_tip_ar": "خلّي الطلاب يخبطوا على باب العشرات ويستلفوا ١ قبل ما يطرحوا الآحاد.",
+ "misconception_ar": "الطلاب بيطرحوا الصغير من الكبير بالعكس (مثلاً ٢ - ٥ يكتبوها ٣). فكرهم: المطروح منه فوق دايماً."
+}

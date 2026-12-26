@@ -1,0 +1,85 @@
+{
+ "lesson_title_en": "Vertical Subtraction Without Regrouping",
+ "visuals": [
+  {
+   "ex": "Ex 4",
+   "problem_en": "Subtract vertically: 36 - 4",
+   "answer_en": "32",
+   "caption_ar": "الرقم 4 واقف تحت الـ 6 في بيت الآحاد، والـ 3 بتنزل زي ما هي.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 36,
+     "b": 4,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Subtract vertically: 68 - 61",
+   "answer_en": "7",
+   "caption_ar": "طرح العشرات طلع صفر على الشمال، مش بنكتبه عشان ملوش قيمة.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 68,
+     "b": 61,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "One basket has 39 apples, and another has 20. How many more apples are in the first basket?",
+   "answer_en": "19 apples",
+   "caption_ar": "مقارنة بين السلتين بالشرائط بتوضح إننا بنطرح عشان نجيب الفرق.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Basket 1",
+       "value": 39
+      },
+      {
+       "label": "Basket 2",
+       "value": 20
+      }
+     ],
+     "unit": "apples",
+     "difference_label": "?"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Amal has 48 colored sheets. She used 8. How many sheets are left?",
+   "answer_en": "40 sheets",
+   "caption_ar": "النموذج الشريطي بيوضح الكل 48 والجزء المستخدم 8 والباقي هو المطلوب.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Used",
+       "value": 8
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": 48,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A baker has 57 cupcakes. He sold 7 of them. How many cupcakes are left? Write the mathematical sentence and solve vertically.",
+  "answer_en": "57 - 7 = 50 cupcakes"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يمثلوا الرقم الكبير بس بالرسم، ويشطبوا الصغير منه، عشان يستوعبوا معنى الطرح الحقيقي قبل الطريقة المجردة.",
+ "misconception_ar": "كتابة الصفر على الشمال في خانة العشرات زي 07 بدلاً من 7. نبههم إن الصفر على الشمال ملوش قيمة."
+}

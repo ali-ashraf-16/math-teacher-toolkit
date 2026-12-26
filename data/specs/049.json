@@ -1,0 +1,70 @@
+{
+ "lesson_title_en": "Comparing Numbers and Shopping Expressions",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Compare 392 and 395 by analyzing their place values from left to right.",
+   "answer_en": "392 < 395",
+   "caption_ar": "بنقارن من الشمال لليمين، المئات والعشرات متساويين، يبقى نقارن الآحاد: 2 أصغر من 5.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 392
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Omar has 140 EGP. Can he buy a juice for 60 EGP and a snack for 80 EGP?",
+   "answer_en": "Yes, 140 = 60 + 80",
+   "caption_ar": "مجموع تمن الحاجات طلع 140 جنيه، يعني قد اللي معاه بالظبط ويقدر يشتري!",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Juice",
+       "value": 60
+      },
+      {
+       "label": "Snack",
+       "value": 80
+      }
+     ],
+     "total": 140,
+     "total_label": "Cost"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Find the value of 10 less than 1,000.",
+   "answer_en": "990",
+   "caption_ar": "ارجع خطوة لورا بـ 10 من الـ 1000 عشان توصل للرقم 990.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 950,
+     "end": 1000,
+     "step": 10,
+     "jumps": [
+      [
+       1000,
+       990
+      ]
+     ],
+     "marks": [
+      990,
+      1000
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Sama has 180 EGP. She wants to buy a book for 90 EGP and a game for 100 EGP. Write the comparison expression and decide if she can buy them.",
+  "answer_en": "No, 180 < 90 + 100 (190 EGP)"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يكتبوا القيمة القياسية فوق أي كلمة أو مسألة جمع قبل ما يحطوا علامة المقارنة عشان يتجنبوا اللخبطة.",
+ "misconception_ar": "الطلاب بيفتكروا إن لو الفلوس بتساوي تمن الحاجات بالظبط يبقى ميعرفش يشتري. أكد عليهم إن التساوي يعني يقدر يشتري."
+}

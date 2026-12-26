@@ -1,0 +1,216 @@
+Prepared by Mr. Ali Ashraf • Page 80
+CHAPTER 7 · UNITS OF CAPACITY
+Lesson 2
+Book pp. 197–203
+Liter (L) and Capacity (Liters vs. Deciliters)
+)والدي سيلتر اللتر ب ين الت حويل( ةوالسع اللتر : ي
+ن
+الث ا الدرس - السا ب ع الف صل
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+.األصغر بالديسيلرت ومقارنته )لرت 19 قارورة ،لرت 2 ،لرت 1 زجاجة( الكبرية لألوعية حقيقية بأمثلة )L( اللرت مفهوم ربط :الملموس التمهيد .1 .1
+.L = 10 dL 1 :األساسية القاعدة إىل للوصول )dL 1 = رشطة كل( متساوية أجزاء 10 إىل المقسم )L 1( المدرج المخبار رشح :بالرسم القاعدة استنتاج .2 .2
+مثل رقمني من المكونة األعداد ذلك في بما ،"صفر نحذف L إىل dL من"و "صفر نضيف dL إىل L من" قاعدة عىل الطالب تدريب :الرسيع التحويل قاعدة .3 .3
+.L = 100 dL 10
+العدد بتقسيم العكس ثم ،)dL + 3 dL = 23 dL 20( الممتدة الصيغة عرب )فقط dL( أو )L , dL( بطريقتني السعة عن التعبري رشح :المكانية بالقيمة الربط .4 .4
+.)dL( وآحاد )L( عرشات إىل
+التحويل بني الفرق مثل( الرتاكمية الفخاخ عىل والتنبيه ،ًأو dL إىل الوحدات بتوحيد المقارنة مسائل حل :الفخاخ عىل والتنبيه والمقارنات التطبيقات .5 .5
+.)hr/min في الست ين التحويل مقابل cm/mm و L/dL في العرشي
+Rule & Core Focus
+1 Liter (L) = 10 Deciliters (dL). To convert L to dL, add a "0" to the right. To convert dL to L, remove a "0" from the right. For a
+2-digit number in dL, Tens = L and Ones = dL.
+حذف( 10 عىل القسمة أو )صفر إضافة( 10 في بالرضب بيتم التحويل يعين ؛L = 10 dL 1 هي للدرس الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.المتبقية الديسيلرتات تمثل اآلحاد وخانة اللرتات تمثل ًدايم العرشات خانة بيخيل وده ،)صفر
+📐 Metric Conversion Ladder
+)سعة · كتلة · طول( المرتية التحويالت ُّم
+)أكرب( km
+1,000 ×
+m
+10 ×
+dm
+10 ×
+cm
+10 ×
+mm
+Big → Small: MULTIPLY (×) | Small → Big: DIVIDE (÷) | 1 L = 1,000 mL | 1 kg = 1,000 g
+Key Words & Classroom Terms
+Liter (L) — )الكبرية األوعية سعة قياس وحدة( لرت
+.الديسيلرت من أكرب وهو ،كابيتال L بحرف له يرمز
+Deciliter (dL) — )السعة لقياس أصغر وحدة( ديسيلرت
+.لرت 1 بتعمل منه 10 وكل ،)dL( كابيتال L و سمول d يكتب
+Capacity — )الوعاء بها يمأل اليت السائل كمية( السعة
+.والعصري واللنب المية زي بالسوائل ًدايم نربطها
+Large containers — كبرية أوعية
+.لرت 19 المياه قارورة أو لرت 2 زجاجة مثل
+Measuring cup — للقياس مدرج مخبار / كوب
+.متساوية أجزاء 10 إىل مقسم لرت 1 مخبار
+Tick mark — التدريج رشطة
+.dL 1 تساوي لرت 1 الـ مخبار عىل رشطة كل
+Convert / Change — الوحدة يغري / يحول
+.نفسها السائل كمية تغيري بدون الوحدة تغيري
+
+Prepared by Mr. Ali Ashraf • Page 81
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we will learn about a bigger unit of capacity called the Liter,
+written as capital L. We use Liters to measure large containers like a 1
+L milk carton, a 2 L soda bottle, or a 19 L water jug!
+إن ويوضح اليومية الطالب بحياة الدرس يربط وشيق رسيع بسؤال ابدأ 🎯
+.الكبرية لألوعية اللرت
+🗣️ Look at this 1-liter measuring cup. It is divided into 10 equal parts.
+Each tick mark equals 1 deciliter (1 dL). So, 1 Liter equals 10 deciliters:
+1 L = 10 dL.
+العالقة واكتب ،رشطات 10 لـ مقسم لرت 1 مخبار السبورة عىل ارسم 🎯
+.كبري بخط األساسية
+🗣️ How do we change from Liter to deciliter? Easy! From big (L) to
+small (dL), add a "0" to the right: 8 L = 80 dL. To go back from dL to L,
+remove the "0" from the right: 30 dL = 3 L.
+تثبت عشان )صفر حذف / صفر إضافة( بإيدك تمثيل حركة اعمل 🎯
+.دماغهم في القاعدة
+🗣️ If we have 2 Liters and 3 deciliters, we write: 2 L, 3 dL. Since 2 L =
+20 dL, all together that is 20 dL + 3 dL = 23 dL! Notice the shortcut:
+Tens = Liters, Ones = deciliters!
+ديسيلرت أو ،بعض مع وديسيلرت لرت( بطريقتني الكمية نكتب إزاي وضح 🎯
+.واآلحاد بالعرشات واربطها )بس
+🗣️ Remember our golden comparison rule: never compare different
+units! Before you put >, <, or = between 5 L and 50 dL, change 5 L to 50
+dL first. Now they are equal!
+الوحدات يوحدوا الزم إنهم المقارنة مسائل يحلوا ما قبل نبههم 🎯
+.األول
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Visual Counting (Graduated 1-L Cup & 1-dL Cups)
+)متساوية أجزاء 10( التدريج بمخبار البرصي العد
+.)رشطات 10 إىل مقسم لرت 1 سعته مخبار( مدرجة أوعية أو رسومات وجود عند نستخدمها؟ إمىت
+1. Count each full 1-L container as 1 L (or 10 dL). 2. Count each
+small 1-dL cup or each tick mark on a partially filled 1-L cup as 1 dL.
+3. Write the total as "___ L , ___ dL".
+مكتوب كامل وعاء أو إزازة كل :والرسومات الصور مع البداية في نستخدمها
+المخبار عىل )tick mark( رشطة أو dL 1 كوباية وكل ،لرت 1 بيتحسب L 1 عليه
+.)dL( الصغريين وبعدين )L( األول الكبار نعد .ديسيلرت 1 بيتحسب
+⚡ Add "0" / Remove "0" Rule (Base-10 Shortcut)
+)المبارش التحويل( صفر حذف أو صفر إضافة قاعدة
+.لرتات إىل بالديسيلرت العرشة مضاعفات من أو ،ديسيلرتات إىل كاملة لرتات من المبارش التحويل عند نستخدمها؟ إمىت
+1. To convert from L to dL: write the number and add one "0" to its
+right (e.g., 8 L -> 80 dL, 25 L -> 250 dL). 2. To convert from dL to L
+(for multiples of 10): remove one "0" from the right (e.g., 30 dL ->
+3 L, 90 dL -> 9 L).
+عىل صفر بزنود )L -> dL( للصغري الكبري من :المبارش للتحويل طريقة أرسع دي
+الصغري ومن .)dL 100 تبقى L 10 زي رقمني من مكون الرقم لو حىت( اليمني
+.اليمني عىل من صفر بنشيل )dL -> L( للكبري
+⚡ Expanded Form Addition (L and dL -> dL only)
+)بالعرشات الجمع( الممتدة الصيغة طريقة
+.)dL only( فقط ديسيلرتات إىل )L , dL( مختلطة كمية تحويل عند نستخدمها؟ إمىت
+1. Convert the Liters part to deciliters by adding a "0" (e.g., 2 L ->
+20 dL). 2. Add the remaining deciliters (e.g., 20 dL + 3 dL = 23 dL).
+بالديسيلرت الناتج وعايز )L, 3 dL 2 ًمث( بعض مع وديسيلرتات لرتات يدينا لما
+)dL 3 +( الباقي الديسيلرت عليها ونجمع )dL 20( لعرشات اللرتات نفك :بس
+.dL 23 فيطلع
+⚡ Place Value Split (Tens = L, Ones = dL)
+)للديسيلرت واآلحاد للرت العرشات( المكانية القيمة طريقة
+.)L , dL( إىل dL بالـ رقمني من مكون عدد تفكيك عند نستخدمها؟ إمىت
+1. Look at the 2-digit number in dL (e.g., 53 dL). 2. The Tens digit is
+the number of Liters (5 L). 3. The Ones digit is the number of
+deciliters (3 dL). 4. Result: 53 dL = 5 L , 3 dL.
+للرت نقسمه وعايزين )dL 53 زي( بالديسيلرت رقمني من رقم معانا يكون لما
+وخانة ،dL = 1 L 10 كل ألن )L 5( اللرتات هي )Tens( العرشات خانه :وديسيلرت
+.)dL 3( الباقي الديسيلرت هي )Ones( اآلحاد
+⚡ Unified-Unit Comparison
+)= , > , <( المقارنة قبل الوحدة توحيد
+.)= Compare using >, <, or( المقارنة مسائل في نستخدمها؟ إمىت
+1. Never compare the numbers directly if the units are different. 2.
+Convert both sides into deciliters (dL) first (e.g., 2 L, 5 dL = 25 dL).
+3. Compare the two numbers in dL using >, <, or =.
+!مختلفة وحداتها وهي األرقام نقارن ممنوع ،dL و L بني المقارنة مسائل في
+.الصح العالمة نحط وبعدين ،)أسهل الصغري( األول dL لـ الطرفني نحول
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 82
+)؟L 1 وحدة كم( اللرت وحدة مفهوم 💡
+Ex 1
+7 L is the capacity of how many 1 L units? / 9 L is the
+capacity of how many 1 L units?
+Each 1 L is one unit, so 7 L = 7 units of 1 L, and 9 L = 9 units of 1 L.
+Answer: 7 units of 1 L; 9 units of 1 L
+تكرار مرات عدد عن بيعرب L حرف قدام الرقم إن فاهم الطالب أن تأكد ⚠️
+.لرت 1 الـ وحدة
+لرت 1 مخبار عىل التدريج قراءة 💡
+Ex 2
+Find the amount of water in a 1-L measuring cup filled to
+the 1st, 3rd, and 6th tick marks.
+Count each tick mark from the bottom as 1 dL: 1st tick = 1 dL, 3rd tick
+= 3 dL, 6th tick = 6 dL.
+Answer: 1 dL, 3 dL, 6 dL
+فوق من مش ،ألعىل )القاع( الصفر من الرشطات عد عىل الطالب د ّب ⚠️
+.لتحت
+)رقمني فيها بما( dL إىل L من التحويل 💡
+Ex 3
+Convert: (a) 6 L = ____ dL, (b) 25 L = ____ dL
+Add one "0" to the right: (a) 6 -> 60 dL, (b) 25 -> 250 dL.
+Answer: 60 dL ; 250 dL
+ميتخضش الطالب عشان ًجد مهم L = 100 dL 10 و L = 250 dL 25 مثال ⚠️
+.أرقام 3 من المكون الناتج من
+)صفر حذف( L إىل dL من التحويل 💡
+Ex 4
+Convert: (a) 40 dL = ____ L, (b) 90 dL = ____ L
+Remove one "0" from the right: (a) 40 -> 4 L, (b) 90 -> 9 L.
+Answer: 4 L ; 9 L
+.اليمني عىل من بس واحد صفر بنشيل إننا نبههم ⚠️
+فقط dL إىل )L , dL( مختلطة كمية تحويل 💡
+Ex 5
+3 L , 6 dL = ____ dL
+3 L = 30 dL. Then 30 dL + 6 dL = 36 dL.
+Answer: 36 dL
+.36 = 6 + 30 ألن ،360 أو 306 يكتب أال الطالب عىل أكد ⚠️
+)dL + dL( الممتدة الصيغة من الرتكيب 💡
+Ex 6
+____ L , ____ dL = 20 dL + 8 dL = ____ dL
+20 dL = 2 L, and 8 dL stays as 8 dL -> 2 L, 8 dL. Total = 20 + 8 = 28 dL.
+Answer: 2 L , 8 dL = 28 dL
+من )Expanded Form( الممتدة الصيغة بدرس السعة درس برتبط دي ⚠️
+.األول الرتم
+)L , dL( إىل dL بالـ رقمني من رقم تفكيك 💡
+Ex 7
+53 dL = ____ L , ____ dL
+Split into Tens and Ones: 53 dL = 50 dL + 3 dL = 5 L , 3 dL.
+Answer: 5 L , 3 dL
+)Ones( واآلحاد ،L عند تروح )Tens( العرشات :للطالب السحرية القاعدة ⚠️
+.dL عند تروح
+)= , > , <( مختلفة بوحدات المقارنة 💡
+Ex 8
+Compare using >, <, or =: (a) 24 dL [ ] 2 L , 5 dL, (b) 5
+L [ ] 50 dL
+(a) Convert 2 L, 5 dL = 25 dL, then compare 24 dL < 25 dL. (b) Convert
+5 L = 50 dL, then compare 50 dL = 50 dL.
+Answer: < (since 24 dL < 25 dL) ; = (since 50 dL = 50 dL)
+يحط ما قبل األول الرصاص بالقلم الرقم فوق التحويل يكتب الطالب خيل ⚠️
+.المقارنة عالمة
+)60 األساس مقابل 10 األساس( Sheet 20 من تراكمي فخ 💡
+Ex 9
+Complete: (a) 18 mm = ____ cm , ____ mm, (b) 1 hr ,
+12 min = ____ min
+(a) Since 1 cm = 10 mm (base 10), 18 mm = 1 cm , 8 mm. (b) Since 1
+hr = 60 min (base 60), 60 + 12 = 72 min.
+Answer: 1 cm , 8 mm ; 72 min
+10 كل( والطول السعة تحويالت بني الفرق وضح :للمدرس تمزي نقطة ⚠️
+.)دقيقة 60 الساعة( الوقت وتحويل )1 يعملوا
+
+Prepared by Mr. Ali Ashraf • Page 83
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Writing 5 L, 3 dL as 503 dL or 530 dL instead of 53 dL
+،)وآحاد عرشات :رقمني من رقم( dL 53 الناتج 3 + 50 نجمع ولما ،L = 50 dL 5 إن نفهمه .530 أو 503 فيختار 3 و 5 بيشوف الطالب !الختيارات في فخ أشهر
+!مئات مش
+⭐ Converting 2-digit Liters (10 L = 100 dL, 25 L = 250 dL)
+L 25 و ،L -> 100 dL 10 :"اليمني عىل جديد صفر نزود" هي القاعدة إن نأكد !dL 10 فيسيبوها ًأص صفر فيها إن بيفتكروا L 10 بيشوفوا لما الطلبة بعض
+.-> 250 dL
+⭐ Comparing numbers before unifying units (e.g., 5 L vs. 50 dL)
+.)=( يساوي العالقة إذن ،L = 50 dL 5 >- "األول الوحدة وحد" :ذهبية قاعدة نعلمه الزم !L < 50 dL 5 إن فيكتب 50 < 5 يشوف ممكن الطالب
+⭐ Cumulative Trap (Sheet 20): Base-10 (L/dL, cm/mm) vs. Base-60 (hr/min)
+هنا( hr, 12 min = 72 min 1 لكن ،)dL و L زي 10× العالقة هنا( mm = 1 cm, 8 mm 18 :الطلبة بتلخبط تراكمية مراجعة فيه )203 صفحة( Sheet 20 في
+.)60 أساس( الوقت ووحدات )10 أساس( الطول/السعة وحدات بني يفرقوا نبههم .)!112 مش ،72 = 12 + 60 فـ ،10 مش دقيقة 60 = الساعة
+⭐ Reading tick marks on a 1-L measuring cup
+نعد الزم .dL = 1 L 10 تبقى خالص فوق رشطة آخر عند ولو ،dL 3 تبقى رشطة تالت عند المياه لو .dL 1 = رشطة كل ،)L cup 1( المدرج المخبار رسمة في
+.بدقة لفوق تحت من الرشطات
+⭐ Distinguishing Capacity units (L, dL) from Length units (cm, mm)
+اللرت إن يمزي الطالب الزم .liter, centimeter, millimeter :اختيارات ويحط )capacity( السعة قياس وحدة عن بيسأل ،)Sheet 20( الختيارات أسئلة في
+.للطول والمليمرت السنتيمرت أما ،)السوائل( للسعة والديسيلرت
+✏️ Note: 1 L = 10 dL: Add a "0" to go from L to dL, remove a "0" to go from dL to L, and for 2-digit dL, Tens = L and Ones = dL!
+هي فالعرشات dL بالـ رقمني عندك ولو ،صفر شيل للكبري الصغري من ترجع ولما ،صفر ز ّد )dL( للصغري )L( الكبري من تحول لما :dL 10 جواه شايل L 1 الـ 💡
+!الديسيلرتات هي واآلحاد اللرتات

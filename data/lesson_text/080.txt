@@ -1,0 +1,237 @@
+Prepared by Mr. Ali Ashraf • Page 91
+CHAPTER 9 · NUMBERS BIGGER THAN 10,000
+Lesson 1
+Book pp. 206–214
+How to Write Big Numbers? (Ten Thousands, Hundred
+Thousands, Millions)
+) فالأ لو تومئ ا فالأ لو تعش را( ةالكب ير الأ عداد ةكت اب ةكي ف ي :الأ ول الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+5( 100,000 = آالف عرشات 10 وإن ،)أصفار 4( 10,000 = آالف 10 إن عليها ونبين ،1,000 = مئات 10 إن األوالد مع نراجع :بالعرشات الخانات ببناء التمهيد .1 .1
+.وعكسها )150,000 = آالف عرشة 15 زي( مجموعات 10 من أكرت تجميع عىل نتدرب ثم ،)أصفار
+تبديل فخ عىل وننبههم ،المكانية القيمة جدول باستخدام متفرقة وحدات من العدد تكوين نعلمهم :)للرتتيب النتباه مع( المختلفة الوحدات تجميع .2 .2
+.الناقصة الخانات أو )ألوف مئات 5 و آالف عرشات 4 زي( الرتتيب
+،اليمني ثم thousand and بكلمة الشمال ونقرأ ،)خانات 3 عائلة كل( اآلحاد وعائلة األلوف عائلة نرسم :اليمني من الثالثي بالتقسيم والكتابة القراءة .3 .3
+.53,009 و 500,060 زي النص في أصفار فيها اليل األعداد كتابة عىل ونتدرب
+بيفضل الخانة في اسمه( 0 الرقم بتاع المشهور الفخ عىل ونركز ،السبورة عىل رسيعة مقارنة نعمل :Value و Place value و Digit بني القاطعة التفرقة .4 .4
+.)0 ًدايم قيمته لكن ،موجود
+Rule & Core Focus
+Each new place value is 10 times the previous one: 10 hundreds = 1,000; 10 thousands = 10,000; 10 ten-thousands = 100,000. To
+read or write 5- and 6-digit numbers, split from the right into groups of 3 digits (Thousands period and Ones period), using 0 as
+a placeholder for any empty place.
+10 ،آالف عرشة = آالف 10 ،ألف = مئات 10( قبلها اليل الخانة أضعاف 10 بتساوي جديدة خانة كل :الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+بصفر مكانها بنحفظ فاضية خانة وأي ،أرقام 3 واحدة كل مجموعات اليمني من بنقسمه كبري عدد أي نكتب أو نقرأ ولما .)ألف مائة = آالف عرشات
+.)0(
+📐 Place Value Blocks (H · T · O)واآلحاد والعرشات بالمئات المكانية القيمة تمثيل
+Hundreds (100s)
+200
+Tens (10s)
+Ones (1s)
+Hundreds + 3 Tens + 5 Ones = 200 + 30 + 5 2 = 235
+Key Words & Classroom Terms
+One thousand (1,000) — )1,000( ألف
+.أصفار 3 وليها )Ten 100s( مئات 10 من تتكون
+Ten thousand (10,000) — )10,000( آالف عرشة
+.أرقام 5 من عدد وأصغر ،أصفار 4 وليها )Ten 1,000s( آالف 10 من تتكون
+One hundred thousand (100,000) — )100,000( ألف مائة
+.أرقام 6 من عدد وأصغر ،أصفار 5 وليها )Ten 10,000s( آالف عرشات 10 من تتكون
+Place-value chart — المكانية القيمة جدول
+3 عائلة كل ،)Thousands( األلوف وعائلة )Ones( اآلحاد عائلة :لعائلتني بنقسمه
+.خانات
+Place value — )الخانة اسم( المكانية القيمة
+.صفر جواها اليل الرقم لو حىت ،)Ten Thousands :مثل( كلمات ًدايم إجابتها
+Value of the digit — )باألصفار( الرقم قيمة
+.0 ًدايم فقيمته الصفر عدا ما ،)70,000 :مثل( باألصفار أرقام إجابتها
+Digit — المفرد الرقم / الخانة
+.أصفار أي بدون 9 إىل 0 من فقط واحد رقم إجابتها
+Groups of / Combining — بتجميع عدد تكوين / من مجموعة
+الوحدات
+.العدد جنب ونحطها )أصفار 4( األصفار نعد groups of 10,000 نشوف لما
+
+Prepared by Mr. Ali Ashraf • Page 92
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Ten 100s make 1,000. Ten 1,000s make 10,000. Ten 10,000s make
+100,000! Every time we collect 10 groups, we jump to the next place
+value and add one more zero.
+آالف العرشة ثم ،آالف بالعرشة األلف ثم ،باأللف المئات بربط ابدأ 🎯
+.رسيعة مربعات أو حزم باستخدام السبورة عىل ألف بالمائة
+🗣️ How many zeros does 10,000 have? Four zeros! So if I have fifteen
+10,000s, I write 15 and put four zeros: 150,000!
+بطريقة )Fifteen 10,000s زي( أكرت أو مجموعات 10 الـ قاعدة ارشح 🎯
+.يتلخبطوش ما عشان األصفار عد
+🗣️ To read any big number like 275,439, always count three digits
+from the right and put a comma. We read the left side first and say
+'thousand and', then the right side: Two hundred seventy-five thousand
+and four hundred thirty-nine.
+واكتب )Ones و Thousands( بعائلتني المكانية القيمة جدول ارسم 🎯
+.بفاصلة اليمني من وقسمه 275,439
+🗣️ Watch out! The Ones family MUST have three seats: Hundreds,
+Tens, Ones. For 'Five hundred thousand and sixty', we have 500 in
+Thousands, and 60 has no Hundreds—so we put 0 in Hundreds: 500,060!
+كلمات من نكتب لما للمكان الحافظة األصفار كتابة عىل ن ّههم 🎯
+.500,060 زي ،ألرقام
+🗣️ Three different questions! 'Digit' wants just one number. 'Place
+value' wants the name of the house in words. 'Value' wants the number
+with its zeros—except for 0, whose value is ALWAYS 0!
+فخ عىل وركز ،Value و Place Value و Digit بني الحاسم بالتفريق اختم 🎯
+.الصفر
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Place-Value Chart Method
+)Place-Value Chart( المكانية القيمة جدول طريقة
+أو مرتتبة مش الوحدات لو ًخاص )100 و 10,000 و 100,000 مثل( وحدات تجميع عند أو اللفظية الصيغة من الكبرية األعداد كتابة عند ُستخدم نستخدمها؟ إمىت
+.ناقصة خانات فيها
+1. Draw 6 columns split into two periods: Thousands (Hundred
+Thousands, Ten Thousands, Thousands) and Ones (Hundreds, Tens,
+Ones). 2. Read each part of the word form or unit phrase and place
+each digit in its exact column. 3. Fill every empty column to the
+right or in between with 0 as a placeholder (never leave an internal
+gap empty). 4. Read the final 6-digit or 5-digit number with a
+comma between the Thousands and Ones periods.
+فيها عائلة وكل ،)اآلحاد وعائلة األلوف عائلة( رئيسيتني خانتني من ًجدو نرسم
+اليمني عىل أو النص في فاضية خانة وأي ،خانته في رقم كل نحط .خانات 3
+دي .الفاصلة بعد الرقم نقرأ وبعدين ،المكان تحفظ عشان )0( صفر فيها نحط
+.والرتتيب األصفار لخبطة تمنع طريقة أضمن
+⚡ 3-Digit Period Grouping (Right-to-Left Split)
+)الثالثي التقسيم( ثالثية مجموعات إىل اليمني من التجميع طريقة
+.)Words( كلمات إىل أرقام من تحويله أو أرقام 6 أو 5 من مكون عدد أي قراءة عند ُستخدم نستخدمها؟ إمىت
+1. Start from the rightmost digit (Ones) and count 3 digits to the
+left, then place a comma (,). 2. Label the left group "Thousand" and
+the right group "Ones". 3. Read the left group as a normal 2- or 3-
+digit number followed by the word "thousand and". 4. Read the right
+group as a normal 3-digit number (skip reading if it is 000).
+الشمال عىل اليل المجموعة .)،( فاصلة ونحط أرقام 3 ونعد اليمني من نبدأ
+ونزود عادي الشمال نقرأ .اآلحاد عائلة اليمني عىل واليل ،األلوف عائلة هي
+000 أصفار كله اليمني ولو( عادي اليمني نقرأ وبعدين ،"thousand and" كلمة
+.)بننطقه مش
+⚡ Zero-Count / Place-Value Shift Method
+)100,000 / 10,000 / 1,000( في الذهين والرضب األصفار إزاحة طريقة
+.groups of 10,000 ____ = 400,000 أو ____ = Fifteen 10,000s :مثل الرسيعة اإلكمال أسئلة في ُستخدم نستخدمها؟ إمىت
+1. To convert groups into a number: write the count, then attach 3
+zeros for 1,000s, 4 zeros for 10,000s, or 5 zeros for 100,000s. 2. To
+find how many groups are inside a number (reverse): cover/remove
+the matching number of zeros (3 zeros for 1,000s, 4 zeros for
+10,000s, 5 zeros for 100,000s). 3. If combining multiple units, write
+each unit's full number aligned by place value and add them.
+للـ أصفار 3( الوحدة أصفار له ونزود العدد نكتب :لعدد المجموعات لتحويل
+عايزين لو :والعكس .)100,000 للـ أصفار 5و ،10,000 للـ أصفار 4و ،1,000
+اليمني من أصفار 4 نخيب ،ًمث 10,000 من مجموعة كام فيه العدد نعرف
+.)40 يفضل أصفار 4 نخيب 400,000 ًمث( المجموعات عدد هو والباقي
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 93
+)for-1 Bundling-10( جديدة خانة لبناء العرشات تجميع 💡
+Ex 1
+Ten 10,000s = ____
+1. Count 10 groups of 10,000: 10,000 + 10,000 + ... (10 times). 2. 10
+groups of 10,000 regroup into 1 group of 100,000.
+Answer: 100,000
+4( 10,000 = 1,000 × 10 ،)أصفار 3( 1,000 = 100 × 10 :باألنماط اربطها ⚠️
+.)أصفار 5( 100,000 = 10,000 × 10 ،)أصفار
+)مجموعات 10 من أقل( ألف مائة مضاعفات 💡
+Ex 2
+Nine 100,000s = ____
+1. Write 9. 2. Attach the 5 zeros of 100,000 to get 900,000.
+Answer: 900,000
+.10,000 للـ أصفار 4 و 100,000 للـ بالضبط أصفار 5 بيكتب الطالب إن تأكد ⚠️
+وعكسها 10,000 من أكرث أو مجموعات 10 💡
+Ex 3
+a) Fifteen 10,000s = ____ b) ____ groups of 10,000 =
+400,000
+a) Write 15 and attach 4 zeros (since 10,000 has 4 zeros) -> 150,000.
+b) Remove 4 zeros from 400,000 -> 40 groups of 10,000.
+Answer: a) 150,000 b) 40
+هيشوف ،400,000 من بإيده أصفار 4 يخيب الطالب خيل )b( العكس في ⚠️
+.ًفور قدامه واضحة 40
+متباعدة خانات أو تجميع إعادة فيها وحدات تجميع 💡
+Ex 4
+a) Ten 10,000s and ten 1,000s = ____ b) Eight 100,000s
+and eight 100s = ____
+a) Ten 10,000s = 100,000; ten 1,000s = 10,000. Add them: 100,000 +
+10,000 = 110,000. b) Eight 100,000s = 800,000; eight 100s = 800. Add
+them (fill empty places with 0): 800,800.
+Answer: a) 110,000 b) 800,800
+األول لوحده جزء كل يفك الطالب الزم :Exercise Q2 نقط أصعب من دي ⚠️
+.المكانية القيمة جدول في يحط أو يجمع وبعدين
+)الرتتيب فخ( معكوس برتتيب وحدات تجميع 💡
+Ex 5
+Four 10,000s and five 100,000s = ____
+1. Put 5 in the Hundred Thousands place (500,000). 2. Put 4 in the Ten
+Thousands place (40,000). 3. Fill the remaining 4 places on the right
+with 0s -> 540,000.
+Answer: 540,000
+،الرقم يكتبوا ما قبل األول الخانة اسم يقرأوا نبههم :Quiz Q3 في فخ ده ⚠️
+!وخالص الجملة ترتيب بنفس األرقام يكتبوش وما
+اليمني من الثالثي بالتقسيم أرقام 6 من عدد قراءة 💡
+Ex 6
+Write 275,439 in words.
+1. Split from the right into 3 digits: 275 | 439. 2. Read the Thousands
+period: "Two hundred seventy-five thousand and". 3. Read the Ones
+period: "four hundred thirty-nine".
+Answer: Two hundred seventy-five thousand and four
+hundred thirty-nine
+ينطقها عشان األول األلوف عائلة عىل دايرة أو خط يحط الطالب خيل ⚠️
+.thousand كلمة فيها ويلزق عادي كعدد
+للمكان حافظة أصفار مع ألرقام كلمات من أعداد كتابة 💡
+Ex 7
+Write in digits: a) Five hundred thousand and sixty. b)
+Fifty-three thousand and nine.
+a) Thousands = 500. Ones must have 3 digits, and 60 has no Hundreds -
+> 060 -> 500,060. b) Thousands = 53. Ones must have 3 digits, and 9
+has no Hundreds or Tens -> 009 -> 53,009.
+Answer: a) 500,060 b) 53,009
+الزم الفايض الكريس ؛)H, T, O( كرايس 3 فيها اآلحاد عائلة إن فكرهم ⚠️
+.0 فيه يقعد
+بالكلمات داخلية أصفار به عدد كتابة 💡
+Ex 8
+Write 800,008 in words.
+1. Split into periods: 800 | 008. 2. Read Thousands: "Eight hundred
+thousand and". 3. Read Ones (ignore leading zeros): "eight".
+Answer: Eight hundred thousand and eight
+مش اآلحاد في الصفر إن عىل للتأكيد كمان 900,270 عن تسألهم ممكن ⚠️
+.بيتنطق
+Value و Place Value و Digit بني التميزي 💡
+Ex 9
+a) In 835,461, what is the digit in the Ten Thousands
+place? b) The place value of 4 in 430,500 is ____. c)
+The value of 6 in 683,200 is ____.
+a) Count from right (1=O, 6=T, 4=H, 5=Th, 3=TTh) -> digit is 3. b) 4
+is in the 6th place from the right -> Hundred Thousands. c) 6 is in
+Hundred Thousands -> 6 with 5 zeros = 600,000.
+Answer: a) 3 b) Hundred Thousands c) 600,000
+= بيت سقف( Place value ،)رقم = واحد صابع( Digit :باليد إشارات 3 اعمل ⚠️
+.)بأصفاره الرقم = فلوس شنطة( Value ،)الخانة اسم
+)0 الرقم قيمة مقابل المكانية القيمة( الصفر فخ 💡
+Ex 10
+a) In 703,245, the place value of the digit 0 is ____. b)
+The value of the digit 0 in 250,723 is ____.
+a) Look at where 0 sits (5th place from right) -> Ten Thousands. b)
+Any 0 in any place has a numerical value of 0.
+Answer: a) Ten Thousands b) 0
+الخزنة ،األلوف مئات خزنة في جنيه 0 عندك لو" :لطيف بمثال ارشحها ⚠️
+"!)Value( 0 لسه جواها اليل الفلوس بس ،)Place value( األلوف مئات اسمها
+
+Prepared by Mr. Ali Ashraf • Page 94
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Out-of-order place values: "Four 10,000s and five 100,000s" = 540,000 (NOT 450,000)
+خانة في 5 نحط الصح لكن ، 450,000 يكتب المترسع الطالب . Four 10,000s and five 100,000s ويكتب الرتتيب يبدل :)Quiz Q3( الختياري في فخ أكرب
+. 540,000 اإلجابة فتكون األلوف عرشات خانة في 4و األلوف مئات
+⭐ Regrouping 10+ units in combining: "Ten 10,000s and ten 1,000s" = 110,000
+الطالب . 110,000 يبقوا نجمعهم ولما ، Ten 1,000s = 10,000 و Ten 10,000s = 100,000 هنا . Ten 10,000s and ten 1,000s بيجيب Exercise Q2 في
+!بيتلخبط 10 جنب 10 بيحط اليل
+⭐ The Zero Trap: Place value of 0 vs. Value of 0
+في للصفر Value عن سأل لو لكن ،) Ten Thousands ( الخانة اسم هي اإلجابة ، 703,245 في للصفر Place value عن سأل لو :بالكتاب 4 مثال في
+.) 1,000 ومش 00 مش( ًدايم 0 هي اإلجابة ، 250,723
+⭐ Missing internal zeros when writing words to digits (e.g., 500,060 and 53,009)
+عائلة إن نأكد الزم . 50,060 أو 500,60 ويكتبوها "Five hundred thousand and sixty" يقرأوا لما الفاضية الخانات في أصفار يحطوا بينسوا الطالب
+. 500,060 تكون عشان 060 تتكتب sixty فكلمة ،خانات 3 بتاخد ًدايم اآلحاد
+⭐ 10+ groups of 10,000 and reverse questions (e.g., 400,000 = 40 groups of 10,000)
+10,000 :الرسيع الحل . 400,000 = ___ groups of 10,000 العكس أو Fifty 10,000s أو Fifteen 10,000s زي مجموعات 9 من أكرب عدد بيدي ساعات
+.) 40 ( أصفار 4 نحذف أو ) 150,000 ( أصفار 4 نزود فإما ،أصفار 4 فيها
+⭐ Confusing "Digit" vs. "Place Value" vs. "Value of the digit"
+Place ،)بس واحد رقم( What is the digit? :بني يفرق الطالب الزم .الختيارات نفس في 40,000 و Ten Thousands بيحط ًدايم الختياري أسئلة في
+.)باألصفار الرقم( Value ،)بالكلمات الخانة اسم( value
+✏️ Note: Always split 5- and 6-digit numbers from the right into 3-digit periods first, and always ask yourself three separate questions: Digit?
+(one symbol), Place Value? (word name), or Value? (digit with its zeros). (Note: El-Moasser Lesson 1 focuses on 5- and 6-digit numbers up to
+Hundred Thousands; Ten 100,000s makes 1,000,000.)
+معني رقم عن السؤال وعند اليمني؛ من أرقام 3 بعد فاصل خط يرسم خليه ،كبري عدد أي يكتب أو يقرأ الطالب ما قبل :عيل مسرت يا ذهبية مالحظة 💡
+لحد األلوف مئات( أرقام 6 لحد بريكز ده الدرس في المعارص منهج إن كمان بالك خيل .)باألصفار؟ قيمته وال بيته؟ اسم وال بس؟ الرقم عايز( :نفسه يسأل
+. Ten 100,000s = 1,000,000 ببساطة فهو تمهيدية كمعلومة المليون عن اتسألوا ولو ،)999,999

@@ -1,0 +1,234 @@
+Prepared by Mr. Ali Ashraf • Page 5
+CHAPTER 1 · RULES OF MULTIPLICATION
+Lesson 1
+Book pp. 14–20
+Properties of Multiplication (Part 1): Commutative &
+Multiplicand/Multiplier
+يه
+ف بوالمض رو بوالمض رو الإ بدال — )الأ ول الج ز ء( بالض ر خ صائ ص :الأ ول الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+× األطباق عدد( والربتقال األطباق نموذج باستخدام )Multiplicand × Multiplier = Product( الرضب بأجزاء الطالب تعريف :الرضب جملة ومسميات التهيئة .١.1
+.)طبق كل في الربتقال عدد
+إلكمال رسيعة تطبيقات مع ،الناتج يغري ال فيه والمرضوب المرضوب مكان تبديل إن إثبات :)Commutative Property اإلبدال خاصية( األوىل الخاصية .٢.2
+.معطاة حقيقة من رضب ناتج واستنتاج الناقص الرقم
+الرتكزي مع ،اتغريش ما اليل "الثابت الرقم" بمقدار بزييد الناتج ،١+ بـ الرقمني أحد غرينا لو إن توضيح :)فيه للمرضوب أو للمرضوب ١ إضافة( الثانية الخاصية .٣.3
+.الثابت الرقم تحويط قاعدة عىل
+النواتج وإيجاد )6 - 9 × 6 = 8 × 6( زي والطرح الجمع وبمعادالت less than بـ النقصان ربط :لمعادالت والتحويل )١-( فيه المرضوب أو المرضوب من الطرح .٤.4
+.معروفة رضب حقيقة من ًذهني
+.)٥ × ٩ من أقل ٥١ زي( ١ من أكرب قفزات أو ،الشمال عىل الناقص الرقم فيها اليل األسئلة عىل الطالب تدريب :المتحان وأفكار التحديات .٥.5
+Rule & Core Focus
+1. Commutative Property: Switching the order of the multiplicand and multiplier does not change the product (a × b = b × a). 2.
+Addition/Subtraction Property: When one factor increases or decreases by 1, the product increases or decreases by the OTHER
+(unchanged/fixed) factor.
+:الذهين للرضب أساسيتني قاعدتني بيبين الدرس :مسرت يا إيه عىل نركز 🎯
+.)٢١ = برتق الت ٣ واحد كل في أطباق ٤ = برتق الت ٤ واحد كل في أطباق ٣ زي( ًأبد الناتج بيغريش ما فيه والمرضوب المرضوب مكان تبديل :اإلبدال )١
+الرقم بمقدار بيقل الناتج ،الرقمني أحد من ١ نقصنا ولو .)الثابت( التاني الرقم بمقدار بزييد الناتج ،الرقمني أحد عىل ١ زودنا لو :١ بـ والنقصان الزيادة )٢
+.)الثابت( التاني
+Key Words & Classroom Terms
+Multiplicand — )المجموعات عدد / األول الرقم( المرضوب
+.الجملة في مكانه يمزيوا عشان )number of plates( األطباق بعدد ًدايم اربطها
+Multiplier — كل في العنارص عدد / الثاني الرقم( فيه المرضوب
+)مجموعة
+.)items in each plate( طبق كل جوه الربتق الت بعدد اربطها
+Product — )النهائي الناتج( الرضب حاصل
+.)=( يساوي عالمة بعد )total( الكيل اإلجمايل إنه أكد
+Commutative Property of Multiplication — في اإلبدال خاصية
+الرضب
+.ثابت والناتج )switch the order( "التبديل" يعين إنها عرفهم ؛)تاتيف-يو-كوم( ُقرأ
+Addition / Subtraction Property — تغيري( الطرح / الجمع خاصية
+)١ بـ العاملني أحد
+.1 بـ فيه المرضوب أو المرضوب نغري لما يقل أو بزييد الناتج إزاي بيها المقصود
+more than / less than — بـ من أقل / بـ من أكرب
+نقصان بتعين less than و ،)+( زيادة بتعين more than :المقارنة مسائل حل مفتاح
+.)-(
+
+Prepared by Mr. Ali Ashraf • Page 6
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at this multiplication sentence: 3 × 4 = 12. The first number
+(3) is the multiplicand, the second number (4) is the multiplier, and the
+answer (12) is the product.
+بلون رقم كل فوق الرضب أجزاء مسميات واكتب بسيطة بمسألة ابدأ 🎯
+.الحصة طول عينيهم قدام تفضل عشان مختلف
+🗣️ If we switch the order from 3 × 4 to 4 × 3, the total is still 12! This
+is the Commutative Property of Multiplication: switching the order
+keeps the product the same.
+طبق كل في أطباق ٤ وجنبها ،برتق الت ٤ طبق كل في أطباق ٣ ارسم 🎯
+.الحالتني في اإلجمايل عن واسألهم ،برتق الت ٣
+🗣️ Now watch closely! We know 5 × 8 = 40. What happens if we add 1 to
+the multiplicand to get 6 × 8? The 8 stayed the same! Adding 1 more
+group of 8 makes the product bigger by 8, so 6 × 8 = 40 + 8 = 48.
+بلون 8 الـ عىل وحوط ،8 × 6 تحتها اكتب وبعدين ،40 = 8 × 5 اكتب 🎯
+ثابت؟ فضل اليل ومني اتغري اليل مني :واسأل أحمر
+🗣️ What if we add 1 to the multiplier instead? From 5 × 8 to 5 × 9, the
+5 stayed the same! So the product gets bigger by 5: 5 × 9 = 40 + 5 = 45.
+إن يشوفوا عشان )9 بقت 8( فيه المرضوب تغيري مع الفكرة نفس كرر 🎯
+.5 الـ هو دي المرة الثابت الرقم
+🗣️ Remember our golden trick: circle the number that stays the
+same! If the other number goes up by 1, add the circled number. If it
+goes down by 1, subtract the circled number!
+يرددوها منهم واطلب السبورة عىل للطرح الذهبية بالقاعدة اختم 🎯
+.معاك
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Equal Groups Visual Model (Plates & Oranges)
+)والربتقال األطباق( المتساوية المجموعات نموذج
+.ينقص أو هزييد اليل الرقم معرفة في يتلخبط الطالب ولما ،البرصي الفهم لرتسيخ الرشح بداية في نستخدمها؟ إمىت
+1. Identify the multiplicand as the number of groups (plates) and
+the multiplier as the items in each group (oranges). 2. Draw or
+imagine adding/removing 1 plate (changes product by the
+multiplier) or adding/removing 1 orange per plate (changes
+product by the multiplicand). 3. For commutative property, swap
+plates and oranges per plate to see the total stays identical.
+،األطباق عدد هو األول الرقم :وبرتقال كأطباق المسألة نتخيل أو برنسم
+اإلجمايل ،واحد طبق زودنا لو .طبق كل في الربتقال عدد هو التاني والرقم
+كل في برتقالة زودنا ولو .)فيه المرضوب( الواحد الطبق برتقال بمقدار يزيد
+األطباق عدد بدلنا ولو .)المرضوب( األطباق عدد بمقدار يزيد اإلجمايل ،طبق
+.هو ما زي بيفضل الناتج ،الربتقال بعدد
+⚡ Commutative Swap Method
+)اإلبدال خاصية( اإلبدال طريقة
+.معطاة حقيقة من رضب ناتج واستنتاج ،المتكافئة المسائل وتوصيل ،المتساوية المعادالت إكمال مسائل في نستخدمها؟ إمىت
+1. Look at both sides of the equals sign (=). 2. Identify the two
+factors on the complete side. 3. Fill in the missing factor on the
+other side by matching the unused number, keeping the product
+unchanged.
+في المرضوبني الرقمني ونشوف المعادلة في الكامل الطرف عىل بنبص
+،اتكتبش ما لسه اليل الرقم نفس هو التاني الطرف في الناقص والرقم ،بعض
+.الناتج بيغريش ما التبديل ألن
+⚡ The "Fixed Factor" Rule (+1 / -1 Neighbor Rule)١ بمقدار النقصان أو للزيادة "الثابت الرقم" قاعدة
+.___ - 9 × 6 = 8 × 6 زي المعادالت في الناقص العدد كتابة ومسائل )more than / less than( مسائل في نستخدمها؟ إمىت
+1. Compare the two multiplication expressions and circle the factor
+that stays the SAME (the fixed factor). 2. Check the factor that
+changed by 1 (increased by 1 or decreased by 1). 3. The product
+changes by the value of the FIXED factor (more if increased, less if
+decreased).
+،المسألتني في المتكرر الثابت الرقم عىل حوط :خطأ بدون للحل طريقة أرسع
+الرقم بمقدار زاد الناتج يبقى ١ زاد لو .١ نقص وال ١ زاد التاني الرقم وشوف
+.الثابت الرقم بمقدار قل الناتج يبقى ١ نقص ولو ،الثابت
+⚡ Fact-to-Fact Mental Stepping (Known Fact ± Constant)معروفة رضب حقيقة من الذهين القفز
+.الرسيع الذهين الحساب وفي "Use the properties of multiplication to find each result" مسائل في نستخدمها؟ إمىت
+1. Start from the given known product (e.g., 4 × 6 = 24). 2. Find
+which factor changed by 1 (or more) to reach the target
+expression. 3. Add or subtract the fixed factor to the known product
+to get the new answer mentally without starting from scratch.
+األول؛ من الجدول بنبدأ مش ،6 × 5 وعايز 24 = 6 × 4 زي جاهز ناتج مد ين لو
+24 من 6 بنطرح 6 × 3 عايز ولو .30 فتبقى 24 الـ عىل ونزودها 6 الـ بنثبت
+.18 فتبقى
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 7
+)Commutative Missing Factor( اإلبدال معادلة إكمال 💡
+Ex 1
+Write the missing number: ___ × 3 = 3 × 5 and 10 × ___
+= 8 × 10
+1. In ___ × 3 = 3 × 5, the number 3 is on both sides, so the missing
+factor is 5. 2. In 10 × ___ = 8 × 10, the number 10 is on both sides, so
+the missing factor is 8.
+Answer: 5 ; 8
+في الرقمني يطابق فقط ،الناتج يحسب محتاج مش إنه الطالب عىل أكد ⚠️
+.الطرفني
+)معطى ناتج عىل اإلبدال تطبيق( Therefore بـ الستنتاج 💡
+Ex 2
+4 × 5 = 20, Therefore: 5 × 4 = ___ | 9 × 8 = 72,
+Therefore: 8 × 9 = ___
+1. Since 5 × 4 has the same factors as 4 × 5 just switched, the product
+is still 20. 2. Since 8 × 9 has the same factors as 9 × 8 just switched,
+the product is still 72.
+Answer: 20 ; 72
+بننقل يعين ،"إذن / ذلك عىل ًوبنا" معناها Therefore كلمة فهمهم ⚠️
+.ًفور الناتج نفس
+المرضوب أو المرضوب بتغيري )more than( "بـ من أكرب" مقارنة 💡
+فيه
+Ex
+3
+7 × 4 is ___ more than 7 × 3 | 9 × 6 is ___ more than 8
+× 6
+1. In 7 × 4 vs 7 × 3, the fixed factor is 7 (multiplier went from 3 to 4,
++1), so it is 7 more. 2. In 9 × 6 vs 8 × 6, the fixed factor is 6
+(multiplicand went from 8 to 9, +1), so it is 6 more.
+Answer: 7 ; 6
+هو حوطه اليل الرقم المسألتني؛ في المتكرر الرقم يحوط الطالب خيل ⚠️
+!اإلجابة
+المرضوب أو المرضوب بتغيري )less than( "بـ من أقل" مقارنة 💡
+فيه
+Ex
+4
+7 × 6 is ___ less than 8 × 6 | 3 × 3 is ___ less than 3 ×
+4
+1. In 7 × 6 vs 8 × 6, the fixed factor is 6 (multiplicand dropped from 8
+to 7, -1), so it is 6 less. 2. In 3 × 3 vs 3 × 4, the fixed factor is 3
+(multiplier dropped from 4 to 3, -1), so it is 3 less.
+Answer: 6 ; 3
+.)6( الثابت بمقدار 6 × 8 من أصغر 6 × 7 :بالتاني األول بنقارن إننا نبههم ⚠️
+الثابت بالرقم )- أو +( التعديل معادلة إكمال 💡
+Ex 5
+6 × 8 = 6 × 9 - ___ and 5 × 10 = 5 × 9 + ___
+1. 6 × 8 has one less group of 6 than 6 × 9, so subtract the fixed factor
+6. 2. 5 × 10 has one more group of 5 than 5 × 9, so add the fixed factor
+5.
+Answer: 6 ; 5
+.5 أو 6 بدل 1 يكتبوا حذرهم المتحان؛ أفكار أهم من دي ⚠️
+اختيار( الثابت الرقم طرح أو إضافة بعد المفقود العامل إيجاد 💡
+)متعدد من
+Ex
+6
+4 × 8 + 4 = 4 × ___ and 4 × 8 - 4 = 4 × ___
+1. Adding 4 to 4 × 8 adds 1 more group of 4, so 8 groups become 9
+groups: 4 × 9. 2. Subtracting 4 from 4 × 8 removes 1 group of 4, so 8
+groups become 7 groups: 4 × 7.
+Answer: 9 ; 7
+"أربعة؟ كام بقوا ،واحدة 4 عليهم وزودت أربعات 8 عندي كان" :اسألهم ⚠️
+!9 :اإلجابةً
+ذهني مجاورة نواتج لحساب معطاة رضب حقيقة استخدام 💡
+Ex 7
+Given 4 × 6 = 24, use properties to find: 3 × 6, 4 × 7, and
+5 × 6.
+1. 3 × 6 is 6 less than 4 × 6 → 24 - 6 = 18. 2. 4 × 7 is 4 more than 4 × 6
+→ 24 + 4 = 28. 3. 5 × 6 is 6 more than 4 × 6 → 24 + 6 = 30.
+Answer: 18 ; 28 ; 30
+الثابت الرقم ننقص أو ونزود ،انطالق كنقطة 24 بنستخدم إننا لهم ارشح ⚠️
+.واحدة خطوة
+حقيقة من أقل أو أكرث( اليسار عىل المفقود التعبري إيجاد 💡
+)معطاة
+Ex
+8
+___ is 7 more than 5 × 7 | ___ is 4 less than 5 × 4 |
+___ × 3 is 8 less than 8 × 4
+1. "7 more than 5 × 7": keep 7 fixed, add 1 to 5 → 6 × 7. 2. "4 less than
+5 × 4": keep 4 fixed, subtract 1 from 5 → 4 × 4. 3. "___ × 3 is 8 less
+than 8 × 4": keep 8 fixed, 4 drops to 3 (-1), so missing number is 8 (8 ×
+3).
+Answer: 6 × 7 ; 4 × 4 ; 8
+هل بتخترب ألنها ًجد ذكية )is 8 less than 8 × 4 3 × ___( األخرية المسألة ⚠️
+.3 وبقت نقصت اليل هي 4 والـ الثابتة هي 8 الـ إن فهم الطالب
+Multi-step( واحدة مجموعة من بأكرت القفز :الكويز تحدي 💡
+)Jump
+Ex
+9
+15 less than 9 × 5 = ___
+1. Method A (Direct): 9 × 5 = 45, then 45 - 15 = 30. 2. Method B
+(Properties): 15 equals 3 groups of 5 (3 × 5). Removing 3 groups from
+9 × 5 leaves 6 × 5 = 30.
+Answer: 30 (or 6 × 5)
+= 15 - 45( األوىل بالطريقة حلوها لو ؛)20 ص( الكويز من تمزي مسألة دي ⚠️
+!عبقرية لفتة تبقى 6 لـ 9 من فتزنل خمسات 3 إنها وريتهم ولو ،صح )30
+
+Prepared by Mr. Ali Ashraf • Page 8
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Subtracting or adding 1 instead of the fixed factor (e.g., writing 6 × 8 = 6 × 9 - 1 instead of 6 × 9 - 6)
+الرقم هي اليل "الكاملة المجموعة" قيمة بنطرح إننا تنبههم الزم !8 = 1 - 9 عشان 1 يكتب ،___ - 9 × 6 = 8 × 6 يشوف لما :الثالث الصف في غلطة أشهر
+.الناتج من 1 بنطرح مش ،)6( الثابت
+⭐ Adding the numbers directly in 4 × 8 + 4 = 4 × ___ (writing 12 or 36 instead of 9)
+زودنا" معناها )4 +( إن لهم وضح !36 النهائي الناتج يكتب أو 12 = 4 + 8 بيجمع المترسع الطالب ،___ × 4 = 4 + 8 × 4 زي متعدد من الختيار أسئلة في
+.9 هو فالمفقود ،9 بقوا مجموعات 8 الـ يعين ،"4 الـ من واحدة مجموعة
+⭐ Missing expression on the LEFT side (e.g., "___ is 7 more than 5 × 7")
+،هو ما زي بيفضل )4 أو 7( الثابت الرقم إن يعرف الزم الطالب .is 4 less than 5 × 4 ___ أو ،is 7 more than 5 × 7 ___ :زي األول في تيجي النقط ساعات
+.)4 × 4 فيبقى( 1 يقل أو )7 × 6 فيبقى( 1 بزييد اليل هو التاني والرقم
+⭐ Multi-step jumps (e.g., "15 less than 9 × 5") or swapped factor order (e.g., "___ × 3 is 8 less than 8 × 4")
+مجموعات 3 نقصنا يعين 5 × 3 = 15( المسائل بعض في 1 من أكرت النقصان هنا ،"less than 9 × 5 15" أو "is 8 less than 8 × 4 ___" زي مسألة جاب لو
+.3 × 8 فتبقى 1 بمقدار 4 الـ بنقلل يبقى 8 بـ أقل عايز لو ،4 × 8 في وكمان .)30 = 5 × 6 فالناتج ،5 من
+⭐ Commutative disguise: comparing 5 × 6 and 6 × 5 (zero difference!)
+لو نقصان أو زيادة فيها مسألة كل فمش ،إبدايل الرضب ألن )0 الفرق( بالضبط متساوي الناتج ،"is ___ more than" وسأل 5 × 6 و 6 × 5 بني قارن لو
+.اتبدلوا نفسهم الرقمني
+✏️ Note: Circle the factor that stays the SAME—that fixed factor is ALWAYS the exact amount the product goes up or down when the other
+factor changes by 1!
+يحوط اتعود الطالب لو ."!بننقصه أو بزنوده اليل ده هو )الثابت( هو ما زي بيتكرر اليل الرقم" :للوالد واحدة جملة في كله ده الدرس رس ،عيل مسرت يا 💡
+.المجموعة قيمة بدل 1 هيكتب وال Multiplier والـ Multiplicand الـ بني هيتلخبط عمره ال ،األول الثابت الرقم عىل

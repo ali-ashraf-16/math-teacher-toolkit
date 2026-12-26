@@ -1,0 +1,74 @@
+{
+ "lesson_title_en": "What Makes 5? (Number Bonds of 5)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Color 1 circle out of 5, then count the rest to make 5.",
+   "answer_en": "1 and 4 make 5",
+   "caption_ar": "بنلون دائرة واحدة ونعد الدوائر الفاضية الباقية عشان نكمل 5.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 1,
+       "label": "Colored"
+      },
+      {
+       "count": 4,
+       "label": "Rest"
+      }
+     ],
+     "op": "none",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "We have 2 dots on the left of the card. Draw the missing dots on the right to make 5.",
+   "answer_en": "2 and 3 make 5",
+   "caption_ar": "مخطط الجزء والكل بيوضح إن الـ 5 بتتكون من 2 و 3.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Left",
+       "value": 2
+      },
+      {
+       "label": "Right",
+       "value": 3
+      }
+     ],
+     "total": 5,
+     "total_label": "Make 5"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "How many more balls do you need to make 5 if you already have 2?",
+   "answer_en": "Need 3 more balls",
+   "caption_ar": "إطار العشرة بيوضح إن الـ 2 محتاجة 3 كمان عشان تكمل 5.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      2
+     ],
+     "added": [
+      3
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete to make 5: Three and ___ make 5.",
+  "answer_en": "Two"
+ },
+ "teacher_tip_ar": "استخدم صوابع إيد واحدة دايماً: افتح الـ 5 صوابع، واثني الصوابع المكتوبة في المسألة، الباقي واقف هو الإجابة الصح!",
+ "misconception_ar": "الطلبة بتجمع الرقمين لما تشوف 'How many more' وتكتب 7 بدل ما تكمل للـ 5. علمهم يعدوا من بعد الرقم لحد 5."
+}

@@ -1,0 +1,212 @@
+Prepared by Mr. Ali Ashraf • Page 62
+CHAPTER 6 · ORGANIZING DATA
+Lesson 1
+Book pp. 146–152
+Using Tally Marks and Frequency Tables
+)Using Tally Marks and Frequency Tables( الت كرار و ج داول الت كرار تعلاما است خ دام
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+،بيلخبط العشوائي ّالع إن ونوريهم )التفاح ومني الموز بيحب مني( رسيع سؤال الفصل نسأل :)Tally Marks 1–10( 5 الـ حزمة ورشح العميل التمهيد .1 .1
+.الحزمة بيقفل والخامس واقفني 4 :منظمة خطوط فبنستخدم
+لعالمات )23 ،18 ،14 زي( األرقام نحول والعكس ،اآلحاد ثم بالخمسات ّبالع ألرقام العالمات نحول نتدرب :)Tally ↔ Number( التجاهني في التحويل .2 .2
+.وباقي خمسات بتقسيمها
+الـ مع )E(–)A( خانات نمأل ،)األلوان أو الحيوان حديقة حيوانات زي( بسيط استبيان نقرأ :)Direct Tables( أرقام جدول في وتفريغه العالمات جدول قراءة .3 .3
+.Most / Least / Same number / Total participants أسئلة عىل ونجاوب ،Total
+العنارص نعرف وإزاي ،)Other Colors أو Other Subjects زي( Other خانة فيها اليل الجداول نرشح :المتحاني والفخ "Other" في الفئات دمج فكرة .4 .4
+.فردية فئة كأكرب "Other" اختيار فخ من التحذير مع ،ونجمعها جواها المستخبية
+Rule & Core Focus
+Tally marks represent data in bundles of 5 (4 vertical lines and 1 diagonal slash across them). Count complete bundles by 5s,
+then count on by 1s for leftover marks. When a frequency table includes an "Other" category, add the counts of all unlisted
+items to find "Other", but always check individual items in the original tally table when finding the single greatest or least item.
+الخامس والخط )||||( واقفة خطوط 4 برنسم :البيانات ّوع لتسجيل رسيعة طريقة هي )Tally Marks( التكرار عالمات :مسرت يا إيه عىل نركز 🎯
+الجدول ًأحيان ،أرقام لجدول البيانات ننقل ولما .بالواحد نكمل وبعدين )...15 ،10 ،5( بالخمسات ّبنع ّنع لما ."5 من حزمة" فبتعمل ،بميل بيقفلهم
+."حاجة أقل" أو "حاجة أكرت" سؤال عىل بنجاوب وإحنا بالنا ناخد الزم وهنا ،"Other" اسمها خانة في حاجة من أكرت بيجمع
+📐 Bar Graph, Scale & Tally Marksالتكرار وعالمات والمقياس البياني الرسم
+0
+2
+4
+6
+8
+Red (4)
+Blue (8)
+Green (5)
+Tally Marks & Scale
+Red: |||| = 4
+Blue: ||||/ ||| = 8 (Most)
+Green: ||||/ = 5 (Halfway 4–6!)
+Key Words & Classroom Terms
+Tally marks — )ّالع رشط( التكرار عالمات
+5 يفضلوا عشان مايل برباط الحزمة بيقفل الخامس وقولهم رأسية خطوط 4 ارسم
+.بعض مع
+Data — المعلومات / البيانات
+.Data اسمها حوالينا أو صحابنا من بنجمعها إجابات أو أرقام أي
+Survey — رأي استطالع / استبيان
+.إجاباتهم ونسجل )إيه؟ لون بتحب :زي( واحد سؤال ناس مجموعة بنسأل يعين
+Table / Frequency Table — )البيانات / التكرار( جدول
+.سهلة تبقى القراءة عشان )Columns( وأعمدة )Rows( صفوف في منظم بيكون
+Total — الكيل المجموع
+.الستبيان في اليل الحاجات أو الناس كل عدد = Total :أكدهالهم
+Greatest (Most) / Least — األقل / األكرث / األكرب
+.least = fewest و ،greatest = most :األسئلة بكلمات اربطها
+Other (Subjects / Colors / Days) — )مجمعة فئات( أخرى
+اتجمعت لوحدها اسمها مكتبتش اليل التانية الحاجات كل" :معناها سحرية كلمة
+."هنا
+Same number — )متساويان( العدد نفس
+?Which two ... are liked by the same number :سؤال في بتيجي
+
+Prepared by Mr. Ali Ashraf • Page 63
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Imagine we want to know the favorite fruit in our class. If everyone
+shouts at once, we will lose count! That is why mathematicians use Tally
+Marks—lines that make data easy to count, record, and organize.
+.الفصل في حياتهم يلمس عميل بسؤال انتباههم بجذب ابدأ 🎯
+🗣️ Look at how we draw tally marks: one, two, three, four standing
+lines... and number five locks the gate with a diagonal line across them!
+That makes a bundle of 5.
+بصوت مايل بخط الخامس اقفل وبعدين 4 ،3 ،2 ،1 السبورة عىل ارسم 🎯
+.الحزمة شكل يثبت عشان ٍعا
+🗣️ Whenever you see a closed gate, don't count 1, 2, 3, 4, 5—just shout
+5! Let's try: two bundles and two extra lines. Count with me: 5, 10... 11,
+12!
+.الجداول في يدخلوا ما قبل األول بالخمسات ّالع عىل د ّبهم 🎯
+🗣️ Watch closely! Sometimes a table doesn't have enough space for
+every single item, so it puts the remaining items together in one group
+called "Other". Here, Music (5) and P.E. (10) go together into "Other
+Subjects", which equals 15.
+حط :السبورة عىل برصي تمثيل اعمل ،"Other" جدول ترشح لما 🎯
+.Other Subjects لخانة رايحني .P.E و Music من سهمني
+🗣️ Wait—careful! Is "Other Subjects" the favorite single subject
+because 15 is the biggest number? NO! "Other Subjects" is two subjects
+combined. To find the single most-liked subject, look back at the tally
+table: P.E. has 10, which is the greatest!
+.وتحدي حماس فيه بصوت المشهور للفخ نبههم هنا 🎯
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Skip-Counting by 5s + Counting On by 1s (Tally → Number)
+)أرقام إىل التكرار عالمات من للتحويل( اآلحاد ثم بالخمسات ّالع
+.التكرار جدول نمىل أو ليها المقابل الرقم نكتب وعايزين )Tally Marks( تكرار عالمات معانا يكون لما نستخدمها؟ إمىت
+1. Circle or point to each complete bundle of 5 (4 vertical lines + 1
+diagonal slash). 2. Skip-count by 5s: 5, 10, 15, 20... 3. Count on by
+1s for the remaining uncrossed vertical lines. 4. Write the final
+total number.
+كل( األول المقفولة الحزم يلمح بنخليه ،ويتلخبط خط خط يعد الطالب ما بدل
+للرشط بالواحد ّع يكمل وبعدين ...15 ،10 ،5 :بالخمسات ويعد )5 = حزمة
+وأضمن أرسع دي .13 = 3 + 10 = رشط 3 + حزمتني :ًمث .الباقية المفردة
+.طريقة
+⚡ Decomposing into 5s + Remainder (Number → Tally)
+)تكرار عالمات إىل أرقام من للتحويل( وباقي خمسات إىل العدد تجزئة
+.التكرار بعالمات نمثله وعايزين رقم معانا يكون لما نستخدمها؟ إمىت
+1. Break the number into groups of 5 plus the leftover (e.g., 18 = 5
++ 5 + 5 + 3). 2. Draw 4 vertical lines and slash the 5th line across
+them for each group of 5. 3. Draw the leftover single vertical lines
+(1 to 4 lines) without a slash. 4. Recount by 5s and 1s to verify.
+5 + 5 مخه في يقسمه :18 زي لرقم تكرار عالمات يرسم الطالب من نطلب لما
+)عليهم نايم والخامس واقفني 4 واحدة كل( مقفولة حزم 3 يرسم .3 + 5 +
+.يخلص ما بعد يراجع والزم .لوحدهم واقفني رشط 3 وبعدين
+⚡ Grouping Minor Categories into "Other"
+)Other( "أخرى" خانة في الصغرية الفئات تجميع
+.Other Subjects / Other Colors / Other Days / Other اسم تحت عنرص من أكرت يدمج التكرار جدول لما نستخدمها؟ إمىت
+1. Compare the categories in the Tally Table with the rows/columns
+in the Frequency Table. 2. Identify which categories are missing
+from the Frequency Table (they belong to "Other"). 3. Convert each
+missing category's tally marks into a number. 4. Add those numbers
+together to get the value for "Other".
+،شاحنة ،موتوسيكل ،أتوبيس ،سيارات :ًمث( حاجات 6 فيه العالمات جدول لو
+:Other اسمها خانة منهم بس خانات 4 فيه األرقام وجدول )رشطة ،تاكيس
+نحول .Other خانة جوه اتجمعوا كلهم الرشطة + التاكيس + الشاحنة يبقى
+.سوا ونجمعهم لرقم واحدة كل
+⚡ Total Calculation & Two-Way Verification
+)Total & Cross-Check( العكيس والتحقق المجموع حساب
+.ّع غلطة مفيش إن نتأكد وعايزين الستبيان في المشاركني عدد مننا يتطلب أو جدول أي في Total الـ خانة نمىل لما نستخدمها؟ إمىت
+1. Add all individual category frequencies (including "Other" if
+present) to fill the Total cell. 2. Double-check by counting all tally
+bundles and single marks across the entire first table. 3. Both
+totals MUST match.
+هو اليل( Total الـ نجيب عشان كلها األرقام نجمع ،الجدول خانات نمأل ما بعد
+،ّع غلطة مفيش إن نتأكد وعشان .)الستبيان في المشاركني عدد نفسه
+.بالظبط المجموع نفس يطلعوا الزم كلهم؛ األول الجدول في اليل الحزم نجمع
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 64
+)10 من أكرب( رقم إىل التكرار عالمات تحويل 💡
+Ex 1
+Write the number represented by: 3 bundles of 5 and 2
+single lines.
+1. Skip-count the 3 bundles of 5: 5, 10, 15. 2. Count on 2 single lines:
+16, 17.
+Answer: 17
+األول في الرصاص بالقلم مقفولة حزمة كل فوق 5 رقم يحطوا خليهم ⚠️
+.يتعودوا ما لحد
+)الباقية 4 الـ حالة( التكرار بعالمات بعينيه رقم تمثيل 💡
+Ex 2
+Represent the number 19 using tally marks.
+1. Break 19 into 5s: 19 = 5 + 5 + 5 + 4. 2. Draw 3 closed bundles of 5. 3.
+Draw 4 vertical lines without a slash.
+Answer: 3 bundles of 5 + 4 single lines (||||)
+وال مفتوحة خطوط 4 هيسيب الطالب هل بيخترب عشان مهم 19 الرقم ⚠️
+.بالغلط ويقفلهم هيغلط
+المجموع + مبارش أرقام لجدول عالمات جدول من البيانات نقل 💡Ex 3
+Sara recorded zoo animals: Monkey (12), Lion (6), Giraffe
+(9), Other Animals (3). Fill (A)–(E) including Total,
+then find the greatest and least.
+1. Count each animal's tally marks: 12, 6, 9, 3. 2. Add all numbers for
+Total: 12 + 6 + 9 + 3 = 30. 3. Compare individual numbers: 12 is
+greatest, 3 is least.
+Answer: (A) Monkey = 12, (B) Lion = 6, (C) Giraffe = 9, (D) Other
+= 3, (E) Total = 30. Greatest: Monkey (12). Least: Other
+Animals (3).
+!تاني العمود نجمع إزاي؟ نتأكد ،ًإجما حيوان 30 شافت سارة لو :اسألهم ⚠️
+)4 مثال( واألقل األكرث فخ + Other خانة في فئات دمج 💡
+Ex 4
+Tally table shows: Math (7), English (8), Arabic (6), Art
+(4), Music (5), P.E. (10). Summary table lists: Math,
+English, Arabic, Art, Other Subjects, Total. Find Other
+Subjects, Total, most-liked, and least-liked subject.
+1. Identify unlisted subjects: Music (5) and P.E. (10). 2. Add them for
+Other Subjects: 5 + 10 = 15. 3. Total = 7 + 8 + 6 + 4 + 15 = 40. 4. For
+most/least single subject, compare the 6 original subjects (7, 8, 6, 4,
+5, 10): P.E. (10) is most, Art (4) is least.
+Answer: Other Subjects = 5 + 10 = 15. Total = 7 + 8 + 6 + 4 + 15
+= 40. Most liked subject: P.E. (10). Least liked: Art (4).
+ده 15 إن وأكد زيادة دقيقتني عنده و ّف .كله الدرس في مثال أهم ده ⚠️
+.واحدة مادة مش مادتني مجموع
+محمود تمرين( المتساوية الفئات وإيجاد "Other" معىن تفسري 💡
+)ومريم
+Ex
+5
+Mahmoud's tally table has Purple, Blue, Brown, Gray, Red.
+His frequency table has Purple, Blue, Brown, Other Colors,
+Total. Answer: What does "Other Colors" mean? Which
+two colors are liked by the same number of friends? How
+many friends participated?
+1. Compare both tables: Gray and Red are missing from the second
+table, so "Other Colors" means Gray and Red. 2. Check all 5 original
+tally counts to spot any two equal numbers. 3. Add all 5 counts (or use
+Total) to find how many friends participated.
+Answer: "Other Colors" means Gray and Red combined. Total
+friends = sum of all 5 colors. Equal colors = compare original
+tally counts.
+،Total الـ خانة نفسه هو "?How many participated" سؤال إن دربهم ⚠️
+اتجمعت اليل الحاجات أسماء إجابته "?What does Other mean" وسؤال
+.جواها
+
+Prepared by Mr. Ali Ashraf • Page 65
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The "Other" Category Trap in Most/Least Questions (Example 4, p. 149)
+مفضلة مادة أي" :يسأل لما .)P.E. = 10 و Music = 5 بتضم ألنها( 15 مجموعها طلع Other Subjects خانة ،)149 صفحة( 4 مثال في !الدرس في فخ أشهر
+مجموع دي ،واحدة مادة مش Other Subjects :غلط ده !رقم أكرب 15 عشان Other Subjects ويقول األرقام جدول عىل بيبص المترسع الطالب "أكرت؟
+!األقل هي Art = 4 و ،األكرب هي P.E. = 10 :الفردية المواد ونقارن األصيل العالمات لجدول نرجع الصح اإلجابة .مادتني
+⭐ Explaining What "Other" Stands For (p. 151)
+ويكتب الجدولني يقارن الزم الطالب "?What does Other Colors mean in the table" :مبارش سؤال يسأل ممكن ،)151 صفحة( لأللوان محمود جدول في
+!رقمهم يكتب بس مش ،)Gray and Red( التاني الجدول من اختفت اليل األلوان أسماء
+⭐ Drawing 5 Vertical Lines + 1 Slash (= 6 instead of 5!)
+الحزمة إن نأكد الزم !مايل سادس خط وعليهم واقفني خطوط 5 عن عبارة الحزمة إن بيفتكروا أو )الخامس( المايل الخط يعدوا بينسوا الطالب من كتري
+.بالميل/بالعرض بيقفلهم اليل هو والخامس )||||( واقفني أربعة :5 بعضها عىل كلها
+⭐ "How many students/friends participated?" = Total
+أو "?How many students are in Ahmed's class" :المسألة آخر في يسأل ًوأحيان ،Total يقول ًأحيان :مختلفة بصيغ المشاركني عدد عن بيسأل الكتاب
+.)Total( التكرارات كل مجموع هي اإلجابة إن يعرف الشاطر الطالب ."?How many friends participated in the survey"
+⭐ Finding Two Categories with the Same Number (Equal Frequencies)
+الزم الطالب هنا "?Which two colors/days are liked by the same number of friends" :بيسأل ،)152–151 صفحة( ومريم محمود استبيان زي أسئلة في
+!Other جوه استخبوا اليل من فئة وال ظاهرتني فئتني بني التساوي هل يتأكد عشان األصيل العالمات جدول يراجع
+✏️ Note: Bundle every 5 tallies to count fast, and never let an "Other" group fool you—always check the original tally table before picking the
+single most or least popular item!
+تنفع — حاجة من أكرت فيه كيس إنها ًدايم افتكر ،"Other" اسمها خانة شفت ولو .برسعة ّنع عشان واحدة حزمة في 5 كل بتجمع التكرار عالمات 💡
+!األصيل العالمات جدول عىل بص ارجع محبوبة؛ واحدة حاجة أكرت عن يسألك لما تختارها إوعى لكن ،Total الـ في

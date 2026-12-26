@@ -1,0 +1,95 @@
+{
+ "lesson_title_en": "Numbers Bigger Than 100: Number Line & Comparing",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Complete the number line: 775, 780, ___, ___, 795",
+   "answer_en": "785, 790 (Scale is +5)",
+   "caption_ar": "كل قفزة بـ 5 عشان نوصل للأرقام الناقصة بسهولة.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 770,
+     "end": 800,
+     "step": 5,
+     "jumps": [
+      [
+       775,
+       780
+      ],
+      [
+       780,
+       785
+      ],
+      [
+       785,
+       790
+      ]
+     ],
+     "marks": [
+      775,
+      780,
+      785,
+      790,
+      795
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Point A is 1 small tick after 330. Each big jump is 10 divided into 10 equal parts. Find Point A.",
+   "answer_en": "Point A = 331",
+   "caption_ar": "لما القفزة الكبيرة بـ 10، كل شرطة صغيرة قيمتها 1.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 330,
+     "end": 350,
+     "step": 1,
+     "jumps": [
+      [
+       330,
+       331
+      ]
+     ],
+     "marks": [
+      330,
+      331,
+      340,
+      350
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Complete: 570 is the number that is 30 less than ___",
+   "answer_en": "600",
+   "caption_ar": "النموذج الشريطي بيوضح إننا بنجمع عشان نجيب العدد الأصلي الكبير.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "570",
+       "value": 570
+      },
+      {
+       "label": "30",
+       "value": 30
+      }
+     ],
+     "total": null,
+     "total_label": "?"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: 970 is the number that is 30 less than ___",
+  "answer_en": "1,000"
+ },
+ "teacher_tip_ar": "اسأل دايماً: القفزة الكبيرة بكام؟ وبعدها قسمها على 10 عشان تعرف قيمة الشرطة الصغيرة بسهولة قبل ما تحل.",
+ "misconception_ar": "الطلبة بتفتكر 'less than' طرح علطول، وبتغلط في الصيغة المعكوسة. علمهم يرسموا نموذج شريطي لتحديد الكل والجزء."
+}

@@ -1,0 +1,223 @@
+Prepared by Mr. Ali Ashraf • Page 51
+CHAPTER 5 · UNITS OF LENGTH
+Lessons 4 & 5
+Book pp. 130–139
+How to Draw a Straight Line & Calculating Lengths
+How to Draw a Straight Line &( الأ طوال بوحسا لمست ق ي م
+ا الخ ط رسم :)5 & 4 الدروس( الخ امس الف صل
+)Calculating Lengths
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الثالثة المسطرة استخدام خطوات األوالد ونع ّم ،المستقيم وغري )Straight line( المستقيم الخط بني بالفرق نبدأ :)األسايس والرسم التميزي( 1 الخطوة .1
+.cm 10 و cm 3 مثل الكامل بالسنتيمرت أطوال لرسم )النقطتني توصيل ،الطول عند نهاية نقطة ،الصفر عند بداية نقطة(
+السحرية الحيلة نع ّمهم ثم ،السنتيمرت بعد الصغرية الرشط عىل ّبالع )cm, 6 mm 3( مركبة أطوال لرسم ننتقل :)والتحويل بالملليمرت الرسم( 2 الخطوة .2
+.)mm = 3 cm, 6 mm 36 :ًمث( الرسم قبل mm و cm إىل mm بالـ طول أي لتحويل
+ثم البسيط والطرح بالجمع ونبدأ ،"الملليمرت مع والملليمرت ،السنتيمرت مع السنتيمرت" :الذهبية القاعدة نرشح :)الوحدة نفس - األطوال حساب( 3 الخطوة .3
+.)mm + 2 cm, 5 mm 4 مثل( المعكوس الرتتيب ذات المسائل
+،)cm, 8 mm - 8 mm = 3 cm 3( خالص الوحدة نمسح ،صفر طلع وحدة طرح ناتج لو )أ( :مهمتني تكتني عىل نركز :)المتقدم والجمع الطرح أرسار( 4 الخطوة .4
+.)cm, 3 mm + 7 mm = 18 cm 17 مثل( cm 1 لـ يتحول ،10 وصل mm الـ مجموع لو )ب(
+إليجاد الصغري ناقص الكبري ونطرح ،نقارنهم بعدين ،األول خط كل أجزاء نجمع( ألجزاء المقسمة الخطوط بمسائل نختم :)مجزأين خطني مقارنة( 5 الخطوة .5
+.)الفرق
+Rule & Core Focus
+1. To draw a straight line: align the 0 mark with the starting dot, mark the ending dot at the target length, and connect them
+along the ruler's straight edge (convert mm > 10 into cm, mm first). 2. To calculate lengths: add or subtract only the same units
+(cm with cm, mm with mm). If a unit becomes 0 after subtraction, do not write that unit. If mm reaches 10, regroup 10 mm = 1
+cm.
+36 زي( بس بالملليمرت الطول ولو ،المسطرة طرف مش الصفر عالمة من نبدأ :الرسم في )1( :للدرس ذهبيتان قاعدتان :مسرت يا إيه عىل نركز 🎯
+نمسحها الطرح في صفر طلعت وحدة ولو — الملليمرت مع والملليمرت ،السنتيمرت مع السنتيمرت :الحساب في mm. (2) و cm لـ األول نقسمه )mm
+!cm 1 لـ بيتحول 10 وصل mm الـ ولو ،ومكتبهاش
+📐 Measuring Length & Broken-Ruler Trickالمكسورة المسطرة وتريكة بالمسطرة الطول قياس
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+Pencil starts at 0 → Length = 7 cm
+!Broken Ruler Trap ⚠️
+From 2 to 9 → 9 − 2 = 7 cm
+!m = 100 cm | 1 cm = 10 mm | Always align at 0 (or Subtract End − Start) 1
+Key Words & Classroom Terms
+Straight line — )ثنيات أو انحناءات بدون( مستقيم خط
+"!No curves, no bends" :الكراسة أو المسطرة بحافة اربطها
+Non-straight line — )متعرج أو منحين( مستقيم غري خط
+.Non-straight و Straight بني ًفور يفرقوا عشان زجزاج أو موجة حركة بإيدك اعمل
+Straight edge — للمسطرة المستقيمة الحافة
+.)رسم( Drawing و )قياس( Measuring :وظيفتني لها المسطرة إن نبه
+Starting point / Ending point — النهاية نقطة / البداية نقطة
+.البالستيك المسطرة طرف مش 0 الـ عالمة عند البداية نقطة ًدائم
+Centimeter (cm) / Millimeter (mm) — ملليمرت / )cm( سنتيمرت
+)mm(
+.mm الـ هي المسطرة أرقام بني الصغرية الرشط وإن ،cm = 10 mm 1 إن فكرهم
+Difference / By how much — )الزيادة مقدار( الفرق
+ناقص الكبري :طرح معناها ،"by how much" أو "difference" يشوفوا ما أول
+.الصغري
+
+Prepared by Mr. Ali Ashraf • Page 52
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at these two lines on the board. A straight line has NO curves
+and NO bends. We use the ruler's straight edge to draw it.
+وخط بالمسطرة مستقيم خط ارسم :السبورة عىل رسيعة بمقارنة ًابد 🎯
+.الفرق إيه واسألهم بإيدك متعرج تاني
+🗣️ Step 1: Draw a starting dot and put the 0 mark on it. Step 2: Find 3
+cm and draw the ending dot. Step 3: Hold the ruler firmly and connect
+the two dots!
+مش البداية هو الصفر إن وركز بوضوح الثالثة الرسم خطوات ارشح 🎯
+.المسطرة طرف
+🗣️ How do we draw 36 mm? Remember: 10 mm = 1 cm! So 36 mm is 3
+cm and 6 mm. Count to 3 cm, then count 6 tiny marks!
+mm بالـ رقم يالقوا لما الرسم قبل الرسيعة التحويل حركة علمهم 🎯
+.فقط
+🗣️ When we calculate lengths, cm goes with cm, and mm goes with
+mm. Look: 7 cm, 3 mm + 2 mm. Only the mm changes! That gives 7 cm,
+5 mm.
+cm للـ لون( السبورة عىل لو ني استخدم ،والطرح الجمع بترشح وانت 🎯
+.ببعض المتشابهة الوحدات يربطوا عشان )mm للـ ولون
+🗣️ Watch out! In 3 cm, 8 mm - 8 mm, the millimeters become zero. Do
+we write 0 mm? No! We drop it and write only 3 cm.
+المتحانات في بتيجي ًدايم ألنها الطرح في الصفر قاعدة عىل شدد 🎯
+.و الختيارات
+🗣️ To find the difference between Line A and Line B, always put the
+longer length FIRST, then subtract the shorter length!
+"األول الكبري الطول" جملة يكتبوا علمهم ،خطني مقارنة مسائل في 🎯
+.يطرحوا ما قبل
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Two-Point Ruler Method (Drawing Straight Lines)
+)مستقيم خط لرسم( والمسطرة النقطتني طريقة
+.)mm 36( فقط بالملليمرت أو ،)cm, 6 mm 3( المركب أو ،)cm 3( الكامل بالسنتيمرت سواء مستقيم خط أي رسم عند ُستخدم نستخدمها؟ إمىت
+1. Draw a starting dot and align the 0 mark of the ruler with it. 2.
+Find the target length on the ruler (convert mm to cm, mm if
+needed, e.g., 36 mm = 3 cm, 6 mm) and draw an ending dot. 3. Hold
+the ruler firmly and connect the two dots along the straight edge.
+نحدد وبعدين ،)المسطرة طرف مش( الصفر رشطة عند البداية نقطة نحط
+cm العرشات :األول نحولها بالملليمرت ولو( المطلوب الطول عند النهاية نقطة
+بخط النقطتني ونوصل كويس المسطرة نثبت اآلخر وفي ،)mm واآلحاد
+.مستقيم
+⚡ Same-Unit Grouping Method (cm with cm, mm with mm)
+)العمودي/األفقي والطرح الجمع( المتشابهة الوحدات تجميع طريقة
+.)mm + cm, mm :مثل( معكوس الرتتيب لو حىت ،الطرح أو الجمع في مركب طول أي لحساب األساسية الطريقة نستخدمها؟ إمىت
+1. Underline or circle the 'cm' numbers together, and the 'mm'
+numbers together. 2. Add or subtract 'cm' with 'cm', and 'mm' with
+'mm' separately. 3. Apply two checks: (a) If a unit equals 0 after
+subtraction, drop that unit completely. (b) If mm reaches 10 or
+more in addition, convert 10 mm into 1 cm and add it to the cm
+total.
+وحدة ولو .الملليمرت مع والملليمرت ،السنتيمرت مع السنتيمرت نطرح أو نجمع
+cm, 8 mm - 8 3 زي( خالص ومكتبهاش نمسحها الطرح في صفر طلع ناتجها
+عىل ونزوده cm 1 لـ نحوله ،10 وصل mm الـ مجموع ولو .)mm = 3 cm
+.السنتيمرتات
+⚡ Tens-and-Ones Split / Conversion Method (1 cm = 10 mm)
+)cm = 10 mm 1( والمقارنة للرسم التحويل طريقة
+.والمقارنة التحويل أسئلة في أو )mm 76 أو mm 36 مثل( فقط بالملليمرت معطى خط رسم عند ُستخدم نستخدمها؟ إمىت
+1. For a two-digit millimeter number (e.g., 54 mm), split it into tens
+and ones: 50 mm + 4 mm. 2. Convert tens of mm into cm (50 mm =
+5 cm), keeping ones as mm (4 mm) -> 5 cm, 4 mm. 3. To convert
+back to mm only, multiply cm by 10 (or put a zero) and add mm
+(e.g., 2 cm = 20 mm).
+cm الـ هو العرشات رقم :وآحاد لعرشات نقسمه رقمني من ملليمرتات عدد أي
+عايزين لو والعكس .)mm = 6 cm, 8 mm 68 ًمث( mm الـ هو اآلحاد ورقم
+.)cm = 20 mm 2( الرقم جنب صفر نحط mm لـ cm من نحول
+⚡ Segment Sum & Greater-First Subtraction Methodالفرق وحساب مجزأين خطني مقارنة طريقة
+.)Compare الـ ومسائل Example 3( ألجزاء مقسمني خطني بني المقارنة مسائل في ُستخدم نستخدمها؟ إمىت
+1. Add the labeled parts of Line 1 to find its total length. 2. Add the
+labeled parts of Line 2 to find its total length. 3. Compare cm first
+(then mm if cm are equal) to identify the longer line. 4. Put the
+GREATER length first, then subtract the SHORTER length to find 'by
+how much' longer.
+نقارن بعدين ،الكيل طوله نعرف عشان لوحده خط كل أجزاء نجمع األول
+الفرق نجيب نيجي ولما .)الملليمرتات نقارن بعض قد ولو( األول السنتيمرتات
+.الصغري الطول ناقص األول الكبري الطول نكتب الزم ،)by how much(
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 53
+)الرسم قبل التحويل( فقط بالملليمرت معطى خط رسم :1 فكرة 💡Ex 1
+Use a ruler to draw a straight line of length 36 mm.
+1. Split 36 mm into tens and ones: 30 mm + 6 mm = 3 cm, 6 mm. 2.
+Put a starting dot at 0 on the ruler. 3. Find 3 cm, count 6 small mm
+marks past 3 (1 mark past 3.5), put the ending dot, and connect.
+Answer: Line of length 3 cm, 6 mm
+mm = 3 36( الرصاص بالقلم المسألة فوق الرقم يح ّل الطالب من اطلب ⚠️
+!المسطرة يمسك ما قبل )cm, 6 mm
+)ًأو المفردة الوحدة( معكوسة بوحدات جمع :2 فكرة 💡
+Ex 2
+Calculate: 4 mm + 2 cm, 5 mm = ......
+1. Match same units: only mm appears twice (4 mm and 5 mm). 2. Add
+mm + mm: 4 mm + 5 mm = 9 mm. 3. Keep the 2 cm as it is -> 2 cm, 9
+mm.
+Answer: 2 cm, 9 mm
+.األول mm والـ mm الـ تحت خط يحطوا خليهم !2 + 4 يجمعوش ما نبههم ⚠️
+)السنتيمرت تعديل( 10 يوصل لما mm الـ تجميع :3 فكرة 💡
+Ex 3
+Complete: 17 cm, 3 mm + 7 mm = ......
+1. Add mm + mm: 3 mm + 7 mm = 10 mm. 2. Convert 10 mm = 1 cm.
+3. Add 17 cm + 1 cm = 18 cm.
+Answer: 18 cm
+cm, 17 نكتب ينفع هل" :الفصل اسأل ؛135 ص في التحدي مسألة دي ⚠️
+.mm = 1 cm 10 إن يفتكروا وخليهم "؟10 mm
+صفر يساوي الطرح ناتج لما الوحدة اختفاء :4 فكرة 💡
+Ex 4
+Complete: 6 cm, 9 mm - 6 cm = ......
+1. Subtract cm - cm: 6 cm - 6 cm = 0 cm. 2. Since the cm result is 0,
+do not write 'cm'. 3. Keep the remaining 9 mm -> 9 mm.
+Answer: 9 mm
+cm, 8 mm - 8 mm = 3 مثل( صفر بقى اليل هو mm الـ لو الفكرة نفس ⚠️
+!الوحدة اسم بيمسح الصفر .)3 cm
+)Quiz #4( لجزأين مقسم خط طول حساب :5 فكرة 💡
+Ex 5
+Find the total length of a line made of two parts: 1 cm
+and 3 cm, 4 mm.
+1. Write the addition: 1 cm + 3 cm, 4 mm. 2. Add cm + cm: 1 cm + 3 cm
+= 4 cm. 3. Keep the 4 mm -> 4 cm, 4 mm.
+Answer: 4 cm, 4 mm
+.اإلجابة يختاروا ما قبل الخط عىل المكتوبة األجزاء كل بيجمعوا إنهم تأكد ⚠️
+)Example 3( الفرق وحساب مركبني خطني مقارنة :6 فكرة 💡
+Ex 6
+Line A has parts 3 cm and 2 cm. Line B has parts 4 cm
+and 1 cm, 7 mm. Which line is longer, and by how much?
+1. Length of Line A = 3 cm + 2 cm = 5 cm. 2. Length of Line B = 4 cm +
+1 cm, 7 mm = 5 cm, 7 mm. 3. Compare: 5 cm, 7 mm > 5 cm, so Line B
+is longer. 4. Difference (greater first): 5 cm, 7 mm - 5 cm = 7 mm.
+Answer: Line B is longer by 7 mm.
+الكبري يطرحوا وبعدين ،األول اسمه جنب خط كل طول يكتبوا خ ّيهم ⚠️
+.الصغري ناقص
+)Matching( التبسيط بعد المتساوية األطوال توصيل :7 فكرة 💡
+Ex 7
+Match the equal lengths: (9 cm, 8 mm - 2 cm) and (10
+cm + 2 cm, 7 mm).
+1. Solve each expression first: 9 cm, 8 mm - 2 cm = 7 cm, 8 mm. 2.
+Solve the second: 10 cm + 2 cm, 7 mm = 12 cm, 7 mm. 3. Match each
+simplified result to its equal length in the other column.
+Answer: 7 cm, 8 mm (matches 9 cm, 8 mm - 2 cm) and 12 cm,
+7 mm (matches 10 cm + 2 cm, 7 mm)
+األول فوقها الناتج ويكتبوا المسألة يح ّوا الزم !بالنظر التوصيل ممنوع ⚠️
+.يوصلوا ما قبل
+
+Prepared by Mr. Ali Ashraf • Page 54
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Starting at the plastic edge of the ruler instead of the 0 mark
+المسطرة ولو ،0 عالمة من ًدايم البداية إن نأكد الزم !0 الـ رشطة عند مش البالستيك المسطرة حافة عند البداية نقطة وضع هي الطلبة عند غلطة أشهر
+.النهاية من البداية بنطرح 0 من بادئة مش الرسمة أو مكسورة
+⭐ Writing '0 cm' or '0 mm' when a unit cancels out to zero in subtraction
+طرح ناتج لو :الرصيحة الكتاب قاعدة .)cm, 9 mm 0( أو )cm, 0 mm 3( بيكتب ساعات الطالب ،)cm, 9 mm - 6 cm 6( أو )cm, 8 mm - 8 mm 3( مثل الطرح في
+.mm 9 أو cm 3 الصحيح الناتج !خالص دي الوحدة نكتبش ما ،صفر طلع وحدة
+⭐ Hidden regrouping when millimeters add up to 10 mm (17 cm, 3 mm + 7 mm)
+mm = 1 10 كل إن بينىس )cm, 10 mm 17( ويسيبها بس mm الـ بيجمع اليل الطالب .)cm, 3 mm + 7 mm 17( :ًجد ذكية مسألة موجودة 135 صفحة في
+.cm 18 يبقى النهائي فالناتج ،mm + 7 mm = 10 mm = 1 cm 3 إن الصح !cm
+⭐ Reversed unit order (e.g., 4 mm + 2 cm, 5 mm or 5 cm + 3 cm, 4 mm)
+نع ّم :الحل !cm 2 مع mm 4 يجمع ممكن المترسع الطالب .)cm + 3 cm, 4 mm 5( أو )mm + 2 cm, 5 mm 4( :زي ،الفهم الختبار الرتتيب بيعكس الكتاب
+.يجمع ما قبل )mm مع mm( الوحدة نفس عىل يد ّر الطالب
+⭐ Subtracting in the wrong order when finding the difference between two lines
+كان لو حىت التاني ناقص المسألة في األول الرقم بيكتب ساعات الطالب ،)?What is the difference / Which is longer, and by how much( مسائل في
+.الطرح في األول بيتكتب الكبري إن ًدايم ننبههم الزم !أصغر
+⭐ Spiral review items in Sheet 13 (suitable unit for an ant = mm, and bar graph completion)
+)mm = النملة طول مثل( المناسبة القياس وحدة أسئلة مع تراكمية كمراجعة )Favorite Animal( وجدول بياني رسم مسألة في ،)138 ص( Sheet 13 في
+.رسيعة مراجعة مع الجديد الدرس بيجمع الشيت إن الطلبة نجهز ؛)cm = 20 mm 2( والتحويل
+✏️ Note: Draw from the 0 mark, calculate cm with cm and mm with mm, drop any unit that becomes 0, and trade every 10 mm for 1 cm!
+الملليمرت ولو ،نمسحها صفر بقت وحدة ولو — أختها مع وحدة كل ونطرح نجمع الحساب وفي ،بالملليمرت ّونن الصفر من نبدأ الرسم في :أبطال يا 💡
+!جديد سنتيمرت يبقى 10 وصل

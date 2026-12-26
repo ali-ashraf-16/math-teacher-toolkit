@@ -1,0 +1,60 @@
+{
+ "lesson_title_en": "Time and Duration",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Doaa woke up at 7:00 and had breakfast at 7:30. How many minutes passed?",
+   "answer_en": "30 minutes",
+   "caption_ar": "بنعد بالخمسات مع اتجاه عقارب الساعة من 12 لحد 6 عشان نجيب المدة",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "7:00",
+     "end": "7:30"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "The time now is 4:00. Determine the time 20 minutes before.",
+   "answer_en": "3:40",
+   "caption_ar": "لما نرجع بالوقت لورا، عقرب الساعات كمان بيرجع ساعة كاملة لورا",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "3:40",
+     "end": "4:00"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Complete: 1 hour and 25 minutes = ___ minutes.",
+   "answer_en": "85 minutes",
+   "caption_ar": "بنفك الساعة لـ 60 دقيقة ونجمع عليها الدقائق الباقية عشان نحول",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "1 hr (60m)",
+       "value": 60
+      },
+      {
+       "label": "25 min",
+       "value": 25
+      }
+     ],
+     "total": 85,
+     "total_label": "Total Min"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "The clock shows 6:00. What was the time 15 minutes before?",
+  "answer_en": "5:45"
+ },
+ "teacher_tip_ar": "ارسم ساعة كرتون في الفصل وخلي الولاد يحركوا العقارب بإيديهم عشان يستوعبوا حركة عقرب الساعات لورا لما نرجع بالزمن.",
+ "misconception_ar": "الطلبة بتفتكر إن 20 دقيقة قبل 4:00 هي 4:40، فكرهم إننا بنرجع بالزمن لورا فالساعة بتقل لـ 3."
+}

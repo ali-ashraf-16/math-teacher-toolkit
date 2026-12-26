@@ -1,0 +1,107 @@
+{
+ "lesson_title_en": "Calculating with Three Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 8",
+   "problem_en": "There were 7 people on the bus. 4 people got off, then 3 people got on. How many people are on the bus now?",
+   "answer_en": "6 people",
+   "caption_ar": "بنقف عند 7 ونرجع 4 خطوات للشمال بعدين نطلع 3 خطوات لليمين",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 10,
+     "step": 1,
+     "jumps": [
+      [
+       7,
+       3
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "marks": [
+      7,
+      3,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Calculate: 3 + 5 - 7 = ...",
+   "answer_en": "1",
+   "caption_ar": "بنرسم 3 دواير ونزود عليهم 5 وبعدين نشطب على 7 يتبقى 1 بس",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 3,
+       "label": "Start"
+      },
+      {
+       "count": 5,
+       "label": "Added"
+      }
+     ],
+     "op": "+",
+     "crossed": 7
+    }
+   }
+  },
+  {
+   "ex": "Ex 1",
+   "problem_en": "Calculate using the bracket method: 10 - 3 + 1 = ...",
+   "answer_en": "8",
+   "caption_ar": "دايماً بنبدأ من الشمال لليمين بنطرح أول رقمين ونجمع الناتج مع الرقم التالت",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "10 - 3 + 1 = ?",
+      " (10 - 3) + 1",
+      "    7 + 1 = 8"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Solve using the cancel-out shortcut: 4 + 6 - 6 = ...",
+   "answer_en": "4",
+   "caption_ar": "لو زودنا 6 ونقصنا نفس الـ 6 كأننا معملناش حاجة وبنرجع للرقم الأصلي 4",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 12,
+     "step": 2,
+     "jumps": [
+      [
+       4,
+       10
+      ],
+      [
+       10,
+       4
+      ]
+     ],
+     "marks": [
+      4,
+      10
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 8 birds on a tree. 5 fly away, then 4 more birds arrive. How many birds are on the tree now?",
+  "answer_en": "7 birds"
+ },
+ "teacher_tip_ar": "عود أولادك يرسموا قوس تحت أول رقمين ويكتبوا الناتج المؤقت تحتهم عشان ميتلخبطوش وهما بيكملوا المسألة.",
+ "misconception_ar": "الطلبة بتجمع الأول عشان أسهل (زي 4+3 في 10-4+3). فكرهم دايماً نمشي بالترتيب من الشمال لليمين زي الإنجليزي."
+}

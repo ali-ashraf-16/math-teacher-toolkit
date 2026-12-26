@@ -1,0 +1,270 @@
+Prepared by Mr. Ali Ashraf • Page 66
+CHAPTER 6 · ORGANIZING DATA
+Lessons 2 & 3
+Book pp. 153–161
+Reading & Drawing Bar Graphs (Scale, Axes &
+Interpretation)
+الج د يد جلمن ه
+ا( ي
+ئ
+الاب ت دا ثالث ال فللص — )Bar Graphs( ةب الأ عمد ي
+ن
+الب يا التمث يل ورسم ةق راء :)السادس الف صل( 3 و 2 يدرس حض ير
+ت
+)2027
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+Unit و Title أماكن يحفظ الطالب عشان )154 صفحة زي( 1 مقياسها جاهزة برسمة نبدأ :)Anatomy & Unit Scale( 1 الـ ومقياس البياني الرسم ترشيح .1 .1
+.)More than( والفرق ،)Total( المجموع ،)Least( عمود أقرص ،)Most( عمود أطول يطلع ويتعلم ،Horizontal/Vertical Axis وّ
+ع طريقة ونع ّمهم ،)159و 155 صفحة( فقط 50 و 0 أو 10 و 0 فيها لرسومات ننتقل :)Unlocking Non-Unit Scales( المختفي المقياس شفرة فك .2 .2
+.الفردية لألعداد المربع نص قراءة وكيفية ،)10 أو 5 أو Scale = 2( الواحدة الرشطة قيمة إليجاد والقسمة المسافات
+Total الـ ويحسبوا البياني الرسم من فايض جدول يمألوا ندربهم :)"Graph → Table & "Fewer Than( العكسية والمقارنة الجدول إىل الرسم من التحويل .3 .3
+."A and B together" و "How many fewer" أسئلة عىل ونركز ،)158 صفحة(
+Total الـ باستخدام الجدول في الناقصة الخانة يحسبوا ندربهم :)Missing Value → Drawing Bar Graphs( الكامل الرسم ثم المجهول الجدول إكمال .4 .4
+.المربعات أنصاف ورسم 0 من المحور لبداية النتباه مع )160و 156 صفحة( الصفر من 4 الـ الرسم خطوات يطبقوا وبعدين ،)157 صفحة(
+،ألرقام Tally Marks فيها يرتجموا 161 صفحة زي شاملة بمسألة نختم :)Tally Marks → Table → Graph( للرسم العالمات من المتكامل التحدي .5 .5
+.)Equal bars( المتساوية األعمدة ويكتشفوا ،األعمدة ويرسموا
+Rule & Core Focus
+A bar graph uses bars to compare data. It must have a Title, a Horizontal Axis (categories), and a Vertical Axis (numbers + unit)
+starting at 0 with a consistent Scale (the difference between two consecutive numbers). To find an unlabeled scale mark, divide
+the first labeled number by the number of spaces from 0.
+عنارص 4 من يتكون الزم صحيح بياني رسم أي .بسهولة البيانات لمقارنة برصية طريقة هو باألعمدة البياني الرسم :مسرت يا إيه عىل نركز 🎯ً
+دائم يبدأ )Scale( ثابت رسم ومقياس ،)Unit( الوحدة ومعاه لألرقام الرأيس المحور ،)Categories( للتصنيفات األفقي المحور ،)Title( العنوان :أساسية
+.عمود أي يرسم أو يقرأ ما قبل )Scale Mark( الواحدة الرشطة قيمة يعرف الطالب إن كله والرس .)0( الصفر من
+📐 Bar Graph, Scale & Tally Marksالتكرار وعالمات والمقياس البياني الرسم
+0
+2
+4
+6
+8
+Red (4)
+Blue (8)
+Green (5)
+Tally Marks & Scale
+Red: |||| = 4
+Blue: ||||/ ||| = 8 (Most)
+Green: ||||/ = 5 (Halfway 4–6!)
+
+Prepared by Mr. Ali Ashraf • Page 67
+Key Words & Classroom Terms
+Bar Graph — باألعمدة البياني الرسم
+األعداد مقارنة لبيخ يّ رسم وهو ،رشيط أو عمود معناها Bar كلمة إن ع ّفهم
+.الجدول من وأرسع أسهل
+Scale / Scale Mark — )الواحدة القفزة مقدار( المقياس
+الرشطة/المربع قيمة أو( الرأيس المحور عىل متتاليني رقمني أي بني الفرق إنه أكد
+.)الواحدة
+Vertical Axis — )العمودي( الرأيس المحور
+األرقام شايل ًدايم وإنه )Vertical = Up and Down( لفوق الوقوف بحركة اربطها
+.والوحدة
+Horizontal Axis — األفقي المحور
+التصنيفات أو األسماء شايل ًدايم وإنه )األفق( Horizon بكلمة اربطها
+.)Categories(
+Title / Unit / Categories — التصنيفات / الوحدة / العنوان
+جنب قوسني بني بتتكتب والوحدة ،إيه عن الرسمة يرشح فوق بييجي العنوان
+.)Students( زي الرأيس المحور
+Most preferred / Least preferred — ًتفضي أقل / ًتفضي أكرث
+يقرأوا ما قبل بالعني يلقطوها د ّبهم .عمود أقرص = Least ،عمود أطول = Most
+!األرقام
+How many more ... than ... / How many fewer ... than ... —
+... عن ... يقل بكم / ... عن ... يزيد بكم
+!جمع مش ،)الصغري ناقص الكبري طرح( الفرق معناهم الت ني إن نبههم
+Tally Marks — )الحزم( ّالع عالمات
+.)Bundle of 5( 5 بـ حزمة = مايلة رشطة وعليهم واقفني رشطات 4 كل
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are learning Bar Graphs! A bar graph uses bars to show
+data, so we can compare amounts quickly just by looking at the tallest
+and shortest bars.
+والرسم الجدول بني الفرق تو ّيهم السبورة عىل رسيعة بمقدمة ابدأ 🎯
+.للعني أسهل األعمدة وليه ،البياني
+🗣️ Every bar graph has four key parts: the Title at the top, the
+Horizontal Axis for categories, the Vertical Axis for numbers with its
+Unit in parentheses, and the Scale—which ALWAYS starts at 0!
+،الرأيس للمحور لفوق بإيدك وشاور السبورة عىل محورين ارسم 🎯
+.األربعة األجزاء واكتب ،األفقي للمحور وبالعرض
+🗣️ Look closely! Between 0 and 10 there are 5 equal spaces. Let's
+divide: 10 divided by 5 equals 2. So each scale mark represents 2! Let's
+skip-count together: 2, 4, 6, 8, 10!
+5 وفيه 10 وبعدين 0 مكتوبة األرقام تكون لما الفصل اسأل 🎯
+.الواحد المربع قيمة يكتشفوا وخليهم ،بينهم مسافات
+🗣️ Whether the question asks 'How many more' or 'How many fewer',
+we ALWAYS subtract: Big number minus Small number!
+السبورة عىل بعض جنب الكلمتني اكتب ،المقارنة أسئلة حل أثناء 🎯
+.الشائعة الغلطة تمنع عشان
+🗣️ Before we draw any bar, let's do our 4-step checklist: 1. Write the
+Title. 2. Write the Unit. 3. Choose a Scale starting at 0. 4. Draw each
+bar carefully with a ruler!
+خطوات 4 الـ معاهم ّع ،)Drawing Bar Graphs( الرسم جزء تبدأ لما 🎯
+.المسطرة يمسكوا ما قبل صوابعك عىل
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Interval-Counting (Division) Method for Finding the Scale
+)Scale( المقياس إليجاد )القسمة( المسافات ّع طريقة
+.)Scale Mark( الواحدة الرشطة قيمة نعرف ومطلوب )100 ،50 ،0 أو 20 ،10 ،0 زي( فقط متباعدة أرقام عليه الرأيس المحور يكون لما ُستخدم نستخدمها؟ إمىت
+1. Start at 0 on the vertical axis and find the next labeled number
+(e.g., 10 or 50). 2. Count the number of equal spaces (intervals)
+from 0 up to that labeled number. 3. Divide the labeled number by
+the number of spaces: Scale = Labeled Number ÷ Number of
+Spaces. 4. Skip-count by that scale up the axis to verify it lands on
+every labeled number.
+0 أو ،10 وبعدين 0 كاتبة ًمث( األرقام كل كاتبة مش الرسمة نالقي لما
+0 من لو !الخطوط مش "المسافات/الخطوات" ّيع الطالب بنع ّم ،)50 وبعدين
+5 فيه 50 لـ 0 من ولو .2 = 5 ÷ 10 بـ الواحد المربع يبقى ،مسافات 5 فيه 10 لـ
+.ًتمام اللخبطة بيمنع ده .10 = 5 ÷ 50 بـ الواحد المربع يبقى ،مسافات
+⚡ Skip-Counting Verification Methodللمقياس )والتحقق التجربة( القفزي ّالع طريقة
+.بالقسمة جبناه اليل المقياس صحة من للتأكد أو رسيع كبديل ُستخدم نستخدمها؟ إمىت
+1. Look at the gap from 0 to the first labeled number (e.g., 10). 2.
+Try counting the grid marks by 2s (2, 4, 6, 8, 10) or by 5s (5, 10, 15,
+20) or by 10s. 3. Whichever skip-count lands exactly on the labeled
+number is the correct scale.
+بيحبوا أو القسمة عىل بيتدربوا لسه اليل ابتدائي تالتة لطلبة ًجد مناسبة
+بالظبط 10 للـ وصلنا لو ،الرشط عىل 10 ،8 ،6 ،4 ،2 نقفز بنج ّب :الذهين الحساب
+!2 هو المقياس يبقى ،المكتوبة العالمة عند
+
+Prepared by Mr. Ali Ashraf • Page 68
+⚡ Two-Step Missing Value Method (Add & Subtract from Total)الجدول في المجهولة القيمة إليجاد الخطوتني طريقة
+.األعمدة نرسم نبدأ ما قبل )Total( اإلجمايل فيه ومكتوب واحدة قيمة ناقص الجدول يكون لما ُستخدم نستخدمها؟ إمىت
+1. Add all the known numbers in the table to find their partial sum.
+2. Subtract that partial sum from the given Total: Missing Value =
+Total − Sum of Known Values. 3. Check by adding all values
+(including the new one) to make sure they equal the Total.
+.فاضية خانة ويسيب )Total( الكيل المجموع بيدينا ،157 صفحة زي جداول في
+من نطرح وبعدين ،)22 = 6 + 8 + 5 + 3 ًمث( األول الموجودة الخانات بنجمع
+ما قبل تاني بالجمع يراجع الطالب نع ّم الزم .)3 = 22 − 25( الكيل المجموع
+.العمود يرسم
+⚡ Visual Alignment & Half-Grid Interpolation
+)الوسطية/الفردية لألعداد( المسافة ونصف البرصية المحاذاة طريقة
+.الشبكة عىل خ ّني بني المسافة منتصف في تقع قيمتها أعمدة رسم أو قراءة عند ُستخدم نستخدمها؟ إمىت
+1. Trace horizontally from the top of the bar straight across to the
+vertical axis (use a ruler!). 2. If the bar stops exactly on a grid
+line, read or draw that exact scale value. 3. If the bar stops halfway
+between two grid lines (e.g., halfway between 8 and 10 on a scale of
+2), take the midpoint value (9). 4. When drawing a value not directly
+on a scale line (e.g., 15 on a scale of 10), stop the bar exactly
+halfway between 10 and 20.
+أو يرسم منه وطلب )10 ،8 ،6 ،4 ،2 ،0( ب الت ني المقياس لو بيتلخبطوا كتري أوالد
+والـ 8 الـ بني بالظبط النص في ساكنة 9 الـ :بنقوله .7 أو 9 زي فردي رقم يقرأ
+.تزوغ العني بيمنع الرأيس للمحور العمود فوق من المسطرة واستخدام !10
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+صفحة( األساسية والمقارنة 1 بمقياس بياني رسم قراءة .1 💡
+)154
+Ex
+1
+On the 'Favorite Day to Visit the School Library' graph
+(scale = 1): Sunday = 8, Monday = 6, Tuesday = 3,
+Wednesday = 5. Find the most preferred day, least
+preferred day, total students, and how many more
+students prefer Sunday than Tuesday.
+1. Most preferred = tallest bar = Sunday (8). 2. Least preferred =
+shortest bar = Tuesday (3). 3. Total = 8 + 6 + 3 + 5 = 22 students. 4.
+More than = 8 − 3 = 5 students.
+Answer: Most = Sunday (8); Least = Tuesday (3); Total = 22
+students; Difference = 5 students.
+يبصوا ما قبل بعينيهم عمود وأقرص عمود أطول عىل يشاوروا خليهم ⚠️
+.عندهم البرصي الحس بيبين ده األرقام؛ عىل
+والقسمة ّبالع )10 أو Scale = 2( مكتوب غري مقياس إيجاد .2 💡
+)159و 155 صفحة(
+Ex
+2
+On the 'Favorite Fruit' graph, only 0, 10, and 20 are
+labeled on the vertical axis, with 5 equal spaces between
+0 and 10. If Apple = 18, Kiwi = 8, Orange = 14, and
+Banana = 12, find the value of one scale mark, the
+difference between Apple and Kiwi, and the total
+participants.
+1. Count spaces between 0 and 10 → 5 spaces. 2. One scale mark = 10
+÷ 5 = 2 children. 3. Difference (Apple − Kiwi) = 18 − 8 = 10 children. 4.
+Total = 14 + 18 + 8 + 12 = 52 children.
+Answer: One scale mark = 2 children; Difference = 10 children;
+Total = 52 children.
+50 و 0 بني مسافات 5 :159 صفحة( 50 بمقياس ًرسيع الفكرة نفس كرر ⚠️
+.الرقم كرب مهما ثابتة القاعدة إن يتأكدوا عشان )علب 10 = المربع →
+صفحة( "من أقل" و "ًمع" أسئلة + جدول إىل الرسم تحويل .3 💡
+)159-158
+Ex
+3
+A bar graph (scale = 5) shows birds kept by friends:
+Ahmed = 20, Mostafa = 15, Norhan = 10. Complete the
+table, then find: (a) How many birds do Mostafa and
+Norhan have together? (b) How many fewer birds does
+Mostafa have than Ahmed?
+1. Read each bar using the scale of 5 and write 20, 15, 10 in the table
+(Total = 45). 2. 'Mostafa and Norhan' → Add: 15 + 10 = 25 birds. 3.
+'How many fewer Mostafa than Ahmed' → Subtract: 20 − 15 = 5 birds.
+Answer: Mostafa & Norhan = 25 birds; 5 fewer birds than
+Ahmed (example with Ahmed=15, Mostafa=10, Norhan=15 or
+similar). Wait—let's use exact clear numbers matching the
+skill: Mostafa=15, Norhan=10, Ahmed=20 -> Together = 25;
+Fewer = 5.
+fewer ..." أما ،العمودين نجمع معناها هنا "and" كلمة إن لهم وضح ⚠️
+.بالظبط "more ... than" زي الكبري من الصغري نطرح معناها "than
+الرسم ثم Total الـ من الجدول في مجهولة قيمة إيجاد .4 💡
+)157 صفحة(
+Ex
+4
+Complete the 'Favorite Sport' table if Total = 25
+students, Handball = 3, Basketball = 5, Football = 8,
+Karate = 6, and Tennis is missing. Then represent the
+table on a bar graph.
+1. Add the known values: 3 + 5 + 8 + 6 = 22. 2. Subtract from Total: 25
+− 22 = 3 students for Tennis. 3. Write Title, Unit (Students), Scale
+starting at 0, and draw all 5 bars.
+Answer: Tennis = 3 students (then draw all 5 bars accurately).
+الـ عمود ،فيها غلطت أو والطرح الجمع خطوة نسيت لو :ًدايم نبههم ⚠️
+.25 إنهم للتأكد تاني الخمسة األرقام نجمع فالزم ،غلط هيرتسم Tennis
+
+Prepared by Mr. Ali Ashraf • Page 69
+صفحة( الفردية لألعداد المربع نصف تمثيل + الصفر من الرسم .5 💡
+)160و 156
+Ex
+5
+Draw a bar graph from scratch for 'Favorite Juice' (Unit:
+People) where Orange = 9, Grape = 6, Mango = 10.
+Explain how to set the scale and draw the bar for 9.
+1. Write [Favorite Juice] as the Title and (People) as the Unit. 2. Start
+the vertical axis at 0 and choose a scale of 2 (0, 2, 4, 6, 8, 10). 3. Draw
+Mango up to 10, Grape up to 6, and Orange halfway between 8 and 10
+(representing 9).
+Answer: Title: [Favorite Juice], Unit: (People), Scale: 0, 2, 4, 6,
+8, 10; Orange bar stops halfway between 8 and 10.
+األوالد عشان 10 و 8 بني المسافة نص في خفيفة × عالمة ارسم ⚠️
+.بالظبط النص في المسطرة يوقفوا إزاي يشوفوا
+رسم ← جدول ← )Tally Marks( ّالع عالمات :الكامل المسار .6 💡
+)161 صفحة( المتساوية األعمدة ← بياني
+Ex
+6
+Convert Tally Marks to numbers (Red = ||||, Blue = ||||
+|||, Yellow = ||||, Orange = ||||/, Green = missing; Total
+= 25), draw the bar graph, and identify which colors
+have equal numbers.
+1. Count tallies: Red = 4, Blue = 8, Yellow = 4, Orange = 5. 2. Find
+missing Green: 25 − (4 + 8 + 4 + 5) = 4. 3. Draw the bars and spot the
+bars with the exact same height (Red, Green, and Yellow = 4).
+Answer: Blue = 8, Red = 4, Green = 4 (missing), Yellow = 4,
+Orange = 5 (Total = 25); Red, Green, and Yellow/Red & Green
+are equal.
+بتعلم والتالت؛ التاني والدرسني األول الدرس بني رائعة ربط مسألة دي ⚠️
+.بخطوة خطوة مهارة كل يراجع الطالب
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Counting grid lines instead of spaces (intervals) when finding the scale (off-by-one error).
+الزم .خطوط 6 فيه ،مربعات 5 فيه 10 لـ 0 من لو !المربعات/المسافات ّيع ما بدل )الصفر فيها بما( الخطوط ّيع الطالب إن ابتدائي تالتة في غلطة أشهر
+."النقط مش ،10 لـ 0 من القفزات ّع" :نؤكد
+⭐ Forgetting to start the vertical axis at 0 (the lowest scale mark MUST be 0).
+خط عند 10 أو 2 أو 1 بـ المحور بدأ الطالب لو .خالص تحت الركن في 0 تكون الزم عالمة أقل إن بين ّه الكتاب ،)160و 156 صفحة( الحر الرسم أسئلة في
+.غلط بيبقى كله العمود طول ،القاعدة
+⭐ Confusing "How many more... than..." and "How many fewer... than..." with addition.
+القاعدة !يطرحوا ما بدل يجمعوا "more" يشوفوا لما أو ،تاني سؤال إنها يفتكروا أو بيتلخبطوا )من أقل( "fewer" كلمة يشوفوا ما أول كتري طلبة
+مع بس بيكون الجمع .الصغري − الكبري :الفرق معناهم الت ني ،"?How many fewer B than A" أو "?How many more A than B" قال سواء :الذهبية
+."A and B" أو "altogether" أو "Total" زي كلمات
+⭐ Missing the Title [brackets] or Unit (parentheses) when drawing a bar graph from scratch.
+القوسني بني )Unit( الوحدة أو [ ] القوسني بني )Title( العنوان يكتبوا ما غري من وخالص بالرتتيب األعمدة بريسموا الطلبة بعض ،160و 156 صفحة في
+!مستقلة درجة عليه دول من عنرص كل المتحان في . (Books) أو (Students) زي ( )
+⭐ Miscounting Tally Marks (bundles of 5) before transferring data to the bar graph.
+الحساب في يغلط أو ،المايلة الرشطة من باله خدش ما لو 4 إنها عىل 5 الـ حزمة ّيع ممكن الطالب ،)161 صفحة زي( Tally Marks بـ يبدأ الجدول لما
+.عمود وال يرسم ما قبل Total الـ يساوي مجموعهم إن ويتأكد الجدول في الرقم يكتب الزم .غلط يطلع كله فالرسم
+⭐ Drawing odd/midpoint values (like 9 on a scale of 2, or 15 on a scale of 10) on a full grid line instead of halfway.
+نص في بالظبط يوقف الزم غلط؛ يبقى بعده اليل أو قبله اليل الخط لحد العمود رسم لو ،)15 يرسم وطلب 10 المقياس أو( 9 يرسم وطلب ،2 المقياس لو
+.المربع
+✏️ Note: Always start the scale at 0, count spaces (not lines) to find the scale, use a ruler to align bar tops, and remember: both "more than"
+and "fewer than" mean subtract (Large − Small)!
+و more than" ًوثاني ،"بكام بيقفز بتاعك ُّم
+ال تعرف عشان رقم ألول الصفر من المسافات ّع" ًأو :جملتني في ده الدرس إتقان رس ،عيل مسرت يا 💡ً
+دايم الرأيس المحور وبدأ العمود بيقرأ وهو المسطرة استخدم الطالب لو ."!جمع ًدايم and أو Total أما ،الصغري ناقص الكبري :طرح ًدايم fewer than
+.والرسم القراءة في النهائية الدرجة هيضمن ،بصفر

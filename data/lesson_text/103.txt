@@ -1,0 +1,195 @@
+Prepared by Mr. Ali Ashraf • Page 71
+UNIT 4 · AREA AND PERIMETER
+Lesson 1
+Book pp. 138–144
+Finding Perimeter (Rectangle, Square & Polygons)
+Unit 4, Lesson 1 — ) توالمض لعا والمر ب ع المست طيل( المحي ط إ ي ج اد :1 الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+وأن ،الخارج من الشكل حول المسافة هو المحيط أن لتوضيح )Fence( والسور عمر مزرعة قصة استخدم :)Perimeter( المحيط بمفهوم حيس تمهيد .1 .1
+.للحل ثابتة قاعدة تعين "Formula"
+األرسع ثم ، (2×l)+(2×w) ثم ، l+w+l+w ( الثالثة القوا ني المتقابلة األضالع تساوي خاصية من معهم استنتج :الثالثة المستطيل محيط قوا ني .2 .2
+.رقمني من مكون عدد في 2 رضب عند التوزيع خاصية مراجعة مع ) 2×(l+w)
+مع ، P = 4 × s إىل المتكرر الجمع فنخترص ،) s ( متساوية األربعة أضالعه لكن "مستطيل هو مربع كل" أن ّح
+و :بالمستطيل وعالقته المربع محيط .3 .3
+.بدقة القياس وحدة كتابة عىل التنبيه
+إىل اإلشارة مع ،أعداد ألزواج تفكيكه ثم ) l + w = P ÷ 2 ( ًأو المحيط نصف إيجاد عىل د ّبهم :)المحيط بمعلومية مستطيالت رسم( العكيس التفكري .4 .4
+.ًمقبو ًح ُعد )ًمث 3 × 3 ( المربع أن
+وفخ والمساحة المحيط بني التفرقة عىل والتنبيه )تميش نملة ،كيكة سور ،صورة إطار( كالمية مسائل حل :المتحانات فخاخ وكشف حياتية تطبيقات .5 .5
+.الختيارات في المختلفة الوحدات
+Rule & Core Focus
+Rectangle: P = l + w + l + w | P = (2 × l) + (2 × w) | P = 2 × (l + w) Square: P = s + s + s + s | P = 4 × s
+متقابلني ضلعني كل المستطيل في .بالكامل بالشكل يحيط الذي الخارجي الخط طول هو ) Perimeter ( المحيط :مسرت يا إيه عىل نركز 🎯
+األربعة األضالع المربع وفي .2 في الرضب ثم ًأو والعرض الطول جمع أو ،الجمع ثم 2 في ُعد كل رضب أو ،األربعة األضالع جمع يمكننا لذا ،متساويان
+.4 في الضلع طول فنرضب ،متساوية
+📐 Perimeter, Area & Complex L-Shape Splitالمركبة األشكال وتقسيم والمساحة المحيط
+L = 8 cm
+W = 5 cm
+P = (L + W) × 2 = 26 cm
+A = L × W = 40 cm²
+4
+6
+Total Bottom = 10
+3
+Missing = 10 − 4 = 6
+A1 = 24
+A2 = 18
+Key Words & Classroom Terms
+Perimeter (P) — P بـ له ويرمز )الشكل حول المسافة( المحيط
+.)الحافة( Rim بالـ قارنه .الفصل حول الميش أو )السور( "Fence" بالـ اربطه
+Formula — المسألة لحل رياضية قاعدة / قانون
+.باألرقام فيها بنعوض اليل الثابتة القاعدة أو "السحرية الوصفة" زي إنها لهم ارشح
+Length (l) & Width (w) / Dimensions — )w( والعرض )l( الطول
+األبعاد /
+معناها dimensions وكلمة ،األقرص wو األطول الضلع ًغالب l إن ّح
+و
+.ًمع والعرض الطول
+Side length (s) — )s( المربع ضلع طول
+. w و l بدل s هو بس واحد حرف فبنحتاج ،متساوية 4 الـ أضالعه المربع
+Distributive property — الرضب في التوزيع خاصية
+. 2 × 55 = 2 × (50 + 5) زي خانتني من رقم في 2 نرضب لما بنستخدمها
+
+Prepared by Mr. Ali Ashraf • Page 72
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Perimeter is the distance AROUND a figure. Think of building a
+fence all around a farm!
+عمر مزرعة رسم أو السبورة حول يدك بحركة المحيط بتعريف ابدأ 🎯
+.السور يتخيلوا عشان
+🗣️ In a rectangle, opposite sides are equal. So we have three formulas:
+P = l + w + l + w, P = (2 × l) + (2 × w), and the fastest one: P = 2 × (l +
+w).
+إن يالحظوا منهم واطلب بعض تحت للمستطيل الثالثة القوا ني اكتب 🎯
+.الناتج نفس بيدوا كلهم
+🗣️ All squares are rectangles, with 4 equal sides! Since all sides are
+equal to 's', P = s + s + s + s, or simply P = 4 × s.
+مربع كل" لمعلومة تأسس عشان بالمستطيل واربطه للمربع انتقل 🎯
+."مستطيل هو
+🗣️ To draw different rectangles from a given perimeter, step 1: cut
+the perimeter in half! l + w = P ÷ 2. Then find two numbers that add up
+to that half.
+اكتب ،)المحيط من مختلفة مستطيالت إيجاد( العكسية المسائل في 🎯
+.كبري بخط دي الذهبية الخطوة
+🗣️ Always check your unit at the end—m, cm, mm, km, or dm!
+.مسألة كل نهاية في القياس وحدة بكتابة ًدايم ف ّرهم 🎯
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Method 1: Sum of All Sides (Addition Formula)
+)المتكرر الجمع( األربعة األضالع جمع طريقة
+First formula / Second( بطريقتني المسألة حل السؤال يطلب عندما أو ،)Polygons( المنتظمة غري األشكال مع أو ،مرة ألول الدرس تقديم عند نستخدمها؟ إمىت
+.)formula
+Rectangle: P = l + w + l + w Square: P = s + s + s + s General
+Polygon: Add the lengths of all outer sides.
+كل بنجمع ."الشكل حول مسافة" كـ المحيط مفهوم لتثبيت طريقة أبسط
+60 + 40 = يعين( مرتني (l + w) بنجمع المستطيل في أو ،بالرتتيب األضالع
+طلب عند أو أوىل كخطوة ممتازة .) 100 + 100 = 200 m وبعدين ،100
+."مختلفني قانو ني استخدم"
+⚡ Method 2: Doubling Each Dimension / Multiplying Equal Sides
+)والمربع للمستطيل( الجمع ثم ُعد كل مضاعفة طريقة
+.والرضب المتكرر الجمع بني وللربط ،10 الـ مضاعفات أو الصغرية األعداد ذات والمربعات للمستطيالت ممتازة نستخدمها؟ إمىت
+Rectangle: P = (2 × l) + (2 × w) Square: P = 4 × s
+× الطول بنرضب ،متساويني وعرضني متساويني طولني فيه المستطيل أن بما
+. (2 × 60) + (2 × 40) = 120 + 80 = 200 m ًمث :ونجمعهم 2 × والعرض 2
+P = 4 × :مبارشة 4 × الضلع طول فبنرضب ،متساوية 4 الـ األضالع المربع وفي
+.7 = 28 cm
+⚡ Method 3: Half-Perimeter Doubled (+ Distributive Property)
+)الكبرية لألعداد التوزيع خاصية مع( 2 × المحيط نصف طريقة
+نحتاج عندما أو )100 = 40 + 60 مثل( ًسه ًعدد والعرض الطول مجموع يكون عندما وخاصة ،برسعة الكالمية المسائل لحل طريقة أفضل نستخدمها؟ إمىت
+.التوزيع خاصية
+Rectangle: P = 2 × (l + w) or (l + w) × 2 If (l + w) is a 2-digit
+number like 55: 2 × 55 = 2 × (50 + 5) = (2 × 50) + (2 × 5) = 100 +
+10 = 110
+نصف ده( القوس جوه األول العرض + الطول بنجمع !طريقة وأذكى أرسع
+35 + 20 = زي خانتني من رقم الناتج ولو .2 × الناتج نرضب وبعدين ،)المحيط
+بريبط ده . 2 × (50 + 5) = 100 + 10 = 110 mm :التوزيع بخاصية بنفكه ،55
+!الرضب بوحدة الدرس
+⚡ Method 4: Finding Dimensions from a Given Perimeter (Half-Perimeter
+Method)
+محيط من مختلفة مستطيالت رسم :العكسية الطريقة
+معلوم
+.)143 ص النملة وسؤال 140 ص Example 2 مثل( فقط المحيط بمعلومية مختلفة مستطيالت رسم أو أبعاد إيجاد السؤال يطلب عندما نستخدمها؟ إمىت
+1. Find half of the perimeter: l + w = P ÷ 2 2. Find pairs of numbers
+whose sum equals (P ÷ 2). 3. Each pair gives a valid (l, w) rectangle
+(including l = w, since all squares are rectangles).
+خطوة أول :مختلفة مستطيالت ارسم ويقول P = 12 m المحيط يدينا لما
+ندور خطوة تاني . l + w = 12 ÷ 2 = 6 m نجيب عشان 2 عىل المحيط نقسم
+المربع ألن (3, 3) وكمان ، (2, 4) ، (1, 5) :6 مجموعهم رقمني أي عىل
+!مستطيل األصل في
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 73
+)المزرعة قصة( طرق بالثالث المستطيل حل 💡
+Ex 1
+Omar's rectangular farm is 60 m long and 40 m wide.
+What is the length of the fence around his farm?
+1) P = l + w + l + w = 60 + 40 + 60 + 40 = 100 + 100 = 200 m 2) P = (2
+× 60) + (2 × 40) = 120 + 80 = 200 m 3) P = 2 × (60 + 40) = 2 × 100 =
+200 m
+Answer: P = 200 m
+2 × (l إن يشوف الطالب عشان بعض جنب السبورة عىل طرق 3 الـ اعرض ⚠️
+. 60 + 40 = 100 لما بكتري أرسع + w)
+)Distributive Property( التوزيع خاصية مع المحيط دمج 💡
+Ex 2
+Find the perimeter of a rectangle with length 35 mm
+and width 20 mm using two different formulas.
+First formula: P = 35 + 20 + 35 + 20 = 55 + 55 = 110 mm Second
+formula: P = 2 × (35 + 20) = 2 × 55 = 2 × (50 + 5) = 100 + 10 = 110
+mm
+Answer: P = 110 mm
+إننا وفكرهم الفرصة استغل ،2 × الرضب في 55 زي رقم يظهر ما أول ⚠️
+.الرضب ونوزع 50 + 5 لـ 55 الـ بنفك
+)كالمية مسألة + واحد ضلع من الستنتاج( المربع محيط 💡
+Ex 3
+Sherif is building a square picture frame. Each side will
+be 63 millimeters long. What will the perimeter of the
+frame be?
+Square has 4 equal sides (s = 63 mm). P = 4 × s = 4 × 63 = (4 × 60) +
+(4 × 3) = 240 + 12 = 252 mm.
+Answer: P = 252 mm
+4 × 63 نرضب احتجنا وإذا ،محيط معناها )إطار( "frame" كلمة إن ن ّه ⚠️
+.بسهولة الرأيس الرضب أو التوزيع خاصية نستخدم نقدر
+)العكيس السؤال( معلوم محيط من مختلفة مستطيالت رسم 💡Ex 4
+A carpenter ant walked a perimeter of 100 centimeters.
+Draw two different rectangles that could represent its
+walk.
+1. Half of perimeter: l + w = 100 ÷ 2 = 50 cm 2. Pick two pairs of
+numbers that sum to 50: - Rectangle 1: l = 30 cm, w = 20 cm (check: 2
+× (30 + 20) = 100 cm) - Rectangle 2: l = 40 cm, w = 10 cm (check: 2 ×
+(40 + 10) = 100 cm) (Even 25 cm and 25 cm is valid because a square
+is a rectangle!)
+Answer: Any two valid pairs summing to 50 cm, e.g., (30 cm ×
+20 cm) and (40 cm × 10 cm)
+الطالب إن غلطة أكرب !األول 2 عىل 100 الـ يقسموا ماينسوش عليهم أكد ⚠️
+.50 بدل 100 مجموعهم رقمني عىل يدور
+2 × رضب بدون والجمع القياس وحدة :الختيارات فخ 💡
+Ex 5
+(MCQ) A rectangle has length 5 m and width 2 m.
+Choose its perimeter: A. 10 m B. 7 m C. 14 m D. 14 cm
+P = 2 × (5 + 2) = 2 × 7 = 14 m. - Trap A (10 m) is the Area (5 × 2). -
+Trap B (7 m) is only half-perimeter (5 + 2). - Trap D (14 cm) has the
+wrong unit!
+Answer: C. 14 m
+عينهم يدربوا عشان الحصة نهاية في للطلبة دي األربعة الختيارات ارسم ⚠️
+.المتحان قبل الفخاخ اصطياد عىل
+
+Prepared by Mr. Ali Ashraf • Page 74
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Confusing Perimeter with Area (l × w or s × s)
+Perimeter =" إن نأكد الزم !المحيط بدل ) 10 × 10 = 100 زي( s × s أو ) 8 × 5 = 40 زي( l × w يرضب الطالب :متعدد من الختيار أسئلة في فخ أشهر
+.الشكل جوه فهي المساحة أما "distance AROUND (plus/add)
+⭐ Half-Perimeter Trap: Stopping at (l + w) or (2 × l) + w
+الضلعني فني" :نسأل ًدايم .2 × العرض يرضب ويكسل (2 × l) + w يكتب أو ،2 × يرضب وينىس ) 8 + 5 = 13 ًمث( فقط l + w يجمع المترسع الطالب
+"!بس المستطيل نص مشيت كده إنت التانيني؟
+⭐ Measurement Unit Trap (e.g., 14 m vs 14 cm)
+في الوحدة عىل يبص الطالب الزم . 14 cm و 14 m :مختلفة بوحدات الرقم نفس فيها بتيجي الختيارات ،)144 ص 8 سؤال زي( MCQ الـ مسائل في
+!يختار ما قبل ) dm , km , mm , cm , m ( الرسمة
+⭐ All Squares Are Rectangles (3 × 3 in "Draw Different Rectangles")
+All squares are" :بتقول القاعدة ألن %100 وصحيح مقبول وهو ،مربع بيعمل (3 and 3) الزوج ، 12 m محيط من مستطيالت تكوين مسألة في
+.متساوية األبعاد لو المربع مايستبعدوش إنهم الطلبة نن ّه ."rectangles
+⭐ Missing Side Labels on Diagrams
+المستطيل في متساويني المتقابلني الضلعني إن يستنتج الطالب الزم .للمربع واحد ضلع أو للمستطيل فقط ضلعني عليها مكتوب بيكون الرسمة ًأحيان
+!وبس قدامه المكتوبة األرقام ومايجمعش ،المربع في متساويني واألربعة
+⭐ Vocabulary Clues: "Dimensions" & Real-Life Perimeter Words
+border around , fence all around زي كلمات الكالمية المسائل وفي .) 4 cm and 5 cm ًمث( ًمع والعرض الطول معناها )األبعاد( dimensions كلمة
+.المساحة مش المحيط عىل بتدل كلها walked a perimeter , roping off , picture frame ,the edge
+✏️ Note: Perimeter is ALWAYS the distance AROUND the outside: walk all 4 sides! For a rectangle, add (l + w) and double it; for a square,
+multiply s by 4—and NEVER forget the unit!
+P = 2 × (l + للمستطيل .األربعة األضالع بتجمع يبقى ،كله الشكل حوالني بسور أو بإيدك مشيت لو — "بره من الشكل حول المسافة" هو المحيط 💡
+!اآلخر في الوحدة ًأبد وماتنساش ، P = 4 × s وللمربع w)

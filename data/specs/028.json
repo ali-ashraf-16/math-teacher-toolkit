@@ -1,0 +1,53 @@
+{
+ "lesson_title_en": "Telling Time on a Clock: O'Clock & Half Past",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Draw the hour hand for 12 o'clock when the long hand is already on 12.",
+   "answer_en": "Both hands point straight up to 12.",
+   "caption_ar": "العقربين فوق بعض بالظبط عند ١٢، الصغير مستخبي تحت الكبير.",
+   "diagram": {
+    "type": "clock",
+    "params": {
+     "hour": 12,
+     "minute": 0,
+     "label": "12:00"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Read the clock: The short hand is between 12 and 1, and the long hand is on 6.",
+   "answer_en": "Half past 12",
+   "caption_ar": "العقرب الصغير بين ١٢ و ١، يعني لسة معّدي على ١٢!",
+   "diagram": {
+    "type": "clock",
+    "params": {
+     "hour": 12,
+     "minute": 30,
+     "label": "12:30"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Draw the hour hand for Half past 4. Where does the short hand point?",
+   "answer_en": "Halfway between 4 and 5",
+   "caption_ar": "في النص بين ٤ و ٥ بالظبط، مش شاور على ٤ مباشرة!",
+   "diagram": {
+    "type": "clock",
+    "params": {
+     "hour": 4,
+     "minute": 30,
+     "label": "4:30"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "When it is half past 7, what number does the long hand point to, and where is the short hand?",
+  "answer_en": "The long hand points to 6, and the short hand is halfway between 7 and 8."
+ },
+ "teacher_tip_ar": "علم الأولاد لعبة 'ساعة الجسم' بالذراعين عشان يثبتوا إن العقرب الطويل مفرود والقصير متني ونميز بينهم بالبصر والحركة.",
+ "misconception_ar": "الطلبة بتفتكر 'بين ١٢ و ١' يعني ١ عشان الأصغر، فكرهم دايماً: بناخد الرقم اللي عقرب الساعات لسة معدي عليه."
+}

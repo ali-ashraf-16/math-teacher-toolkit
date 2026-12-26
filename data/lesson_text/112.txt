@@ -1,0 +1,216 @@
+Prepared by Mr. Ali Ashraf • Page 107
+UNIT 6 · FACTORS AND MULTIPLES
+Lesson 3
+Book pp. 210–217
+Greatest Common Factor (G.C.F)
+)2027 المعاصر( ي
+ئ
+الاب ت دا الرا ب ع فالص — )G.C.F( الأ كبر المش ترك العامل : ثالث ال الدرس · ةالسادس ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+بتحويط )Common Factors( "المشرتكة العوامل" تعريف ثم ،)األزواج تتكرر ما لحد 1 من T-Chart( منظمة بطريقة العدد عوامل لكتابة رسيعة مراجعة .1 .1
+.القائمتني في الموجودة األرقام
+.24 و 18 زي متوسط مثال عىل والتدريب ،المشرتكة العوامل في رقم أكرب باختيار )G.C.F( "األكرب المشرتك العامل" مفهوم استنتاج .2 .2
+)ج( ،1 = لهما G.C.F الـ )22 و 17 أو 11 و 7 زي( مرتابطني غري أو أوليني عددين أي )ب( ،األعداد لجميع مشرتك عامل 1 )أ( :الذهبية الخاصة الح الت كشف .3 .3
+!ًفور الصغري العدد هو G.C.F فالـ )12 و 4 أو 28 و 14 زي( الكبري يقسم الصغري لو
+القسمة وخطوة )greatest number, identical, no left over( المفتاحية الكلمات الطالب تعليم :)Problem Solving( الكالمية للمسائل النتقال .4 .4
+.مجموعة كل نصيب لمعرفة اإلضافية
+.)لألصغر األكرب من األصغر العدد عوامل اختبار( الذهين الختصار باستخدام العكسية واأللغاز )MCQ( متعدد من الختيار أسئلة عىل رسيع تدريب .5 .5
+Rule & Core Focus
+To find the G.C.F of two numbers: (1) List all factors of each number, (2) Identify the common factors, and (3) Choose the
+greatest common factor. Remember: 1 is a common factor of all whole numbers, and the G.C.F of any two prime numbers is 1.
+لجميع مشرتك عامل 1 العدد :الخاصة الح الت فهم مع ،)G.C.F( أكربها وتحديد عددين بني المشرتكة العوامل جميع إيجاد :مسرت يا إيه عىل نركز 🎯
+.األصغر العدد هو G.C.F فالـ لآلخر عامل العددين أحد ولو ،1 يساوي األولية لألعداد G.C.F الـ ،األعداد
+Key Words & Classroom Terms
+Factor — )ٍبا بدون آخر عدد يقسم عدد( عامل
+.نفسه العدد يساوي أو من أصغر ًدايم العامل إن الطالب ذ ّر
+Common factors — مشرتكة عوامل
+.ًمع التاني والعدد األول العدد قائمة في الموجودة العوامل
+Greatest Common Factor (G.C.F) — األكرب المشرتك العامل
+)أ.م.ع(
+.G-C-F وننطقها — المشرتكة العوامل قائمة في رقم أكرب
+Prime numbers — األولية األعداد
+.1 هو مختلفني أوليني عددين ألي G.C.F والـ ،)ونفسها 1( فقط عامالن لها
+Identical — )الكالمية المسائل في( متماثلة / متطابقة
+.G.C.F نستخدم >- بالتساوي توزيع معناها الكالمية المسائل في مفتاحية كلمة
+No left over — )الكالمية المسائل في( ٍبا بدون
+.G.C.F الـ عالمة ودي ،زيادة أي بدون تامة قسمة معناها
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, champions! Today we're connecting what we learned
+about factors to find the 'Greatest Common Factor', or G.C.F! Let's look
+at 12 and 15. Who can give me all factor pairs of 12? ... Great: 1, 2, 3, 4,
+6, 12. Now, factors of 15? ... 1, 3, 5, 15.
+12 عوامل واكتب ،فات اليل بالدرس يربطهم تمهيدي بسؤال ابدأ 🎯
+.بعينهم المشرتك يشوفوا عشان بعض تحت 15 وعوامل
+🗣️ Look closely! Which numbers appear in BOTH lists? Yes, 1 and 3! We
+call them 'Common Factors'. Now, which one is the GREATEST? 3! So, the
+G.C.F of 12 and 15 is 3.
+المشرتكة؟ األرقام إيه :واسألهم ،3 و 1 حوالني مختلف بلون دايرة حط 🎯
+فيهم؟ واحد أكرب وإيه
+🗣️ Here are two secret shortcuts! First: Look at 7 and 11 — both are
+prime numbers. Their only common factor is 1, so G.C.F = 1! Second:
+Look at 14 and 28. Does 14 divide 28? Yes! 14 × 2 = 28. Whenever the
+smaller number is a factor of the bigger number, the G.C.F is the
+smaller number itself — 14!
+"Pro Tips" كـ السبورة جنب عىل السحريتني الحالتني لهم اكشف 🎯
+.سهل إنه ويحسوا الدرس يحبوا عشان
+🗣️ Now let's solve a real-life party problem! Adam has 28 pieces of
+fruit and 14 yogurt cups. He wants identical servings with no food left
+over. 'Greatest number of servings' means find the G.C.F of 28 and 14,
+which is 14 servings! And how many in each serving? Divide by 14: 28 ÷
+14 = 2 fruits, and 14 ÷ 14 = 1 yogurt cup!
+كام :سؤالني عىل ور ّز )آدم مثال( بسيط كالمي بمثال الرشح اختم 🎯
+كام؟ فيه طبق وكل طبق؟
+
+Prepared by Mr. Ali Ashraf • Page 108
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Factor T-Chart Method (Systematic Factor Pairs)المنظمة األساسية الطريقة — )T-Chart( العوامل جدول طريقة
+.عامل أي نسيان لمنع )60 و 45 أو 36 و 24 زي( والكبرية المتوسطة األرقام ومع السبورة عىل للرشح األساسية الطريقة نستخدمها؟ إمىت
+1. Draw a T-chart for each number. 2. Test divisors in order
+starting from 1 (1, 2, 3, 4, ...) to list all factor pairs until the
+numbers meet or repeat. 3. Circle all factors that appear in both T-
+charts (Common Factors). 4. Pick the largest circled number —
+that is the G.C.F.
+النص في عامل أي ينساش ما عشان ابتدائي رابعة لطالب طريقة أضمن دي
+ما لحد بالرتتيب 4 ،3 ،2 نجرب وبعدين ،العدد × 1 بـ ًدايم بنبدأ .)60 = 15 × 4 زي(
+رقم وأكرب ،المشرتك عىل دايرة نحط بعدها .بعض من تقرب أو تتكرر األرقام
+.G.C.F الـ هو فيهم
+⚡ Factor Rainbow Method
+)Factor Rainbow( للعوامل قزح قوس طريقة
+.)المعارص في 3 و 1 سؤال زي( لألكرب األصغر من العوامل ترتيب يطلب الكتاب لما أو التوصيل أسئلة في ًجد مناسبة نستخدمها؟ إمىت
+1. Write 1 on the far left and the number itself on the far right,
+connected by an arc. 2. Move inward: test 2, 3, 4, ... and write each
+valid factor pair inside, connecting them with smaller arcs. 3.
+Repeat for the second number. 4. Highlight the common factors in
+both lists and select the greatest one as the G.C.F.
+قوس كل .التصاعدي الرتتيب بيحبوا اليل الطالب بتساعد ممتازة برصية طريقة
+بعض عىل يقفلوا القوسني ما أول .العدد يساوي رضبهم حاصل عاملني بريبط
+.العوامل كل خلصنا إننا نعرف
+⚡ Mental Shortcut: Check Factors of the Smaller Number (Top-
+Down)
+األكرب من األصغر العدد عوامل اختبار( الرسيع الذهين الختصار
+)لألصغر
+.العوامل كل كتابة بدون فقط G.C.F الـ بتطلب اليل الرسيعة المسائل أو )MCQ( متعدد من الختيار أسئلة في نستخدمها؟ إمىت
+1. Look at the smaller number first. Does it divide the larger number
+evenly? If YES, it IS the G.C.F! 2. If not, check the next largest
+factor of the smaller number (e.g., half of it, one-third of it). 3.
+The very first factor of the smaller number that also divides the
+larger number is the G.C.F.
+هل :60 والـ 45 للـ G.C.F الـ عايزين ًمث !Choose الـ أسئلة في الرسعة رس ده
+15 الـ ؟45 الـ عوامل في 45 بعد اليل العامل إيه طب .أل ؟60 الـ تقسم 45 الـ
+G.C.F الـ يبقى !)4 = 15 ÷ 60( أيوة ؟60 الـ تقسم 15 الـ هل .)15 = 3 ÷ 45 ألن(
+!ثانيتني في = 15
+⚡ Word Problem Two-Step Method (Find G.C.F, Then
+Divide)
+كل نصيب لمعرفة القسمة + G.C.F( الكالمية للمسائل التقسيم طريقة
+)مجموعة
+.باقي بدون المتساوي بالتوزيع الخاصة )Problem Solving( الكالمية المسائل جميع في نستخدمها؟ إمىت
+1. Spot the clue words: "greatest number of identical
+groups/servings/teams" and "no leftovers". 2. Find the G.C.F of the
+two given quantities -> this answers "How many groups?". 3. Divide
+each original quantity by the G.C.F -> this answers "How many of
+each item in one group?".
+الـ بيجيب بس مش الطالب ،)سيلفيا أو آدم مسألة زي( الكالمية المسائل في
+عدد يطلع عشان كمية كل عليه ويقسم G.C.F الـ ياخد الزم !ويسكت G.C.F
+.طبق أو مجموعة كل جوه العنارص
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+مشرتك عامل من أكرث لهما عددين :األساسية الفكرة .1 💡
+Ex 1
+Find all the common factors and the G.C.F of 18 and 24.
+• Factors of 18: 1, 2, 3, 6, 9, 18 • Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24 •
+Common factors: 1, 2, 3, 6 • Greatest Common Factor (G.C.F): 6
+Answer: Common factors: 1, 2, 3, 6 | G.C.F = 6
+كل نراجع ًدايم ؛2 وال 3 مش ،مشرتك عامل أكرب هي 6 إن الطالب ن ّه ⚠️
+.الختيار قبل المشرتكة العوامل
+)Prime Numbers( األوليني العددين حالة .2 💡
+Ex 2
+Find the common factors and G.C.F of 7 and 11.
+• Factors of 7: 1, 7 • Factors of 11: 1, 11 • Common factor: 1 • G.C.F: 1
+Answer: Common factor: 1 | G.C.F = 1
+مشرتك عامل أي عندهمش ما مختلفني أوليني عددين أي إن لهم ارشح ⚠️
+.ًفور G.C.F = 1 فالـ ،الواحد غري
+
+Prepared by Mr. Ali Ashraf • Page 109
+)Coprime — G.C.F = 1( أويل غري عدد مع أويل عدد .3 💡
+Ex 3
+List the factors and find the G.C.F of 17 and 22.
+• Factors of 17: 1, 17 • Factors of 22: 1, 2, 11, 22 • Common factor: 1 •
+G.C.F: 1
+Answer: Common factor: 1 | G.C.F = 1
+الـ ذلك ومع ،)أويل مش( مركب عدد 22 ألن 1d تمرين في ًجد مهم مثال ⚠️
+.22 تقسم ال 17 ألن G.C.F = 1
+)األصغر العدد = G.C.F( لآلخر عامل العددين أحد .4 💡
+Ex 4
+List the common factors and find the G.C.F of 17 and 34.
+• Check: 17 × 2 = 34, so 17 is a factor of 34! • Factors of 17: 1, 17 •
+Factors of 34: 1, 2, 17, 34 • Common factors: 1, 17 -> G.C.F = 17 (Wait:
+2 is NOT a factor of 17! Common factors are 1 and 17 only).
+Answer: Common factors: 1, 2, 17, 34 | G.C.F = 17
+األصغر العدد عوامل كل هي المشرتكة العوامل ،34 و 17 في !بالك خيل ⚠️
+كبري وقت بيوفر ده .)17( نفسه األصغر العدد هو G.C.F والـ .)فقط 17 و 1(
+.)44 و 22( و )33 و 11( و )12 و 4( زي مسائل في
+نسيان منع( األزواج كل استخراج في دقة تحتاج كبرية أعداد .5 💡
+)النص في عامل
+Ex
+5
+Find the G.C.F of 45 and 60.
+• Factors of 45: 1, 3, 5, 9, 15, 45 • Factors of 60: 1, 2, 3, 4, 5, 6, 10, 12,
+15, 20, 30, 60 • Shortcut: Check factors of 45 from largest to
+smallest: 45 (no), 15 (yes! 60 ÷ 15 = 4). • G.C.F = 15
+Answer: G.C.F = 15
+و 45 = 15 × 3 إن بينسوا الطالب معظم !)22 دمياط( شهري امتحان سؤال ⚠️
+.15 الـ يختربوا د ّبهم .غلط 5 وبيختاروا 60 = 15 × 4
+كل نصيب إيجاد + المتساوي التوزيع( كالمية مسألة .6 💡
+)مجموعة
+Ex
+6
+There are 40 girls and 32 boys who want to participate
+in teams. If each team must have the same number of
+girls and the same number of boys, what is the greatest
+number of teams? How many girls and how many boys
+will be in each team?
+• Find G.C.F of 40 and 32: Factors of 40: 1, 2, 4, 5, 8, 10, 20, 40 Factors
+of 32: 1, 2, 4, 8, 16, 32 G.C.F = 8 -> Greatest number of teams = 8
+teams. • Girls per team = 40 ÷ 8 = 5 girls. • Boys per team = 32 ÷ 8 =
+4 boys.
+Answer: 8 teams; 5 girls and 4 boys in each team.
+،)G.C.F( الفرق من عدد أكرب :إجابات 3 بتطلب المسألة إن الطالب عىل أكد ⚠️
+.)بالقسمة( األوالد عدد ثم ،)بالقسمة( البنات عدد ثم
+ويطلب المشرتكة العوامل يعطيك( MCQ / عكيس سؤال .7 💡
+)العددين
+Ex
+7
+1 and 7 are the common factors of ____ (A. 2 and 7, B.
+2 and 14, C. 7 and 12, D. 7 and 14).
+• Both numbers must be divisible by 7 (since 7 is a common factor). •
+Check choices: 2 is not divisible by 7 (eliminate A, B). 12 is not
+divisible by 7 (eliminate C). • Check D (7 and 14): Factors of 7 are (1,
+7); Factors of 14 are (1, 2, 7, 14). Common factors = 1 and 7!
+Answer: D. 7 and 14
+أي :نفسنا نسأل ،اختيارات 4 الـ نحلل ما بدل :الختيارات في ًجد ذكية فكرة ⚠️
+!14 و 7 غري فيش ما ؟7 عىل القسمة بيقبلوا العددين فيه اختيار
+
+Prepared by Mr. Ali Ashraf • Page 110
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ 1 is the common factor of ALL whole numbers (not 0!).
+هو الصفر الجاي المضاعفات درس في :بالك خد لكن .)الصفر فيها بما( الصحيحة األعداد لجميع المشرتك العامل هو الواحد !ًجد مشهور امتحان سؤال
+.للكل المشرتك العامل هو 1 فالـ العوامل في أما ،المشرتك المضاعف
+⭐ Two prime numbers always have G.C.F = 1 (never "no common factor").
+.طويلة حسابات بدون ًدائم 1 = لهما G.C.F الـ يكون وبالتايل ،1 هو فقط واحد عامل في إال يشرتكان ال )11 و 5 أو 11 و 7 مثل( مختلفني أوليني عددين أي
+!غلط وده "None" وتكتب بتنىس ًأحيان والطلبة
+⭐ Even when only one number is prime (or neither is prime, i.e., coprime like 17 and 22), the G.C.F can still be 1.
+،22 تقسم ال 17 و )17 ,1( هي 17 عوامل ألن لكن ،أويل مش 22 الـ :22 و 17 عندنا 1d تمرين في !1 يطلع G.C.F الـ عشان أوليني يكونوا العددين الزم مش
+.G.C.F = 1 والـ ،1 هو الوحيد المشرتك فالعامل
+⭐ If one number is a factor of the other, the G.C.F is automatically the SMALLER number.
+األصغر العدد هو )G.C.F( األكرب المشرتك فالعامل ،)33 و 11 أو 12 و 6 أو 28 و 14 زي ،الصغري عىل القسمة يقبل الكبري يعين( لآلخر عامل عدد لقيت لو
+.للعددين المشرتكة العوامل نفسها هي األصغر العدد عوامل كل وكمان !ًفور
+⭐ Reverse MCQ Trap: "1 and 7 are the common factors of ___" or checking which pair is a common factor without listing
+everything.
+كل يحلل الزم مش الطالب ،"___ and 7 are the common factors of 1" أو "?Which two numbers are common factors of 48 and 54" يطلب لما
+!اإلجابة دي هي يبقى >- )14 و 7( أيوة العددين؟ تقسم 7 الـ هل :مبارشة القسمة قابلية يخترب الختيارات؛
+⭐ Missing middle factor pairs (like 4 × 15 = 60 or 6 × 9 = 54) and forgetting to divide by G.C.F in word problems.
+45 في ًمث( الصح G.C.F الـ بيضيع وده ،60 = 15 × 4 أو 54 = 9 × 6 زي النص في عامل نسيان )1( :60 ,54 ,48 ,42 ,36 زي الكبرية األعداد مع غلطتني أشهر
+.)التاني السؤال في القسمة نسيان أو( الكالمية المسائل في القسمة ناتج وبني G.C.F الـ بني الخلط )2( .)!G.C.F = 5 الـ هيفتكر 15 نيس لو 60 و
+✏️ Note: Always list factors in strict order (1, 2, 3...) so none are missed, check if the smaller number divides the larger one first, and
+remember: 1 is ALWAYS a common factor!
+ما لحد 1 × من بالرتتيب العوامل بكتابة الزتم الطالب لو :الحفظ قبل التنظيم هو G.C.F الـ درس من ابتدائي رابعة طالب تمكن رس ،عيل مسرت يا 💡
+!عامل وال ينىس ما غري ومن ٍثوا في المتحان أسئلة من %80 هيحل ،"الكبري؟ بيقسم الصغري العدد" حيلة واستخدم ،يتكرروا

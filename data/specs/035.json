@@ -1,0 +1,62 @@
+{
+ "lesson_title_en": "Vertical Addition with Regrouping",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Add using vertical method: 18 + 25",
+   "answer_en": "43",
+   "caption_ar": "الجمع الرأسي مع التجميع: بنحط الآحاد تحت الآحاد والواحد فوق العشرات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 18,
+     "b": 25,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Add using vertical method: 68 + 6",
+   "answer_en": "74",
+   "caption_ar": "الرقم الفردي 6 بيتكتب تحت الآحاد بالضبط، وخانة العشرات بتفضل فاضية.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 68,
+     "b": 6,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Sara has 34 coins and Ahmed has 49 coins. Find the total number of coins.",
+   "answer_en": "34 + 49 = 83 coins",
+   "caption_ar": "النموذج الشريطي بيوضح جمع الأجزاء عشان نجيب المجموع الكلي.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Sara",
+       "value": 34
+      },
+      {
+       "label": "Ahmed",
+       "value": 49
+      }
+     ],
+     "total": null,
+     "total_label": "Total (?)"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Omar has 47 balloons and Judy has 15 balloons. Find the total number of balloons they have using vertical addition.",
+  "answer_en": "47 + 15 = 62 balloons"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يرسموا دايرة حولين الواحد المحمول فوق العشرات ويبدأوا بيه الجمع عشان محدش ينساه أبدًا!",
+ "misconception_ar": "الطلاب بيكتبوا الرقم الفردي تحت العشرات مش الآحاد. حلها بوضع صفر وهمي في العشرات لتثبيت المحاذاة."
+}

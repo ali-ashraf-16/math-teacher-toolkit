@@ -1,0 +1,91 @@
+{
+ "lesson_title_en": "3-Digit Vertical Addition with Regrouping",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Add vertically: 78 + 45.",
+   "answer_en": "123",
+   "caption_ar": "بنجمع الآحاد الأول ونرحّل ١ فوق العشرات، وبعدين نجمع العشرات ونرحّل المئات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 78,
+     "b": 45,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Ahmed has 82 pounds and Doaa has 18 pounds. How much money do they have in total?",
+   "answer_en": "100 pounds",
+   "caption_ar": "النموذج الشريطي بيقسم المجموع الكلي لجزأين: أحمد ٨٢ ودعاء ١٨ جنيه.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Ahmed",
+       "value": 82
+      },
+      {
+       "label": "Doaa",
+       "value": 18
+      }
+     ],
+     "total": null,
+     "total_label": "Total (LE)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Add using vertical method: 9 + 94. Align Ones under Ones correctly.",
+   "answer_en": "103",
+   "caption_ar": "الرقم ٩ آحاد لازم يتكتب تحت الـ ٤ في الآحاد مش العشرات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 9,
+     "b": 94,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2 (Alternative)",
+   "problem_en": "Use an open number line to add: 78 + 45.",
+   "answer_en": "123",
+   "caption_ar": "ابدأ بالكبير ٧٨ ونط +٤٠ عشرات لـ ١١٨ ثم +٥ آحاد لـ ١٢٣.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 70,
+     "end": 130,
+     "step": 10,
+     "jumps": [
+      [
+       78,
+       118
+      ],
+      [
+       118,
+       123
+      ]
+     ],
+     "marks": [
+      78,
+      118,
+      123
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve vertically: 7 + 95. Remember to align the digits correctly!",
+  "answer_en": "102"
+ },
+ "teacher_tip_ar": "خليهم يرسموا دايرة حمراء فوق خانة العشرات ويكتبوا فيها الـ ١ المحمول عشان يفتكروا يجمعوه مع العشرات وميقعش منهم.",
+ "misconception_ar": "الطلبة بتكتب الرقم الفردي زي ٩ تحت العشرات في ٩٤. علمهم يحطوا صفر وهمي في العشرات لتفادي اللخبطة."
+}

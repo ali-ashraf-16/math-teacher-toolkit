@@ -1,0 +1,237 @@
+Prepared by Mr. Ali Ashraf • Page 102
+CHAPTER 9 · MENTAL MATH STRATEGIES
+Lesson 1
+Book pp. 246–253
+Mental Math Strategies (Part 1): Make-10, Compensation
+& Break-Apart
+ومض اعف ات ها ةالعش ر وت كوين واس
+والأ ق الإ بدال — )الأ ول الج ز ء( ي
+الذ هن بالحسا تتي ج يا
+استرا :الأ ول الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+أرقام ٣ لـ ونوسعها ،الناتج بيغري مش )25 + 5 = 5 + 25( الجمع في رقمني مكان تبديل إن نراجع :)Commutative Property( اإلبدال بخاصية التمهيد .١.1
+.)أقواس بدون الرتتيب تبديل(
+بعض مع رقمني أول( بطريقتني المسألة نفس ونحل ،"األول دول نجمع" معناها ) ( األقواس إن نرشح :الجمع وترتيب )Parentheses( األقواس تقديم .٢.2
+.واحد الناتج إن بعينه يشوف الطالب عشان )بعض مع رقمني آخر vs
+بعاد ولو ،علطول األقواس نحط بعض جنب لو ٠١؛ مجموعها آحادهم رقمني عىل يدوروا الوالد ند ّب :)Make 10 / Multiples of 10( الذهين الحساب رس .٣.3
+.)2 + 98 زي ٠٠١ الـ جرس ونشمل( األقواس نحط وبعدين األول نب ّل
+اإلجمايل( الكالمية المسألة في المطلوب حسب األقواس يحطوا إزاي نعلمهم :)Without Adding( "جمع بدون" ومهارة الكالمية المسائل تطبيق .٤.4
+.والعالمات األرقام مطابقة بمجرد "جمع بدون"و المقارنة أسئلة يحلوا وإزاي ،)التانية المجموعة إجمايل vs األويل
+،المكانية القيمة ،أرقام ٣ مقارنة ،)mm لـ cm( التحويل ،)84 + 206( ًذهني أرقام ٣ جمع عىل رسيعة مراجعة :)Sheet 25( الرتاكمي الشيت أفكار تغطية .٥.5
+.).A.M( والوقت
+Rule & Core Focus
+In addition, changing the order of numbers (Commutative Property) or changing the grouping using parentheses ( ) (Associative
+Property) does not change the sum. Always look for two numbers whose ones digits add up to 10 (to make 10 or a multiple of 10)
+and group them inside parentheses first!
+آحادهم رقمني عىل د ّر :الذهين الرس .)Sum( الجمع ناتج يغري ال ) ( األقواس مكان تغيري أو األرقام ترتيب تبديل :الجمع في :مسرت يا إيه عىل نركز 🎯
+!األول واجمعهم ) ( أقواس جوه وحطهم ،)مضاعفاتها أو ٠١ تك ّن عشان( ٠١ مجموعها
+📐 Ten-Frame & Friends of 10
+)Number Bond( األعداد رابط + العرشة إطار
+10
+7
+3
+3 = 7 - 10 | 10 = 3 + 7
+Key Words & Classroom Terms
+Commutative Property of Addition — الجمع في اإلبدال خاصية
+.ثابت الناتج األماكن بدلنا لو الجمع في ،مكانه يبدل/يتحرك يعين Commute قولهم
+Parentheses ( ) — ) ( أقواس
+ومعناها ،Parenthesis والمفرد Parentheses بالجمع نطقها :الدرس في رمز أهم
+."!األول احسبنا"
+Sum — الجمع ناتج / المجموع
+.Difference غري ،بس الجمع ناتج معناها Sum إن أكد
+Multiples of 10 — )... ،٠٣ ،٠٢ ،٠١( ٠١ العدد مضاعفات
+وده 10 الـ مضاعفات من هو )Zero in the ones( 0 آخره رقم كل إن ف ّرهم
+.ًجد الجمع بيسهل
+Mathematical sentence — )جمع معادلة( رياضية جملة
+.)Mathematical sentence: 10 + 16 + 4 = 30( الكالمية المسائل في كتري بتتكرر
+Ones digit — اآلحاد رقم / اآلحاد خانة
+.مني مع 10 هيعمل مني يعرفوا عشان Ones digit الـ عىل بيبصوا الوالد
+
+Prepared by Mr. Ali Ashraf • Page 103
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, champions! Look at the board: 25 + 5 = 30. What if I
+switch them? 5 + 25 = 30! The sum does NOT change. This is the
+Commutative Property!
+.الناتج بيغري مش الرتتيب إن يثبت السبورة عىل بسيط بمثال ابدأ 🎯
+🗣️ Now, what if we have THREE numbers: 3 + 5 + 7? Meet our new best
+friends: Parentheses ( ). Whatever is inside the parentheses goes
+FIRST!
+.األول بمني نبدأ بتقولنا "نضارة" أو "VIP" كأنها األقواس عىل ع ّفهم 🎯
+🗣️ Look at 3 + 5 + 7. Method 1: (3 + 5) + 7 = 8 + 7 = 15. Method 2: 3 +
+(5 + 7) = 3 + 12 = 15. Method 3: Switch and group! (3 + 7) + 5 = 10 + 5
+= 15! Which one was the fastest? Yes, making 10!
+)٠١ تكوين( التالتة الطريقة إن ووريهم الكتاب بتوع طرق التالت اكتب 🎯
+.األرسع هي
+🗣️ Here is our mental math superpower: Look at the ones digits! If two
+numbers have ones digits that make 10—like 28 and 12 (8 + 2 = 10)—
+switch them together and put parentheses around them: (28 + 12) + 7
+= 40 + 7 = 47!
+عشان )Ones digit( اآلحاد خانة عىل نبص :الذهبية القاعدة ع ّمهم 🎯
+.٠١ الـ أصحاب نصطاد
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Make-10 / Make-Multiple-of-10 with Parentheses (Adjacent
+Numbers)
+لألرقام فقط باألقواس( مضاعفاتها أو ٠١ تكوين اسرتاتيجية
+)المتجاورة
+.)٧ + ٣١ أو ٥ + ٥٢ زي( للعرشة مضاعف بيدينا رقم أو ٠١ بتكمل آحادهم بعض جنب رقمني في يكون لما نستخدمها؟ إمىت
+1. Look at the ones digits of adjacent numbers. 2. Find two neighbors
+whose ones digits add up to 10 (like 7 + 3, 6 + 4, 8 + 2, 9 + 1, 5 + 5).
+3. Put parentheses ( ) around those two numbers. 4. Add inside the
+parentheses first to get 10 or a multiple of 10 (20, 30, 40, ...). 5.
+Add the remaining number easily.
+،)٠١ = ٣ + ٧ :٣١ و ٧١ زي( ٠١ مجموعها آحادهم بعض جنب رقمني نالقي لما
+،٠٣ يدينا األول القوس جوه اليل نجمع ،6 + )13 + 17( أقواس عليهم نحط
+!ثانية في ٦٣ = ٦ + ٠٣ وبعدين
+⚡ Commutative Switch + Associative Grouping (Non-Adjacent Make-10)
+)بعض عن البعيدة لألرقام( التجميع ثم التبديل اسرتاتيجية
+.)ًمث والتالت األول( بعض عن بعاد يكونوا ٠١ بتكمل آحادهم اليل الرقمني لما نستخدمها؟ إمىت
+1. Check the ones digits of all three numbers. 2. If the friendly pair
+(sum of ones = 10) are NOT next to each other, switch the order of
+two numbers (Commutative Property). 3. Put parentheses ( )
+around the friendly pair (Associative Property). 4. Add inside ( ) to
+get a multiple of 10, then add the third number.
+والـ 7 الـ نبدل يبقى !بعض جنب مش ٢ والـ ٨ الـ :12 + 7 + 28 زي مسألة في
+.47 = 7 + 40 = 7 + )12 + 28( :األقواس نحط وبعدين ،7 + 12 + 28 :األول 12
+!كله الدرس في مهارة أهم دي
+⚡ Make-100 Bridge Strategy
+)المائة تكوين( ٠٠١ الـ جرس
+.)١ أو ٢ زي( ٠٠١ للـ يوصله اليل الرقم ومعاه )٩٩ أو ٨٩ زي( ٠٠١ من ًجد قريب رقم في يكون لما نستخدمها؟ إمىت
+1. Spot a number very close to 100 (like 98 or 99) and its
+complement (2 or 1). 2. Group them with parentheses ( ) so they
+equal 100. 3. Add the remaining number to 100.
+ممكن 9 + 98 وبعدين )9 = 7 + 2( جمعنا لو :)7 + 2( + 98 زي مسألة في
++ 100 = 7 + )2 + 98( :األقواس نحرك األذكى .٠٠١ للـ العبور في يتلخبط الطالب
+!ًفور 107 = 7
+⚡ Break-Apart / Place Value Mental Addition (Cumulative Sheet)
+)الرتاكمية للمراجعة( المكانية القيمة بتفكيك الجمع
+.84 + 206 زي الرتاكمي الشيت في الكبرية األرقام ذات الجمع مسائل في نستخدمها؟ إمىت
+1. Break numbers into Hundreds, Tens, and Ones (or combine Ones
+first if they make 10). 2. For 206 + 84: add Ones (6 + 4 = 10), then
+Tens (80 + 10 = 90), then Hundreds (200 + 90 = 290). 3. Or align
+vertically Ones under Ones, Tens under Tens to double-check.
+،)٠١ = ٤ + ٦( األول اآلحاد نجمع :84 + 206 زي الرتاكمي الشيت مسائل في
+بدون ًذهني ٠٩٢ الناتج يبقى ،٠٠٢ والمئات ،)٠٩ = ٠١ + ٠٨( العرشات نضيف وبعدين
+!وقلم ورقة
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 104
+)اإلبدال خاصية( أرقام ٣ ترتيب تبديل .١ 💡
+Ex 1
+Complete: 7 + 18 + 12 = ___ + 7 + 18
+1. Compare the numbers on the left (7, 18, 12) and on the right (___,
+7, 18). 2. Notice 7 and 18 are already there; 12 is missing. 3. Fill in 12
+because changing the order of addends keeps the sum equal.
+Answer: 12
+في يالقيه رقم كل عىل الخفيف بالقلم يشطب الطالب من اطلب ⚠️
+!الناقص الرقم هو يتبقى واليل ،الناحيتني
+)الدمج خاصية( الطرفني وحساب األقواس مكان تغيري .٢ 💡
+Ex 2
+Complete: 25 + (5 + 8) = (25 + 5) + 8 → 25 + ___ =
+___ + 8 = ___
+1. Left side: add inside (5 + 8) = 13, so 25 + 13 = 38. 2. Right side: add
+inside (25 + 5) = 30, so 30 + 8 = 38. 3. Both ways give 38, and (25 + 5)
+is much easier mentally!
+Answer: 38
+هيالحظوا ؟8 + 30 وال 13 + 25 :الذهين الجمع في أسهل مني :اسألهم ⚠️
+.بكتري أسهل ٠١ الـ مضاعف تكوين إن ًفور
+)فقط أقواس( متجاورة بأرقام ٠١ الـ مضاعف تكوين .٣ 💡
+Ex 3
+Use parentheses ( ) to find the sum: 6 + 17 + 13
+1. Check ones digits: 7 + 3 = 10, and 17 and 13 are already next to each
+other. 2. Group them: 6 + (17 + 13). 3. Add inside ( ): 17 + 13 = 30. 4.
+Add 6 + 30 = 36.
+Answer: 36
+،بعض جنب قاعدين األصحاب الرقمني ألن أماكن نبدل محتاجني مش هنا ⚠️
+.علطول عليهم األقواس نحط
+)متجاورة غري أرقام( األقواس + التبديل .٤ 💡
+Ex 4
+Use parentheses ( ) to find the sum: 28 + 7 + 12
+1. Check ones digits: 8 + 2 = 10, so 28 and 12 are the friendly pair, but
+7 is between them. 2. Switch 7 and 12: 28 + 12 + 7. 3. Put parentheses:
+(28 + 12) + 7. 4. Add: 40 + 7 = 47.
+Answer: 47
+تلقط عينيهم عشان )2 و 8( اآلحاد خانة تحت خط أو دايرة يحطوا خليهم ⚠️
+.بعض عن بعاد لو حىت برسعة األصحاب
+)المائة تكوين( ٠٠١ الـ جرس .٥ 💡
+Ex 5
+Complete: (98 + 2) + 7 = 98 + (2 + 7) = 98 + ___ =
+___ (and find the easiest sum)
+1. On the right: 2 + 7 = 9, so 98 + 9 = 107. 2. On the left: 98 + 2 = 100,
+then 100 + 7 = 107. 3. Notice how making 100 avoids crossing 100 with
+carrying!
+Answer: 107
+دي ،20 الـ و 10 للـ بس مش األقواس إن يدركوا الوالد عشان ًجد مهمة ⚠️
+!بسهولة 100 بتعمل كمان
+)واألرقام العالمة فخ( جمع بدون المتساوية الجمل إيجاد .٦ 💡
+Ex 6
+Without adding, circle all sentences equal to (35 + 6 +
+5): (35 + 6) + 5 | 35 + (6 + 5) | 35 - (6 + 5) | (35 +
+5) + 6
+1. Check the three numbers: 35, 6, 5, and all signs must be (+). 2. (35
++ 6) + 5 → same numbers, all (+) → EQUAL. 3. 35 + (6 + 5) → same
+numbers, all (+) → EQUAL. 4. 35 - (6 + 5) → has a MINUS (-) sign →
+NOT equal (trap!). 5. (35 + 5) + 6 → switched 5 and 6, all (+) →
+EQUAL.
+Answer: (35 + 5) + 6 and 35 + (6 + 5)
+العالمات كل )٢ أرقام؟ ٣ الـ نفس )١ :الرسيع الفحص قاعدة عىل د ّبهم ⚠️
+!نجمع ما بدون متساوية يبقى صح الت ني لو ?)+(
+المطلوب حسب األقواس بوضع كالمية مسألة .٧ 💡
+Ex 7
+A fruit basket has 10 oranges and 16 bananas. 4 more
+bananas were added. Write ( ) and solve: (1) Find the
+initial total of fruits first. (2) Find the total of bananas
+first.
+1. For (1) "initial total first": group oranges + initial bananas → (10 +
+16) + 4 = 26 + 4 = 30 fruits. 2. For (2) "total bananas first": group
+initial bananas + added bananas → 10 + (16 + 4) = 10 + 20 = 30 fruits.
+Answer: (1) (10 + 16) + 4 = 30 fruits; (2) 10 + (16 + 4) = 30
+fruits
+حسب بيتغري األقواس مكان لكن ،الحالتني في 30 النهائية اإلجابة إن ّح
+و ⚠️
+.فرع كل في المفتاحية الكلمة
+)الكويز من( حساب بدون ذكية مقارنة .٨ 💡
+Ex 8
+Compare (<, >, =): (17 + 13) + 8 ___ 17 + (13 + 8)
+1. Check the numbers on both sides: 17, 13, 8 on the left; 17, 13, 8 on
+the right. 2. Both sides are addition, only the parentheses moved. 3. By
+the Associative Property, they are ALWAYS equal (=) without
+calculating!
+Answer: = (Equal)
+يجيبها اليل البطل بس ،صح انت" قوله الناحيتني يجمع قعد طالب لو ⚠️
+."!ثانيتني في بعينيه
+
+Prepared by Mr. Ali Ashraf • Page 105
+)٣٥٢ ص الشيت( تراكمية مراجعة .٩ 💡
+Ex 9
+Sheet 25 Quick Mix: (2) 206 + 84 = ___; (3) 8 cm =
+___ mm; (4) Greater: 728 or 782?; (5) Hundreds digit
+of 816; (6) Exam starts 10:00 A.M., lasts 40 min → ends
+at ___.
+(2) 206 + 84: 6 + 4 = 10, 200 + 80 + 10 = 290. (3) 1 cm = 10 mm, so 8
+cm = 8 × 10 = 80 mm. (4) Compare Hundreds (7 = 7), then Tens (2 <
+8) → 782 is greater. (5) In 816, Hundreds digit is 8 (value is 800, digit
+is 8!). (6) 10:00 A.M. + 40 minutes = 10:40 A.M.
+Answer: (2) 290; (3) 80 mm; (4) 782; (5) 8; (6) 10:40 A.M.
+8 اإلجابة "The digit in the Hundreds place" عن يسأل لما :)5( لرقم انتبه ⚠️
+.A.M متنساش )6( وفي !800 مش
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Subtraction Sign Trap in Equivalence Questions: 35 + 6 + 5 vs. 35 - (6 + 5)
+بدل )5 + 6( - 35 زي )-( بـ )+( عالمة يبدل بس األرقام نفس يحط :رصيح فخ بيحط المعارص كتاب ،)٩٤٢ ص( "جمع بدون المتساوية الجملة اخرت" أسئلة في
+.األرقام قبل العالمات عىل يبصوا الوالد ن ّه !)5 + 6( + 35
+⭐ Changed-Number Distractor in "Without Adding" Matching & Circling
++ 7 قصاد )20 + 20( + 7 أو ،5 + )2 + 8( قصاد )5 + 5( + 8 زي ،بره أو القوس جوه بس واحد رقم يغري :)٣٥٢ وص ٩٤٢ ص( "جمع بدون" أسئلة في تاني فخ
+!بالظبط األرقام نفس إنهم ونتأكد أرقام ٣ الـ ّنع الزم .8 + )9 + 17( قصاد )8 + 12( + 17 أو ،)3 + 20(
+⭐ Stopping After the Parentheses Step: (9 + 21) + 12 = 30 (trap!) vs. 42
+إن نع ّمهم ًدايم !)12 +( يكمل وينىس الختيارات من 30 ويختار )30 = 21 + 9( يحسب الطالب ممكن .... = 12 + )21 + 9( :)٢٥٢ ص( الختيارات سؤال في
+.)42 اإلجابة( النهائية اإلجابة مش "النص في محطة" ده القوس ناتج
+⭐ Word Problem Grouping & Partial-Answer Distractors (e.g., "20 boys" vs. "29 students")
+قال لو .رقمني أول عىل األقواس يبقى "Find the initial total first" قال لو :)و٢٥٢ و١٥٢ ٨٤٢ ص( األقواس وضع بتطلب اليل الكالمية المسائل في
+21 أو boys 20 اختيار بيحط )٦ سؤال ٢٥٢ ص( اختياري ولو !رقم وتالت تاني عىل األقواس يبقى "Find the total of bananas/girls/2nd graders first"
+.لآلخر السؤال مبيقراش اليل يلخبط عشان students
+⭐ Cumulative Sheet Traps (p.253): cm to mm (×10), 728 vs. 782, and A.M. Time
+)7( متساوية المئات 782 و 728 :أرقام ٣ مقارنة )٢ !٠٠١ مش )cm = 80 mm 8( ٠١ في بالرضب mm لـ cm من التحويل )١ :)٣٥٢ ص( الرتاكمي الشيت في
+.)!.P.M مش .A.M نكتب الزم( .A.M 10:40 يخلص يبقى دقيقة 40 واستمر .A.M 10:00 بدأ المتحان :الوقت )٣ .)8 < 2( العرشات فنقارن
+✏️ Note: Parentheses ( ) mean "add us first!" In addition, changing the order (Commutative) or the grouping (Associative) NEVER changes the
+sum—so always hunt for two numbers whose ones digits make 10, group them in ( ), and solve in seconds!
+عىل د ّر ًفدايم—المجموع بيغري مش والتبديل ،)األول بينا ابدأ( معناها ) ( األقواس" :للوالد واحدة جملة في كله ده الدرس رس ،عيل مسرت يا 💡
+."!ثانية في تجمع عشان قوس في وحطهم ٠١ مجموعها آحادهم اليل الرقمني

@@ -1,0 +1,287 @@
+Prepared by Mr. Ali Ashraf • Page 78
+CHAPTER 7 · MENTAL MATH
+Lesson 2
+Book pp. 179–187
+Mental Math of Subtraction (Same-Change, Counting Up
+& Break-Apart)
+)الت غ ي ير س
+ن ف
+و ، يالت صاعد العد ، ةج ز ئ
+الت( ي
+الذ هن الطرح :)السا ب ع الف صل( ي
+ن
+الث ا الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الذهين الطرح إن ويفهم ثقة يكسب الطالب عشان ) 56 - 20 = 36 مثل( "العرشات وطرح اآلحاد تثبيت" بـ نبدأ :)10 الـ مضاعفات طرح( المريحة البداية .1 .1
+.)مكانية قيمة أعىل( العرشات خانة من بيبدأ
+كاملة لعرشة للوصول األصغر العدد تقسيم األوىل — 42 - 8 عىل الكتاب طريقيت نرشح :)الذهين الستالف مع( رقمني من عدد من واحد رقم طرح .2 .2
+. 80 - 8 مثل 10 الـ مضاعفات من الطرح عىل الضوء تسليط مع ،) 12 - 8 = 4 , 30 + 12 ( األكرب العدد تفكيك والتانية ،) 40 - 6 = 34 , 42 - 2 = 40 (
+،) 47 فتوصل 8 نطرح ثم ، 55 فتوصل األول 20 نطرح : 75 - 28 ( وآحاد لعرشات األصغر العدد نقسم :)العامة الطريقة( رقمني من عددين طرح .3 .3
+.) 100 - 62 مثل( 100 من بالطرح ًفور ونربطها
+43 - 19 = 44 مثل( 9 أو 8 آخرها اليل لألرقام "التغيري نفس" خدعة للطالب نقدم :)Same-Change & Counting Up( الذكية اإلضافية السرتاتيجيات .4 .4
+. 100 الـ مع ًخصوص الرسيع للتحقق "التصاعدي العد" واسرتاتيجية ،)- 20
+،) 9 ones and 3 tens ( والمكانية الكالمية بالصيغة المكتوبة المقارنات عىل ندربهم :الخطأ واكتشاف والمقارنات المتحان أفكار عىل التطبيق .5 .5
+.الرتاكمية والمسافات الوقت ومسائل ،) 30 + 8 ( ريايض تعبري إجابتها اليل و الختيارات ،"الخطأ اكتشف" ومسائل
+Rule & Core Focus
+When subtracting mentally, think about the highest place value first: 1. Subtracting a multiple of 10: Keep the ones digit, and
+subtract the tens. 2. Subtracting a 1-digit number from a 2-digit number: Either split the smaller number to reach a multiple of
+10 first (bridge through 10), OR split the larger number into a multiple of 10 plus a teen/ones number. 3. Subtracting two 2-
+digit numbers (or from 100): Split the smaller number into tens and ones, subtract the tens first, then subtract the ones (or
+count up / use same-change).
+الطرح زي اآلحاد مش بالعرشات نبدأ يعين — "!األول مكانية قيمة أعىل في ف ّر" :بتقول الذهين للطرح الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.الذهين الحساب في محطة أسهل ألنها )10 للـ مضاعف( كاملة عرشة ألقرب ًدايم ونوصل ،الرأيس
+📐 Number Line Jump Strategyاألعداد خط عىل القفز
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+5-
+Start at 8 → Jump 5 Left (−) → Land on 3
+
+Prepared by Mr. Ali Ashraf • Page 79
+Key Words & Classroom Terms
+Mental Math of Subtraction — العقل في الحساب( الذهين الطرح
+)وقلم ورقة بدون
+الطرح بدل ذكية بخطوات مخنا بنش ّل يعين Mentally كلمة إن للطالب نؤكد
+.التقليدي الرأيس
+Difference — الطرح ناتج / الفرق
+.الصغري ناقص الكبري اطرح معناها "Find the difference" يقول لما السؤال في
+Highest Place Value — )هنا العرشات( مكانية قيمة أعىل
+.الذهين الطرح في )Tens( خانة أعىل عىل ونركز نبدأ ًدايم :الكتاب في الدرس مفتاح
+Multiple of 10 — )...30 ،20 ،10 مثل( 10 للعدد مضاعف
+.الذهين الطرح في عندها نرتاح محطة أسهل ودي ،صفر آحادها اليل األرقام
+Split / Break Apart — )التجزئة( العدد يفك / ّم
+يق
+لجزئني العدد سنك رّ يعين ،Break-Apart لطريقة بيستخدمها الكتاب اليل الكلمة دي
+.الطرح في أسهل
+Ones Digit / Tens Digit — العرشات خانة / اآلحاد خانة
+المقارنة أسئلة في ًخصوص ًجد كويس Tens و Ones بني يفرق الطالب الزم
+.المخادعة
+Counting Up / Same-Change — التغيري نفس / التصاعدي العد
+.9 أو 8 بـ ينتهي المطروح لما أو 100 من للطرح رسيعتني إضافيتني اسرتاتيجيتني
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today, we are Math Ninjas! When we subtract mentally, we always
+think about the highest place value first. Look at 56 - 20. Is 20 a
+multiple of 10? Yes! So we keep the ones (6), and subtract the tens: 50
+- 20 = 30. Put them together: 36!
+مبتتغريش اآلحاد إن يالحظوا يخليهم السبورة عىل رسيع بتمهيد ابدأ 🎯
+.10 للـ مضاعف نطرح لما
+🗣️ Now what if we have 42 - 8? We can't do 2 - 8 directly, so let's split!
+Method 1: Split the smaller number 8 into 2 and 6 so we match the ones
+digit! 42 - 2 = 40, then 40 - 6 = 34. Method 2: Split the larger number
+42 into 30 and 12. Now subtract 12 - 8 = 4, and add 30 + 4 = 34! Both
+give 34!
+،استالف وجود مع رقمني من واحد رقم طرح :التانية للحالة انتقل 🎯
+األسهل يختار طالب كل عشان السبورة عىل بعض جنب الطريقتني وارشح
+.ليه
+🗣️ What about 80 - 8? There are 0 ones! Just split 80 into 70 and 10.
+Do 10 - 8 = 2, then 70 + 2 = 72. Easy!
+مضاعف من الطرح وهي التمارين في ًجد مهمة خاصة حالة و ّيهم 🎯
+. 80 - 8 زي 10 للـ
+🗣️ Level 3: Two 2-digit numbers, like 75 - 28. Always split the smaller
+number into tens and ones: 28 becomes 20 and 8. Step 1: Subtract the
+tens: 75 - 20 = 55. Step 2: Subtract the ones: 55 - 8 = 47! Let's use the
+exact same trick for 100 - 62: split 62 into 60 and 2. First, 100 - 60 =
+40. Next, 40 - 2 = 38!
+نفس ط ّق وبعدها ،رقمني من عددين طرح :التالتة الحالة ارشح 🎯
+.100 من الطرح عىل الفكرة
+🗣️ Bonus Ninja Trick! For 43 - 19, 19 is super close to 20. If we add 1 to
+BOTH numbers (Same-Change), 43 - 19 becomes 44 - 20 = 24! Or for
+100 - 62, count up from 62: +8 gets us to 70, +30 gets us to 100. Total
+jump = 38!
+رسيعة كأداة )Same-Change / Counting Up( السحرية بالخدعة اختم 🎯
+.الحل من وللتحقق للمتفوقني
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Keep the Ones, Subtract the Tens
+)10 الـ لمضاعفات( العرشات وطرح اآلحاد تثبيت
+...30 ،20 ،10 مثل 10 الـ مضاعفات من )األصغر العدد( المطروح يكون عندما ًفور ُستخدم نستخدمها؟ إمىت
+1. Identify the multiple of 10 being subtracted (e.g., 20 in 56 - 20).
+2. Keep the ones digit of the larger number unchanged (6). 3.
+Subtract the tens values (50 - 20 = 30). 4. Combine the tens and
+ones (30 + 6 = 36).
+زي ) 6 ( اآلحاد بنسيب ، 56 - 20 زي 10 الـ مضاعفات من مضاعف نطرح لما
+يبقى ، 50 - 20 = 30 :بس العرشات وبنطرح ،اآلحاد في 0 بنطرح ألننا هي ما
+.ذهين طرح ألي خطوة وأول طريقة أرسع دي . 36 الناتج
+
+Prepared by Mr. Ali Ashraf • Page 80
+⚡ Break-Apart the Smaller Number (Bridge Through Ten)
+)التجزئة( 10 الـ لمضاعف والوصول األصغر العدد تقسيم
+.100 من الطرح وكذلك ،رقمني من عددين طرح أو )الستالف مع( واحد رقم من عدد لطرح المعارص كتاب في الرسمية الطريقة نستخدمها؟ إمىت
+For 2-digit minus 1-digit (e.g., 42 - 8): 1. Look at the ones digit of
+the larger number (2). 2. Split the smaller number so one part
+matches that ones digit (8 = 2 + 6). 3. Subtract the matching part
+to reach a friendly multiple of 10 (42 - 2 = 40). 4. Subtract the
+remaining part (40 - 6 = 34). For 2-digit minus 2-digit (e.g., 75 -
+28): 1. Split the smaller number into tens and ones (28 = 20 + 8).
+2. Subtract the tens first (75 - 20 = 55). 3. Subtract the ones next
+(55 - 8 = 47).
+الـ بنقسم ، 42 - 8 زي واحد رقم بنطرح لو .الكتاب في األساسية الطريقة دي
+42 -( كاملة لعرشة نوصل عشان ) 2 ( الكبري العدد آحاد شبه جزء :لجزئني 8
+رقمني من عددين بنطرح ولو .) 40 - 6 = 34 ( الباقي نطرح وبعدين ،)2 = 40
+العرشات نطرح ،) 20 + 8 ( وآحاد لعرشات الصغري العدد بنقسم ، 75 - 28 زي
+.) 55 - 8 = 47 ( اآلحاد نطرح وبعدين ) 75 - 20 = 55 ( األول
+⚡ Break-Apart the Larger Number (Decompose Tens & Ones)
+)واآلحاد العرشات فك( األكرب العدد تقسيم
+.)8 - 12( "الذهين الستالف" بـ التفكري الطالب يفضل عندما أو )8 - 80 مثل( 10 للـ مضاعف من واحد رقم طرح عند ًجد مفيدة نستخدمها؟ إمىت
+For 2-digit minus 1-digit (e.g., 42 - 8 or 80 - 8): 1. Split the larger
+number into a multiple of 10 and a number greater than the
+subtrahend (42 = 30 + 12, or 80 = 70 + 10). 2. Subtract the smaller
+number from the second part (12 - 8 = 4, or 10 - 8 = 2). 3. Add the
+result back to the multiple of 10 (30 + 4 = 34, or 70 + 2 = 72).
+من أكرب رقم + لعرشات الكبري العدد بنفك ،الصغري العدد نقسم ما بدل
+لـ 42 الـ نفك 42 - 8 ًمث .)دماغنا في عرشة استلفنا كأننا يعين( المطروحً
+جد وممتازة . 34 تبقى 30 الـ عىل ونزودها ، 12 - 8 = 4 نطرح ، 30 + 12
+10 - 8 = يبقى ، 70 + 10 لـ 80 نفك : 80 - 8 زي العرشة مضاعفات مع
+. 72 والناتج 2
+⚡ Counting Up (Add-Up Strategy)للكبري الصغري من التصاعدي العد
+.بعضهما من قريبني العددان يكون عندما أو )47 - 90 أو 62 - 100 مثل( 10 الـ مضاعفات من أو 100 من الطرح عند ًجد رائعة نستخدمها؟ إمىت
+Example: 100 - 62 (or 43 - 19) 1. Start at the smaller number (62).
+2. Add ones to reach the next multiple of 10 (62 + 8 = 70). 3. Add
+tens to reach the larger number (70 + 30 = 100). 4. Add all the
+jumps together (8 + 30 = 38).
+) 62 ( الصغري من نبدأ ،لورا نزنل ما بدل !الرقمني بني المسافة معناه الطرح
+نزود 100 لـ 70 ومن ، 8 نزود 70 لـ 62 من .) 100 ( الكبري لحد ونطلع
+100 من الطرح أخطاء بتمنع دي الطريقة . 30 + 8 = 38 الفرق يبقى . 30
+!ًتمام العرشة ومضاعفات
+⚡ Same-Change / Compensation (Friendly Number)
+)صديق عدد تكوين( التعويض / التغيري نفس
+.)86-15 ،29 ،28 ،19 مثل( 9 أو 8 بـ المطروح ينتهي عندما سحرية طريقة أرسع نستخدمها؟ إمىت
+Same-Change (shift both numbers equally, e.g., 43 - 19): 1. Notice
+19 is 1 away from 20. 2. Add 1 to BOTH numbers so the distance
+stays the same: (43 + 1) - (19 + 1) = 44 - 20. 3. Subtract easily: 44
+- 20 = 24. Alternative Compensation (adjust at the end): 1. Round
+19 up to 20 and subtract: 43 - 20 = 23. 2. Since you subtracted 1
+too many, add 1 back: 23 + 1 = 24.
+،19 طرح في نتعب ما بدل ، 43 - 19 زي 9 أو 8 آخره المطروح العدد لو
+تبقى :)مبتتغريش المسافة = التغيري نفس( بعض مع الرقمني عىل 1 نزود
+الـ نر ّع وبعدين ) 43 - 20 = 23 ( زيادة 20 نطرح أو !ثانية في 44 - 20 = 24
+.) 23 + 1 = 24 ( زيادة طرحناه اليل 1
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)اآلحاد تثبيت( 10 للـ مضاعف طرح .1 💡
+Ex 1
+Find the difference mentally: 56 - 20
+Keep the ones digit (6). Subtract the tens: 50 - 20 = 30. Combine: 30
++ 6 = 36.
+Answer: 36
+.ده النوع في ًأبد اآلحاد ومبيغريوش العرشات بيطرحوا الطالب إن تأكد ⚠️
+)التجزئة طريقتا( رقمني من واحد رقم طرح .2 💡
+Ex 2
+Calculate mentally: 42 - 8
+Method 1 (Split 8 = 2 + 6): 42 - 2 = 40, then 40 - 6 = 34. Method 2
+(Split 42 = 30 + 12): 12 - 8 = 4, then 30 + 4 = 34.
+Answer: 34
+تشجعهم عشان التانية حب ومني األوىل الطريقة حب مني الفصل اسأل ⚠️
+.تفكريهم تناسب اليل يختاروا
+10 للـ مضاعف من واحد رقم طرح .3 💡
+Ex 3
+Calculate mentally: 80 - 8
+Split 80 into 70 + 10. Subtract: 10 - 8 = 2. Add: 70 + 2 = 72.
+Answer: 72
+التمانينات في مش ) 72 ( السبعينات في تبقى بتزنل 80 الـ إن ن ّههم ⚠️
+!) 82 (
+)واآلحاد العرشات تفكيك( استالف بدون عددين طرح .4 💡
+Ex 4
+Calculate mentally: 45 - 23
+Split 23 into 20 + 3. Subtract tens: 45 - 20 = 25. Subtract ones: 25 - 3
+= 22.
+Answer: 22
+ما غري ومن بسالسة هنا بتشتغل األصغر العدد تقسيم قاعدة نفس ⚠️
+.التانية الخطوة في نستلف نحتاج
+
+Prepared by Mr. Ali Ashraf • Page 81
+)الرسمية الطريقة( استالف مع عددين طرح .5 💡
+Ex 5
+Calculate mentally: 75 - 28
+Split 28 into 20 + 8. Step 1 (Tens): 75 - 20 = 55. Step 2 (Ones): 55 - 8
+= 47 (or 55 - 5 - 3 = 47).
+Answer: 47
+الحالة طريقة يطبق ف ّره ،وقف الطالب لو ،) 55 - 8 ( التانية الخطوة في ⚠️
+.) 50 - 3 = 47 ، 55 - 5 = 50 ( التانية
+من القريبة لألرقام )Same-Change( التغيري نفس اسرتاتيجية .6 💡
+العرشة
+Ex
+6
+Calculate mentally: 43 - 19
+Add 1 to both numbers: (43 + 1) - (19 + 1) = 44 - 20. Keep the ones (4),
+subtract tens (40 - 20 = 20) -> 24.
+Answer: 24
+وكل السلم عىل شخصني بني المسافة بنقيس لو إننا ذهنهم في اربطها ⚠️
+!هي ما زي بتفضل بينهم المسافة ،درجة طلع واحد
+)التصاعدي العد أو بالتجزئة( 100 من الطرح .7 💡
+Ex 7
+Calculate mentally: 100 - 62
+Break-Apart: Split 62 = 60 + 2 -> 100 - 60 = 40 -> 40 - 2 = 38.
+Counting Up: 62 (+8) -> 70 (+30) -> 100 -> 8 + 30 = 38.
+Answer: 38
+! 100 - 62 = 48 بتاع الشائع الخطأ بيمنع هنا التصاعدي العد ⚠️
+والعرشات اآلحاد ترتيب خدعة مع المقارنة .8 💡
+Ex 8
+Compare using >, <, or = : 62 - 30 [ ? ] 9 ones and 3
+tens
+Left side: 62 - 30 = 32. Right side: 3 tens = 30, 9 ones = 9 -> 39.
+Compare: 32 < 39.
+Answer: < (32 < 39)
+كـ 9 ones and 3 tens قراءة من بابتسامة خ ّفهم !شهري امتحان فخ ⚠️
+.لليمني اليسار من 93
+)المكانية القيمة خطأ( وتصحيحه الخطأ اكتشاف .9 💡
+Ex 9
+Find the mistake, then correct it: 100 - 65 (Student split
+65 = 50 + 6 -> 100 - 50 = 50 -> 50 - 6 = 44)
+Mistake: 65 was split incorrectly as 50 + 6 (value of 6 tens is 60, not
+50, and 5 ones is 5, not 6). Correction: Split 65 = 60 + 5. 100 - 60 = 40,
+then 40 - 5 = 35.
+Answer: 100 - 65 = 35 (Correction: split 65 = 60 + 5 -> 100 - 60
+= 40 -> 40 - 5 = 35)
+.لغريهم يصححوا لما حاجة أول Split الـ خطوة عىل يبصوا د ّبهم ⚠️
+)ريايض تعبري شكل عىل إجابة( متعدد من اختيار .10 💡
+Ex 10
+Choose the correct answer: 83 - 45 = ... (A. 43 - 9 | B.
+31 + 5 | C. 54 - 26 | D. 30 + 8)
+Calculate 83 - 45: 83 - 40 = 43, then 43 - 5 = 38. Check options: A =
+34, B = 36, C = 28, D = 38. So 83 - 45 = 30 + 8.
+Answer: D. 30 + 8
+الناتج يحسبوا الزم ؛8 أو 30 رقم يشوفوا ما أول ميختاروش نبههم ⚠️
+.اختيار كل يحسبوا وبعدين ) 38 (
+)الذهين للطرح تراكمي تطبيق( عكسية وقت مسألة .11 💡
+Ex 11
+What time was it 30 minutes before 5:20?
+Split 30 minutes into 20 minutes + 10 minutes. Step 1: 5:20 - 20
+minutes = 5:00. Step 2: 5:00 - 10 minutes = 4:50.
+Answer: 4:50
+عشان 20 + 10 لـ دقيقة 30 الـ قسمنا :الذهين الطرح بدرس اربطها ⚠️
+!األول 5:00 الكاملة للساعة نوصل
+
+Prepared by Mr. Ali Ashraf • Page 82
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Splitting 65 as 50 + 6 instead of 60 + 5 (Place Value Confusion in "Find the Mistake")
+نأكد الزم .)األرقام وخدعة العرشات خانة بني خلط( 5 و 60 بدل 6 و 50 إىل 65 الـ ّم
+ق الطالب ،) 100 - 65 ( بالكتاب "الخطأ اكتشف" مسألة في
+.نجمعها مش 5 الـ نطرح الزم 100 - 60 = 40 لو وكمان ! 50 + 6 مش ، 65 = 60 + 5 :المكانية القيمة عىل بيحافظ التقسيم إن
+⭐ Reversed Place Value Order: "9 ones and 3 tens" = 39 (NOT 93!)
+إنها الصح لكن ، 93 بيقرأها المترسع الطالب ! 9 ones and 3 tens :األول اآلحاد ويكتب الطالب بيلخبط ،بالكتاب ) = أو < أو > ( المقارنة أسئلة في
+. 62 - 30 = 32 مع المقارنة قبل برتكزي الكلمات نقرأ الزم .) 9 ones = 9 , 3 tens = 30 ( 39
+⭐ Answer Choices Written as Words or Expressions (e.g., 83 - 45 = 30 + 8)
+ومسألة ،) 8 tens مع مقارنة أو eighty-seven ( بالكلمات تيجي ممكن 92 - 5 = 87 ًمث !رصيح رقم بتكون ًدايم مش اإلجابة ،Quiz الـ اختيارات في
+في لها المكافئة القيمة عىل يد ّر وبعدين األول المسألة يحل الطالب الزم ! 30 + 8 ريايض تعبري عن عبارة كانت الختيارات في إجابتها 83 - 45 = 38
+.الختيارات
+⭐ First Step After Splitting 27 in (90 - 27): Subtract 20 from 90, NOT 7 from 27
+،)ًأو العرشات طرح( Subtract 20 from 90 هي اإلجابة — "?When calculating 90 - 27 mentally, what is the first step after splitting 27" :سؤال في
+.بعضها من العدد أجزاء بنطرح إننا بيفتكروا الطالب بعض !) Subtract 7 from 27 ( اآلحاد طرح مش
+⭐ Time & Measurement Word Problems (30 minutes before 5:20 = 4:50; 1,100 m = 1 km 100 m)
+دقيقة 20 نطرح لما .) 5:20 - 30 min ( بالساعة وقت بنطرح هنا "?What time was it 30 minutes before 5:20" :الدرس بنهاية الرتاكمية التمارين في
+.)!الوقت عىل التجزئة السرتاتيجية مبارش تطبيق( . 4:50 لـ فتوصل قبلها اليل الساعة بتاعة دقيقة 60 الـ من نطرحها دقائق 10 وباقي ، 5:00 لـ نوصل
+.بالمرت بينهم والفرق 1,100 m = 1 km, 100 m المسافات تحويل وكذلك
+⭐ Forgetting to Drop the Tens Digit When Subtracting From 100 or Multiples of 10 (e.g., 100 - 38 = 62, not 72)
+العرشة يّزنل ينىس وبعدين ) 100 - 30 = 70 ( صح العرشات بيطرح ًأحيان الطالب ،) 100 - 38 مثل( 100 من أو العرشة مضاعفات من رقم طرح عند
+.للتأكد التصاعدي العد طريقة نستخدم أو ،) 62 ( الستينات لعرشات بتزنل 70 - 8 إن نأكد :الحل ! 62 بدل 72 فيكتب
+✏️ Note: In mental subtraction, always think of the highest place value first: keep the ones when subtracting tens, or break apart the smaller
+number into friendly tens and ones step by step!
+وآحاد لعرشات الصغري العدد سك رّ ،رقمني هتطرح ولو ،10 للـ مضاعف بتطرح لو باآلحاد احتفظ !)العرشات( الكبرية بالخانة ًدايم ابدأ ،الذهين الطرح في 💡
+!للكبري الصغري من ك ّل أو — بخطوة خطوة واطرحهم

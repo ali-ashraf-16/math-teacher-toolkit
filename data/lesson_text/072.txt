@@ -1,0 +1,274 @@
+Prepared by Mr. Ali Ashraf • Page 58
+CHAPTER 5 · LENGTH
+Lesson 2
+Book pp. 137–145
+Distance and Shortest Distance (Paths & Perimeter
+Intro)
+)الخرائ ط توت طب ي ق ا الطول توحدا( ةمساف وأ ق صر ةالمساف : ي
+ن
+الث ا الدرس — الخ امس الف صل
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+.األول الدرس من )km = 1,000 m, 1 m = 100 cm, 1 cm = 10 mm 1( األساسية والتحويالت التدريج قراءة عىل )Warm-up( رسيعة مراجعة .1 .1
+مع الرقم ومراجعة mm للـ "Thickness" كلمة عىل الرتكزي مع ،الفصل من ملموسة بأمثلة )mm < cm < m < km( األربعة الطول وحدات ُلم تقديم .2 .2
+.الوحدة
+."متساوية األرقام لو الوحدات ُلم" أو "األول للصغري الكبري ح ّل" :قاعدة باستخدام مختلطة بوحدات )وتنازيل تصاعدي( والرتتيب المقارنة .3 .3
+:الثالث الخريطة خطوات تطبيق ثم ،السبورة عىل ًعملي )المستقيم الخط( "مسافة أقرص" مقابل )بالجمع الكيل المسار طول( "المسافة" مفهوم رشح .4 .4
+.)بالطرح( Difference و ،Shortest Distance ،)m و km بـ( Distance
+.متعدد من الختيار ومسائل ،)والنادي المدرسة( الوجهتني خريطة ،)m 8,015 مثل( األصفار فخ :و المتحانية الممزية األفكار حل .5 .5
+Rule & Core Focus
+1) Units of Length (smallest to greatest): 1 cm = 10 mm, 1 m = 100 cm, 1 km = 1,000 m. 2) Distance = total length along the
+travelled path (add all segments). 3) Shortest Distance = straight-line length between start and end points. 4) Difference =
+Distance − Shortest Distance.
+التحويل مع )mm < cm < m < km( لألكرب األصغر من المناسبة الطول وحدة اختيار )1( :متكاملني لجزئني مقسوم الدرس :مسرت يا إيه عىل نركز 🎯
+.بالطرح بينهما الفرق وحساب )ًمبارش المستقيم الخط( "مسافة أقرص"و )بالجمع الكيل المسار طول( "المسافة" بني التميزي )2(و ،والرتتيب والمقارنة
+📐 Perimeter, Area & Complex L-Shape Splitالمركبة األشكال وتقسيم والمساحة المحيط
+L = 8 cm
+W = 5 cm
+P = (L + W) × 2 = 26 cm
+A = L × W = 40 cm²
+4
+6
+Total Bottom = 10
+3
+Missing = 10 − 4 = 6
+A1 = 24
+A2 = 18
+Key Words & Classroom Terms
+Millimeter (mm) — أو ًجد الدقيقة األشياء لقياس وحدة( ملليمرت
+)ُمك
+ال
+.cm = 10 mm 1 ؛)نملة أو كتاب أو عملة ُمك( "thickness" بـ اربطه
+Centimeter (cm) — )القصرية األشياء لقياس وحدة( سنتيمرت
+.m = 100 cm 1 الديسك؛ عرض أو الكراسة أو القلم بطول اربطه
+Meter (m) — )الطويلة األشياء لقياس وحدة( مرت
+.km = 1,000 m 1 السباحة؛ حمام ،األتوبيس ،الباب ،اإلنسان بطول اربطه
+Kilometer (km) — )ًجد الطويلة المسافات لقياس وحدة( كيلومرت
+.طويلة لمدة الميش أو القرى أو المدن بني بالسفر اربطه
+Thickness — )اليشء تخانة( ُمك
+ال
+.mm ًغالب إجابته thickness فيه سؤال أي !المتحان في ًجد مهمة مفتاحية كلمة
+Distance — )فيه نسري الذي الفعيل المسار طول( المسافة
+.المنحين أو المنكرس الطريق أجزاء بجمع ُحسب
+Shortest Distance — بني مستقيم خط في الطول( مسافة أقرص
+)والنهاية البداية
+من أصغر ًدائم وهي النقطتني بني الواصل المستقيم الخط من مبارشة ُقرأ
+.المسافة
+Difference — )مسافة أقرص ناقص الكلية المسافة( الفرق
+.بالمرت الرقمني نطرح ؛)-( طرح عالمة
+Ascending / Descending order — األصغر من( تصاعدي ترتيب
+)لألصغر األكرب من( تنازيل / )لألكرب
+لتحت نازلني D (Descending) و ،لفوق طالعني السلم زي A (Ascending) إن ذ ّرهم
+.)Down(
+
+Prepared by Mr. Ali Ashraf • Page 59
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at the board! If I walk around the streets to reach school, that
+full path is called the DISTANCE. If I could fly in a straight line from my
+house to school, that is the SHORTEST DISTANCE!
+/متعرج خط :)والمدرسة البيت( نقطتني بني خطني السبورة عىل ارسم 🎯
+.أرسع واحد أي واسألهم ،مستقيم وخط منكرس
+🗣️ Let's climb the Length Ladder from smallest to greatest:
+Millimeter (mm) for tiny things or thickness, Centimeter (cm) for
+your pencil, Meter (m) for your classroom door, and Kilometer (km)
+for traveling between cities!
+عشان لفوق تحت من ُلم شكل عىل األربعة الطول وحدات اكتب 🎯
+.والتحويالت ترتيبهم يثبت
+🗣️ Before you pick a unit, always look at BOTH the object AND the
+number! Would a desk be 60 meters wide? No, that's a building! It is 60
+centimeters!
+عىل يبصوا إنهم "المناسبة الوحدة اخرت" أسئلة يحلوا ما قبل ن ّههم 🎯
+.بس الكلمة مش الرقم
+🗣️ Step 1: Distance — add the path segments: 320 m + 850 m = 1,170
+m, which is 1 km and 170 m. Step 2: Shortest Distance — just read the
+straight line: 960 m. Step 3: Difference — subtract: 1,170 - 960 = 210
+m!
+3 لـ السبورة ّم
+ق ،)139 ص أمجد مثال( الخريطة مثال تحل لما 🎯
+.Distance، Shortest Distance، Difference :واضحة خطوات
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Real-World Benchmark + Number Check Method (Choosing
+Units)
+النتباه مع( المناسبة الوحدة الختيار "الحقيقي الحجم تخيل" طريقة
+)للرقم
+.)144 ،143 ،141 ،140 ،138 صفحات( بأطوالها األشياء توصيل أو المناسبة القياس وحدة اختيار عند نستخدمها؟ إمىت
+1. Identify the object or distance being measured (thickness, small
+object, big object/room, or travel between places). 2. Match to the
+4 anchors: mm (coin/book thickness, ant), cm (pencil, spoon, shoe,
+book length), m (height, door, bus, pool, classroom), km (between
+cities/villages, walking 12 min–1 hr, marathon). 3. Check the given
+number! (e.g., width of a desk with "60" → 60 cm, NOT 60 m; height
+of a bus with "3" → 3 m, NOT 3 cm).
+زي )thickness( ُمك لو :بنقيسها اليل الحاجة عىل األول يبص الطالب بنع ّم
+معلقة أو قلم زي بإيدك تمسكها حاجة لو ،mm يبقى نملة أو كتاب أو عملة
+أو باص أو باب زي األوضة قد أو منك أطول حاجة لو ،cm يبقى كراسة أو
+/ربع ميش أو والتانية قرية أو مدينتني بني مشوار لو ،m يبقى سباحة حمام
+لو الديسك عرض يعين !الرقم عىل نبص الزم :الرسية الخطوة .km يبقى ساعة
+.)!عمارة قد مرت 60 ألن m 60 مش( cm 60 يبقى 60 جنبه
+⚡ Map Path vs. Straight-Line Method (Distance & Shortest
+Distance)
+وأقرص المسافة( "المستقيم والخط المنكرس المسار" خريطة طريقة
+)مسافة
+.)144 ،143 ،142 ،139 صفحات - وائل ،نادر ،ريم ،عمر ،دينا ،أمجد( الخرائط مسائل كل في نستخدمها؟ إمىت
+1. Find Distance (total path): Add all segments along the
+bent/travelled route (Distance = Part 1 + Part 2). 2. Convert to km
+and m if >= 1,000 m: Split the thousands digit as km, and the last 3
+digits as m (e.g., 1,170 m = 1 km, 170 m). 3. Find Shortest Distance:
+Read the single straight-line number directly connecting Start to
+End (no addition!). 4. Find the Difference: Subtract Shortest
+Distance from Distance in meters (Distance - Shortest Distance).
+= )Distance( الكلية المسافة )1( :ثابتة خطوات 3 بنعمل الخريطة مسائل في
+خانة بنفصل أكرت أو 1,000 طلع ولو ،فيه مشينا اليل الطريق أجزاء بنجمع
+بنبص = )Shortest Distance( مسافة أقرص m. (2) والباقي km تبقى األلوف
+ما زي رقمه وناخد للنهاية البداية من دغري واصل اليل المستقيم الخط عىل
+أقرص ناقص الكلية المسافة بنطرح = )Difference( الفرق )3( .جمع غري من هو
+.بالمرت مسافة
+⚡ Convert-to-Smallest-Unit Method (Comparing & Ordering)
+)لألصغر التحويل( والرتتيب للمقارنة "الوحدة توحيد" طريقة
+.)144 ،142 ،141 ،137 صفحات( مختلطة بوحدات والتنازيل التصاعدي والرتتيب المقارنة مسائل في نستخدمها؟ إمىت
+1. Look at all units in the problem (e.g., km, m, cm, mm). 2. Convert
+the larger units to the smaller unit using: 1 cm = 10 mm, 1 m = 100
+cm, 1 km = 1,000 m. 3. Compare or order the plain numbers
+(Ascending: smallest to greatest; Descending: greatest to
+smallest). 4. Write the final answer using the ORIGINAL numbers and
+units from the question.
+)= ، > ، <( قارن سؤال في )mm و cm أو m و km زي( مختلفة وحدات نالقي لما
+km نرضب( األول للصغري الكبري نحول الزم !كده األرقام نقارن ممنوع ،رتب أو
+عادي نرتب بعدين .الوحدة نفس يبقى كله ما لحد )10 في cm أو ،1000 في
+.مكتوبة كانت ما زي المسألة بأصل اإلجابة نكتب اآلخر وفي ،ًجد
+
+Prepared by Mr. Ali Ashraf • Page 60
+⚡ Same-Number Unit Ladder Shortcutاألرقام تساوي عند "الوحدات ُلم" طريقة
+.)142 ،141 صفحات( الوحدات اختالف مع الختيارات كل في متكرر الرقم يكون لما نستخدمها؟ إمىت
+1. Check if all items share the exact same number (e.g., 80 mm, 80
+cm, 80 m, 80 km or 15 mm, 15 cm, 15 m, 15 km). 2. Do NOT convert!
+Just order by the unit ladder: mm < cm < m < km.
+mm، 80 cm، 80 m، 80 km 80 زي( بالظبط الرقم نفس ليها الختيارات كل لو
+ُلم حسب طول عىل برنتب !نحسب وال نحول محتاجني مش ،)15 الـ توصيل أو
+.km ثم m ثم cm ثم mm :للكبري الصغري من الوحدات
+⚡ Place-Value Split Method (Meters to km & m)
+)km, m و m بني الرسيع التحويل( األلوف خانة فصل
+.)144 صفحة( الرتتيب ومسائل )145 صفحة( Play & Color نشاط وفي الخرائط نواتج تحويل في نستخدمها؟ إمىت
+1. Write the 4-digit meter number (e.g., 8,015 m). 2. The thousands
+digit is the kilometers (8 km). 3. The remaining 3 digits (hundreds,
+tens, ones) are the meters, dropping any leading zeros (015 -> 15
+m). 4. Reverse check: km × 1,000 + m = total meters (8 × 1,000 +
+15 = 8,015 m).
+األلوف خانة في اليل الرقم :لخبطة غري من m و km لـ مرت من نحول عشان
+خيل بس .m الـ هما اليمني عىل اليل أرقام والتالت ،km الـ هو )الفاصلة قبل(
+أما ،m 15 و km 8 معناها m 8,015 يعين !الشمال عىل األصفار من بالك
+.m 150 و km 8 معناها m 8,150
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)138 ص( اليشء لنفس والعرض ُمك
+ال بني التميزي 💡
+Ex 1
+Write the appropriate unit of length: (a) The width of a
+textbook (15 ...) (b) The height of a school wall (3 ...)
+(c) The thickness of a textbook (10 ...) (d) The distance
+between school and home (2 ...)
+1. Width of a textbook (15): hand-sized -> cm. 2. Height of a school wall
+(3): taller than a person -> m. 3. Thickness of a textbook (10): very
+thin edge -> mm. 4. Distance between school and home (2): travel
+route -> km.
+Answer: Width of textbook: cm | Height of school wall: m |
+Thickness of textbook: mm | Distance school-home: km
+العرض عشان ؟mm ومرة cm مرة خد الكتاب نفس ليه :الفصل اسأل ⚠️
+!)thickness( ُمك
+ال غري )width(
+)141 ص( 15 الرقم بنفس مختلفة أشياء توصيل 💡
+Ex 2
+Match each item to the appropriate length: Eraser width,
+Distance between two villages, Schoolyard length, Ruler
+length — [15 km, 15 m, 15 cm, 15 mm].
+1. Order items from smallest to greatest: Eraser width < Ruler length
+< Schoolyard length < Distance between two villages. 2. Match to the
+unit ladder: 15 mm, 15 cm, 15 m, 15 km.
+Answer: Eraser width = 15 mm | Ruler length = 15 cm |
+Schoolyard length = 15 m | Between two villages = 15 km
+15 الرقم نفس :حسابات أي بدون الوحدات ترتيب بتثبت ًجد ذكية فكرة ⚠️
+!ًتمام الحجم بتغري الوحدة بس
+)139 ص أمجد مثال( مطالب 3 األساسية الخريطة مسألة 💡
+Ex 3
+Amgad walks 320 m, then 850 m to school. The straight
+line between his house and school is 960 m. Find: (1)
+Distance in km and m, (2) Shortest distance in m, (3)
+Difference in m.
+1. Distance = 320 + 850 = 1,170 m = 1 km, 170 m. 2. Shortest distance
+= 960 m (straight line). 3. Difference = 1,170 - 960 = 210 m.
+Answer: Distance = 1 km, 170 m | Shortest distance = 960 m |
+Difference = 210 m
+و km تبقى ما قبل( m 1,170 الـ من 960 الـ يطرحوا إنهم الطالب عىل أكد ⚠️
+.أسهل يكون الطرح عشان )m
+)143 ص وائل مسألة( بينهما والمقارنة الوجهتني خريطة 💡
+Ex 4
+From Wael's house map (with paths to School and Club):
+Find distance to school (km, m), distance to club (km,
+m), difference between the two shortest distances, and
+which is closer to the house.
+1. Add path segments to School -> convert to km, m. 2. Add path
+segments to Club -> convert to km, m. 3. Read the two straight-line
+(shortest) distances and subtract the smaller from the larger. 4.
+Compare the two shortest distances to decide which place is closer.
+Answer: Difference = |Shortest_school - Shortest_club|;
+Closer = whichever has the smaller distance to the house.
+أقرص" بني بيقارن هنا التالت المطلب إن ن ّههم !الدرس في فكرة أعىل دي ⚠️
+."للنادي مسافة أقرص"و "للمدرسة مسافة
+
+Prepared by Mr. Ali Ashraf • Page 61
+)141 ص( مختلطة بوحدات والرتتيب المقارنة 💡
+Ex 5
+Compare using >, < or =: (a) 10 mm __ 1 cm, (b) 1,235
+m __ 1 km. Then arrange ascending: 35 mm, 2,135 m, 2
+km, 3 cm.
+1. (a) 1 cm = 10 mm, so 10 mm = 1 cm. 2. (b) 1 km = 1,000 m, and
+1,235 > 1,000, so 1,235 m > 1 km. 3. Convert for ordering: 3 cm = 30
+mm (smaller than 35 mm); 2 km = 2,000 m (smaller than 2,135 m). 4.
+Write original labels in ascending order: 3 cm, 35 mm, 2 km, 2,135 m.
+Answer: (a) 10 mm = 1 cm | (b) 1,235 m > 1 km | (c) Ascending:
+3 cm, 35 mm, 2 km, 2,135 m
+3( السؤال في األصيل بشكلها الرتتيب في النهائية اإلجابة نكتب ًدايم الزم ⚠️
+.)mm 30 مش cm
+)145 ص Play & Color( متشابهة بأرقام األصفار فخ 💡
+Ex 6
+Match each meter value to km and m: 8,501 m, 8,510 m,
+8,015 m, 8,150 m, 8,051 m.
+1. Separate the thousands digit (8 km) from the last 3 digits. 2. Read
+the last 3 digits carefully: 501, 510, 015 (= 15), 150, 051 (= 51).
+Answer: 8,015 m = 8 km, 15 m | 8,051 m = 8 km, 51 m | 8,150
+m = 8 km, 150 m | 8,501 m = 8 km, 501 m | 8,510 m = 8 km,
+510 m
+خليه !بيخمن ومني المكانية القيمة فاهم مني بيه تكشف ممتاز تمرين ⚠️
+.الحصة آخر في رسيع تحدي
+)144 ص ،137 ص( األصفار عرب ب الستالف الطرح :تراكمية مسائل 💡Ex 7
+Adel bought a book for 725 EGP and paid 800 EGP. How
+much change did he get back? (Also: 9,000 - 2,026).
+1. Write vertically: 800 - 725. 2. Borrow across the zero: 8 hundreds
+becomes 7 hundreds, 9 tens, 10 ones. 3. Subtract: 10 - 5 = 5, 9 - 2 = 7,
+7 - 7 = 0 -> 75 EGP.
+Answer: 75 EGP (800 - 725 = 75 EGP)
+الصفر" بقاعدة ذ ّرهم الدرس؛ تقييم في موجودة تراكمية مراجعة دي ⚠️
+."منه نستلف لما 9 بيبقى النص في اليل
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Thickness (mm) vs. Length (cm) of the SAME object (e.g., Book thickness = 6 mm, Book length = 28 cm).
+الكتاب( نفسه اليشء لو حىت ،mm بالـ بتتقاس ًدايم )األستيكة أو الموبايل أو الكراسة أو الكتاب ُمك( Thickness كلمة !"الطول" مقابل "ُمك
+ال" فخ
+.Thickness و Length بني الفرق عىل الطالب مع ركز !cm بالـ بيتقاس طوله )الموبايل أو
+⭐ Zero-placeholder trap in m ↔ km, m conversions (e.g., 8,015 m = 8 km, 15 m vs. 8,150 m = 8 km, 150 m).
+015 إن نأكد الزم .km, 150 m 8 مكان km, 15 m 8 ويكتبوا بيتلخبطوا كتري طالب ،m 8,150 و m 8,051 و m 8,015 يشوفوا لما !التحويل في األصفار فخ
+.km, 310 m (3,310 m) 3 و km, 13 m (3,013 m) 3 بني الرتتيب في الكالم ونفس ،m 150 معناها 150 و ،m 51 معناها 051 و ،m 15 معناها
+⭐ Ignoring the given number when choosing a unit (e.g., desk width = 60 cm, NOT 60 m; eraser = 3 cm, NOT 300 cm).
+cm 3 فالحل( 3 جنبه األستيكة وطول ،)m 60 مش cm 60 فالحل( 60 جنبه الديسك عرض ،141 صفحة في !الوحدة اختيار قبل الرقم قراءة في الترسع فخ
+منطقي؟ ده هل :نفسه ويسأل بعض مع والوحدة الرقم يقرأ الطالب الزم .)cm 3 مش m 3 فالحل( 3 جنبه المدرسة أتوبيس وارتفاع ،)cm 300 مش
+⭐ Walking time = Kilometer! (Distance walked in 12 minutes ≈ 1 km; in 1 hour ≈ 4 km).
+،"ماراثون مسار" أو "ساعة في" أو "دقيقة 12 في بتمشيها اليل المسافة" يشوف لما بس ،قريبة مسافة الميش إن متعود الطالب !والمسافة الزمن فخ
+.)ساعة في km 4 ،دقيقة 12 في km 1( بالكيلومرت بتتقاس طويلة مسافات دي
+⭐ Two-destination map trap (Wael's house, p.143): Difference between TWO shortest distances vs. Distance minus Shortest
+Distance.
+،والمدرسة البيت بني( "مسافتني أقرص" بني الفرق يطلب وبعدين ،للمدرسة الكلية المسافة يطلب ًأحيان :)143 ص وائل مسألة( الوجهتني ذات الخريطة فخ
+.بكلمة كلمة المطلوب يقرأ الطالب الزم !المكان لنفس مسافة وأقرص المسافة بني الفرق مش ،)والنادي البيت وبني
+⭐ Reading scale arrows accurately (checking whether the numbered marks represent cm or m, and counting half-marks).
+ويعد )بالمرت؟ أم بالسنتيمرت هي هل( الرشيط عىل الكبرية األرقام عىل يبص الطالب الزم :)144 ص ،137 ص( بالسهم المرسوم المقياس/المسطرة فخ
+.m, 5 cm 1 أو cm 15 عند واقف السهم لو يعرف عشان الكبرية األرقام بني الرشط
+✏️ Note: Distance follows the full path you walk; Shortest Distance goes straight from start to finish — and always check BOTH the object and
+the number before picking a unit!
+البداية من المستقيم الخط فهي )Shortest Distance( مسافة أقرص أما ،الطريق عىل بتمشيه اليل الكامل المشوار هي )Distance( المسافة 💡
+!ترتب أو تقارن ما قبل للصغري الكبري وح ّل ،الوحدة تختار ما قبل الرقم وشوف الكلمة اسمع :ًدايم طالبك ع ّم .للنهاية

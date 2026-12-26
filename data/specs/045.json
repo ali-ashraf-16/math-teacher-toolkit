@@ -1,0 +1,74 @@
+{
+ "lesson_title_en": "Numbers Bigger Than 100",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Write the number shown by 3 hundred-blocks and 4 one-blocks in digits.",
+   "answer_en": "304",
+   "caption_ar": "النماذج بتوريك المئات والآحاد، ومفيش عشرات بنحط مكانها صفر عشان نحفظ الخانة.",
+   "diagram": {
+    "type": "base_ten",
+    "params": {
+     "thousands": 0,
+     "hundreds": 3,
+     "tens": 0,
+     "ones": 4
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Write the place value and the value of the digit 0 in 701.",
+   "answer_en": "Place Value: Tens, Value: 0",
+   "caption_ar": "الصفر في خانة العشرات قيمته المكانية هي العشرات، وقيمته الرقمية دايماً صفر.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 701
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Express 208 in expanded form.",
+   "answer_en": "200 + 8",
+   "caption_ar": "لما بنمد الرقم بنجمع قيم الخانات، وبنتخطى الصفر في الصيغة الممتدة.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "200",
+       "value": 200
+      },
+      {
+       "label": "8",
+       "value": 8
+      }
+     ],
+     "total": 208,
+     "total_label": "208"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Convert 1 hour and 15 minutes into minutes.",
+   "answer_en": "75 minutes",
+   "caption_ar": "الساعة فيها ٦٠ دقيقة، بنجمع عليها ١٥ دقيقة زيادة يطلعوا ٧٥ دقيقة.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "12:00",
+     "end": "1:15"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Write the number that has 5 in the Hundreds place and 2 in the Ones place, then write its value-combining form.",
+  "answer_en": "502 = 500 + 2"
+ },
+ "teacher_tip_ar": "ارسم تلات شرط للمئات والعشرات والآحاد قبل ما تكتب أي عدد عشان متنساش الصفر الحارس للخانة الفاضية!",
+ "misconception_ar": "الطلاب بيكتبوا ٧٠٣ كـ ٧٣ أو ٧٣٠. فكرهم يرسموا ٣ أطباق ويملوا الخانة الفاضية بصفر."
+}

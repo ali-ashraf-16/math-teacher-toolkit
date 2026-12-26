@@ -1,0 +1,75 @@
+{
+ "lesson_title_en": "Making Addition Stories",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Make an addition story that matches: 4 + 3 = 7 using apples.",
+   "answer_en": "There are 4 red apples and 3 green apples. How many apples in total? (4 + 3 = 7)",
+   "caption_ar": "بنقسم الـ 7 لـ 4 تفاحات أحمر و 3 أخضر ونسأل عن المجموع الكلي.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 4,
+       "label": "Red"
+      },
+      {
+       "count": 3,
+       "label": "Green"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "There are 3 bottles of water and 7 bottles of milk. How many bottles are there in total?",
+   "answer_en": "3 + 7 = 10 bottles",
+   "caption_ar": "نموذج الشريط بيوضح الجزء الأول (3) والجزء الثاني (7) والمجموع الكلي (10).",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Water",
+       "value": 3
+      },
+      {
+       "label": "Milk",
+       "value": 7
+      }
+     ],
+     "total": 10,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Look at the shapes [Square, Triangle, Circle]. Which position is the triangle from the right?",
+   "answer_en": "2nd",
+   "caption_ar": "لما نعد من اليمين، بنبدأ من إيدنا اليمين ونمشي شمال: الأول، الثاني.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "Square",
+      "Triangle",
+      "Circle"
+     ],
+     "highlight": 2,
+     "direction": "right"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 5 birds on a branch. 4 more birds join them. Write the addition sentence and find the total.",
+  "answer_en": "5 + 4 = 9 birds"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يمثّلوا قصة الجمع بالحركة في الفصل، مثلاً 3 طلاب واقفين وينضم لهم 2 كمان، عشان يفهموا معنى الإضافة.",
+ "misconception_ar": "في السؤال '1 و كم يعملوا 7'، الطالب بيجمع 1+7=8. عرّفهم إن 7 هي الكل وبنعد لفوق من 1."
+}

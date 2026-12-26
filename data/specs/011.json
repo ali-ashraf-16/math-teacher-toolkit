@@ -1,0 +1,84 @@
+{
+ "lesson_title_en": "Addition: Combining Groups",
+ "visuals": [
+  {
+   "ex": "Ex 4",
+   "problem_en": "Color 2 squares red and 3 squares blue in the ten frame. How many in all?",
+   "answer_en": "5",
+   "caption_ar": "بنلون بلونين ورا بعض من غير ما نسيب خانات فاضية.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      2
+     ],
+     "added": [
+      3
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Solve the vertical addition: 4 + 3",
+   "answer_en": "7",
+   "caption_ar": "الخط الأفقي في الجمع الرأسي هو نفسه علامة يساوي والناتج تحتيه.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 4,
+     "b": 3,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Count each group of items: 3 apples and 4 bananas. How many in all?",
+   "answer_en": "7 in all",
+   "caption_ar": "نعد التفاح والموز ونحط الكبير في دماغنا والصغير على إيدينا.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 3,
+       "label": "Apples"
+      },
+      {
+       "count": 4,
+       "label": "Bananas"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Identify the 2nd horse from the front (starting from the left).",
+   "answer_en": "The 2nd item is colored.",
+   "caption_ar": "لو قال التاني من قدام، بنبدأ نعد من عند كلمة قدام.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+     ],
+     "highlight": 2,
+     "direction": "left"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve 2 + 7 by putting the bigger number in your mind. What is the total?",
+  "answer_en": "9"
+ },
+ "teacher_tip_ar": "ابدأ دايماً بمكعبات حقيقية في إيدك عشان الأطفال يربطوا كلمة جمع بضم المجموعات عملياً.",
+ "misconception_ar": "بيعدوا أول رقم على صوابعهم. عودهم يحطوا الكبير في دماغهم ويبدأوا عد الصغير من الرقم التالي مباشرة."
+}

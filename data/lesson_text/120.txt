@@ -1,0 +1,225 @@
+Prepared by Mr. Ali Ashraf • Page 140
+UNIT 7 · MULTIPLICATION & DIVISION
+Lesson 8
+Book pp. 268–272
+The Area Model and Division
+)2027 المعاصر( ي
+ئ
+الاب ت دا الرا ب ع فالص — )The Area Model and Division( ةوالق سم ةالمساح جنموذ
+ :الث امن الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الكلية المساحة معانا القسمة في إن ونرشح ،العرض × الطول = المستطيل مساحة إن الطلبة نفكر :)المستطيل مساحة( البرصي بالربط التمهيد .1 .1
+.)القسمة خارج( الطول نجيب والمطلوب ،)عليه المقسوم( والعرض )المقسوم(
+نسيان غلطة نعالج عشان )2,000=500×4و 600=200×3 زي( أصفار في الرضب عىل رسيع تمرين :1,000و 100و 10 الـ ومضاعفات األصفار عىل اإلحماء .2 .2
+.نبدأ ما قبل األصفار
+عليه للمقسوم سهلة لمضاعفات الرقم تفكيك فكرة عىل ونركز 3÷615 ومثال 3÷69 مثال نرشح :)digit-3 و digit-2( باقي بدون األسايس التطبيق .3 .3
+.وخالص ممتدة صيغة مش
+عليه المقسوم من أصغر يكون رقم أول لما( 3÷1,596و )5 باقي( 6÷89و )1 باقي( 4÷825 نرشح :الصغري األول والرقم )Remainder( الباقي مع التعامل .4 .4
+.)1,500 بـ فنبدأ
+.)4÷492 لحل 4÷92( أكرب مسألة لحل سابقة مسألة واستخدام ،)MCQ( المساحة لنموذج العكسية القراءة بمسائل نختم :العليا المتحانات أفكار .5 .5
+Rule & Core Focus
+Area of Rectangle = Length × Width → Dividend ÷ Divisor = Quotient (with Remainder). Decompose the dividend into friendly
+multiples of the divisor (starting with ×1,000, ×100, or ×10), write each partial product inside the model and each partial
+quotient underneath, then add the bottom numbers to find the quotient.
+،)الشمال عىل( العرض هو عليه المقسوم !المستطيل جوه الرضب عكس هي القسمة :للدرس الذهبية الفكرة :مسرت يا إيه عىل نركز 🎯
+لمضاعفات المقسوم ّبنف .)المستطيل تحت اليل األرقام مجموع( الطول هو القسمة وخارج ،)المستطيل جوه( الكلية المساحة هو والمقسوم
+!العادية الممتدة بالصيغة مش عليه للمقسوم سهلة
+📐 Area Model & Distributive Propertyللرضب التوزيع وخاصية المساحة نموذج
+Area Model: 24 × 35 = (20 + 4) × (30 + 5)
+30
+5
+20
+4
+600 = 30 × 20
+100 = 5 × 20
+120 = 30 × 4
+20 = 5 × 4
+:Add Partial Products
+20 + 120 + 100 + 600
+840 =
+Key Words & Classroom Terms
+Area Model — المساحة نموذج
+.بالرضب ربطها طريق عن القسمة يس ّل عشان ألجزاء ّمه
+بنق مستطيل
+Dividend — )بيتقسم اليل الكبري العدد( المقسوم
+.المستطيل جوه "الكلية المساحة" بيم ّل ده
+Divisor — عليه المقسوم
+.)المستطيل شمال عىل اليل الصغري الضلع( "العرض" بيم ّل ده
+Quotient — )الناتج( القسمة خارج
+.)المستطيل تحت بنكتبها اليل األرقام مجموع( "الطول" بيم ّل ده
+Remainder (R) — )المتبقي( الباقي
+يبقى 0 لو( عليه المقسوم من أصغر يكون والزم اآلخر في بيفضل اليل الرقم
+.)باقي مفيش
+Friendly Multiples — )القسمة تقبل سهلة أرقام( مضاعفات
+أو 100 أو 10 في مرضوبة divisor الـ لمضاعفات المقسوم نفك :هنا كله الرس
+.1,000
+
+Prepared by Mr. Ali Ashraf • Page 141
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Remember: Area = Length × Width! Today, the dividend (615) is our
+total area inside, and the divisor (3) is our width on the left. Our job is
+to find the missing length!
+بالربط وابدأ ،الشمال الضلع عىل 3 واكتب طويل مستطيل ارسم 🎯
+.كده قبل أخدوها اليل المستطيل بمساحة
+🗣️ Let's break 615 into friendly multiples of 3. Think: 3 times what
+hundred gets us close to 615? Yes, 3 × 200 = 600!
+باستخدام 615 من قريب يوصلنا 3 للـ مضاعف أسهل عن اسألهم 🎯
+.المئات
+🗣️ Draw a vertical line. Write 3 × 200 = 600 inside the box, and 200
+underneath. How much of 615 is left? 615 − 600 = 15!
+المربع جوه 600 = 200 × 3 واكتب ،رأيس بخط المستطيل اقسم 🎯
+.تحته 200و
+🗣️ Now, 3 times what equals 15? 3 × 5 = 15! Write 3 × 5 = 15 inside,
+and 5 underneath. Any leftovers? Zero!
+.تحت 5و ،جوه 15 = 5 × 3 :المستطيل من التاني الجزء ك ّل 🎯
+🗣️ To check, add the areas inside: 600 + 15 = 615. To get the quotient,
+add the sides underneath: 200 + 5 = 205! So 615 ÷ 3 = 205.
+خانة في الصفر وجود عىل وأ ّد ،النهائي والجمع التحقق خطوة ارشح 🎯
+.)!25 مش 205( العرشات
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Area Model for Division (Core Lesson Method)
+)الدرس في األساسية الطريقة( المساحة نموذج
+."Use the area model" بتطلب اليل المتحانات أسئلة وفي الدرس في المطلوبة األساسية الطريقة نستخدمها؟ إمىت
+1. Draw a long rectangle and write the divisor on the left side
+(width). 2. Break the dividend into friendly multiples of the divisor
+(starting with ×1,000, ×100, or ×10). 3. Draw vertical lines to split
+the rectangle into sections; write (divisor × partial quotient =
+area) inside each box and the partial quotient underneath. 4. Any
+leftover smaller than the divisor is the Remainder (R). 5. Check:
+sum of areas + R = dividend. Quotient = sum of bottom lengths (+
+R).
+المقسوم ونفك ،الشمال عىل عليه المقسوم ونكتب طويل مستطيل برنسم
+.)العرشة أو المية أو األلف بمضاعفات نبدأ( عليه للمقسوم سهلة لمضاعفات
+اليل والباقي ،الجزئي القسمة ناتج وتحتها الرضب عملية نكتب خانة كل جوه
+تحت اليل نجمع اآلخر وفي .Remainder الـ هو يبقى عليه المقسوم من أقل
+.القسمة ناتج نجيب عشان
+⚡ Distributive Property (Mental / Symbolic)
+)رسم بدون( التوزيع خاصية
+.قبلها محلولة تانية بمسألة مسألة ولربط )MCQ( متعدد من الختيار أسئلة في الرسيع للحل ممتازة نستخدمها؟ إمىت
+1. Decompose the dividend into friendly multiples of the divisor:
+e.g., 615 = 600 + 15. 2. Divide each part separately by the divisor:
+(600 ÷ 3) + (15 ÷ 3). 3. Add the partial quotients: 200 + 5 = 205.
+(If there is a remainder, e.g., 825 ÷ 4 = (800 ÷ 4) + (24 ÷ 4) with 1
+left over → 206 R 1.)
+تقبل سهلة ألجزاء الرقم بنفك !رسم غري من بس المساحة نموذج فكرة نفس
+ممتازة .النواتج ونجمع ،لوحده جزء كل نقسم ،عليه المقسوم عىل القسمة
+.4 ÷ 492 مسألة زي Writing About Math الـ وألسئلة للرسيع ًجد
+⚡ Partial Quotients (Vertical Bridge Method)
+)القادم بالدرس رسيع ربط( الجزئية القسمة نواتج خوارزمية
+.المطولة القسمة لدرس بنمهد لو أو المساحات تقدير في بيتلخبطوا اليل للطلبة كجرس مفيدة نستخدمها؟ إمىت
+1. Write the division in a big-7 / vertical frame. 2. Subtract big
+friendly multiples of the divisor (e.g., 3 × 200 = 600 → 615 − 600 =
+15). 3. Keep subtracting until what is left is less than the divisor (3
+× 5 = 15 → 15 − 15 = 0). 4. Add the partial quotients on the side:
+200 + 5 = 205.
+سهلة مضاعفات ونطرح بالطول بنشتغل ،بالعرض مستطيل نرسم ما بدل
+نفس بتدي .الجانبية النواتج نجمع اآلخر وفي ،بخطوة خطوة عليه للمقسوم
+.بالظبط المساحة نموذج أرقام
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 142
+)باقي بدون( العرشات في صفر مع أرقام 3 قسمة .1 💡
+Ex 1
+Bassem's family drove 615 kilometers in 3 days. How
+many kilometers did they drive per day? (615 ÷ 3)
+1. Put 3 on the left of the rectangle. 2. Break 615 = 600 + 15. 3. Box 1:
+3 × 200 = 600 (write 200 underneath). 4. Box 2: 3 × 5 = 15 (write 5
+underneath). 5. Add areas: 600 + 15 = 615 (R 0). Add sides: 200 + 5 =
+205.
+Answer: 205 km per day
+!ًأبد 25 مايكتبوش ونبههم ،205 = 5 + 200 إن ر ّز الدرس؛ في مثال أهم ⚠️
+.)101 = 6 ÷ 606 و 104 = 3 ÷ 312 في الفكرة نفس(
+صيغة مش( عليه المقسوم لمضاعفات خانتني من رقم فك .2 💡
+)!ممتدة
+Ex
+2
+Amir has 92 stickers to share equally among 4 friends.
+How many stickers will each friend get? (92 ÷ 4)
+1. Put 4 on the left. Do NOT split 92 into 90 + 2 because 90 is not a
+multiple of 4. 2. Use a friendly multiple of 4: 4 × 20 = 80. Remaining:
+92 − 80 = 12. 3. Box 1: 4 × 20 = 80 (write 20 underneath). 4. Box 2: 4 ×
+3 = 12 (write 3 underneath). 5. Add sides: 20 + 3 = 23.
+Answer: 23 stickers each
+ألن السهلة؛ والمضاعفات الممتدة الصيغة بني الفرق الطالب بيتعلم هنا ⚠️
+.2 + 90 من بكتري أذكى 12 + 80
+اآلحاد في )Remainder( باقي بوجود قسمة .3 💡
+Ex 3
+Use an area model to solve: 825 ÷ 4
+1. Put 4 on the left. Break 825 = 800 + 24 + 1. 2. Box 1: 4 × 200 = 800
+(write 200 underneath). 3. Box 2: 4 × 6 = 24 (write 6 underneath), with
+1 left over (1 < 4). 4. Check areas: 800 + 24 + 1 = 825. 5. Add sides:
+200 + 6 R 1 = 206 R 1.
+Answer: 206 R 1
+.الناتج جنب R 1 وبنكتبه ،4 الـ من أصغر 1 الـ ألن 1 الـ عند يقفوا ع ّمهم ⚠️
+صفر بدون( اآلخر في باقي + عليه المقسوم من أصغر رقم أول .4 💡
+)منيس
+Ex
+4
+Solve using an area model: 484 ÷ 8
+1. Since 4 < 8, take 48 tens (480). Break 484 = 480 + 4. 2. Box 1: 8 × 60
+= 480 (write 60 underneath). 3. Leftover is 4 (4 < 8), so 4 is the
+remainder! 4. Answer: 60 R 4.
+Answer: 60 R 4
+اآلحاد في فضلت اليل 4 والـ ،6 × 8 مش 480 = 60 × 8 !ًجد خطرية فكرة ⚠️
+.R 4 باقي بتفضل
+المقسوم من أصغر تكون األلوف خانة لما أرقام 4 قسمة .5 💡
+عليه
+Ex
+5
+Solve using an area model: 1,596 ÷ 3
+1. Put 3 on the left. Since 1 < 3, group 1,500 first: 1,596 = 1,500 + 90 +
+6. 2. Box 1: 3 × 500 = 1,500 (write 500 underneath). 3. Box 2: 3 × 30 =
+90 (write 30 underneath). 4. Box 3: 3 × 2 = 6 (write 2 underneath). 5.
+Add sides: 500 + 30 + 2 = 532.
+Answer: 532
+:صغري يكون األلوف لما بسهولة خانات 3 لـ أرقام 4 الـ تقسيم عىل د ّبهم ⚠️
+.)1,500( المئات مع األلوف ناخد
+Writing About( جديدة مسألة لحل سابقة مسألة استخدام .6 💡
+)Math
+Ex
+6
+492 cars need to park equally in 4 parking lots. How can
+you use 92 ÷ 4 = 23 to solve 492 ÷ 4?
+1. Decompose 492 into 400 + 92. 2. Divide 400 ÷ 4 = 100. 3. We already
+know from the previous problem that 92 ÷ 4 = 23. 4. Add the
+quotients: 100 + 23 = 123.
+Answer: 123 cars in each lot
+بيع ّم ؛Writing About Math والـ التفكري أسئلة في بيجي ده السؤال ⚠️
+.القسمة في الذهنية المرونة الطالب
+نمط( الناتج أو المسألة وإيجاد مرسوم مساحة نموذج قراءة .7 💡
+)MCQ
+Ex
+7
+An area model has divisor 5 on the left, inside boxes
+showing (5 × 100 = 500) and (5 × 9 = 45), and bottom
+lengths 100 and 9. What is the division problem and its
+quotient?
+1. Dividend = sum of inside areas = 500 + 45 = 545. 2. Divisor = left
+side = 5. 3. Quotient = sum of bottom lengths = 100 + 9 = 109. 4.
+Problem: 545 ÷ 5 = 109.
+Answer: 545 ÷ 5 = 109 (Quotient = 109)
+خليهم !)والجزية المنوفية زي( المحافظات امتحانات في ًجد متكرر سؤال ⚠️
+اليل ،عليه المقسوم = الشمال عىل اليل ،المقسوم = جوه اليل :يحفظوا
+.الناتج = تحت
+
+Prepared by Mr. Ali Ashraf • Page 143
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The Zero-in-the-Quotient Trap (e.g., 312 ÷ 3 = 104, NOT 14)
+العرشات خانة في الصفر ينىس وبعدين )100=3÷300( المئات بيقسم الطالب ،6 ÷ 606 أو 3 ÷ 615 أو 3 ÷ 312 زي مسائل في !المتحانات في فخ أشهر
+.14 مش 104 = 4 + 100 إن نأكد الزم !205 بدل 25 أو 104 بدل 14 ويكتب
+⭐ Zero-Counting Error in Multiples (4 × 500 = 2,000, NOT 200)
+3,000 × 7 أو 2,000 بدل 200 = 500 × 4 يكتبوا ًمث ،1,000 الـ و 100 الـ مضاعفات في يرضبوا لما األصفار عدد في بيتلخبطوا الطلبة :الكتاب في مهم تنبيه
+.ون ّلها األصفار كل ّع وبعدين ،األول األرقام ارضب :القاعدة .21,000 بدل 2,100 =
+⭐ Expanded Form vs. Friendly Multiples Trap (92 ÷ 4 ≠ 90 + 2)
+بنفك المساحة نموذج في إننا نفهمه الزم !4 الـ مضاعفات من مش 90 إن هيتصدم 2 + 90 عادية ممتدة صيغة ف ّها لو الطالب ،4 ÷ 92 زي مسألة في
+.عمياء ممتدة صيغة مش )12 + 80( عليه المقسوم لمضاعفات
+⭐ Leading Digit Smaller Than Divisor & Trailing Remainder (484 ÷ 8 = 60 R 4)
++ 1,500( عرشات أو مئات كـ بعض مع رقمني أول بناخد ،)8 ÷ 484 أو 5 ÷ 217 أو 3 ÷ 1,596 زي( عليه المقسوم من أصغر الشمال عىل رقم أول يكون لما
+.)!4 والباقي 6 مش( 4 والباقي 60 الناتج 8 ÷ 484 وفي .)4 + 480 أو ،2 + 15 + 200 أو ،6 + 90
+⭐ Reading an Area Model Backwards (MCQ Trap)
+جوه اليل المساحات مجموع = المقسوم هنا ."النموذج؟ عنها بيعرب اليل المسألة إيه" ويطلب مرسوم مستطيل يجيب ساعات MCQ الـ أسئلة في
+.تحت اليل األرقام مجموع = القسمة وخارج ،الشمال عىل اليل الرقم هو عليه والمقسوم ،)موجود لو الباقي +( المستطيل
+✏️ Note: In division, we don't just expand the number—we break it into friendly multiples of the divisor! Start with ×10, ×100, or ×1,000, add the
+bottom to get the quotient, and add the inside to check your dividend!
+بـ ًدايم ابدأ !عليه للمقسوم سهلة لمضاعفات بنف ّه إحنا—وخالص الممتدة بالصيغة الرقم بنفكش ما ،القسمة في المساحة نموذج نستخدم لما 💡
+!حلك من تتأكد عشان جوه اليل واجمع ،الناتج تجيب عشان تحت اليل واجمع ،1,000× أو 100× أو 10×

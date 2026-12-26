@@ -1,0 +1,102 @@
+{
+ "lesson_title_en": "Mental Math Strategies: Splitting & Friendly Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Calculate 47 + 4 mentally by making a friendly multiple of 10 first.",
+   "answer_en": "51",
+   "caption_ar": "خط الأعداد بيوضح القفز للوصول لـ 50 المريحة وبعدين الباقي.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 45,
+     "end": 55,
+     "step": 1,
+     "jumps": [
+      [
+       47,
+       50
+      ],
+      [
+       50,
+       51
+      ]
+     ],
+     "marks": [
+      47,
+      50,
+      51
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Subtract 42 - 8 mentally by splitting the larger number.",
+   "answer_en": "34",
+   "caption_ar": "خطوات تفكيك العدد الأكبر لـ 30 و 12 عشان نطرح بسهولة.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Split 42 into 30 and 12",
+      "Step 1: Subtract from teen part (12 - 8 = 4)",
+      "Step 2: Add to tens part (30 + 4 = 34)"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "37 people were on the bus. 8 more people got on. How many people are on the bus now?",
+   "answer_en": "45 people",
+   "caption_ar": "النموذج الشريطي بيوضح جمع الركاب الجداد على الركاب اللي كانوا في الأتوبيس.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Original",
+       "value": 37
+      },
+      {
+       "label": "Got on",
+       "value": 8
+      }
+     ],
+     "total": 45,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Ahmed has 24 apples. He gave his brother 6 apples. How many apples are left with Ahmed?",
+   "answer_en": "18 apples",
+   "caption_ar": "المخطط الشريطي بيقسم التفاح الكلي لتفاح متبقي وتفاح أخو أحمد خده.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Left",
+       "value": null
+      },
+      {
+       "label": "Gave",
+       "value": 6
+      }
+     ],
+     "total": 24,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Calculate 53 - 7 mentally. Show how you split 7 to reach a friendly multiple of 10 first.",
+  "answer_en": "Split 7 into 3 and 4 -> 53 - 3 = 50 -> 50 - 4 = 46."
+ },
+ "teacher_tip_ar": "خلّي الأولاد يمثلوا التفكيك بحركة إيديهم وهم بيبعدوها عن بعض، واكتب الأجزاء المتفككة ببلونات ملونة تحت الرقم الكبير.",
+ "misconception_ar": "الطلبة بتغلط وتفكك 42 لـ 40 و 2 في الطرح. فكرهم إن 2 أصغر من 8 ومينفعش نطرحها، فنستلف 10."
+}

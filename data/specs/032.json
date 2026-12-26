@@ -1,0 +1,84 @@
+{
+ "lesson_title_en": "Graphs, Charts, and Data Representation",
+ "visuals": [
+  {
+   "ex": "Ex 5",
+   "problem_en": "How many more bananas are there than oranges? Bananas = 6, Oranges = 2.",
+   "answer_en": "4 more (6 - 2 = 4)",
+   "caption_ar": "الفرق بيتحسب بالطرح، بنقارن عمود الموز بعمود البرتقال ونشوف الزيادة كام.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Bananas",
+       "value": 6
+      },
+      {
+       "label": "Oranges",
+       "value": 2
+      }
+     ],
+     "unit": "fruits",
+     "difference_label": "4 more"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Find the total number of students who prefer the kite (6), ball (4), and bicycle (9).",
+   "answer_en": "19 students (6 + 4 + 9 = 19)",
+   "caption_ar": "لما نجمع ٣ أرقام، بندور الأول على رقمين مجموعهم 10 عشان نسهل الجمع.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Kite",
+       "value": 6
+      },
+      {
+       "label": "Ball",
+       "value": 4
+      },
+      {
+       "label": "Bicycle",
+       "value": 9
+      }
+     ],
+     "total": 19,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Read the scale on the graph. Red has 4, Blue has 8, and Green is halfway between 4 and 6.",
+   "answer_en": "Green = 5",
+   "caption_ar": "العمود اللي واقف في النص بالظبط بين الـ 4 والـ 6 قيمته بتكون 5.",
+   "diagram": {
+    "type": "bar_chart",
+    "params": {
+     "title": "Favorite Colors",
+     "labels": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "values": [
+      4,
+      8,
+      5
+     ],
+     "scale": 2
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 7 students who like cats and 3 students who like dogs. How many more students prefer cats than dogs?",
+  "answer_en": "4 students (7 - 3 = 4)"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يشطبوا بالقلم الرصاص على كل صورة يلوّنوها في الرسم البياني عشان ميكرروهاش مرتين ويطلع المجموع مظبوط.",
+ "misconception_ar": "الطلبة بتفتكر 'How many more' يعني جمع عشان كلمة more. عودهم إن المقارنة بين عمودين دايماً طرح."
+}

@@ -1,0 +1,242 @@
+Prepared by Mr. Ali Ashraf • Page 84
+CHAPTER 7 · UNITS OF CAPACITY
+Lesson 3
+Book pp. 204–213
+Milliliter (mL) and Capacity (Conversions & Word
+Problems)
+)2027 المعاصر — ي
+ئ
+الاب ت دا ي
+ن
+الث ا فالص( الكلام ومسائل ، ة نالمق ار ، تالت حوي لا — ةوالسع )mL( المليلتر :3 الدرس · 7 ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+علبة ،mL 10 ملعقة ،mL 2 قطارة( صغرية بأمثلة mL الـ ونع ّف )Liter > Deciliter > Milliliter( الوحدات ترتيب بقصة نبدأ :)204 ص( والمفهوم التمهيد .1 .1
+.L = 1,000 mL 1 و dL = 100 mL 1 :القاعدتني ونث ّت )mL 10 بـ رشطة كل أجزاء 10( dL 1 الـ كوب تدريج نرشح ثم ،)mL 230 عصري
+وتفكيك الكوبايات بقراءة نربطها ثم ،)00 نشيل والعكس ،00 نضيف dL → mL( الصفرين حيلة نعلمهم :)209–207 ،205 ص( والمركب المبارش التحويل .2 .2
+.)mL = 2 dL, 4 mL 204( العرشات في الصفر فخ عىل التنبيه مع )mL = 3 dL, 40 mL 340( المئات
+زي المقلوبة األرقام فخ ونكشف ،لألكرب األصغر من والرتتيب )= ،> ،<( المقارنة في "األول الوحدة و ّد" قاعدة نطبق :)212 ،209 ص( والرتتيب المقارنة .3 .3
+.)dL vs 1 L, 3 dL 31( و )dL, 50 mL vs 590 mL 9(
+الناتج لما الوحدة وحذف ،)dL مع dL و ،L مع L( المتشابهة الوحدات وطرح جمع عىل ند ّبهم :)210–209 ،206 ص( الكالم ومسائل الحسابية العمليات .4 .4
+.الكالمية المسائل في Answer و Mathematical sentence كتابة ثم ،)L, 9 dL - 9 dL = 8 L 8( صفر يكون
+القيمة مهارات ومراجعة ،السعة وحدات وسط )centimeter( الدخيلة الطول وحدة بتميزي نقفل :)211–210 ص( و الختيارات الرتاكمية المراجعة .5 .5
+.بالحروف األعداد وكتابة والوقت المكانية
+Rule & Core Focus
+1 L = 1,000 mL | 1 dL = 100 mL | Liter > Deciliter > Milliliter. To convert dL to mL, add two zeros (00); to convert mL to dL, remove
+two zeros (00). When adding or subtracting capacity, calculate like units together (L with L, dL with dL); if subtracting leaves 0
+for a unit, omit that unit.
+،اليمني عىل صفرين نضيف mL إىل dL من للتحويل .مليلرت 100 = ديسيلرت 1 و ،مليلرت 1,000 = لرت 1 :األساسية القاعدة :مسرت يا إيه عىل نركز 🎯
+ال ًصفر وحدة أي طرح ناتج كان وإذا ،)dL مع dL و ،L مع L( فقط بعضها مع المتشابهة الوحدات نحسب والطرح الجمع في .صفرين نحذف والعكس
+.الوحدة نكتب
+📐 Metric Conversion Ladder
+)سعة · كتلة · طول( المرتية التحويالت ُّم
+)أكرب( km
+1,000 ×
+m
+10 ×
+dm
+10 ×
+cm
+10 ×
+mm
+Big → Small: MULTIPLY (×) | Small → Big: DIVIDE (÷) | 1 L = 1,000 mL | 1 kg = 1,000 g
+Key Words & Classroom Terms
+Milliliter (mL) — )mL رمزها ،الدرس في سعة وحدة أصغر( مليلرت
+أو القطارة زي صغرية بأشياء ونربطها ،)mL( كابيتال L و سمول m كتابة عىل نركز
+.الملعقة
+Capacity — )الوعاء بها يمأل اليت السائل كمية( السعة
+.الختيارات سؤال عشان )Time( والوقت )Length( الطول وبني بينها نفرق
+Deciliter (dL) — )dL = 100 mL 1( ديسيلرت
+.Liter > Deciliter > Milliliter :اللرت من وأصغر المليلرت من أكرب إنه نراجع
+Measuring cup / Tick mark — 10 لـ مقسم( ُد ّج قياس كوب
+)mL 10 جزء كل أجزاء
+.)...30 ,20 ,10( الرشط قراءة عند 10 بالـ يعد الطالب نع ّم
+Like units — متشابهة وحدات
+.فقط dL مع dL و ،L مع L :والطرح الجمع في الذهبية القاعدة
+Mathematical sentence — الرياضية الجملة
+.الوحدات ومعاها ،Answer كلمة قبل الكالمية المسائل في كاملة تتكتب الزم
+
+Prepared by Mr. Ali Ashraf • Page 85
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we meet the smallest capacity unit: the Milliliter (mL).
+Remember the order from biggest to smallest: Liter > Deciliter >
+Milliliter. We use mL for tiny amounts, like 2 mL in a dropper or 10 mL
+in a medicine spoon!
+حياة من بحاجات mL الـ وربط بالرتتيب التالتة األحجام بمقارنة نبدأ 🎯
+.اليومية الطالب
+🗣️ Look at a 1-deciliter measuring cup. It is cut into 10 equal parts.
+Each tick mark equals 10 mL! Count with me by tens: 10, 20, 30... up to
+100 mL. So 1 dL = 100 mL, and 1 L = 1,000 mL.
+عشان mL 10 بـ رشطة كل إن ونوضح السبورة عىل الكوب تدريج نرشح 🎯
+.التمارين في الكوبايات يقرأوا يعرفوا
+🗣️ Here is our magic zero trick: To change from dL to mL, add two
+zeros to the right (6 dL = 600 mL). To change from mL to dL, remove
+two zeros from the right (900 mL = 9 dL).
+.السبورة عىل وسهلة رسيعة كحيلة الصفرين قاعدة نديهم 🎯
+🗣️ What if we have extra milliliters, like 340 mL or 204 mL? The
+Hundreds digit is your dL, and the rest stays mL! So 340 mL = 300 mL +
+40 mL = 3 dL, 40 mL. Watch out for 204 mL: 2 is in the hundreds, and
+only 4 is left—so it is 2 dL, 4 mL!
+ما عشان المئات خانة فكرة باستخدام المركب التحويل نرشح 🎯
+.mL 204 زي األصفار في يتلخبطوش
+🗣️ When we add or subtract capacity, only calculate like units
+together: Liters with Liters, and deciliters with deciliters. And a very
+important rule: if subtracting a unit gives ZERO, drop the unit! So 7 L,
+6 dL - 6 dL = 7 L.
+عىل ونركز ،والطرح الجمع في المتشابهة الوحدات قاعدة نوضح 🎯
+.صفر الناتج لو الوحدة حذف قاعدة
+🗣️ Never compare different units directly! Before using >, <, or =, or
+ordering from least to greatest, change everything to the same unit
+first—then compare!
+قبل التوحيد خطوة عىل نعودهم ،والرتتيب المقارنة مسائل في 🎯
+.اإلجابة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Zero-Shift Shortcut (dL ↔ mL)
+)المبارش للتحويل( األصفار طريقة
+.)100 الـ مضاعفات( متبقية أجزاء بدون والمليلرت الديسيلرت بني المبارش التحويل عند نستخدمها؟ إمىت
+1. dL → mL: Write the number and add two zeros (00) to the right
+(e.g., 6 dL = 600 mL). 2. mL → dL: Remove two zeros (00) from the
+right (e.g., 900 mL = 9 dL).
+عىل صفرين نضيف .العكس أو لمليلرت كامل ديسيلرت نحول لما نستخدمها
+من بنحول لو صفرين ونشيل ،)mL( للصغري )dL( الكبري من بنحول لو اليمني
+.)dL( للكبري )mL( الصغري
+⚡ Place-Value Decomposition (Hundreds = dL, Tens & Ones = mL)
+)الباقي + المئات( المكانية بالقيمة التفكيك طريقة
+.صفرية غري عرشات أو آحاد فيه يكون لما خاصة ،)mL( فقط والمليلرت )dL, mL( المركبة الصيغة بني التحويل عند نستخدمها؟ إمىت
+1. To split mL into (dL, mL): Take the Hundreds digit as dL, and the
+remaining Tens + Ones as mL (e.g., 340 mL = 300 mL + 40 mL = 3
+dL, 40 mL; 204 mL = 2 dL, 4 mL). 2. To combine (dL, mL) into mL:
+Convert dL to hundreds of mL, then add the extra mL (e.g., 5 dL, 80
+mL = 500 mL + 80 mL = 580 mL).
+العرشات( والباقي ،)dL = 100 mL 1 ألن( الديسيلرت هي المئات خانة بنعترب
+و dL 2 يبقى ،mL 204 زي صفر العرشات لو .هو ما زي مليلرت بيفضل )واآلحاد
+.فقط mL 4
+⚡ Common-Unit Conversion (For Comparing & Ordering)
+)والرتتيب للمقارنة( الوحدات توحيد طريقة
+.مختلفة وحدات بني التحدي ومسائل )لألكرب األصغر من( الرتتيب ومسائل )= ، > ، <( المقارنة مسائل في نستخدمها؟ إمىت
+1. Identify the smallest unit in the problem (usually mL or dL). 2.
+Convert every quantity into that same unit (1 L = 1,000 mL, 1 dL =
+100 mL, 1 L = 10 dL). 3. Compare or order the converted numbers,
+then write the final answer using the original labels.
+!مختلفني وهما mL 561 مع L 1 نرتب أو mL 400 بـ dL 5 نقارن ينفعش ما
+وبعدين ،الجديدة األرقام نرتب أو نقارن ،)dL أو mL( وحدة ألصغر كله نح ّل
+.السؤال في اليل األصلية بالوحدات النهائي الناتج نكتب
+⚡ Like-Units Grouping (For Capacity Addition & Subtraction)
+)والطرح للجمع( المتشابهة الوحدات مطابقة طريقة
+.)L, dL( فيها اليل )Word Problems( الكالم ومسائل المبارشة والطرح الجمع مسائل كل في نستخدمها؟ إمىت
+1. Underline Liters (L) together and deciliters (dL) together. 2. Add
+or subtract L with L, and dL with dL separately. 3. If the result for
+one unit is 0, drop that unit completely (e.g., 8 L, 9 dL - 9 dL = 8 L).
+لو .فقط الديسيلرتات مع والديسيلرتات ،فقط اللرتات مع اللرتات نطرح أو نجمع
+.الناتج في خالص دي الوحدة نكتبش ما ،صفر طلع والناتج وحدة طرحنا
+
+Prepared by Mr. Ali Ashraf • Page 86
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+،205 ص( بطريقتني والتعبري المدرجة القياس أكواب قراءة 💡
+)208–207
+Ex
+1
+3 full 1-dL cups and 1 cup filled to the 2nd tick mark (20
+mL). Express in (dL, mL) and in (mL) only.
+1. Count full 1-dL cups: 3 dL. 2. Count tick marks on the partial cup by
+tens: 20 mL. 3. Combine in mL: 300 mL + 20 mL = 320 mL.
+Answer: 3 dL, 20 mL | 320 mL
+الكوباية في الرشط يعد وبعدين ،األول الكاملة الكوبايات يعد الطالب لخ يّ ⚠️
+.)...20 ,10( بالعرشات الناقصة
+)208 ،205 ص( الصفرين بحيلة mL و dL بني المبارش التحويل 💡
+Ex 2
+(a) 6 dL = ___ mL (b) 900 mL = ___ dL
+(a) dL → mL: add "00" to 6 → 600 mL. (b) mL → dL: remove "00" from
+900 → 9 dL.
+Answer: 600 mL | 9 dL
+بصفرين بنلعب ًفدايم ،)mL 100( صفرين فيها dL 1 بإن معاهم اربطها ⚠️
+!بس
+)209 ص( العرشات في صفر وجود مع المركب التحويل 💡
+Ex 3
+204 mL = ___ dL, ___ mL
+1. Split into hundreds and the rest: 200 mL + 4 mL. 2. Convert 200 mL
+to 2 dL. 3. Keep 4 mL as mL (do NOT write 40 mL).
+Answer: 2 dL, 4 mL
+!40 مش فقط 4 معناها 04 إن ن ّههم الدرس؛ في تفرقة سؤال أهم ده ⚠️
+،209 ص( الوحدات وتوحيد المقلوبة األرقام فخ مع المقارنة 💡
+)212
+Ex
+4
+(a) Compare: 9 dL, 50 mL ___ 590 mL. (b) Who has
+more juice: Amal (31 dL) or Ayman (1 L, 3 dL)?
+(a) Convert 9 dL, 50 mL = 950 mL. Since 950 > 590, use >. (b) Convert
+Ayman's 1 L, 3 dL = 10 dL + 3 dL = 13 dL. Since 31 dL > 13 dL, Amal has
+more.
+Answer: > (950 mL > 590 mL) | Amal (31 dL > 13 dL)
+نحول فالزم ،)3 ،1 و 31( المتشابهة باألرقام تتخدع ممكن العني إن ّح
+و ⚠️
+.المقارنة قبل
+)209 ص( لألكرب األصغر من الوحدات مختلفة سعات ترتيب 💡
+Ex 5
+Order from least to greatest: 1 L, 1 mL, 500 mL, 561 mL.
+1. Convert 1 L to 1,000 mL. 2. Compare all in mL: 1 < 500 < 561 < 1,000.
+3. Write the ordered list using the original units: 1 mL, 500 mL, 561
+mL, 1 L.
+Answer: 1 mL, 500 mL, 561 mL, 1 L
+طالب السؤال ألن mL 1,000 مش النهائية اإلجابة في L 1 يكتبوا إنهم أكد ⚠️
+.األصلية القيم ترتيب
+ص( الصفرية الوحدة وحذف متشابهة بوحدات والطرح الجمع 💡
+)209 ،206
+Ex
+6
+(a) 8 L, 9 dL - 9 dL = ___ (b) 2 L, 4 dL + 3 L = ___
+(a) Subtract dL from dL: 9 dL - 9 dL = 0 (drop the dL unit). Keep 8 L →
+8 L. (b) Add L to L: 2 L + 3 L = 5 L. Keep 4 dL → 5 L, 4 dL.
+Answer: 8 L | 5 L, 4 dL
+اللرتات مع L 3 الـ بنجمع )b( وفي ،صفر بقت ألنها ًتمام dL بنحذف )a( في ⚠️
+!الديسيلرت مع مش بس
+ص( )ديسيلرت باقي وجود مع فقط باللرتات الطرح( كالمية مسألة 💡
+)210
+Ex
+7
+Mahmoud has 10 L, 8 dL of oil. He used 7 L. How much oil
+does he have left? Write the mathematical sentence and
+the answer.
+1. Keyword "used / left" means subtraction (-). 2. Subtract like units:
+10 L - 7 L = 3 L, and keep 8 dL. 3. Write full mathematical sentence and
+answer with units.
+Answer: Mathematical sentence: 10 L, 8 dL - 7 L = 3 L, 8 dL.
+Answer: 3 L, 8 dL.
+= left / difference / used و ،)+( = total :المفتاحية الكلمات عىل د ّبهم ⚠️
+.)=( عالمة فيها الزم الرياضية الجملة وإن ،)-(
+)211–210 ص( الرتاكمية والمراجعة الدخيلة الوحدة تميزي 💡
+Ex 8
+(a) All are units for measuring capacity EXCEPT: (Liter /
+deciliter / centimeter / milliliter). (b) Review: 85 tens =
+___; 65 minutes = 1 hour, ___ minutes; 10 more than
+990 is ___.
+(a) Centimeter measures length, not capacity. (b) 85 tens = 850; 65
+min - 60 min = 5 min; 990 + 10 = 1,000.
+Answer: (a) C. centimeter (b) 850 | 1 hour, 5 minutes | 1,000
+السعة تربط عشان الحصة آخر في "دماغك سخن" كفقرة دي استخدم ⚠️
+.المكانية والقيمة والوقت القديمة بالوحدات
+
+Prepared by Mr. Ali Ashraf • Page 87
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Zero in the Tens Place Trap: 204 mL = 2 dL, 4 mL (NOT 40 mL!)
+.40 مش فقط mL 4 يعين )04( والباقي ،الديسيلرت هي )2( المئات !mL 40 ويكتب يتلخبط ممكن الطالب ،mL = ___ dL, ___ mL 204 المسألة في
+⭐ Zero-Unit Omission Rule: If subtracting like units gives 0, do NOT write that unit (e.g., 7 L, 6 dL - 6 dL = 7 L).
+نفس .)L, 0 dL 8 مش ،فقط L 8 النتيجة( الوحدة تكتبش ما :بتقول الكتاب في فالقاعدة ،صفر الديسيلرت في الناتج ،L, 9 dL - 9 dL 8 الطرح مسألة في
+.L, 5 dL - 9 L = 5 dL 9 :صفر طلعت اللرتات لو الفكرة
+⭐ Digit-Swap / Reversal Trap: 9 dL, 50 mL vs 590 mL, and 31 dL vs 1 L, 3 dL (13 dL).
+1 و ،dL, 50 mL = 950 mL > 590 mL 9 !ًعمد مقلوبة األرقام ،)L, 3 dL 1 أيمن dL vs 31 أمل( اللعب ومسألة )dL, 50 mL vs 590 mL 9( المقارنة أسئلة في
+.يحكم ما قبل األول يح ّل الطالب الزم .L, 3 dL = 13 dL < 31 dL
+⭐ Single-Unit Addend/Subtrahend Trap: Adding or subtracting pure L (e.g., 2 L, 4 dL + 3 L or 10 L, 8 dL - 7 L) vs pure dL.
+أو يجمعوا ما قبل الوحدة عىل دايرة يحطوا خليهم ًدايم .بالغلط dL الـ مع بيجمعوه الطلبة من كتري !dL مش L جنبه 3 الرقم ،)L, 4 dL + 3 L 2( مسألة في
+.يطرحوا
+⭐ Intruder Unit in MCQs: "All are units of capacity EXCEPT centimeter".
+مش )Length( طول قياس وحدة centimeter الـ .)Liter, deciliter, centimeter, milliliter( "..عدا ما سعة قياس وحدات يل مما كل" :الختيارات سؤال في
+!)Capacity( سعة
+⭐ Ordering Original Labels: Convert 1 L to 1,000 mL to compare, then write "1 L" in the final ordered list.
+مش L 1 يكتب النهائي الرتتيب يكتب لما لكن ،األكرب إنه يعرف عشان ًذهني mL 1,000 إىل L 1 يح ّل الزم الطالب :)L, 1 mL, 500 mL, 561 mL 1( الرتتيب في
+.mL 1,000
+⭐ Cumulative Review Traps (p. 211): 85 tens = 850; 65 min = 1 hr, 5 min; 10 more than 990 = 1,000; 307 in words.
+minutes = 1 hour, 5 65( الوقت ،)tens = 850 85( المكانية القيمة زي سابقة مهارات مع السعة بيدمج :)211 ص( الرتاكمية المراجعة صفحة في
+= 307( بالحروف العرشات في صفر فيها أعداد وكتابة ،)more than 990 is 1,000 10( 990 فوق العد ،)240 = 40 + 200( الممتدة الصيغة ،)minutes
+.)three hundred seven
+✏️ Note: Convert first to compare, calculate like units only, and if a unit hits zero when subtracting—drop it!
+!ًفور امسحها ،الطرح في صفر بقت وحدة أي ولو — mL والباقي ،dL الـ هي المئات !وبس المتشابهني واجمع ،تقارن عشان األول ح ّل 💡

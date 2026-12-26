@@ -1,0 +1,223 @@
+Prepared by Mr. Ali Ashraf • Page 132
+UNIT 7 · MULTIPLICATION & DIVISION
+Lesson 6
+Book pp. 258–262
+Exploring Remainders in Division
+المعاصر( أول ترم ي
+ئ
+اب ت دا ةرا ب ع ،7 ةالوحد — )Exploring Remainders in Division( ةالق سم ي
+ق
+ب ا فاست كش ا :6 الدرس
+)2027
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+المجموعات بره يتبقى اليل إن بعينه يشوف الطالب عشان بالرسم ونو ّع )3 ÷ 28( الدومينو بقصة نبدأ :)Counters & Circles( بالتمثيل العميل التمهيد .1 .1
+.)Remainder( الباقي هو
+الزم الباقي :رشطني عىل ونأكد )Dividend, Divisor, Quotient, Remainder( المسألة أجزاء أسماء نع ّم :الذهبية والقاعدة األربعة المصطلحات تثبيت .2 .2
+.R = 0 يبقى باقي مفيش ولو ،)R < Divisor( عليه المقسوم من أقل
+مع ،الطرح ثم )المقسوم من أصغر مضاعف أقرب( الرضب جدول باستخدام الذهين للحساب الرسم من ننتقل :والتحقق الرسيع للحل بالرضب الربط .3 .3
+.Remainder = Dividend + )Divisor × Quotient( بـ التحقق
+.عكيس اتجاه في التحقق قانون يطبقوا عشان )باقي 3 + صور 4 × صفحات 9( الصور ألبوم مسألة نعطي :)المجهول المقسوم إيجاد( العكيس التحدي .4 .4
+/صندوق/ترابزية كام محتاجني" وسؤال )الباقي نكتب( "كام؟ هيتفضل" سؤال :األسئلة من نوعني بني بوضوح نف ّق :الباقي وتفسري الكالمية المسائل .5 .5
+.)الناتج عىل 1+ نز ّد( "أتوبيس؟
+Rule & Core Focus
+Dividend ÷ Divisor = Quotient R Remainder, where 0 ≤ Remainder < Divisor, and Dividend = (Divisor × Quotient) + Remainder.
+يبقى بالتساوي اتوزعت القسمة ولو ؛)Divisor( عليه المقسوم من أصغر ًدايم )Remainder( الباقي :الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.الباقي + )الناتج × عليه المقسوم( = المقسوم :بالرضب الحل من وبنتأكد ،0 الباقي
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+Key Words & Classroom Terms
+Dividend — )بنو ّعه اليل الكيل العدد( المقسوم
+.العددية الجملة في ÷ عالمة قبل رقم أول بيجي ًدايم
+Divisor — كل في اليل عدد أو المجموعات عدد( عليه المقسوم
+)مجموعة
+.قده أو منه أكرب يكون الباقي وممنوع ،مبارشة ÷ عالمة بعد بيجي
+Quotient — الناتج / القسمة خارج
+.R حرف وقبل = عالمة بعد الصحيح العدد
+Remainder (R) — )بالتساوي التوزيع بعد المتبقي( الباقي
+.عليه المقسوم من أقل يكون والزم ،)Remainder اختصار( R حرف قبله بنكتب
+Divided evenly / Equally — باقي غري من / بالتساوي القسمة
+.)R 0( صفر بيساوي الباقي إن معناها
+Counters — )والتمثيل ّللع نقاط أو قطع( الع ّادات
+قبل المعىن يفهم الطالب عشان دواير جوه نقط بتوزيع الرسم في بنستخدمها
+.الحفظ
+
+Prepared by Mr. Ali Ashraf • Page 133
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we have 28 dominoes to share equally among 3 friends. When
+I put 9 in each circle, 1 domino is left over! We call that leftover the
+REMAINDER. Let's label our equation: 28 is the Dividend, 3 is the Divisor,
+9 is the Quotient, and 1 is the Remainder: 28 ÷ 3 = 9 R 1.
+وخيل قدامهم ووزعهم ،نقطة 28 وحط السبورة عىل دواير 3 ارسم 🎯
+.اسم كل عىل وع ّم المعادلة اكتب وبعدين ،بره واحدة نقطة
+🗣️ Look at the remainder 1 and the divisor 3. Notice that the
+remainder is ALWAYS less than the divisor! If you ever get a remainder
+bigger than or equal to the divisor, stop and keep dividing!
+،عليه المقسوم من أصغر يكون الزم الباقي إن قاعدة عىل اكد 🎯
+.معاك ير ّوا عشان عايل بصوت واسألهم
+🗣️ What if we divide 27 ÷ 3? Each friend gets 9, and nothing is left
+over. So the remainder is 0: 27 ÷ 3 = 9 R 0.
+عشان باقي غري من بتخلص فيه القسمة رسيع مثال ا ّيهم 🎯
+.غلط 0 الباقي إن ميفكروش
+🗣️ Remember, division is the inverse of multiplication! For 13 ÷ 2,
+ask: what times 2 is close to 13 without going over? 2 × 6 = 12. Then
+subtract: 13 − 12 = 1. So 13 ÷ 2 = 6 R 1! Check: (2 × 6) + 1 = 13.
+غري من مسألة أي يحسبوا يقدروا عشان ًعكسي بالرضب القسمة اربط 🎯
+.حلهم من يتحققوا وكمان رسم
+🗣️ Now look at this story: 62 students, and each table seats 6. 62 ÷ 6
+= 10 R 2. Ten tables are full, and 2 students are left! Can we leave 2
+students standing on the floor? No! So we need 10 + 1 = 11 tables!
+:تسألهم بإنك )األتوبيسات/الرتابزيات( الكالمية المسائل فخ ارشح 🎯
+.ترابزية نز ّد يبقى !أل واقفني؟ فضلوا اليل الطالبني هنسيب
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Counters & Equal Groups Model (Visual Method)
+)البرصية الطريقة( المتساوية والمجموعات بالع ّادات التمثيل
+.الباقي معىن في بيتلخبط لسه اليل الطالب مع أو ،الصغرية األعداد ومع ،الفهم لتأسيس الرشح بداية في نستخدمها؟ إمىت
+1. Count out total counters equal to the dividend. 2. Draw circles
+equal to the divisor. 3. Place one counter in each circle at a time
+(fair sharing) until you cannot give every circle another counter. 4.
+Count how many counters are inside ONE circle -> Quotient. 5.
+Count the leftover counters outside the circles -> Remainder (must
+be less than the divisor).
+المقسوم قد ع ّادات ّنع :بإيديهم المعىن يلمسوا الوالد عشان بالرسم بنبدأ
+واحدة بالتساوي ونو ّع ،)دواير 3( عليه المقسوم قد دواير ونرسم ،)28 ًمث(
+الدايرة جوه اليل فور ً؛ نوقف )1( الدواير عدد من أقل عدد يتفضل لما .واحدة
+.)1( الباقي هو بره واليل )9( الناتج هو الواحدة
+⚡ Related Multiplication Facts & Skip Counting
+)الذهين الحساب( القريبة الرضب وحقائق بالقفز ّالع
+.بالرسم الفكرة فهم بعد ودقة برسعة المبارشة الحسابية القسمة مسائل كل لحل نستخدمها؟ إمىت
+1. Skip count by the divisor (or recall the times table) to find the
+largest multiple less than or equal to the dividend. 2. The factor
+multiplied by the divisor is the Quotient. 3. Subtract that product
+from the dividend: Remainder = Dividend - (Divisor × Quotient). 4.
+Check that Remainder < Divisor.
+عليه المقسوم × كام" نفسنا نسأل :المتحانات في للحل األرسع الطريقة دي
+4 جدول :4 ÷ 23 في ًمث "المقسوم؟ يساوي أو من أصغر رقم أقرب يد ين
+.3 = 20 − 23 = والباقي ،5 الناتج إذن ،)23 من أصغر رقم أقرب( 20 = 5 × 4 فيه
+.4 < 3 إن ونتأكد
+⚡ Inverse Multiplication Formula (Working Backwards)
+)والمجهول التحدي مسائل( المقسوم إليجاد بالرضب العكيس القانون
+.قسمة مسألة أي من )Check( للتحقق أو ،مجهول المقسوم فيها اليل التحدي مسائل في نستخدمها؟ إمىت
+1. Identify the Divisor, Quotient, and Remainder from the problem.
+2. Multiply Divisor × Quotient to find the total in the full equal
+groups. 3. Add the Remainder: Dividend = (Divisor × Quotient) +
+Remainder.
+،والباقي مجموعة كل جوه واليل المجموعات عدد ّين
+ي لما بنستخدمها
+صفحات 9 :الصور ألبوم مسألة زي ؛)المقسوم( األول من الكيل العدد ويطلب
+ممتازة وكمان .صورة 39 اإلجمايل يبقى 3 الباقي ونزود ،36 = صور 4 ×
+!قسمة مسألة أي صحة من للتحقق
+⚡ Interpreting the Remainder in Word Problems
+)الباقي؟ تجاهل أم 1+( الكالمية المسائل في الباقي تفسري اسرتاتيجية
+.)أتوبيسات ،صناديق ،ترابزيات( والتعبئة النقل أو بالتوزيع الخاصة الكالمية المسائل جميع في نستخدمها؟ إمىت
+1. Divide to find Quotient and Remainder. 2. Read the question
+carefully: - Case A ("How many each gets & how many left?"):
+Answer is Quotient for each, and Remainder is what's left over. -
+Case B ("How many tables/boxes/buses are needed for ALL?"): If
+Remainder > 0, round UP -> Quotient + 1.
+سأل لو !تاني السؤال نقرأ ،نقسم ما بعد :الكالمية المسائل في مهارة أهم
+أما .هما ما زي والباقي الناتج نكتب "كام؟ وهيتفضل كام هياخد واحد كل"
+وفيه "الكل؟ نك ّي عشان أتوبيس/صندوق/ترابزية كام محتاجني" سأل لو
+!واقفني هنسيبهم مش الباقي ألن الناتج عىل 1 نز ّد الزم ،باقي
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 134
+)صفر = الباقي( باقي بدون قسمة مسألة 💡
+Ex 1
+Find the quotient and remainder, and check if it has 0
+left over: 27 ÷ 3
+1. Recall the multiplication fact: 3 × 9 = 27. 2. Subtract: 27 − 27 = 0.
+3. Write as 9 R 0 and circle it because 0 is left over.
+Answer: 9 R 0 (Circle it — 0 left over)
+بيطلب الكتاب أسئلة وفي ،R 0 معناها "باقي مفيش" إن الطالب نبه ⚠️
+.0 باقيها اليل المسائل عىل نحوط
+)بباقي أساسية مسألة( والطرح بالرضب مضاعف أقرب تقدير 💡
+Ex 2
+Find the quotient and remainder: 23 ÷ 4
+1. Skip count by 4s: 4, 8, 12, 16, 20, 24 (24 is too big!). 2. Use 4 × 5 =
+20 -> Quotient is 5. 3. Subtract: 23 − 20 = 3 -> Remainder is 3 (check:
+3 < 4).
+Answer: 5 R 3
+3 الباقي وإن ،23 ≤ 20 = 5 × 4 :رشطني من يتحقق الطالب لخ يّ ًدايم ⚠️
+.4 عليه المقسوم من أصغر
+/ مقسوم( المعادلة في المجهول العنرص قيمة أو اسم تحديد 💡
+)ناتج / عليه مقسوم
+Ex
+3
+If 20 ÷ 6 = 3 R 2, then the divisor is ___.
+1. Match each number to its position: 20 is Dividend, 6 is Divisor, 3 is
+Quotient, 2 is Remainder. 2. The number right after the ÷ sign is 6.
+Answer: Divisor is 6
+)8 = 6 ÷ 48 و 105 = 3 ÷ 315 زي( واإلكمال MCQ الـ أسئلة أفكار ج ّع ⚠️
+.األربعة الكلمات ترتيب عىل رسيع تدريب في
+)1+ بدون( الباقي وتحديد بالتساوي التوزيع :كالمية مسألة 💡
+Ex 4
+Saleem brought 15 pies to give to 4 of his friends. How
+can Saleem share the pies equally? What is left?
+1. Divide: 15 ÷ 4. Closest fact: 4 × 3 = 12. 2. Remainder: 15 − 12 = 3. 3.
+Interpret: Each friend gets 3 pies, and 3 pies are left over.
+Answer: 3 pies each, and 3 pies left over
+كام ياخد واحد كل سأل هو ،"ترابزيات أو علب" طلبش ما السؤال هنا ⚠️
+.هما ما زي والباقي الناتج فبنسيب ،كام ويتبقى
+الجميع لتكفي )1+( بالزيادة الباقي تفسري :كالمية مسألة 💡
+Ex 5
+There are 62 students in fourth grade. Each table in the
+library seats 6 students. How many tables are needed to
+seat all fourth graders?
+1. Divide: 62 ÷ 6 = 10 R 2 (since 6 × 10 = 60, and 62 − 60 = 2). 2. 10
+tables are full, leaving 2 extra students. 3. Round up: 10 + 1 = 11
+tables are needed.
+Answer: 11 tables are needed
+أي ؛)صناديق R 3 -> 10 9 = 5 ÷ 48( الكوبايات مسألة فكرة بنفس اربطها ⚠️
+.الناتج عىل 1 يزود "needed" أو "all" كلمة مع 0 > باقي
+وتفسري )40 ÷ 60( رقمني من عليه بمقسوم كالمية مسألة 💡
+)1+( الباقي
+Ex
+6
+Each bus seats 40 students. Sixty students will attend a
+swim meet. How many buses are needed?
+1. Divide: 60 ÷ 40. Skip count by 40: 40 × 1 = 40, 40 × 2 = 80 (too big).
+2. So 60 ÷ 40 = 1 R 20. 3. 1 bus holds 40 students, and the remaining
+20 students need 1 more bus: 1 + 1 = 2 buses.
+Answer: 2 buses are needed
+من الرضب جدول أرقام عىل بس مش القسمة إن الطالب لتدريب ممتازة ⚠️
+.بسهولة 80 ،40 بـ نقفز نقدر ؛10 لـ 1
+)Dividend( الكيل المقسوم إليجاد ًعكسي العمل :تحدي 💡
+Ex 7
+Each page of Ahmed's album holds 4 photographs. He
+filled all 9 pages and still had 3 photos left over. How
+many photos did Ahmed have to start with?
+1. Use the inverse formula: Dividend = (Divisor × Quotient) +
+Remainder. 2. Multiply full pages: 4 × 9 = 36 photos. 3. Add leftovers:
+36 + 3 = 39 photos.
+Answer: 39 photographs
+مش هنا إنه للطالب ّح
+و ؛)261 ص( الكتاب في التحدي مسألة دي ⚠️
+!لألصل يرجع عشان األجزاء بيجمع ده ،بيقسم
+
+Prepared by Mr. Ali Ashraf • Page 135
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Remainder >= Divisor Trap (e.g., writing 17 ÷ 3 = 4 R 5 instead of 5 R 2)
+لسه يبقى ،منه أكرب أو عليه المقسوم قد الباقي طلع الطالب لو .)R < Divisor ≤ 0( عليه المقسوم من أصغر يكون ًدايم الزم الباقي :الذهبية القاعدة
+.2 والباقي 5 الصح ؛3 > 5 ألن 5 والباقي 4 أقول ماينفعش ،3 ÷ 17 مسألة في ًمث !قسمة يك ّل ينفع
+⭐ Zero Remainder is still a remainder (27 ÷ 3 = 9 R 0)
+المتحان في .R 0 8 = 9 ÷ 72 أو R 0 9 = 3 ÷ 27 زي ،)R 0( 0 بيساوي الباقي ،وبس "مفيش" مش الباقي ،زيادة أي غري من بالتساوي تتقسم القسمة لما
+.)left over 0( 0 باقيها اليل المسائل عىل تح ّط بيطلب
+⭐ Mixing up Dividend, Divisor, and Quotient in Vocabulary MCQs
+بعد( Remainder ،)= بعد الناتج( Quotient ،)÷ بعد اليل الرقم( Divisor ،)÷ قبل رقم أول( Dividend :المعادلة جوه الكلمات أماكن في يتلخبط ممكن الطالب
+.In 315 ÷ 3 = 105, the divisor is 3 :زي ،باقي مفيش لو حىت فيهم واحد أي عن بيسأل الختياري أسئلة في إن بالك خد .)R حرف
+⭐ Forgetting to Round Up (+1) in "How many needed for ALL?" Word Problems
+إن نوضح الزم !للباقي 1 يز ّد وينىس 1 أو 10 الناتج يطلع الطالب ،)R 20 1 = 40 ÷ 60 أو ،R 2 10 = 6 ÷ 62 زي( والصناديق واألتوبيسات الرتابزيات مسائل في
+.1 و 10 مش 2 و 11 فاإلجابة ،زيادة أتوبيس/ترابزية محتاجني الباقيني طالب 20 الـ أو طالب 2 الـ
+⭐ Placing the remainder inside an existing group or making an unequal extra group
+بيخيل ألنه غلط وده — المتساوية القسمة ضمن ويفتكرها لوحده جديدة مجموعة له يفتح أو المجموعات من واحدة جوه الباقي بيحط الطالب ًأحيان
+.المجموعات بره يفضل الباقي !متساوية غري المجموعات
+⭐ Two-digit divisor word problem (60 ÷ 40) & Divisibility-by-3 digit-sum hint (2+8=10)
+،)60 من أكرب( 80 ،40 :بالقفز ّبالع فبنحسبها ،المعتاد الرضب جدول في ومش )40( رقمني عليه المقسوم ،)السباحة فريق أتوبيسات( 40 ÷ 60 مسألة في
+:الكتاب من 3 عىل القسمة قابلية تلميح عىل نبههم وكمان .أتوبيسان فاإلجمايل ،تاني أتوبيس محتاجني طالب 20 ويتبقى 40 فيه واحد أتوبيس إذن
+!باقي فيه إن نعرف ًففور ،3 مضاعفات من ومش 10=8+2 هو 28 أرقام مجموع
+✏️ Note: The remainder is ALWAYS less than the divisor (R < Divisor), and in "all must fit" word problems, any leftover means +1!
+!الكل نك ّي عشان الناتج عىل 1 بزن ّد ،الصناديق أو الرتابزيات أو األتوبيسات مسائل في عدد أي يتبقى ولما عليه؛ المقسوم من أصغر ًدايم الباقي 💡

@@ -1,0 +1,284 @@
+Prepared by Mr. Ali Ashraf • Page 83
+UNIT 4 · AREA AND PERIMETER
+Lesson 4
+Book pp. 159–167
+Complex / Composite Shapes (Area & Perimeter)
+ةالوحد ت ق ي م
+و — )والمحي ط ةالمساح( ة بالمرك الأ شكال :الرا ب ع الدرس · ةالرا ب ع ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+،'الداخلية المساحة'و )فقط الخارجية األضالع جمع = المحيط( 'الخارجي السور' بني نف ّق — )آندي حديقة( حقيقية بمشكلة البرصي التمهيد :1 الخطوة .1
+.مدمجني مربعني أو مستطيلني األصل في هو المركب الشكل إن ونفهم
+بطرق الشكل قسمنا مهما إن بالرسم للطالب نثبت — )والطرح اإلكمال أو ،الرأيس التقسيم ،األفقي التقسيم( المساحة إيجاد اسرتاتيجيات :2 الخطوة .2
+!تتغري مستحيل الكلية المساحة ،مختلفة
+األضالع قاعدة نستخدم ،ضلع فيه ناقص شكل مساحة أو محيط نحسب ما قبل — )y و x( المجهولة األضالع إليجاد 'الذكي المحقق' مهارة :3 الخطوة .3
+.رأيس مع ورأيس ،أفقي مع أفقي :الموازية
+تفضل المساحة ،مختلفة بأشكال بعض في مستطيلني نلزق لما إن والتجربة باللعب نكتشف — )Combining Shapes( البسيطة األشكال دمج :4 الخطوة .4
+.الشكل جوه اختفى اليل المشرتك الجزء حسب بيتغري المحيط لكن ،)المساحتني مجموع( ثابتة
+لفخ و النتباه ،المحيط أو المساحة من مجهول ُعد وإيجاد ،)المحيط × المرت سعر( بالتكلفة المحيط ربط — للوحدة النهائي التقييم تطبيقات :5 الخطوة .5
+.)للمساحة cm² مقابل للمحيط cm( الوحدات
+Rule & Core Focus
+1) Perimeter of a Complex Shape = Sum of ALL outer side lengths only (find missing sides first using parallel opposite sides). 2)
+Area of a Complex Shape = Split into non-overlapping rectangles/squares and ADD their areas, OR complete a large rectangle
+and SUBTRACT the missing cutout area. 3) Area stays constant regardless of how you split or combine shapes, whereas
+Perimeter can change depending on the shared inner edge.
+ضلع فيه ولو ،)!الداخيل التقسيم خط تجمع إياك( بس الخارجي السور عىل بنميش المحيط في :بطل يا الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+أو ،مساحاتها واجمع بسيطة لمستطيالت الشكل ّم
+ق ،المساحة في أما .ليه الموازي الطويل الضلع من القصري الضلع بطرح األول تجيبه الزم ناقص
+!شكلني دمج طريقة غريت لو يتغري المحيط لكن ،التقسيم باختالف تتغري ال ثابتة المساحة :ًدائم تذكر .الفايض الجزء واطرح كبري لمستطيل ك ّله
+📐 Perimeter, Area & Complex L-Shape Splitالمركبة األشكال وتقسيم والمساحة المحيط
+L = 8 cm
+W = 5 cm
+P = (L + W) × 2 = 26 cm
+A = L × W = 40 cm²
+4
+6
+Total Bottom = 10
+3
+Missing = 10 − 4 = 6
+A1 = 24
+A2 = 18
+Key Words & Classroom Terms
+Complex / Composite Shape — )المعقد( المركب الشكل
+مدمجة مربعات أو مستطيالت من بيتكون لكنه منتظم غري شكل إنه للطالب ّح
+و
+.بعضها مع
+Outer Perimeter — الخارجي المحيط
+جوه تقسيم خط وأي ،السور زي فقط الخارجية الحدود بنجمع :outer كلمة عىل ر ّز
+.بيتجمع مش الشكل
+Unknown / Missing Side — الناقص / المجهول الضلع
+والرأسية ،بعضها بتكمل األفقية األضالع :'الموازية األضالع لعبة' للطالب س ّيها
+.بعضها بتكمل
+Separate / Decompose — الشكل فصل / تقسيم
+نعرف ألشكال نحوله عشان )رأيس أو أفقي( وهمي بخط الشكل نقص يعين
+.مساحتها نحسب
+Complete and Subtract — والطرح اإلكمال
+الحتة منه نقص وبعدين ،مقفول كامل مستطيل الشكل إن نتخيل :ذكية طريقة
+.الفاضية
+Combine Shapes — شكلني دمج
+لكن ،المحيط وبيقلل جوه بيختفي المشرتك الجزء ،بعض في شكلني نلزق لما
+.مجموعهم بتفضل المساحة
+Square Units (sq m / m² / cm²) — سم / مربع مرت( مربعة وحدات
+)مربع
+.)cm أو m( عادية فوحدته المحيط أما ،المساحة مع sq أو ² نكتب الزم
+Fence / Cost per meter — المرت تكلفة / السور
+سعر × المحيط = والتكلفة ،ًفور محيط معناها fence كلمة ،الكالمية المسائل في
+.المرت
+
+Prepared by Mr. Ali Ashraf • Page 84
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at Andy's garden on the board! It looks like the letter L. First,
+Andy wants to buy a fence. Does a fence go inside or around the outside
+edge? Around the outside! So 'fence' means PERIMETER. Let's walk
+around and add every outer side: 10 + 3 + 4 + 6 + 6 + 9 = 38 meters!
+عىل مختلف لون بقلم أو بإيدك واميش السبورة عىل الشكل ارسم 🎯
+حوالني بنلف إننا بعينه يشوف الطالب عشان بتجمع وأنت الخارجية الحدود
+.البداية لنقطة نرجع ما لحد الشكل
+🗣️ Wait! Before we add the sides in Example 1, two sides are hiding—
+labeled x and y! How do we find the horizontal missing side x? Look ONLY
+at horizontal lines! The long bottom side is 23 m, and the top
+horizontal piece is 13 m. So x = 23 − 13 = 10 m! Now look ONLY at
+vertical lines for y: the long side is 18 m, and the short piece is 6 m. So
+y = 18 − 6 = 12 m!
+-يمني( األفقية لألضالع لون :السبورة عىل مختلفني لو ني استخدم 🎯
+إنه ًتمام الطالب بيمنع ده .)تحت-فوق( الرأسية لألضالع ولون )شمال
+!رأيس رقم من أفقي رقم يطرح
+🗣️ To find the area, we have three superpowers! Method 1: Cut
+horizontally into a rectangle and a square. Method 2: Cut vertically into
+two rectangles. Method 3: Imagine the whole big rectangle is complete
+(10 × 9 = 90), then subtract the missing bite (6 × 4 = 24). Look! All
+three methods give the EXACT same answer: 66 square meters!
+له ّل
+وو ،السبورة نص في العريض بالخط sq m 66 الناتج اكتب 🎯
+.بتتغري مش المساحة إن فكرة تثبت عشان طرق التالت من أسهم
+🗣️ What happens when we glue two rectangles together? Their areas
+just add up—the area NEVER changes! But watch the perimeter: the
+edge where they touch is now hidden INSIDE, so it is no longer part of
+the outer fence! That's why different arrangements give different
+perimeters.
+بطريقتني قدامهم وتلزقهم مستطيلتني ورقتني تقص تقدر 🎯
+.العملية بالتجربة %100 بتثبت دي الفكرة مختلفتني؛
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Horizontal Split (Decompose & Add)
+)والجمع الفصل( األفقي التقسيم
+.األفقي التقسيم خط بعد مبارشة واضحة والسفيل العلوي الجزء وأبعاد L حرف عىل الشكل يكون عندما نستخدمها؟ إمىت
+1. Draw a horizontal dashed line to split the complex shape into Top
+(A) and Bottom (B) rectangles/squares. 2. Check the exact length
+and width of each piece (never use the full uncut outer side if it was
+divided). 3. Calculate Area A = l × w and Area B = l × w (or s × s). 4.
+Add: Total Area = Area A + Area B.
+علوي مستطيل عىل لنحصل ًأفقي الشكل نقسم :)159 ص( آندي حديقة في
+m × 6 m = 36 sq 6 أبعاده B سفيل ومربع ،m × 3 m = 30 sq m 10 أبعاده A
+.sq m 66 = 36 + 30 :المساحتني نجمع .m
+⚡ Vertical Split (Decompose & Add)
+)والجمع الفصل( الرأيس التقسيم
+.الرسمة عىل جاهزة الكاملة الرأسية األبعاد تكون عندما أو األرقام في أسهل الرأيس التقسيم يكون عندما نستخدمها؟ إمىت
+1. Draw a vertical dashed line to split the shape into Left (A) and
+Right (B). 2. Determine the exact dimensions of A and B using
+given or deduced sides. 3. Calculate Area A and Area B separately.
+4. Add: Total Area = Area A + Area B.
+صغري مستطيل عىل نحصل ،ًرأسي قسمنا لو :)160 ص( آندي حديقة نفس في
+m × 6 m = 54 sq 9 أبعاده B كبري ومستطيل ،m × 3 m = 12 sq m 4 أبعاده A
+.sq m 66 = 54 + 12 :نجمعهم .m
+⚡ Complete & Subtract (Bounding Rectangle Method)
+)الكامل المستطيل طريقة( والطرح اإلكمال
+.معروفني الكيل والعرض الكيل الطول يكون عندما ،واضحة مقطوعة زاوية أو تجويف بها اليت لألشكال ًجد مثالية نستخدمها؟ إمىت
+1. Draw dashed lines to complete the figure into one large outer
+rectangle (A). 2. Calculate Area of Big Rectangle A = Total Length
+× Total Width. 3. Calculate Area of the missing empty
+corner/cutout (B). 4. Subtract: Required Area = Area A − Area B.
+m × 9 m = 10 أبعاده كبري لمستطيل الشكل نكمل :)160 ص( آندي حديقة في
+24 − 90 :نطرح .m × 4 m = 24 sq m 6 أبعاده الناقص الفايض الجزء .90 sq m
+!يتغري ال الناتج أن وتثبت ًجد رسيعة طريقة وهي .sq m 66 =
+
+Prepared by Mr. Ali Ashraf • Page 85
+⚡ Walk-Around Perimeter with Unknown-Side Recoveryالمجهولة األضالع استنتاج مع المحيط حساب
+.)y و x( مجهوالن اثنان أو ضلع يوجد عندما وخاصة ،المركبة لألشكال المحيط مسائل كل في نستخدمها؟ إمىت
+1. Verify that every outer edge has a known length. 2. Find missing
+horizontal sides using: Long Horizontal = Sum of Short Horizontals.
+3. Find missing vertical sides using: Long Vertical = Sum of Short
+Verticals. 4. Walk around the outside and add ALL outer sides (check
+off each side as you add it).
+والضلع ،x = 23 − 13 = 10 m الناقص األفقي الضلع :)161 ص( 1 المثال في
+:الخارجية األضالع كل نجمع إيجادهما بعد .y = 18 − 6 = 12 m الناقص الرأيس
+.m 82 = 6 + 13 + 12 + 10 + 18 + 23
+⚡ Distributive Property Shortcut for Composite Areasاألجزاء مساحة حساب في التوزيع خاصية استخدام
+.الذهين الحساب لتسهيل واحد رقم في رقمني من مكون عدد رضب الشكل تقسيم عن ينتج عندما نستخدمها؟ إمىت
+1. When a rectangle dimension is a two-digit number (e.g., 13 × 6),
+split it into tens and ones: (10 + 3) × 6. 2. Multiply each part: (10 ×
+6) + (3 × 6) = 60 + 18 = 78. 3. Add this to the area of the other
+rectangle.
+خاصية الكتاب طبق ،A (13 × 6) الجزء مساحة لحساب :)161 ص( 1 المثال في
+أضافها ثم ،m² 78 = 18 + 60 = )6 × 3( + )6 × 10( = 6 × )3 + 10( :التوزيع
+.m² 258 الناتج ليكون B (18 × 10 = 180) لمساحة
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+آندي حديقة( األضالع مكتمل L لشكل والمساحة المحيط حساب 💡
+)160-159 ص —
+Ex
+1
+Andy's L-shaped garden has outer sides 10 m, 3 m, 4 m,
+6 m, 6 m, and 9 m. Find the fence needed (perimeter)
+and the area using different ways.
+Perimeter = 10 + 3 + 4 + 6 + 6 + 9 = 38 m. Area (horizontal split) =
+(10 × 3) + (6 × 6) = 30 + 36 = 66 sq m. Area (vertical split) = (4 × 3)
++ (9 × 6) = 12 + 54 = 66 sq m. Area (complete & subtract) = (10 × 9) −
+(6 × 4) = 90 − 24 = 66 sq m.
+Answer: Perimeter = 38 m, Area = 66 sq m
+في أرقام 6 جمع إنه ويتأكد )أضالع 6( األضالع عدد يعد الطالب لخ يّ ⚠️
+!المحيط
+)161 ص — 1 مثال( الحساب قبل y و x المجهولة األضالع إيجاد 💡Ex 2
+An L-shaped figure has outer dimensions 23 m (bottom),
+18 m (left), 13 m (top), 6 m (right), and unknown inner
+sides x (horizontal) and y (vertical). Find x, y,
+perimeter, and area.
+x = 23 − 13 = 10 m; y = 18 − 6 = 12 m. Perimeter = 23 + 18 + 10 + 12
++ 13 + 6 = 82 m. Area = (13 × 6) + (18 × 10) = 78 + 180 = 258 m².
+Answer: x = 10 m, y = 12 m, P = 82 m, A = 258 m²
+يبقى 13 عند ًرأسي قسم لو !كله 18 × 23 يرضب الطالب إن احذر ⚠️
+.23 مش x = 10 عرضه التاني المستطيل
+مثال( المحيط يتغ رّ مقابل المساحة وثبات بسيطني شكلني دمج 💡
+)161 ص — 2
+Ex
+3
+Combine an 8 cm × 2 cm rectangle and a 5 cm × 3 cm
+rectangle to form a complex shape. Sketch, label sides,
+and calculate perimeter and area.
+Area = (8 × 2) + (5 × 3) = 16 + 15 = 31 cm² (always 31 cm² regardless
+of arrangement). In the textbook's L-shape arrangement, Perimeter =
+8 + 3 + 3 + 5 + 3 + 8 + 2 = 32 cm.
+Answer: Area = 31 cm², Perimeter = 32 cm (varies by
+arrangement)
+لكن ،الخارجي المحيط من اختفت بعض في اتلزقت اليل األضالع إن ّح
+و ⚠️
+.31 = 15 + 16 فضلت المساحة
+من اختيار( المشرتك الضلع حساب بدون ملتصقني مربعني محيط 💡
+)163 ص — متعدد
+Ex
+4
+Two identical squares are joined side-by-side along one
+full edge to make a figure. How do we find the perimeter
+of the joined figure?
+Two separate squares have 4 + 4 = 8 sides. Joining them along 1 edge
+hides 2 inner sides inside the figure. Only 6 outer sides remain!
+Multiply 6 × side length.
+Answer: Perimeter = 6 × side length (only 6 outer sides
+remain)
+المربع محيط + األول المربع محيط بيحسب الطالب !ًجد مشهور فخ ⚠️
+.النص في اختفوا اليل الضلعني يطرح وبينىس ،التاني
+
+Prepared by Mr. Ali Ashraf • Page 86
+التحدي مسألة( مستطيالت 3 من مركب شكل ومحيط مساحة 💡
+)162 ص —
+Ex
+5
+Challenge: A complex shape has bottom width 11 cm,
+heights 12 cm and 10 cm, and inner steps of 6 cm, 5 cm,
+4 cm, and 2 cm. How do we solve it?
+1. Find any missing outer segments using parallel horizontal/vertical
+totals. 2. Split vertically or horizontally into 3 simple rectangles (or
+complete the 11 × 12 outer rectangle and subtract the missing
+cutout). 3. Sum outer edges for Perimeter and sum/subtract parts for
+Area.
+Answer: Split into 3 rectangles or Complete & Subtract
+بكتري أرسع والطرح اإلكمال طريقة ،مستطيالت 3 أم التحدي مسائل في ⚠️
+.أعمدة 3 لـ الرأيس التقسيم أو ،واحد التجويف لو
+تقييم( المعطى المحيط أو المساحة من مجهول ُعد إيجاد 💡
+)165-164 ص — الوحدة
+Ex
+6
+1) A rectangle has Area = 20 cm² and width = 2 cm;
+find length x. 2) A rectangle has Perimeter = 24 cm and
+one side = 5 cm; find the other side.
+1) From Area: x = Area ÷ width = 20 ÷ 2 = 10 cm. 2) From Perimeter:
+Half-perimeter = 24 ÷ 2 = 12 cm, so unknown side = 12 − 5 = 7 cm.
+Answer: x = 10 cm (from Area); unknown side = 7 cm (from
+Perimeter)
+معاك ،)A ÷ w( اقسم المساحة معاك :الوحدة بتقييم علطول اربطها ⚠️
+.)P ÷ 2 − L( اطرح وبعدين 2 عىل اقسم المحيط
+— 4.3 سؤال الوحدة تقييم( المساحة نفس لهما مستطيالن 💡
+)165 ص
+Ex
+7
+Two rectangles have the same area. Rectangle 1 has Area
+= 10 cm² (e.g., 5 cm × 2 cm). Find the missing length of
+Rectangle 2 given its width.
+Step 1: Find Area of Rectangle 1. Step 2: Set Area of Rectangle 2 equal
+to Area of Rectangle 1. Step 3: Divide that shared Area by the given
+width of Rectangle 2 to find its length.
+Answer: Find Area 1 first, then divide by the given side of
+Rectangle 2ً
+دايم األوىل والخطوة ،المحيط تساوي يعين ال المساحة تساوي إن ن ّه ⚠️
+.المشرتكة المساحة حساب هي
+)165 ص — وائل مسألة( المالية بالتكلفة المحيط ربط 💡
+Ex 8
+Wael wants to place a wooden fence around his vegetable
+garden. Each meter of fencing costs 10 L.E. Find the cost
+of the new fence.
+Step 1: Calculate the Perimeter of the garden in meters (sum of outer
+sides). Step 2: Multiply Perimeter × 10 L.E. to find the total cost.
+Answer: Total Cost = Perimeter × 10 L.E.
+ف ّره !المحيط بدل 10 في المساحة ويرضب بيترسع ساعات الشاطر الطالب ⚠️
+.محيط يعين الخارجي السور عىل بيتحط )wooden fence( الخشب إن
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Counting the internal dashed split line in the Perimeter
+الخط إن أ ّد !المحيط مع ده المنقط الخط طول ويجمع يغلط وبعدين ،المساحة يحسب عشان منقط بخط الشكل يقسم الطالب :المتحان في غلطة أشهر
+.بس الخارجي للسور والمحيط ،فقط للمساحة وهمي المنقط
+⭐ Mixing horizontal and vertical numbers when finding x and y
+.بتبوظ كلها المسألة أفقي ضلع من رأيس ضلع طرح الطالب لو !بس )النايمة( األفقية األضالع عىل نبص الزم ،x مجهول أفقي ضلع نجيب نيجي لما
+⭐ Using the full outer side instead of the split piece for Area
+.كله الشكل طول مش ،بس قطعته اليل الصغري المستطيل طول تستخدم الزم !لحتتني اتقسم اتقطع اليل الطويل الضلع إن انتبه ،الشكل تقسم ما بعد
+⭐ Double-counting the hidden shared edge when combining two shapes
+ومابقتش الشكل جوه دخلت المشرتكة الحافة ألن المحيطني مجموع من أقل الجديد المحيط ،)163 ص MCQ زي( بعض في مستطيلني أو مربعني لزقنا لو
+.الخارجي السور من جزء
+⭐ Unit trap in MCQs (m vs m², cm vs cm²)
+في المكتوبة الوحدة عىل ر ّز .cm 36 و m 36 أو cm² 32 و m² 32 ًمث :مختلفتني بوحدتني بس الرقم نفس بيجيب ،)163 ص( متعدد من الختيار أسئلة في
+.)m²/cm²( مربعة وحدتها والمساحة )m/cm( وحدته المحيط إن وافتكر ،الرسمة
+⭐ Confusing Area and Perimeter in Fencing Cost problems
+!المساحة مش ،المرت سعر في نرضب وبعدين األول المحيط بنجيب ،)165 ص وائل مسألة زي( وتكلفته )fence( السور مسائل في
+⭐ Forgetting ÷ 2 when finding an unknown side from Perimeter
+مجموع ده عشان )P ÷ 2( األول 2 عىل المحيط تقسم الزم !طول عىل P من الضلع تطرحش ما ،ضلع وطول P المحيط اداك لو :)164 ص( الوحدة تقييم في
+.تطرح وبعدين ،واحد وعرض واحد طول
+✏️ Note: Perimeter walks the OUTSIDE fence (never add inner split lines, and find missing parallel sides first). Area fills the INSIDE (split and
+add, or complete and subtract—the answer is always the same!).
+،)الداخيل التقسيم خط تجمع وإياك األول الناقصة األضالع هات( فقط الخارجي السور عىل يميش المحيط :عيل مسرت يا جملتني في الدرس خالصة 💡
+.)!تتغري ال ثابتة المساحة الح الت كل وفي — واطرح ك ّل أو ،واجمع ّم
+ق( الداخل تمأل والمساحة

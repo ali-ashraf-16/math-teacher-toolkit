@@ -1,0 +1,263 @@
+Prepared by Mr. Ali Ashraf • Page 2
+UNIT 1 · PLACE VALUE
+Lessons 1 & 2
+Book pp. 16–25
+Big Numbers! & Changing Values
+)Big Numbers! & Changing Values( الق ي م وت غ ّير ةالكب ير الأ عداد :2 و 1 الدرسان — ة ي نالمكا ةالق ي م · الأ ولى ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+اسم( Place Value الـ بني البرصي والتفريق ،)األلوف وعائلة الوحدات عائلة( أرقام 6 من المكونة األعداد قراءة مراجعة :)Warm-up( والمراجعة التمهيد .1 .1
+.0 ًدايم الصفر قيمة أن عىل التأكيد مع )باألصفار الرقم قيمة( Value والـ )بالكلمات الخانة
+ورشح ،)أرقام 10 من عدد أصغر( البليون/والمليار )999,999 بعد أرقام 7 من عدد أصغر( المليون تقديم :)Million & Milliard( الكبرية لألعداد التوسع .2 .2
+.لليمني اليسار من بسهولة لقراءته أرقام 3 كل لليسار اليمني من الرقم تقطيع طريقة
+"الفايض الهيكل" باستخدام قياسية إىل اللفظية الصيغة تحويل عىل الطالب تدريب :)Standard Form & Forming Numbers( وتكوينها األعداد كتابة .3 .3
+."الصفر حارس" قاعدة مع معطاة أرقام من عدد وأصغر أكرب تكوين ثم ،الناقصة العائالت في األصفار ينسوش ما عشان
+وبني بينها والربط ،10 في القيمة بترضب الشمال ناحية قفزة كل يعين ،)Base-10( عرشي نظامنا أن رشح :)10× قاعدة — Changing Values( القيم يتغ رّ .4 .4
+.)hundreds 750 و tens 30 مثل( التسمية إعادة ومسائل ،مختلفني عددين في الرقم نفس مقارنة أسئلة
+Rule & Core Focus
+1) Each group of 3 digits (from right to left) forms a Period (Ones, Thousands, Millions, Milliards), each containing Ones, Tens,
+and Hundreds. 2) Place Value = the name of the digit's position; Value = how much the digit is worth (Value of 0 is always 0). 3)
+Base-10 Rule: A digit in any place has a value 10 times greater than the same digit in the place immediately to its right.
+Place الـ Ones, Tens, Hundreds. (2) بـ بتبدأ )Period( "عيلة" بتعمل اليمني من أرقام 3 كل )1( :للدرسني الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+10 في بتترضب قيمته ،الشمال ناحية واحدة خطوة يتحرك الرقم ما كل )3( .)باألصفار رقم( "بكام" يعين Value والـ ،)كلمات( "الخانة اسم" يعين Value
+.)10×(
+📐 Place-Value Periods House
+)وحدات · ألوف · ماليني( المكانية القيمة بيوت
+MILLIONS PERIOD
+H | T | O
+5 0 0
+THOUSANDS PERIOD
+H | T | O
+8 0 3
+ONES PERIOD
+H | T | O
+9 2 4
+Each step Left = × 10 Value! (3 digits per period) — 5,308,429
+Key Words & Classroom Terms
+Place Value — )الخانة اسم( المكانية القيمة
+Tens, زي كلمات بتكون اإلجابة "?Where does the digit live" :الطالب نسأل ًدايم
+.Millions
+Value — )باألصفار بكام( الرقم قيمة
+300,000 زي باألصفار رقم بتكون اإلجابة "?How much is it worth" :الطالب نسأل
+.)0 قيمته الصفر ماعدا(
+Period — أرقام 3 من مجموعة / عيلة
+وبنفصل ،Ones, Tens, Hundreds :أوض 3 فيها شقة كل "شقة" بـ للطالب شبهها
+.)Comma( بفاصلة الشقق بني
+Million — )أرقام 7 من عدد أصغر( مليون
+.1,000,000 :أصفار 6 ومعاه ،ًمبارش 999,999 بعد بييجي
+Milliard (Billion) — )أرقام 10 من عدد أصغر( بليون / مليار
+،Billion نفسه هو إنه للطالب وبنوضح Milliard بنستخدم المرصي المنهج في
+.1,000,000,000 :أصفار 9 ومعاه
+10 times — أضعاف 10
+.10 في بتترضب القيمة ،الشمال ناحية خانة نتحرك ما كل :التاني الدرس مفتاح
+Digit vs. Number — عدد vs )9 لـ 0 من رمز( رقم
+.مختلفة value ليه واحد كل لكن ،متكرر digit (2) الـ نفس فيه 222 إن ذ ّرهم
+
+Prepared by Mr. Ali Ashraf • Page 3
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, heroes! Look at the number 384,402. Notice the
+comma? It separates two families—in math, we call each family of 3
+digits a 'Period'. Every period has three rooms: Ones, Tens, and
+Hundreds!
+عىل العائالت بيت وارسم ،أرقام 6 الـ عىل رسيعة بمراجعة ابدأ 🎯
+.Period الـ فكرة يفهموا عشان السبورة
+🗣️ Remember our magic rule: 'Place Value' asks WHERE the digit lives
+(in words, like Ten Thousands). 'Value' asks HOW MUCH it is worth (in
+numbers with zeros, like 80,000). What about 0? Zero lives in a room,
+so it has a Place Value, but its Value is ALWAYS 0!
+بجملة )باألصفار القيمة( Value والـ )المكان( Place Value الـ بني اربط 🎯
+.وراك يرددوها قصرية
+🗣️ What comes right after the greatest 6-digit number 999,999? Add 1
+and BOOM—we unlock a new period: 1,000,000, One Million (smallest 7-
+digit number)! And if we keep going to 10 digits, we unlock the Milliards
+period: 1,000,000,000, One Milliard (also called Billion)!
+عىل جديدة بيوت بيفتحوا "جداد أبطال" كـ والمليار المليون ق ّم 🎯
+.الشمال
+🗣️ To read any giant number like 7,794,798,739: slice from the right
+into 3s, then read from the LEFT. Whenever you hit a comma, stop and
+say the family name: '7 milliard, 794 million, 798 thousand, 739'!
+.بسهولة كبري رقم أي لقراءة الفاصلة عند اإليد حركة ع ّمهم 🎯
+🗣️ Now look at 222. Are all the 2s worth the same? NO! As a digit
+moves one step to the LEFT, its value gets 10 times bigger! Hundreds is
+10 times Tens, and Thousands is 100 times Tens (two jumps left: 10 ×
+10 = 100).
+الشمال ناحية القفز بحركة )Changing Values( التاني الدرس ارشح 🎯
+.السبورة عىل
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Place-Value Chart & Period Slicing Method
+)Periods( العائالت وتقسيم المكانية القيمة جدول طريقة
+.رقم ألي Value و Place Value استخراج أو ،المليار حىت الكبرية األعداد قراءة عند ُستخدم نستخدمها؟ إمىت
+1. Start from the RIGHT and slice the number into groups of 3
+digits (periods) separated by commas. 2. Label the periods from
+right to left: Ones, Thousands, Millions, Milliards. 3. Inside each
+period, label the 3 spots from right to left: O (Ones), T (Tens), H
+(Hundreds). 4. To read: start from the LEFT, read the 3-digit
+number in each period, then say the period name at the comma
+(skip saying "ones" at the end). 5. For Place Value: combine the
+spot name + period name (e.g., Ten Millions). For Value: write the
+digit and turn every digit to its right into 0.
+.المكانية والقيمة القيمة وتحديد القراءة في األساس هي دي الطريقة
+،األلوف عيلة ،الوحدات عيلة( بفاصلة أرقام 3 كل اليمني من الرقم بنقسم
+اليل الرقم وننطق الشمال من بنبدأ نقرأ لما .)المليارات عيلة ،الماليني عيلة
+كل ونح ّل الرقم بنزنل ،Value الـ نطلع ولما .العيلة اسم وبعدين العيلة جوه
+.أصفار يمينه عىل اليل
+⚡ Comma-Slot / Skeleton Method (Zero Placeholder Guard)
+)لألصفار الثابت الهيكل( الفاضية الخانات طريقة
+.ناقصة عائالت فيه يكون لما ًخصوص ،)Standard Form( القياسية الصيغة إىل )Word Form( اللفظية الصيغة من األعداد كتابة عند ُستخدم نستخدمها؟ إمىت
+1. Identify the highest period mentioned (e.g., Milliards -> draw 4
+periods: __ , ___ , ___ , ___). 2. Remember: every period to the
+right of the leading period MUST have exactly 3 digits. 3. Fill each
+period with the number stated in words (e.g., "9 million" -> put 009
+in the Millions period). 4. Any empty period or empty left-hand spot
+inside a period MUST be filled with 0.
+صيغة من يح ّل لما األصفار نسيان من الطالب تحمي طريقة أضمن دي
+،)عيلة لكل رشط 3 أو رشطتني( العائالت بيوت برنسم .قياسية لصيغة لفظية
+زي العيلة جوه أحادي رقم ولو ، 000 مكانها بنحط مذكورة مش عيلة وأي
+.أرقام 3 تكتمل الزم العيلة عشان 009 بنكتبه 9 million
+⚡ Place-Value Step Counting (×10 Jump Rule)
+)شمال خطوة لكل 10× قاعدة( القفزات ّع طريقة
+تانية؟ خانة في الرقم قيمة ضعف كام ده الرقم قيمة :يسأل لما )Changing Values( "القيم يتغ رّ" أسئلة في ُستخدم نستخدمها؟ إمىت
+1. Locate the two places being compared on the place-value chart. 2.
+Count how many steps you move to the LEFT from the smaller place
+to the larger place. 3. Each 1 step left = ×10 (so 1 step = 10 times,
+2 steps = 100 times, 3 steps = 1,000 times). 4. Multiply the value
+accordingly, or state the multiplier directly.
+القيمة جدول عىل ينط بنع ّمه ،ويتلخبط كتري أصفار يكتب الطالب ما بدل
+10 = واحدة نطة . 10 في نرضب معناها الشمال ناحية نطة كل :المكانية
+في ًجد ورسيعة سهلة .ضعف 1,000 = نطات 3 ،ضعف 100 = نطتني ،أضعاف
+.المقارنة أسئلة
+
+Prepared by Mr. Ali Ashraf • Page 4
+⚡ Zero-Adding & Zero-Dropping (Renaming) Method
+)التسمية إعادة( األصفار وحذف إضافة طريقة
+.)وماليني ألوف إىل والمئات العرشات تحويل مثل( األعداد تسمية وإعادة الوحدات تحويالت في ُستخدم نستخدمها؟ إمىت
+1. Convert any word unit on the left into standard zeros (ten = +1
+zero, hundred = +2 zeros, thousand = +3 zeros, million = +6
+zeros). 2. If converting TO a word unit on the right, cross out
+(drop) the matching number of zeros (ten = drop 1 zero, hundred =
+drop 2 zeros, thousand = drop 3 zeros, million = drop 6 zeros). 3.
+Write what remains.
+عىل اليل الكلمة بنرتجم ، 750 hundreds = ___ thousands زي أسئلة في
+. 75,000 الرقم فيبقى صفرين نز ّد يعين hundreds :األول ألصفار الشمال
+،أصفار 3 نحذف يعين thousands اليمني عىل اليل الكلمة عىل نبص بعدين
+!لخبطة أي بتمنع سحرية قاعدة . 75 فيتبقى
+⚡ Digit-Ordering Method (with Zero Guard)
+)الصفر حارس مع( األرقام ترتيب طريقة
+.معطاة أرقام مجموعة من عدد وأصغر أكرب تكوين عند ُستخدم نستخدمها؟ إمىت
+1. For the GREATEST number: arrange all given digits from largest
+to smallest (left to right). 2. For the SMALLEST number: arrange
+from smallest to largest (left to right). 3. ZERO GUARD: If 0 is one
+of the digits, NEVER put 0 first on the left! Put the smallest non-
+zero digit first, then put 0 second, then continue ascending. 4.
+Insert commas every 3 digits from the right.
+ولما .لليمني الشمال من للصغري الكبري من األرقام برنتب ،عدد أكرب يطلب لما
+:"الصفر حارس" من بالنا نخيل بس ،للكبري الصغري من برنتب ،عدد أصغر يطلب
+فنحط !هيتحسب ومش هيقع ألنه خالص الشمال عىل يقف ماينفعش الصفر
+.علطول الصفر وبعده ،األول الصفر غري رقم أصغر
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)p.18 Ex 2( المكانية والقيمة القيمة في الصفر فخ 💡
+Ex 1
+In the number 583,460,905, what is the place value and
+value of the digit 0 in the Tens place?
+1. Locate the second digit from the right (Tens place). 2. Place value =
+Tens. 3. Value = 0 (never write 00).
+Answer: Place value: Tens; Value: 0ً
+دايم )Value( قيمته لكن ،)Place Value( مكان اسم ليه الصفر :الطالب نبه ⚠️
+.فقط واحد صفر
+)p.19( العائالت باستخدام المليار حىت عدد قراءة 💡
+Ex 2
+Read the number 7,794,798,739 in word form.
+1. Check periods from left to right: 7 (milliard), 794 (million), 798
+(thousand), 739 (ones). 2. Read each 3-digit group followed by its
+period name. 3. Do not say "ones" at the end.
+Answer: Seven milliard, seven hundred ninety-four million,
+seven hundred ninety-eight thousand, seven hundred thirty-
+nine.
+.فاصلة كل عند الخفيف التصفيق مع واحد بصوت يقرأ كله الفصل لخ يّ ⚠️
+)p.23 #5( ناقصة بعائالت لفظية صيغة تحويل 💡
+Ex 3
+Write in standard form: Sixteen milliard, sixteen.
+1. Draw 4 periods: __ , ___ , ___ , ___ 2. Put 16 in Milliards: 16 ,
+___ , ___ , ___ 3. Millions and Thousands are missing -> fill with
+000: 16 , 000 , 000 , ___ 4. Put 16 in Ones (3 digits needed -> 016):
+16,000,000,016.
+Answer: 16,000,000,016
+طريقة . 16,000,016 أو 16,16 يكتب الطالب إن هنا شائع خطأ أكرث ⚠️
+.ًتمام ده الخطأ عىل بتقيض الفاضية الخانات
+)p.21 Ex 5a, b( بالقفزات الرقم نفس قيمة مقارنة 💡
+Ex 4
+a. The value of 3 in 7,431,210 equals ___ times the value
+of 3 in 4,563,809. b. The value of 7 in the Thousands
+place = ___ times the value of 7 in the Tens place.
+a. 3 in 7,431,210 is in Ten Thousands; 3 in 4,563,809 is in Thousands. 1
+step left -> 10 times. b. From Tens to Thousands is 2 steps left (Tens
+-> Hundreds -> Thousands). 10 × 10 = 100 times.
+Answer: a. 10, b. 100
+Tens -> Hundreds (10) ->" :أصابعهم عىل الخطوات يع ّوا د ّبهم ⚠️
+."Thousands (100)
+)p.21 Ex 5e & p.23-24 #6( الوحدات تسمية وإعادة تحويل 💡
+Ex 5
+Fill in the blanks: a. 7,000 thousands = ___ millions b.
+750 hundreds = ___ thousands c. 72,000 tens = ___
+thousands
+a. 7,000 thousands = 7,000,000 (add 3 zeros) -> drop 6 zeros for
+millions = 7 millions. b. 750 hundreds = 75,000 (add 2 zeros) -> drop
+3 zeros for thousands = 75 thousands. c. 72,000 tens = 720,000 (add
+1 zero) -> drop 3 zeros for thousands = 720 thousands.
+Answer: a. 7,000,000 = 7 millions, b. 75 thousands, c. 720
+thousands
+بعد اليل والكلمة ،أصفارها بت ّيله الرقم جنب اليل الكلمة" :قاعدة ⚠️
+."أصفارها منه بتاخد اليساوي
+)p.23 #4m-p( الصفر ورشط عدد وأصغر أكرب تكوين 💡
+Ex 6
+a. Find the smallest number formed from 9, 7, 6, 8, 3, 1,
+and 4. b. Find the greatest 7-digit number. c. Find the
+smallest number formed from 5, 0, 8, and 2.
+a. No zero, so arrange ascending: 1,346,789. b. Greatest 7-digit
+number allows repeating 9: 9,999,999. c. Contains 0: put smallest non-
+zero digit (2) first, then 0, then 5, 8 -> 2,058.
+Answer: Smallest: 1,034,678,9 (Wait: with digits 9,7,6,8,3,1,4
+-> 1,346,789); With zero example (5,0,8,2) -> Smallest: 2,058,
+Greatest: 8,520.
+greatest 7 وبني ) 9,999,999 ( greatest 7-digit number بني ف ّق ⚠️
+.) 9,876,543 ( different-digit number
+
+Prepared by Mr. Ali Ashraf • Page 5
+)p.24 #7( القيم يتغ رّ وتفسري ريايض نقد 💡
+Ex 7
+Amir says that in the number 222, all of the digits have
+the same value. Do you agree or disagree? Explain using
+words and numbers.
+1. State clearly: Disagree. 2. Explain: The digit 2 in the Hundreds place
+has a value of 200, in the Tens place has a value of 20, and in the Ones
+place has a value of 2. 3. Conclude: Value depends on the digit's place.
+Answer: Disagree. The digits are the same (2), but their values
+are different: 200, 20, and 2.
+الـ أسئلة ألن بسيطة إنجلزيية بجملة كاملة اإلجابة يكتبوا الطالب ش ّع ⚠️
+.الشهرية التقييمات في بتتكرر Problem Solving
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Value of 0 in any place is ALWAYS 0, while its Place Value is the name of the place it sits in.
+0 ًدايم بتاعته Value الـ لكن ،)Ten Thousands ًمث( الخانة اسم هي بتاعته Place Value الـ ، Millions أو Ten Thousands زي خانة أي في جه الصفر لو
+.المتحانات تريكات أشهر من دي .)! 00,000 مش(
+⭐ Milliard = Billion (1,000,000,000 — smallest 10-digit number).
+نفس الت ني إن يعرف الطالب الزم . Billion قوسني بني ييجي وممكن Milliard األسايس اسمه )El-Moasser( المرصي المنهج في باإلنجلزيي مليار
+.)أرقام 10 من مكون عدد أصغر = 1,000,000,000 ( الحاجة
+⭐ "Greatest/Smallest N-digit number" vs. "Greatest/Smallest N DIFFERENT-digit number".
+عدد أكرب"و ) 9,999,999 ( "أرقام 7 من عدد أكرب" وبني ،) 1,023,456 ( "مختلفة أرقام 7 من عدد أصغر"و ) 1,000,000 ( "أرقام 7 من عدد أصغر" بني الفرق
+!المتحان في جت لو different كلمة عىل ًجد ر ّز .) 9,876,543 ( "مختلفة أرقام 7 من
+⭐ Missing Periods & Missing Leading Zeros inside a Period (e.g., 16 milliard, 16 = 16,000,000,016).
+16,16 بيكتب المترسع الطالب ، 9 milliard, 9 million, 9 thousand, 9 أو Sixteen milliard, sixteen يقول لما ،للقياسية اللفظية الصيغة من التحويل في
+. 9,009,009,009 و 16,000,000,016 :أصفار 3 بـ ناقصة عيلة كل نمأل الزم ! 9,9,9,9 أو
+⭐ Same digit ≠ Same value (e.g., Amir's claim about 222).
+200 بـ األوىل 2 الـ ، 222 في .مكانه حسب بتتغري قيمته لكن ) 3 أو 2 ( واحد نفسه الرقم ، 4,563,809 vs 7,431,210 أو 222 زي يتكرر الرقم لما
+.)أمري سؤال( Problem Solving الـ في أسايس سؤال ده .2 بـ والتالتة 20 بـ والتانية
+⭐ Standard number output vs. Word-unit output in renaming questions (e.g., 30 tens = 300, vs. 750 hundreds = 75 thousands).
+كلمة فيه هنا 300 thousands = ___ hundreds قال لو .)اليمني عىل كلمة مفيش عشان( 300 اإلجابة 30 tens = ___ قال لو :السؤال لصيغة انتبه
+. 3,000 فتبقى hundreds للـ صفرين نشيل وبعدين ) 300,000 ( thousands للـ أصفار 3 فزن ّد ،اليمني عىل
+⭐ Leading Zero Trap when forming the smallest number from given digits.
+نحط الصح .)!بس أرقام 3 ده ألن غلط 0,258 ( الشمال عىل األول في يكون مينفعش الصفر ،) 5, 0, 8, 2 ًمث( صفر فيها أرقام من عدد أصغر نك ّن لما
+. 2,058 >- 0 وبعدين األول 2
+✏️ Note: In Grade 4, the Place-Value Chart is the student's compass: every comma names a family (period), every step left multiplies value by
+10, and zero is always the silent guardian keeping empty places safe!
+"مرور إشارة" هي )Comma( الفاصلة إن طالبك ع ّد .الطالب بتاعت الطريق خريطة هو )Place-Value Chart( الجدول ،البتدائي الرابع الصف منهج في 💡
+في لعبة هتبقى األوىل الوحدة باقي ،دول الدرسني أتقنوا لو .أضعاف 10 بتكرب القيمة معناها الشمال ناحية خطوة كل وإن ،العيلة اسم عندها بنقول
+!إيديهم

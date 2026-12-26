@@ -1,0 +1,99 @@
+{
+ "lesson_title_en": "Comparing Lengths (Non-Standard Units)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Which train is longer: the Yellow Train (3 carriages) or the Red Train (5 carriages)?",
+   "answer_en": "Red Train is longer (5 > 3)",
+   "caption_ar": "القطر الأحمر أطول عشان فيه 5 عربيات، بنعد ونقارن الأرقام حتى لو البدايات مختلفة.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Yellow Train",
+       "value": 3
+      },
+      {
+       "label": "Red Train",
+       "value": 5
+      }
+     ],
+     "unit": "carriages",
+     "difference_label": "2 carriages"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Compare the objects: Pencil (6 blocks), Eraser (3 blocks), and Scissors (7 blocks). Which is the longest? Which is the shortest?",
+   "answer_en": "Scissors is the longest, Eraser is the shortest",
+   "caption_ar": "بالمقارنة بين 3 حاجات: الرقم الأكبر هو الأطول (7) والأصغر هو الأقصر (3).",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Eraser",
+       "value": 3
+      },
+      {
+       "label": "Pencil",
+       "value": 6
+      },
+      {
+       "label": "Scissors",
+       "value": 7
+      }
+     ],
+     "unit": "blocks",
+     "difference_label": ""
+    }
+   }
+  },
+  {
+   "ex": "Broken Ruler Trap",
+   "problem_en": "A pencil starts at 2 cm and ends at 9 cm on a ruler. What is its length?",
+   "answer_en": "7 cm (9 - 2 = 7)",
+   "caption_ar": "لو البداية مش صفر، بنطرح النهاية ناقص البداية عشان نطلع الطول المظبوط.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 2,
+     "end": 9,
+     "unit": "cm",
+     "label": "Pencil"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6 (b)",
+   "problem_en": "What is the sum of the lengths of the Blue crayon (8 blocks) and the Red crayon (4 blocks)?",
+   "answer_en": "12 blocks (8 + 4 = 12)",
+   "caption_ar": "كلمة مجموع يعني نجمع طول الحاجتين مع بعض، 8 زائد 4 بيساوي 12.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Blue",
+       "value": 8
+      },
+      {
+       "label": "Red",
+       "value": 4
+      }
+     ],
+     "total": 12,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A brush is measured on a block-grid. It starts at block 3 and ends at block 10. How many blocks long is the brush?",
+  "answer_en": "7 blocks long (10 - 3 = 7)"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يقيسوا حاجات حقيقية في الفصل بنفس الوحدة من غير فراغات ولا تداخل، عشان يستوعبوا مفهوم القياس العملي.",
+ "misconception_ar": "الطالب بيعد الرقم الأخير على المسطرة علطول كطول للجسم، لازم نخليه يطرح النهاية ناقص البداية لو مبدأش من الصفر."
+}

@@ -1,0 +1,127 @@
+{
+ "lesson_title_en": "The Number Line (0–20): Jumps & Ordering",
+ "visuals": [
+  {
+   "ex": "Ex 5",
+   "problem_en": "What number is 4 more than 11?",
+   "answer_en": "15",
+   "caption_ar": "ابدأ من 11 ونط 4 خطوات لليمين عشان كلمة more than.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 10,
+     "end": 20,
+     "step": 1,
+     "jumps": [
+      [
+       11,
+       12
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       13,
+       14
+      ],
+      [
+       14,
+       15
+      ]
+     ],
+     "marks": [
+      11,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "What number is 7 less than 18?",
+   "answer_en": "11",
+   "caption_ar": "ابدأ من 18 ونط 7 خطوات لليسار عشان كلمة less than.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 10,
+     "end": 20,
+     "step": 1,
+     "jumps": [
+      [
+       18,
+       17
+      ],
+      [
+       17,
+       16
+      ],
+      [
+       16,
+       15
+      ],
+      [
+       15,
+       14
+      ],
+      [
+       14,
+       13
+      ],
+      [
+       13,
+       12
+      ],
+      [
+       12,
+       11
+      ]
+     ],
+     "marks": [
+      18,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "13 is 3 less than [ ]",
+   "answer_en": "16",
+   "caption_ar": "بما إن 13 هي الصغيرة بـ 3، يبقى المربع أكبر منها بـ 3.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 10,
+     "end": 20,
+     "step": 1,
+     "jumps": [
+      [
+       13,
+       14
+      ],
+      [
+       14,
+       15
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "marks": [
+      13,
+      16
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "What number is 5 less than 14?",
+  "answer_en": "9"
+ },
+ "teacher_tip_ar": "أكد على الطلبة يعدوا النطات (الأقواس) مش الشرط الواقفة، ويتحركوا يمين مع more وشمال مع less.",
+ "misconception_ar": "الطلبة بتطرح تلقائي أول ما تشوف less في الجمل المعكوسة. علمهم يحددوا الأول مين الرقم الكبير ومين الصغير."
+}

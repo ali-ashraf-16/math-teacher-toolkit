@@ -1,0 +1,84 @@
+{
+ "lesson_title_en": "Comparing Graphs & Data Tables",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Class 1 has 3 students who prefer Oranges. Class 2 has 5. Which class has more, and how many more?",
+   "answer_en": "Class 2 has more by 2 students (5 - 3 = 2).",
+   "caption_ar": "مقارنة مباشرة بين الفصلين في البرتقال باستخدام شريطين عشان نعرف الفرق بسهولة.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Class 1",
+       "value": 3
+      },
+      {
+       "label": "Class 2",
+       "value": 5
+      }
+     ],
+     "unit": "students",
+     "difference_label": "2 more"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "What is the total number of students who prefer oranges in both Class 1 (3 students) and Class 2 (5 students)?",
+   "answer_en": "8 students (3 + 5 = 8)",
+   "caption_ar": "نموذج الشريط بيوضح جمع الأجزاء عشان نجيب المجموع الكلي للفصلين مع بعض.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Class 1",
+       "value": 3
+      },
+      {
+       "label": "Class 2",
+       "value": 5
+      }
+     ],
+     "total": 8,
+     "total_label": "Total Oranges"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Find the differences between Class 1 & 2 for: Bananas (9-8), Apples (7-2), Oranges (5-3), Strawberries (10-4), Grapes (6-6). Which has the largest?",
+   "answer_en": "Strawberries has the largest difference (10 - 4 = 6).",
+   "caption_ar": "رسم بياني للفروق بيوضح بصرياً إن الفراولة هي صاحبة أكبر فرق بين الفصلين.",
+   "diagram": {
+    "type": "bar_chart",
+    "params": {
+     "title": "Differences by Fruit",
+     "labels": [
+      "Bananas",
+      "Apples",
+      "Oranges",
+      "Strawberries",
+      "Grapes"
+     ],
+     "values": [
+      1,
+      5,
+      2,
+      6,
+      0
+     ],
+     "scale": 1
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "In a toy survey, Group 1 has 7 children who prefer bikes, and Group 2 has 4. What is the difference between the two groups?",
+  "answer_en": "3 children (7 - 4 = 3)"
+ },
+ "teacher_tip_ar": "خلّي الطلاب يكتبوا الرقم فوق كل عمود في الرسم البياني قبل ما يبدأوا يحلوا أي سؤال، ده بيمنع اللخبطة وبيسهل المقارنة السريعة.",
+ "misconception_ar": "الطلاب بيفتكروا إن كلمة fewer يعني نختار الرقم الأصغر وخلاص، لازم نأكد عليهم إن 'more' و'fewer' الاتنين معناهم نطرح الصغير من الكبير."
+}

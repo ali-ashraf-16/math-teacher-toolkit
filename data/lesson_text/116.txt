@@ -1,0 +1,271 @@
+Prepared by Mr. Ali Ashraf • Page 124
+UNIT 7 · MULTIPLICATION & DIVISION
+Lessons 3 & 4
+Book pp. 242–251
+Partial Products Algorithm & Multiply by 1-Digit Number
+واحد م
+ق
+ر من مكون عدد ي
+ف
+ بوالض ر ة ي ئ زالج بالض ر ج
+ت
+ن وا ة يوارز م
+خ :4 و 3 الدرسان
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+،وتتجمع لوحدها بترضب خانة كل يشوف الطالب عشان الجزئية الرضب نواتج بخوارزمية )2 × 16( القارب بمثال ابدأ :)ًأو المكانية القيمة( العميل التمهيد .١.1
+.بعض تحت الخانات ترتيب عىل التأكيد مع
+Fill in the( الفراغات إكمال عىل ودربهم )6 × 1,352 و 8 × 214 زي( أرقام 4و 3 عىل الجزئية الرضب نواتج ط ّق :األفقي والرضب الكبرية لألعداد التوسع .٢.2
+.)blanks
+ألرقام انتقل ثم ،)Regrouping( والرتحيل "الواحد للرقم واحدة خانة" قاعدة عىل ور ّز ،3 × 24 ارشح :)المخترصة الطريقة( المعيارية للخوارزمية النقلة .٣.3
+.)7 × 305( داخلية أصفار وفيها أكرب
+مسألة وناقش ،)400 = 5 × 80( األصفار فخ من التحذير مع ،الحل معقولية من للتحقق بالتقريب الناتج يق ّروا إزاي ع ّمهم :األخطاء واكتشاف التقدير .٤.4
+.)Error Analysis( الطالب أخطاء
+ومهارات )منال مسألة( المفقودة األرقام بتحدي واختم )المتساوية المجموعات في الرضب( الكالمية المسائل حل :والتحدي الحياتي التطبيق .٥.5
+.)اآلحاد رقم( الرسيعة الختياري
+Rule & Core Focus
+To multiply a multi-digit number by a 1-digit number: (1) Partial Products: multiply each place value separately and add the
+aligned products; (2) Standard Algorithm: multiply right-to-left (Ones → Tens → Hundreds → Thousands), regrouping
+whenever a place reaches 10 or more, and always multiply before adding the carried digit.
+كأداة التقدير استخدام مع )المعيارية الخوارزمية( الرسيع والرتحيل )الجزئية الرضب نواتج( المكانية القيمة بني الربط :مسرت يا إيه عىل نركز 🎯
+.فورية مراجعة
+📐 Area Model & Distributive Propertyللرضب التوزيع وخاصية المساحة نموذج
+Area Model: 24 × 35 = (20 + 4) × (30 + 5)
+30
+5
+20
+4
+600 = 30 × 20
+100 = 5 × 20
+120 = 30 × 4
+20 = 5 × 4
+:Add Partial Products
+20 + 120 + 100 + 600
+840 =
+Key Words & Classroom Terms
+Partial Products Algorithm — الجزئية الرضب نواتج خوارزمية
+.ونجمعها سهلة ألجزاء الرضب بنقسم يعين ،جزء يعين "Partial" إن وضح
+Standard Multiplication Algorithm — المعيارية الرضب خوارزمية
+.)المخترصة الطريقة( المعتادة الرسيعة الطريقة دي
+Regroup (Carry) — الرتحيل / التسمية إعادة
+Regroup 12 ones as 1 ten and 2" :بنقول ،لوحدها "Carry" كلمة من أفضل
+."ones
+Estimate / Reasonableness — المعقولية من التحقق / التقدير
+.منطقي الناتج إن نتأكد عشان )Rounding( بالتقريب اربطه
+Factor / Product — الرضب ناتج / العامل
+.Product والنتيجة Factors اسمها بنرضبها اليل األرقام إن ذ ّرهم
+Commutative Property — الرضب في اإلبدال خاصية
+.16 × 2 = 2 × 16 :ترتيب أي في أو تحت األصغر العامل بكتابة تسمح
+
+Prepared by Mr. Ali Ashraf • Page 125
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Let's break 16 into 10 and 6! Multiply each part by 2: 10 × 2 = 20,
+and 6 × 2 = 12. Now line up the place values and add: 20 + 12 = 32!
+عىل الطريقتني واكتب )2 × 16( الحيوان حديقة في القارب بقصة ابدأ 🎯
+.بعض جنب السبورة
+🗣️ Whether you multiply the tens first or the ones first, you get the
+exact same partial products—and thanks to the Commutative Property,
+16 × 2 is the same as 2 × 16!
+أو بالعرشات تبدأ ممكن( مرن الجزئية الرضب نواتج في الرتتيب إن وضح 🎯
+.إبدايل الرضب وإن )باآلحاد
+🗣️ Now for the shortcut—the Standard Algorithm! Start at the Ones:
+3 × 4 ones = 12 ones. Can we put two digits in the Ones place? No!
+Regroup 12 as 1 ten and 2 ones. Write 2, carry 1 above the tens.
+فوق صغري سهم وارسم ،3 × 24 عىل المعيارية للخوارزمية انتقل 🎯
+.للرتحيل العرشات
+🗣️ Next, multiply the Tens: 3 × 2 tens = 6 tens. NOW add the
+regrouped 1 ten: 6 + 1 = 7 tens. So the product is 72! Remember:
+Multiply FIRST, then ADD the carry!
+."المرتحل نجمع وبعدين األول نرضب" قاعدة عىل عايل بصوت أكد 🎯
+🗣️ Before we trust our answer, let's estimate! Round 284 to 280 (or
+300). 280 × 7: 28 × 7 = 196, bring down the zero → 1,960. Our actual
+answer should be close to 1,960!
+بعنوان جنب عىل صغري صندوق اعمل ،)7 × 284( التقدير تعلم لما 🎯
+."Estimate Check"
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Partial Products Algorithm
+)Partial Products Algorithm( الجزئية الرضب نواتج خوارزمية
+.)Fill in the blanks( الفراغات أكمل أسئلة في أو ،رصاحة تطلبها المسألة لما أو ،الفهم لبناء الدرس بداية في مثالية نستخدمها؟ إمىت
+1. Decompose the multi-digit number by place value (Thousands,
+Hundreds, Tens, Ones). 2. Multiply each place-value part by the 1-
+digit factor (top-down from greatest place value OR bottom-up
+from ones). 3. Line up all partial products carefully according to
+their place value (Ones under Ones, Tens under Tens...). 4. Add all
+partial products to get the final product.
+نرضب .)ألوف ،مئات ،عرشات ،آحاد( المكانية القيمة حسب الكبري العدد بنفك
+اآلحاد( بدقة بعض تحت النواتج نرص وبعدين ،المفرد الرقم في لوحده جزء كل
+ومش رقم كل قيمة بيفهم الطالب إن هنا المزية .ونجمعهم )اآلحاد تحت
+.)Regrouping( الرتحيل في بيتلخبط
+⚡ Standard Multiplication Algorithm (Short Way)
+)المخترصة الطريقة( المعيارية الرضب خوارزمية
+.المتحانات وفي الكالمية والمسائل الكبرية الرضب مسائل لحل واألرسع األساسية الطريقة نستخدمها؟ إمىت
+1. Write the multi-digit number on top and the 1-digit number
+below, aligned to the Ones place. 2. Multiply Ones × 1-digit factor.
+If ≥ 10, write the ones digit and regroup (carry) the tens digit
+above the Tens column. 3. Multiply Tens × 1-digit factor, then ADD
+the regrouped digit. Repeat for Hundreds and Thousands. 4. Double-
+check that you never write two digits in a single place (except the
+leftmost final place).
+بالباقي ونطلع )اآلحاد( اليمني من فيها بنبدأ اليل الرسيعة الطريقة دي
+وبعدين األول نرضب :قاعدة أهم .بعدها اليل الخانة فوق )Regrouping(
+!الرضب قبل نجمعه أوعى ،فوق المرتحل الرقم نجمع
+⚡ Estimation by Rounding (Reasonableness Check)
+)Estimation( الناتج معقولية من للتحقق التقدير
+."...is close to" زي الرسيعة الختياري أسئلة في أو "Estimate then solve" يطلب السؤال لما نستخدمها؟ إمىت
+1. Round the multi-digit factor to its greatest place value (front-
+end/highest place) or nearest ten/hundred. 2. Multiply the rounded
+number by the 1-digit factor using basic facts + counting zeros. 3.
+Compare the estimated product with the actual product to make
+sure the answer makes sense.
+برسعة ونرضب )عرشة ألقرب أو( مكانية قيمة ألكرب الكبري العدد بنق ّب
+وقريب منطقي الفعيل ناتجنا إن نتأكد عشان واألصفار األساسية بالحقائق
+.ناقص صفر أو طارت خانة ومفيش ،التقدير من
+⚡ Distributive Property (Horizontal Partial Products)السابق بالدرس ربط — )Distributive Property( التوزيع خاصية
+.أقواس فيها اليل )MCQ( الختياري أسئلة وفي بالرأيس األفقي الرضب لربط نستخدمها؟ إمىت
+1. Rewrite the multi-digit number in expanded form inside
+parentheses. 2. Distribute the 1-digit factor to each addend: a × (b
++ c) = (a × b) + (a × c). 3. Compute each multiplication and add the
+results.
+،واحد سطر في أفق ًا مكتوبة بس الجزئية الرضب نواتج فكرة نفس هي
+.الطالب فهم تخترب عشان متعدد من الختيار أسئلة في كتري وبتيجي
+
+Prepared by Mr. Ali Ashraf • Page 126
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)واحد رقم × أرقام 4( الجزئية الرضب نواتج .1 💡
+Ex 1
+Use the partial products algorithm to solve: 1,352 × 6
+1,000 × 6 = 6,000 300 × 6 = 1,800 50 × 6 = 300 2 × 6 = 12 Add aligned
+products: 6,000 + 1,800 + 300 + 12 = 8,112
+Answer: 8,112
+فيه ميبقاش الجمع عشان بدقة بعض تحت واآلحاد األصفار رص عىل أكد ⚠️
+.أخطاء
+الجزئية الرضب نواتج في الفراغات إكمال .2 💡
+Ex 2
+Fill in the missing numbers for 2,523 × 5: 10,000 (5 ×
+2,000) ____ (5 × ____) 100 (5 × ____) ____ (5 ×
+____) Total = ____
+5 × 2,000 = 10,000 5 × 500 = 2,500 5 × 20 = 100 5 × 3 = 15 Sum:
+10,000 + 2,500 + 100 + 15 = 12,615
+Answer: 500; 20; 3; 10,000; 2,500; 100; 15; 12,615
+ما قبل األول )3 + 20 + 500 + 2,000( المفكوك الرقم يقرأ الطالب خيل ⚠️
+.األقواس يكمل
+لعرشات ووصول متعدد ترحيل مع المعيارية الخوارزمية .3 💡
+األلوف
+Ex
+3
+Multiply using the standard algorithm: 2,194 × 7
+Ones: 7 × 4 = 28 (write 8, carry 2) Tens: 7 × 9 + 2 = 65 (write 5, carry
+6) Hundreds: 7 × 1 + 6 = 13 (write 3, carry 1) Thousands: 7 × 2 + 1 =
+15 (write 15)
+Answer: 15,358
+بعد ويشطبوه الخانة فوق صغري بخط المرتحل الرقم يكتبوا إنهم نبههم ⚠️
+.ميتلخبطوش عشان يجمعوه ما
+)Internal Zero( الرتحيل مع داخيل صفر وجود .4 💡
+Ex 4
+Solve using the standard algorithm: 305 × 7
+Ones: 7 × 5 = 35 (write 5, carry 3 above 0) Tens: 7 × 0 = 0, then 0 + 3
+= 3 (write 3) Hundreds: 7 × 3 = 21 (write 21)
+Answer: 2,135
+الصفر إن وضح .كلها 35 الـ بيزنل أو 0 = 0 × 7 إن بينىس الطالب :شائع فخ ⚠️
+!عادي الرتحيل بيستقبل
+)Trailing Zero( اليمني عىل صفر وجود .5 💡
+Ex 5
+Solve using the standard algorithm: 630 × 5
+Ones: 5 × 0 = 0 Tens: 5 × 3 = 15 (write 5, carry 1) Hundreds: 5 × 6 + 1
+= 31 (write 31)
+Answer: 3,150
+يعرف الزم بس ،اآلخر في الصفر ويحط 315 = 5 × 63 يرضب برضه ممكن ⚠️
+.كمان الرأسية بالخوارزمية يحلها
+الناتج معقولية من والتحقق التقدير .6 💡
+Ex 6
+Estimate the product, then multiply to check: 284 × 7
+Round to nearest ten: 280 × 7 = 1,960 (or nearest hundred: 300 × 7 =
+2,100) Actual (Standard): 7 × 4 = 28 (8, carry 2); 7 × 8 + 2 = 58 (8,
+carry 5); 7 × 2 + 5 = 19 → 1,988. 1,988 is very close to 1,960, so the
+answer is reasonable.
+Answer: Estimate: 1,960 (or 2,100); Actual: 1,988
+،مكانية قيمة ألكرب التقريب من أدق عرشة ألقرب التقدير إن ع ّمهم ⚠️
+.للتحقق مقبولني و الت ني
+التقدير عند األساسية الحقيقة صفر فخ .7 💡
+Ex 7
+Estimate: 82 × 5 (by rounding to nearest ten)
+Round 82 → 80. 80 × 5: basic fact 8 × 5 = 40, then attach the 0 from
+80 → 400.
+Answer: 400 (NOT 40)
+السؤال "؟80 من أصغر وهي 40 تساوي معقول 5 × 80 هل" :اسألهم ⚠️
+!ًفور بيفوقهم ده
+)Error Analysis( الطالب أخطاء تحليل .8 💡
+Ex 8
+Three students solved 328 × 2: Student 1 got 646,
+Student 2 got 656, Student 3 got 746. Who is correct
+and what is the error?
+2 × 8 = 16 (write 6, carry 1 to Tens) 2 × 2 + 1 = 5 Tens 2 × 3 = 6
+Hundreds → 656.
+Answer: Student 2 is correct (656). Student 1 forgot to add the
+regrouped 1 ten (got 646). Student 3 added 1 to the hundreds
+instead of tens (got 746).
+"المصحح" دور يمثل الفصل من اطلب :النقدي التفكري لتنمية ممتازة ⚠️
+.زميله غلطة ويكتشف
+
+Prepared by Mr. Ali Ashraf • Page 127
+اإلنتاج / المتساوية المجموعات في الرضب( كالمية مسألة .9 💡
+)الشهري
+Ex
+9
+A factory produced 4,256 toys each month. How many
+toys were produced in 3 months?
+Total toys = 4,256 × 3 3 × 6 = 18 (8, carry 1) 3 × 5 + 1 = 16 (6, carry
+1) 3 × 2 + 1 = 7 3 × 4 = 12 → 12,768 toys.
+Answer: 12,768 toys
+each", "in all"," :الكالمية المسائل في للرضب مفتاحية كلمات ع ّمهم ⚠️
+.""total", "at a time
+)منال مسألة — ًعكسي العمل( المفقودة األرقام تحدي .10 💡Ex 10
+Find the missing digits on Manal's paper: 4,□23 × □ =
+36,9□4
+1. Look at Ones: 3 × □ ends in 4 → only 3 × 8 = 24 works! So multiplier
+is 8 (carry 2). 2. Look at Tens: 8 × 2 + 2 = 18 → product tens digit is 8
+(carry 1). 3. Look at Hundreds: 8 × □ + 1 ends in 9 → 8 × □ ends in 8
+(and with thousands 8 × 4 = 32 + carry = 36, so carry must be 4). Thus
+8 × 6 + 1 = 49! Missing digit is 6. Check: 4,623 × 8 = 36,984.
+Answer: Multiplier = 8; Missing hundreds digit = 6; Missing
+tens digit in product = 8 (4,623 × 8 = 36,984)
+الرقم نكشف ما لحد اآلحاد من خطوة خطوة نميش !عباقرة مسألة ⚠️
+.الرسي
+)MCQ( الصحيح الجزئية الرضب نواتج تعبري اختيار .11 💡
+Ex 11
+Which partial products can be used to solve 35 × 6? A.
+(3 × 6) × (50 × 6) B. (30 × 6) × (5 × 6) C. (30 × 6) + (5
+× 6) D. (3 × 6) + (5 × 6)
+35 = 30 + 5. Multiply each by 6 and ADD: (30 × 6) + (5 × 6).
+Answer: C. (30 × 6) + (5 × 6)
+بني والعالمة )3 مش 30( المكانية القيمة :حاجتني عىل يبصوا ن ّههم ⚠️
+.)× مش +( القوسني
+)MCQ( كاملة المسألة حل دون اآلحاد رقم إيجاد .12 💡
+Ex 12
+What will the ones digit of the product of 53 × 6 be
+without solving the whole problem?
+Multiply only the ones digits: 3 × 6 = 18. The ones digit of 18 is 8.
+Answer: 8
+فقط بيتحدد الناتج في اآلحاد إلن الطالب فهم بيكشف ًجد ذكي اختصار ⚠️
+.اآلحاد × اآلحاد برضب
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The "Basic Fact Zero" Trap (e.g., 80 × 5 = 400, NOT 40)
+80 الـ صفر نّزنل وبعدين األول 40 نكتب :د ّبهم !80 الـ صفر وينىس 40 بيكتب الطالب ،)40 = 5 × 8 زي( بصفر يبدأ األساسية الحقيقة ناتج لما !غلطة أشهر
+.400 فتبقى
+⭐ Forgetting or Misplacing the Regrouped (Carried) Digit
+!الرضب قبل تحت اليل الرقم مع يجمعه أو ،فوق المرتحل الرقم يجمع ينىس وبعدين الخانة في الرقم يرضب ساعات الطالب ،المعيارية الخوارزمية في
+".Multiply FIRST, then ADD the carry" :الذهبية القاعدة
+⭐ Internal Zero with Regrouping (e.g., 305 × 7)
+35 يزنلوا أو 0 يكتبوا الطالب بعض !3 فتبقى 3 الـ عليها ونجمع ،0 = 0 × 7 بعدين .)الصفر فوق 3 بالـ ونطلع 5 نكتب( 35 = 5 × 7 :7 × 305 زي مسائل في
+.كلها
+⭐ Writing Two Digits in One Place Value
+.الشمال عىل اليل الخانة فوق يطلع والباقي ،بس واحد رقم ليها خانة كل :نأكد الزم !اآلحاد خانة في كلها 12 = 4 × 3 ناتج يكتب الطالب ساعات
+⭐ "Ones Digit Without Solving" Shortcut
+رقم إذن ،18 = 6 × 3 :بس اآلحاد في اآلحاد نرضب !كلها المسألة نرضب محتاجني مش "?What is the ones digit of 53 × 6 without solving" :يسأل لما
+.8 هو اآلحاد
+⭐ Expanded-Form Distractors in MCQs (+ vs ×, and 3 vs 30)
+القوسني بني العالمة وإن 30 قيمتها 3 الـ إن نتأكد الزم .)6 × 5( × )6 × 30( أو )6 × 5( + )6 × 3( زي خادعة اختيارات بيحط ،)6 × 35( زي الختياري أسئلة في
+.)×( مش )+( هي
+✏️ Note: Partial Products builds the WHY (place value), and the Standard Algorithm builds the SPEED (regrouping). Master the first, and the
+second becomes effortless!
+،األوىل فهم الطالب لو .برسعة يحل "إزاي" بتع ّمه المعيارية والخوارزمية ،)المكانية القيمة( شغال الرضب "ليه" الطالب بتع ّم الجزئية الرضب نواتج 💡
+!التانية في الرتحيل في هيتلخبط ما عمره

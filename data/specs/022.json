@@ -1,0 +1,80 @@
+{
+ "lesson_title_en": "Representing & Reading Data",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Strawberries = 6, Oranges = 5, Bananas = 6, Apples = 7. Find the most, the least, and which have the same number.",
+   "answer_en": "Most: Apples | Least: Oranges | Same: Strawberries & Bananas",
+   "caption_ar": "العمود الأطول هو الأكثر، والأقصر هو الأقل، والقد بعض في الطول متساويين.",
+   "diagram": {
+    "type": "bar_chart",
+    "params": {
+     "title": "Favorite Fruits",
+     "labels": [
+      "Strawberries",
+      "Oranges",
+      "Bananas",
+      "Apples"
+     ],
+     "values": [
+      6,
+      5,
+      6,
+      7
+     ],
+     "scale": 1
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "From the tally chart (Blue = 4, Red = 2, Green = 5), complete: \"The number of ___ is 2.\"",
+   "answer_en": "Red",
+   "caption_ar": "لما يسأل عن اسم الفئة، بنبص على العدد ونكتب الاسم مش الرقم!",
+   "diagram": {
+    "type": "tally",
+    "params": {
+     "labels": [
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "values": [
+      4,
+      2,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Apples = 7, Oranges = 5. Find how many more apples there are than oranges.",
+   "answer_en": "2",
+   "caption_ar": "كلمة more than... with معناها نطرح الكبير ناقص الصغير عشان نجيب الفرق.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Apples",
+       "value": 7
+      },
+      {
+       "label": "Oranges",
+       "value": 5
+      }
+     ],
+     "unit": "fruits",
+     "difference_label": "2 more"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "The graph shows: Cats = 8, Dogs = 3, Birds = 8. Which pet is the least? Which two pets have the same number?",
+  "answer_en": "Least: Dogs | Same number: Cats and Birds"
+ },
+ "teacher_tip_ar": "علم ولادك يشطبو على الصورة اللي يعدوها، ويلونوا العمود من تحت لفوق زي ما بنبني العمارة!",
+ "misconception_ar": "الطلبة بتفتكر more than يعني جمع؛ فهمهم إن المقارنة بين حاجتين دايماً طرح عشان نجيب الفرق بينهم."
+}

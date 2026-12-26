@@ -1,0 +1,265 @@
+Prepared by Mr. Ali Ashraf • Page 31
+UNIT 2 · ADDITION & SUBTRACTION STRATEGIES
+Lesson 3
+Book pp. 68–76
+Subtraction with Regrouping (Across Zeros)
+)2027 المعاصر( ي
+ئ
+الاب ت دا الرا ب ع فالص — )الأ صف ار عبر فالاست لا( ج ميع
+لت
+ا ةإعاد مع الطرح : ثالث ال الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الطرح نراجع وبعدين ،)4,000 = 4,000 - 8,000( األول الناتج يقدروا الطلبة ونخيل )3,675 - 7,869( الدرس بمثال نبدأ :بالتقدير الطرح وربط التهيئة .1 .1
+.)الدقيقة لإلجابة األقرب هو 10 ألقرب التقريب إن توضيح مع( بالتقدير الناتج ونقارن البسيط ب الستالف
+الطالب عشان )19,729 - 46,853 و 278 - 531 زي( بعض ورا خانة من أكرت في استالف فيها لمسائل ننتقل :)Multiple Regrouping( المتعدد الستالف .2 .2
+.خانة كل فوق الجديد الرقم وكتابة النظيف الشطب عىل يتعود
+أصفار عدة عبور وبعدين ،)281,976 - 542,302 زي( واحد صفر عبور األول نرشح :)Regrouping Across Zeros( األصفار عرب الستالف — الدرس قلب .3 .3
+.رسيعة عبقرية كطريقة "الطرفني من 1 نقص" حيلة عرض مع )9 بتبقى النص في األصفار كل( السلسلة طريقة باستخدام )1,500 - 20,000 زي( متتالية
+رياضيتني عبارتني ومقارنة ،اليمني من )6,200 - 255,000 زي( مختلف خانات بعدد أرقام طرح عىل ندربهم :الذكية والمقارنة المختلفة الخانات محاذاة .4 .4
+.)731 - 3,250 مقابل 137 - 3,250 زي( حساب غري من بعقلهم
+"الناقص الرقم أوجد" بتحدي ونختم ))4,750 + 7,250( - 15,000 زي( بخطوتني كالمية مسألة نحل :الناقصة األرقام وألغاز الكالمية بالمسائل التطبيق .5 .5
+.العكيس التفكري لتنشيط
+Rule & Core Focus
+To subtract multi-digit numbers, align digits by place value from right to left and subtract column by column. When a top digit
+is smaller than the bottom digit, regroup 1 from the next left non-zero place value (reducing it by 1 and adding 10 to the
+current place; any zeros passed in between become 9). To check reasonableness, estimate by rounding—rounding to the nearest
+10 gives the closest estimate to the exact difference.
+عدة أو واحد صفر عرب الستالف ًوخصوص( الستالف مع للطرح المعيارية الخوارزمية إتقان :للدرس األسايس الرتكزي :مسرت يا إيه عىل نركز 🎯
+.)الدقيق للناتج األقرب هو 10 ألقرب التقريب أن إدراك مع( الناتج معقولية من للتحقق بالتقريب والتقدير الدقيق الطرح بني والربط ،)متتالية أصفار
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Subtraction with Regrouping — التجميع إعادة / ب الستالف الطرح
+اليل الخانة في 10 بـ الكبرية الخانة من 1 نفك معناها Regroup كلمة إن نأكد
+.وخالص "سلف" مجرد مش ،قبلها
+Regrouping Across Zeros — األصفار عرب الستالف
+.الستالف طريق في أكرت أو 0 نالقي لما الدرس في خاصة حالة أهم
+Standard Subtraction Algorithm — للطرح المعيارية الخوارزمية
+.للشمال اليمني من والطرح األرقام لرتتيب التقليدية الرأسية الطريقة
+Difference — )الطرح ناتج( الفرق
+.طرح إنها طول عىل يعرف الكالمية المسألة في Difference كلمة يشوف ما أول
+Estimate / Reasonableness — من للتحقق التقريب / التقدير
+المعقولية
+."التقدير من قريب / منطقي" معناها Reasonable كلمة
+Remaining / Remainder / Left — المتبقي
+.)Story Problems( الكالمية المسائل في للطرح المفتاحية الكلمات أهم من
+Minuend / Subtrahend — المطروح / منه المطروح
+عىل أو فوق وبيكون األكرب هو ًدايم )Minuend( منه المطروح إن للمعرفة
+.الشمال
+
+Prepared by Mr. Ali Ashraf • Page 32
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Always stack the numbers vertically, lining up the Ones under the
+Ones. Start from the right. Ask yourself: Can I take 8 away from 1? No!
+So we knock on the neighbor's door and regroup.
+الشطب خطوات وارسم ،واحد استالف فيها بسيطة بمسألة ًابد 🎯
+.النظام عىل يتعودوا عشان السبورة عىل بوضوح
+🗣️ What if the neighbor is a zero? Zero has nothing to lend! So we
+keep walking left until we find a non-zero digit, borrow 1 from it, turn
+every zero we passed into a 9, and give 10 to the place that needed help.
+دي ،الغين والجار المفلس الجار جملة قولهم ،أصفار تقابلهم لما 🎯
+.ابتدائي رابعة طلبة دماغ في ًجد بتثبت
+🗣️ Let's check if our answer is reasonable by rounding. Notice that
+rounding to the nearest 10 gives us an estimate that is much closer to
+the exact answer than rounding to 100, 1,000, or 10,000!
+ألنها 1,000 و 100 مقابل 10 ألقرب التقريب مقارنة هنا ارشحلهم 🎯
+.المعارص في متكرر سؤال موضع
+🗣️ In story problems, words like 'difference', 'remaining', 'how many
+more', and 'how much farther' are your clues to subtract—and always
+put the larger number on top!
+جانيب عمود في واكتبها الكالمية المسائل في الطرح كلمات عىل ركز 🎯
+.السبورة عىل
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Subtraction Algorithm (Vertical Regrouping)
+)ب الستالف الرأسية الطريقة( للطرح المعيارية الخوارزمية
+.المتحانات في ًرسمي المطلوبة الطريقة وهي ،والصغرية الكبرية الطرح مسائل جميع في ُستخدم نستخدمها؟ إمىت
+1. Stack the numbers vertically, aligning ones under ones, tens
+under tens, etc. (bigger number on top). 2. Subtract column by
+column starting from the Ones place on the right. 3. If the top
+digit is smaller than the bottom digit, regroup (borrow) 1 from the
+next left place value (it decreases by 1, and the current place
+increases by 10). 4. Continue moving left until all place values are
+subtracted.
+تحت اآلحاد ًرأسي األرقام نرتب :و المتحان المنهج في األساسية الطريقة دي
+من 1 بنستلف ،تحت اليل من أصغر فوق اليل الرقم لو .اليمني من ونبدأ ،اآلحاد
+نشطب ًجد مهم .10 بزتيد الحالية والخانة )1 بتقل( شماله عىل اليل الخانة
+.نتلخبطش ما عشان فوقه الجديد الرقم ونكتب القديم الرقم عىل
+⚡ Regrouping Across Zeros (Chain Borrowing)
+)الغين للجار القفز / السلسلة طريقة( األصفار عرب الستالف
+.منها لالستالف ونحتاج منه المطروح في متتالية أصفار عدة أو واحد صفر هناك يكون عندما نستخدمها؟ إمىت
+1. When you need to borrow for a place value and the left neighbor
+is 0, keep moving left until you find the first non-zero digit. 2.
+Borrow 1 from that non-zero digit (reduce it by 1). 3. Every 0 you
+pass along the way becomes 9, and the original place that needed
+help gets +10. 4. Subtract normally from right to left.
+شمال ماشيني بنفضل ،)حاجة معهوش( "صفر" الجار ونالقي نستلف نيجي لما
+النص في اليل األصفار وكل ،1 منه ناخد .الصفر غري رقم أول نالقي ما لحد
+الطلبة بتنقذ دي .10 بتاخد مساعدة احتاجت اليل األوىل والخانة ،9 لـ بتتحول
+!ونسيانه 10 لـ الصفر تحويل غلطة من
+⚡ Constant Difference Trick (Subtract 1 from Both)
+)األصفار من للطرح الثابت الفرق( "الطرفني من 1 نقص" حيلة
+.)1,000 أو 20,000 مثل( كتري بأصفار متبوع برقم منه المطروح يبدأ عندما متعدد من الختيار أسئلة في أو للتحقق رسيعة كطريقة ممتازة نستخدمها؟ إمىت
+1. When the top number has many trailing zeros (like 20,000 -
+1,500 or 1,000 - 750), subtract 1 from BOTH the minuend and the
+subtrahend. 2. Example: 20,000 - 1,500 becomes 19,999 - 1,499. 3.
+Now subtract without ANY regrouping! 4. Check: 19,999 - 1,499 =
+18,500.
+20,000 زي( الكتري األصفار من الستالف يتجنبوا عشان للطلبة سحرية طريقة
+.هتتغري مش بينهم المسافة !الرقمني من 1 ننقص :)750 - 1,000 أو 1,500 -
+،تسعات فوق اليل كل كده .1,499 تبقى 1,500 و 19,999 تبقى 20,000
+!أخطاء وال استالف أي غري من مبارشة هنطرح
+⚡ Counting Up (Mental / Open Number Line)
+)للكبري الصغري من الجمع( التصاعدي العد
+.الطرح صحة من للتحقق أو الرقمني بني قريبة مسافة وجود عند أو الرسيع الذهين الحساب في ُستخدم نستخدمها؟ إمىت
+1. Start at the smaller number (subtrahend). 2. Add friendly jumps
+(to the next 10, 100, or 1,000) until you reach the larger number
+(minuend). 3. Add all your jumps together to get the exact
+difference.
+الرقم من نبدأ ،نطرح ما بدل :الحل من التأكد أو الرسيعة للمسائل ممتازة
+لـ 876 من ًمث( الكبري للرقم نوصل عشان كام نزود محتاجني ونشوف الصغري
+>- 1,232 نوصل 232 نزود ،1,000 نوصل 100 نزود ،900 نوصل 24 نزود :1,232
+.)356 المجموع
+
+Prepared by Mr. Ali Ashraf • Page 33
+⚡ Rounding & Estimation Check (Reasonableness)اإلجابة معقولية من للتحقق بالتقريب التقدير
+.ًأو الناتج تقدير أو )Check reasonableness( اإلجابة معقولية من التحقق السؤال يطلب عندما نستخدمها؟ إمىت
+1. Round both numbers to the required place value (nearest 10, 100,
+1,000, or 10,000). 2. Subtract the rounded numbers. 3. Compare the
+estimate with the exact answer; if they are close, the answer is
+reasonable. (Rounding to the nearest 10 gives the closest
+estimate).
+األرقام ونطرح ،الطرح بعد أو قبل 1,000 أو 100 أو 10 ألقرب الرقمني بنقرب
+قربنا ما وكل .)Reasonable( منطقي الدقيق الناتج إن نتأكد عشان المقربة
+.الدقيقة لإلجابة أقرب التقدير كان ،)10 أقرب زي( أصغر لخانة
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+10 ألقرب بالتقريب التحقق + مزدوج استالف 💡
+Ex 1
+531 - 278 (Round to the nearest Ten to check
+reasonableness)
+1. Ones: 1 < 8, regroup from 3 tens -> 2 tens, 11 ones. 11 - 8 = 3. 2.
+Tens: 2 < 7, regroup from 5 hundreds -> 4 hundreds, 12 tens. 12 - 7 =
+5. 3. Hundreds: 4 - 2 = 2. 4. Check (nearest 10): 530 - 280 = 250 (very
+close to 253).
+Answer: 253 (Estimate to nearest 10: 250 — reasonable)
+)2 بقت العرشات( منها استلفنا اليل الخانة إن الطالب لتعليم مثايل مثال ⚠️
+.)المئات( بعدها اليل الخانة من تستلف تحتاج نفسها هي ممكن
+)10,000 و 1,000 و 100 مقابل 10( التقريب دقة مقارنة 💡
+Ex 2
+46,853 - 19,729 (Estimate using nearest 10, 100, 1,000,
+and 10,000)
+1. Exact: 46,853 - 19,729 = 27,124 (regroup tens -> ones, and ten-
+thousands -> thousands). 2. Nearest 10: 46,850 - 19,730 = 27,120. 3.
+Nearest 100: 46,900 - 19,700 = 27,200. 4. Nearest 1,000: 47,000 -
+20,000 = 27,000. 5. Nearest 10,000: 50,000 - 20,000 = 30,000.
+Answer: Exact: 27,124 | Nearest 10: 27,120 (Closest!) |
+Nearest 100: 27,200 | Nearest 1,000: 27,000 | Nearest 10,000:
+30,000
+27,120 إن بعينهم هيشوفوا ؟27,124 لـ رقم أقرب مني :الطلبة اسأل ⚠️
+!بس 4 فرقها )10 أقرب(
+)خانات 6( كبرية أرقام في واحد صفر عرب الستالف 💡
+Ex 3
+542,302 - 281,976
+1. Ones: 2 < 6. Tens is 0, so borrow 1 from 3 hundreds -> 2 hundreds,
+10 tens -> borrow 1 ten -> 9 tens, 12 ones. 12 - 6 = 6. 2. Tens: 9 - 7 =
+2. 3. Hundreds: 2 < 9, borrow from 2 thousands -> 1 thousand, 12
+hundreds. 12 - 9 = 3. 4. Thousands: 1 - 1 = 0. 5. Ten-Thousands &
+Hundred-Thousands: 4 < 8, borrow from 5 -> 4, 14 - 8 = 6; 4 - 2 = 2.
+Answer: 260,326
+المسألة أول في الصفر عرب استالف فيها ألن بامتياز امتحانات مسألة دي ⚠️
+.األلوف عرشات خانة في تاني استالف وبعدين
+)كالمية مسألة( متتالية أصفار عدة عرب الستالف 💡
+Ex 4
+There are 20,000 ants in a colony. If 1,500 ants went out
+to find food, how many ants did not leave?
+1. Align 20,000 - 1,500. 2. Ones: 0 - 0 = 0. Tens: 0 - 0 = 0. 3.
+Hundreds: 0 < 5. Thousands is 0, so borrow from 2 ten-thousands -> 1
+ten-thousand, 9 thousands, 10 hundreds. 4. 10 - 5 = 5; 9 - 1 = 8; 1 - 0 =
+1. (Shortcut: 19,999 - 1,499 = 18,500).
+Answer: 18,500 ants
+)الطرفني من 1 نقص وحيلة األصفار عرب الستالف( الطريقتني هنا وريهم ⚠️
+!انبهارهم وشوف
+متتالية أصفار مع الطول مختلفة أرقام محاذاة 💡
+Ex 5
+255,000 - 6,200
+1. Align strictly from the right: 6,200 sits under 5,000 (leave ten-
+thousands & hundred-thousands empty below). 2. Ones & Tens: 0 - 0 =
+0. 3. Hundreds: 0 < 2, borrow 1 from 5 thousands -> 4 thousands, 10
+hundreds. 10 - 2 = 8. 4. Thousands: 4 < 6, borrow 1 from 5 ten-
+thousands -> 4 ten-thousands, 14 thousands. 14 - 6 = 8. 5. Bring down 4
+and 2 -> 248,800.
+Answer: 248,800 ants
+الكبرية األلوف خانات تحت واضح فراغ ترك أو فاصل خط رسم عىل أكد ⚠️
+.للشمال تزتحلقش ما األرقام عشان
+)عددي حس( حساب بدون طرح عبارتي مقارنة 💡
+Ex 6
+Compare using (<, >, or =): 3,250 - 137 [ ? ] 3,250 - 731
+1. Notice both expressions start with the exact same number: 3,250. 2.
+When you subtract a smaller amount (137), more is left over than
+when you subtract a larger amount (731). 3. Therefore, 3,250 - 137 >
+3,250 - 731 without needing to subtract!
+Answer: > (Greater than)
+هيتبقى جنيه 10 ورصفت جنيه 100 معاك لو :المرصوف بمثال ارشحها ⚠️
+!جنيه 70 رصفت لو ما أكرت معاك
+
+Prepared by Mr. Ali Ashraf • Page 34
+)طرح ثم جمع( خطوتني من كالمية مسألة 💡
+Ex 7
+Mohamed has 15,000 L.E. He bought a computer for 7,250
+L.E. and a mobile for 4,750 L.E. Find the remainder with
+him.
+1. Step 1 (Total spent): 7,250 + 4,750 = 12,000 L.E. 2. Step 2
+(Remainder): 15,000 - 12,000 = 3,000 L.E.
+Answer: 3,000 L.E.
+األول نجمعهم الزم يبقى ،اتشرتوا حاجتني فيها المسألة إن الطلبة نبه ⚠️
+.محمد مع اليل من نطرحهم وبعدين
+)الطرح في العكيس التفكري( الناقص الرقم أوجد 💡
+Ex 8
+Challenge 6 (Missing Digits in Vertical Subtraction, PDF
+p.74)
+1. Always start from the Ones column on the right. 2. If the bottom
+digit is missing: Top - Difference = Bottom (if Top < Difference, Top
+borrowed 10 from the left). 3. If the top digit is missing: Bottom +
+Difference = Top (remembering to account for 1 if the right neighbor
+borrowed from it!). 4. Check the entire completed subtraction from
+top to bottom at the end.
+Answer: General Missing-Digit Strategy: Work right-to-left
+using inverse addition/subtraction and track every regrouping
+mark.
+التحقق( رسيعة مراجعة يعمل الطالب خيل ،الناقصة األرقام مسائل في ⚠️
+.منه وقع استالف مفيش إن يتأكد عشان اآلخر في )لفوق تحت من بالجمع
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Flipping the Subtraction (Subtracting Top from Bottom)
+."!Top minus bottom, never flip" قاعدة نكرر الزم .)!لفوق تحت من الصغري من الكبري يطرح( 4 يكتب ،7 - 3 يالقي لما :الطلبة عند غلطة أشهر
+⭐ Leaving Middle Zeros as 10 Instead of 9
+في صفر أي :الذهبية القاعدة !9 بدل 10 فيسيبه ،منه سلف إنه وينىس 10 لـ صفر أول بيحول الطالب ،)1,500 - 20,000 زي( متتالية أصفار عرب نستلف لما
+هي بس العرشات ،1,500 - 20,000 في اآلحاد زي استالف محتاجة مش لو أو( 10 بتاخد اليل هي اليمني عىل بس خانة وأول ،9 بيبقى عليه بنعدي النص
+.)بتستلف اليل
+⭐ Which Rounding Place Value is Closest to the Exact Answer?
+مقارنة )More reasonable / closer( الدقيقة لإلجابة نتيجة أقرب بيدي )Nearest 10( 10 ألقرب بالتقريب التقدير :دي المعلومة عىل ًجد بريكز المعارص
+!المتحانات في أكمل أو وغلط صح سؤال بتيجي دي .10,000 أو 1,000 أو 100 ألقرب بالتقريب
+⭐ Misaligning Numbers with Different Digit Counts
+اآلحاد( اليمني من بتكون ًدايم المحاذاة إن ننبههم الزم !لليمني الشمال من األرقام ترص بتحاول الطلبة ، 255,000 - 6,200 زي األفقي الطرح مسائل في
+.الشمال عىل الفاضية الخانات ونسيب )اآلحاد تحت
+⭐ Comparing Expressions Without Calculating
+لما !ويحسب وقته يضيع محتاج مش الطالب : 125,217 + 2,345 و 125,217 - 2,345 أو 3,250 - 731 و 3,250 - 137 زي < , > , = المقارنة أسئلة في
+.الموجبة األرقام لنفس الجمع من أصغر ًدايم والطرح .أصغر بيكون الناتج ،الرقم نفس من أكرب رقم نطرح
+⭐ Two-Step Story Problems Hidden in Lesson 3
+نجمع الزم !التاني التمن وينىس بس تمن أول بيطرح الطالب ،)وموبايل كمبيوتر واشرتى 15,000 معاه اليل محمد مسألة زي( الكالمية المسائل في
+.بالرتتيب مرتني نطرح أو ،الكيل المبلغ من نطرح وبعدين األول المشرتيات
+⭐ Missing Digits (Cryptarithms) Trap
+عىل اليل الخانة لو وننتبه( تحت اليل + الناتج بنجمع ،)العادي أو الستالف حالة في( ناقص اليل هو فوق اليل الرقم لو ،"الناقص الرقم أوجد" سؤال في
+.الناتج - الكبري بنطرح ،ناقص اليل هو تحت اليل الرقم ولو .)!1 منها استلفت يمينها
+✏️ Note: Line up from the right, cross out and rewrite every regrouped digit neatly, turn middle zeros into 9s, and always check reasonableness
+—remember, rounding to the nearest 10 gives the closest estimate to the exact difference!
+الجديدة قيمته ونكتب منه استلفنا رقم كل عىل نشطب ،اليمني من الخانات نرص :والرتتيب النظام هو األصفار عرب ب الستالف الطرح إتقان في الرس 💡
+10 أقرب( بالتقدير إجابته يراجع الطالب نعلم :واألهم .الستالف احتاجت خانة آخر معدا 9 لـ يتحولوا كلهم السكة في أصفار عىل نعدي ولما ،بوضوح فوقه
+!العكيس بالجمع أو )األدق هي

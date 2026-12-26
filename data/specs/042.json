@@ -1,0 +1,64 @@
+{
+ "lesson_title_en": "Units of Length: Centimeter & Ruler",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "A brush starts at 0 and ends at 5 on the ruler. What is its length?",
+   "answer_en": "5 cm",
+   "caption_ar": "القياس من الصفر سهل، بنبص على الرقم الأخير على طول.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 0,
+     "end": 5,
+     "unit": "cm",
+     "label": "brush"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "A safety pin starts at 3 and ends at 6 on the ruler. Find its length.",
+   "answer_en": "3 cm",
+   "caption_ar": "لما نبدأ من غير الصفر، بنطرح البداية من النهاية: 6 ناقص 3.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 3,
+     "end": 6,
+     "unit": "cm",
+     "label": "pin"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Compare blue tape (starts at 2, ends at 7) and orange tape (starts at 6, ends at 10). Which is shorter?",
+   "answer_en": "Orange tape (4 cm)",
+   "caption_ar": "الشريط الأزرق 5 سم والبرتقالي 4 سم، البرتقالي هو الأقصر.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Blue Tape",
+       "value": 5
+      },
+      {
+       "label": "Orange Tape",
+       "value": 4
+      }
+     ],
+     "unit": "cm",
+     "difference_label": "1 cm"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A pencil starts at 4 cm and ends at 12 cm on a ruler. What is the length of the pencil?",
+  "answer_en": "8 cm (12 - 4 = 8)"
+ },
+ "teacher_tip_ar": "خلّي الولاد يقيسوا عرض صباعهم الصغير عشان يتخيلوا حجم السنتيمتر قبل ما يمسكوا المسطرة الحقيقية.",
+ "misconception_ar": "الطلبة بيبصوا على نهاية الجسم ويفتكروه الطول حتى لو مش بادئ من الصفر. علمهم يطرحوا البداية من النهاية."
+}

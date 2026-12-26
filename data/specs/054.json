@@ -1,0 +1,82 @@
+{
+ "lesson_title_en": "3-Digit Subtraction with Regrouping",
+ "visuals": [
+  {
+   "ex": "Ex 3",
+   "problem_en": "Subtract: 102 - 85 using an open number line.",
+   "answer_en": "17",
+   "caption_ar": "العد التصاعدي من الصغير للكبير على خط الأعداد بيسهل الطرح من غير استلاف.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 80,
+     "end": 110,
+     "step": 2,
+     "jumps": [
+      [
+       85,
+       90
+      ],
+      [
+       90,
+       100
+      ],
+      [
+       100,
+       102
+      ]
+     ],
+     "marks": [
+      85,
+      90,
+      100,
+      102
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "On a school trip of 136 students, 64 are girls. How many are boys?",
+   "answer_en": "72 boys",
+   "caption_ar": "نموذج الشريط بيوضح الكل والجزء؛ عشان نجيب الجزء الناقص بنطرح الصغير من الكبير.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Girls",
+       "value": 64
+      },
+      {
+       "label": "Boys",
+       "value": null
+      }
+     ],
+     "total": 136,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 1",
+   "problem_en": "Subtract using vertical method: 128 - 45",
+   "answer_en": "83",
+   "caption_ar": "بنطرح الآحاد الأول، وبعدين نستلف 1 مئات بـ 10 عشرات عشان نطرح العشرات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 128,
+     "b": 45,
+     "op": "-"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "The museum had 140 visitors on Friday and 85 visitors on Saturday. What is the difference between the visitors?",
+  "answer_en": "140 - 85 = 55 visitors"
+ },
+ "teacher_tip_ar": "علم أولادك قصة 'الخبط على الجار' لما نطرح من صفر، العشرات تخبط على المئات تاخد 10 وتدي 1 للآحاد فتبقى العشرات 9.",
+ "misconception_ar": "الطلبة بتنسى تخلي العشرات 9 لما تستلف من الصفر وتفضل 10. فكرهم إن العشرات عطت الآحاد 1 فصغرت لـ 9."
+}

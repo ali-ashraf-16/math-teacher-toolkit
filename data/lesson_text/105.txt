@@ -1,0 +1,258 @@
+Prepared by Mr. Ali Ashraf • Page 79
+UNIT 4 · AREA AND PERIMETER
+Lesson 3
+Book pp. 152–158
+Unknown Dimensions (Given Area or Perimeter)
+Unknown Dimensions — )المحي ط أو ةالمساح ة يب معلوم( ةلمج هول
+ا ب عاد
+الأ : ثالث ال الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+أو المساحة( النهائي الناتج معاه اليل "المحقق" دور نلعب وبعدين ،المبارشة والمحيط المساحة قوا ني نراجع :)Reverse Thinking( والربط التمهيد .1 .1
+.المستخيب الضلع عىل وبيدور )المحيط
+مساحة ثم ،)العرض ÷ المساحة = الطول( القوا ني مثلث باستخدام المستطيل بمساحة نبدأ :)Area First( المساحة بمعلومية المجهول ال ُعد إيجاد .2 .2
+.)10×10 لحد 1×1( المربعات لجدول رسيعة مراجعة مع "المساحة؟ يد ين نفسه في يترضب اليل الرقم إيه" بسؤال المربع
+:بطريقتني المستطيل محيط ثم ،األسهل ألنه )4 ÷ المحيط = الضلع( المربع بمحيط نبدأ :)Perimeter Next( المحيط بمعلومية المجهول ال ُعد إيجاد .3 .3
+.)2 عىل القسمة ثم المعلوم الضلع × 2 طرح( "الرشيطي النموذج" وطريقة )المعلوم الضلع − P ÷ 2( "المحيط نصف" طريقة
+المساحة من( التاني المطلوب يحسبوا عشان يستخدموه وبعدين األول الناقص الضلع يجيبوا إزاي ندربهم :)Two-Step Bridge( الخطوتني ذات المسائل .4 .4
+.)cm² مقابل cm( الوحدات تميزي عىل التأكيد مع ،)للمساحة المحيط من أو ،للمحيط
+مسائل ونحل ،بالمحيط walked around و ribbon border و fencing زي كلمات نربط :)Word Problems & Traps( والتحديات الكالمية المسائل قراءة .5 .5
+.المساحة نفس لهما شكلني بني والمقارنة الجداول
+Rule & Core Focus
+• Rectangle (Given Area): l = A ÷ w , w = A ÷ l • Square (Given Area): A = s × s (find the number multiplied by itself) • Rectangle
+(Given Perimeter): l = (P ÷ 2) − w , w = (P ÷ 2) − l [or via Bar Model: 2l = P − 2w, then ÷ 2] • Square (Given Perimeter): s = P ÷
+4
+وال مساحة( المعطى وحسب )مربع وال مستطيل( الشكل حسب مسارات 4 لـ المسائل بتقسم للدرس الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.للمربع 4 عىل نقسم أو ،للمستطيل ونطرح 2 عىل بنقسم المحيط وفي ،)للمربع نفسه × رقم عىل ندور أو( بنقسم المساحة في :)محيط
+📐 Perimeter, Area & Complex L-Shape Splitالمركبة األشكال وتقسيم والمساحة المحيط
+L = 8 cm
+W = 5 cm
+P = (L + W) × 2 = 26 cm
+A = L × W = 40 cm²
+4
+6
+Total Bottom = 10
+3
+Missing = 10 − 4 = 6
+A1 = 24
+A2 = 18
+Key Words & Classroom Terms
+Unknown Dimensions — أو العرض أو الطول( المجهولة األبعاد
+)الناقص الضلع طول
+يعين "unknown"و ،)عرض أو طول( ُعد معناها "dimension" إن للوالد وضح
+.عليه بندور مستخيب أو مجهول
+Half of Perimeter — )العرض + الطول( المحيط نصف
+وعرض واحد طول بيجمع مخترص طريق هو المحيط نصف إن ذهنهم في اربطها
+.P ÷ 2 ويساوي ،بس واحد
+Multiplied by itself — )العدد مربع( نفسه في مرضوب
+What number multiplied by itself gives the" بنسأل :المربع مساحة في ًجد مهم
+.الضلع طول نجيب عشان "?area
+Fencing / Border — )المحيط عىل يدل( السور / السياج
+،بره من الشكل حوالني بنلف إننا معناها الكالمية المسائل في مفتاحية كلمة
+.)Perimeter( المحيط هو المعطى يعين
+Value of x / y — )y أو x( المجهول المتغري قيمة
+رمز مجرد إنه نبههم ،الناقص الضلع عىل y أو x حرف بيحط المرسومة التمارين في
+.المجهول لل ُعد
+
+Prepared by Mr. Ali Ashraf • Page 80
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Yesterday, we had the sides and looked for Area and Perimeter.
+Today, we are math detectives! They give us the Area or Perimeter, and
+one side is hiding. Let's find the Unknown Dimension!
+عنوان واكتب ،بالنهاردة فات اليل الدرس يربط استكشافي بسؤال ابدأ 🎯
+.البورد عىل الدرس
+🗣️ For a rectangle, Area = l × w. So if Area is 35 m² and length is 7 m,
+we do the opposite: 35 ÷ 7 = 5 m! Now look at a square: Area = s × s. If
+Area is 36 cm², don't divide by 4! Ask yourself: what number multiplied
+by itself gives 36? Yes, 6 × 6 = 36, so s = 6 cm!
+المساحة قاعدة وارشح ،البورد عىل للمستطيل المساحة مثلث ارسم 🎯
+.للمقارنة بعض مع والمربع للمستطيل
+🗣️ Now what if they give us the Perimeter of a rectangle, say P = 28
+cm and width = 6 cm? Remember, Perimeter walks around TWO lengths
+and TWO widths. So let's cut the Perimeter in half first: 28 ÷ 2 = 14 cm.
+That 14 is just one length plus one width! Now subtract the width: 14 − 6
+= 8 cm. So length = 8 cm!
+،وطولني متساويني عرضني عليه مستطيل وارسم للمحيط انتقل 🎯
+.األول 2 عىل المحيط بنقسم ليه يفهموا عشان
+🗣️ And for a square with Perimeter = 36 cm, all 4 sides are equal, so
+we just share 36 equally among 4 sides: 36 ÷ 4 = 9 cm! Remember: Area
+of square = same × same; Perimeter of square = ÷ 4!
+.المربع بمساحة وقارنه البورد عىل برسعة المربع محيط ارشح 🎯
+🗣️ Watch out for two-step questions! First find the missing side, then
+use it to find the Perimeter or Area they asked for—and always check
+your unit: cm for sides and perimeter, cm² for area!
+عشان )والعكس للمحيط المساحة من( خطوتني من بمسألة اختم 🎯
+.لآلخر الحل يكملوا يقدروا إنهم تثبت
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Inverse Operation / Formula Triangle (Rectangle Area)
+)المساحة بمعلومية للمستطيل( العكسية القسمة / السحري المثلث
+.التاني ال ُعد ويطلب )العرض أو الطول( ُعديه وأحد المستطيل مساحة يدينا لما نستخدمها؟ إمىت
+1. Recall A = l × w. 2. To find the missing dimension, divide Area by
+the known dimension: l = A ÷ w or w = A ÷ l. 3. Write the linear unit
+(cm, m, dm, etc.).
+الضلع نجيب فعشان ،العرض في الطول رضب ناتج هي المساحة إن بما
+الناتج إن ونركز ،الموجود الضلع عىل المساحة ونقسم الرضب بنعكس الناقص
+.مربعة مش )m أو cm( طول وحدته
+⚡ Same-Factor Search / Square Facts (Square Area)
+)المساحة بمعلومية للمربع( نفسه في المرضوب العدد عن البحث
+.)s( ضلعه طول ويطلب المربع مساحة يدينا لما نستخدمها؟ إمىت
+1. Recall A = s × s. 2. Ask: "What number multiplied by itself equals
+the Area?" 3. Test square facts (1×1=1, 4×4=16, 5×5=25, 6×6=36,
+7×7=49, 8×8=64, 10×10=100). 4. State s with the linear unit.
+إيه :الطالب بنسأل !هنا 4 عىل نقسم مينفعش ،متساوية المربع أضالع ألن
+تبقى 1و ،6×6 تبقى 36 ًمث( المساحة؟ يد ين نفسه في اترضب لو اليل الرقم
+.)1×1
+⚡ Half-Perimeter Method (Rectangle Perimeter)
+)المحيط بمعلومية للمستطيل( المحيط نصف طريقة
+.واألرسع األساسية الطريقة وهي ،ُعديه وأحد المستطيل محيط يدينا لما نستخدمها؟ إمىت
+1. Find half of the perimeter: Half P = P ÷ 2 (which equals l + w). 2.
+Subtract the known dimension from Half P: • l = (P ÷ 2) − w • w =
+(P ÷ 2) − l 3. Check by plugging l and w back into P = 2 × (l + w).
+نجيب عشان 2 عىل المحيط نقسم :المتحانات في طريقة وأسهل أرسع
+الضلع يطلعلنا المعلوم الضلع نطرح وبعدين ،بعض مع )العرض + الطول(
+.ًفور الناقص
+⚡ Bar Model / Subtracting 2 Known Sides (Rectangle
+Perimeter)
+للمستطيل( المتقابلني الضلعني طرح / الرشيطي النموذج طريقة
+)المحيط بمعلومية
+.أحنس Bar Model والـ بالرسم بيفهم طالب مع أو للمحيط البرصي الفهم نرشح نحب لما نستخدمها؟ إمىت
+1. Recall P = (2 × l) + (2 × w). 2. Multiply the known side by 2
+(because opposite sides are equal). 3. Subtract that product from P
+to get twice the unknown side. 4. Divide the remainder by 2 to get
+the single unknown side.
+× 2( المعلوم الضلع قد حتتني منه ونشيل ،كله المحيط يمثل رشيط نرسمً
+جد مفيدة .الناقص الضلع نجيب عشان 2 عىل نقسمه يتبقى واليل ،)الضلع
+.األول 2 عىل القسمة في بتتلخبط اليل للطلبة
+
+Prepared by Mr. Ali Ashraf • Page 81
+⚡ Divide by 4 (Square Perimeter)
+)المحيط بمعلومية للمربع( 4 عىل القسمة
+.)s( ضلعه طول ويطلب المربع محيط يدينا لما نستخدمها؟ إمىت
+1. Recall P = s × 4. 2. Divide the perimeter by 4 equal sides: s = P ÷
+4. 3. State s with the linear unit.
+الواحد الضلع طول نجيب فعشان ،متساوية أضالع 4 عن عبارة المربع محيط
+.مبارشة 4 عىل المحيط بنقسم
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+المساحة بمعلومية لمستطيل مجهول ُعد 💡
+Ex 1
+A rectangular flower garden has an area of 35 m² and its
+length is 7 m. Find its width.
+1. Formula: w = A ÷ l 2. w = 35 ÷ 7 = 5 m
+Answer: w = 5 m
+الحرف يغطي الطالب لوخ يّ )تحت w و l ،فوق A( المساحة مثلث ارسم ⚠️
+.العملية يفتكر عشان بإيده المطلوب
+المساحة بمعلومية مربع ضلع طول 💡
+Ex 2
+A square has an area of 36 cm². What is its side length?
+1. Formula: A = s × s 2. 36 = s × s 3. Since 6 × 6 = 36, s = 6 cm
+Answer: s = 6 cm
+Area في إحنا :واسأله ًفور و ّفه ،"4 عىل نقسم" يقول الطالب ما أول ⚠️
+!نفسه × رقم عىل بندور Area في ؟Perimeter وال
+)بطريقتني( المحيط بمعلومية لمستطيل مجهول ُعد 💡
+Ex 3
+A rectangular piece of paper has a perimeter of 28 cm
+and width 6 cm. Find its length.
+Method 1 (Half Perimeter): • Half P = 28 ÷ 2 = 14 cm • l = 14 − 6 = 8
+cm Method 2 (Bar Model): • 2 × w = 2 × 6 = 12 cm • 2 × l = 28 − 12 =
+16 cm • l = 16 ÷ 2 = 8 cm
+Answer: l = 8 cm
+لكن ،ليها األسهل تختار الطلبة وخيل البورد عىل الطريقتني اعرض ⚠️
+.المتحان في أرسع ألنها المحيط نصف طريقة عىل شجعهم
+المحيط بمعلومية مربع ضلع طول 💡
+Ex 4
+A square has a perimeter of 36 cm. What is its side
+length?
+1. Formula: s = P ÷ 4 2. s = 36 ÷ 4 = 9 cm
+Answer: s = 9 cm
+الطالب عشان )!36 رقمهم الت ني( التاني والمثال ده المثال بني قارن ⚠️
+طلع المحيط وفي ،6 ضلعه طلع المساحة في 36 الرقم نفس إن بعينه يشوف
+.9 ضلعه
+فخ مع( محيطه إىل المستطيل مساحة من :خطوتني مسألة 💡
+)الوحدات
+Ex
+5
+The area of a rectangle is 28 cm² and its width is 4 cm.
+Find its length and its perimeter.
+1. Find length: l = A ÷ w = 28 ÷ 4 = 7 cm 2. Find perimeter: P = 2 × (l
++ w) = 2 × (7 + 4) = 2 × 11 = 22 cm
+Answer: l = 7 cm, P = 22 cm
+من مبارشة المحيط تطلب ممكن أو( حاجتني بتطلب المسألة إن نبههم ⚠️
+.cm² مش cm المحيط وحدة في نركز فالزم ،)الطول تطلب ما غري
+المحيط من( للمحيط مفتاحية كلمة :خطوتني + كالمية مسألة 💡
+)المساحة إىل
+Ex
+6
+Mai walked once around a squared playground. She
+covered a distance of 40 m. What is the area of this
+playground?
+1. "Walked once around" means Perimeter = 40 m. 2. Find side: s = 40
+÷ 4 = 10 m 3. Find area: A = 10 × 10 = 100 m²
+Answer: s = 10 m, A = 100 m²
+أو "fencing" أو "walked once around" كلمة حوالني دايرة يحطوا دربهم ⚠️
+.P = Perimeter فوقها ويكتبوا "ribbon border"
+m² 1 = مساحة :للمربع خاصة حالة 💡
+Ex 7
+A square has an area of 1 m². What is its perimeter?
+1. Find side: 1 × 1 = 1, so s = 1 m 2. Find perimeter: P = 1 × 4 = 4 m
+Answer: s = 1 m, P = 4 m
+سؤال !الختيارات في m 1 بتختار أو 1 = 1 × 1 إن بتنىس الطلبة من كتري ⚠️
+.للتنبيه وممتاز خبيث
+)...بمقدار العرض من أكرث( أبعاد مقارنة مسألة 💡
+Ex 8
+A rectangle is 6 meters wide. The length is 2 meters
+more than its width. What is the area and perimeter of
+the rectangle?
+1. Width w = 6 m 2. Length l = 6 + 2 = 8 m 3. Area A = 8 × 6 = 48 m² 4.
+Perimeter P = 2 × (8 + 6) = 2 × 14 = 28 m
+Answer: A = 48 m², P = 28 m
+عن الزيادة ده ،الطول هو مش هنا 2 الرقم إن بالهم ياخدوا خليهم ⚠️
+.)+ يعين "more than"( العرض
+
+Prepared by Mr. Ali Ashraf • Page 82
+نفس لهما ومربع مستطيل محيط مقارنة :التحدي مسألة 💡
+المساحة
+Ex
+9
+Mathew has two pictures, both with an area of 36 cm².
+One is a rectangle with length 9 cm, and the other is a
+square. Which has the greater perimeter?
+1. Rectangle: w = 36 ÷ 9 = 4 cm → P = 2 × (9 + 4) = 26 cm. 2. Square:
+36 = 6 × 6 → s = 6 cm → P = 6 × 4 = 24 cm. 3. Compare: 26 cm > 24
+cm.
+Answer: The rectangle has the greater perimeter (26 cm > 24
+cm).
+بيكون ًدايم المربع ،تثبت المساحة لما :جميلة هندسية بقاعدة اربطها ⚠️
+.المساحة نفس ليه تاني مستطيل أي من أصغر محيطه
+)dm / mm( المتنوعة والوحدات الجداول مسائل 💡
+Ex 10
+Complete for a rectangle: Length = 6 dm, Perimeter =
+22 dm. Find Width and Area.
+1. Half P = 22 ÷ 2 = 11 dm 2. Width w = 11 − 6 = 5 dm 3. Area A = 6 × 5
+= 30 dm²
+Answer: w = 5 dm, A = 30 dm²
+و mm أو ،dm² و dm( الجدول في هي ما زي الوحدة يكتبوا عودهم ⚠️
+.دماغهم من cm لـ وميغريوهاش )mm²
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Square Area Trap: Dividing Area by 4 instead of finding s × s = A
+،)36=6×6( نفسه × رقم عىل بندور المساحة في :نفرق الزم !9 ويقول 4 عىل فيقسمها cm² 36 المربع مساحة يالقي الطالب :المتحان في ًجد شائع خطأ
+.فقط للمحيط 4 عىل القسمة أما
+⭐ Word-Problem Clues for Perimeter: "fencing", "ribbon border", "walked once around"
+walked once" أو ،)بطانية حول رشيط( "ribbon border" ،)سور( "fencing" هيقولك لكن ،رصيحة "Perimeter" كلمة هيقولك مش الكالمية األسئلة في
+!المحيط معناهم دول كل .)الملعب حول لفة مىش( "around
+⭐ Forgetting to Divide Perimeter by 2: Writing l = P − w instead of (P ÷ 2) − w
+المحيط إن نفكرهم الزم !األول 2 عىل المحيط تقسم وتنىس )l = P − w( مبارشة كله المحيط من العرض بتطرح مستطيل محيط يجيلها لما الطلبة أغلب
+.األول 2 عىل فبنقسم ،وعرضني طولني فيه
+⭐ Unit Trap in MCQs: 16 cm vs. 16 cm² (Perimeter vs. Area units)
+،)cm, m( عادية وحدتهم والعرض والطول المحيط إن افتكر .cm² بـ ومرة cm بـ مرة :مرتني الرقم نفس يحطلك ممكن ،)158 ص 9 سؤال زي( الختيارات في
+.)cm², m²( مربعة وحدتها اليل هي بس المساحة أما
+⭐ Edge Cases: Square with Area = 1 m² (s = 1 m, P = 4 m) and Area = 16 m² (s = 4 m, P = 16 m)
+= المحيط وبعدين ،m 1 = الضلع يعين 1 = 1 × 1 إن الصح !1 المحيط وتقول 1 عند بتقف الطلبة من كتري ،)158 ص 10 سؤال( m² 1 مساحته مربع يديك لما
+.)!مختلفة بوحدات لكن والمحيط للمساحة الرقم نفس( m 16 والمحيط m 4 الضلع ،m² 16 مساحته اليل المربع في وكمان .m 4 = 4 × 1
+⭐ Square Phrased as "Length and Width" (e.g., square frame)
+الطول عن وبيسأل مربع إزاي بيستغرب الطالب ،)157 ص 9 سؤال( "?What is the width and the length of her frame" :مربع مسألة في يسأل لما
+.)s( الضلع طول = العرض = الطول المربع في إن نوضحه !والعرض
+⭐ Same Area, Different Perimeter (Challenge Insight)
+24 محيطه 6×6 والمربع ،cm 26 محيطه 4×9 المستطيل( المربع من أكرب محيطه ًدايم المستطيل ،)cm² 36 ًمث( المساحة نفس ليهم ومربع مستطيل لو
+!التحدي سؤال فكرة دي .)cm
+✏️ Note: Square: Perimeter ÷ 4, Area = same × same. Rectangle: Area ÷ known side, Perimeter ÷ 2 − known side!
+عىل تتقسم المساحة ،المستطيل وفي !نفسه في رقم عىل فبندور المساحة أما ،4 عىل بيتقسم المحيط ،المربع في :الذهبية الفصل جملة احفظ 💡
+!نطرح وبعدين األول 2 عىل نقسمه المحيط أما ،الموجود الضلع

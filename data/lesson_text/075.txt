@@ -1,0 +1,232 @@
+Prepared by Mr. Ali Ashraf • Page 70
+CHAPTER 6 · ORGANIZING DATA
+Lesson 4
+Book pp. 162–171
+Organizing Data in Two-Way & Complex Tables
+) ةالمركب والج داول ج اه ين
+ت
+الا تذا الج داول( الج داول ي
+ف
+ تالب يان ا ت ن ظ ي م
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الكبري الجدول إن الطالب نع ّف وبعدين ،بالجدول البياني التمثيل لربط رسيعة بمراجعة نبدأ :)Rows & Columns( التجاهني ذو الجدول ومفهوم التمهيد .1 .1
+.عمود مع صف تقاطع هي خانة وكل رأسية وأعمدة أفقية صفوف فيه
+أو ،كامل عمود أو كامل صف إجمايل يجمع وإزاي ،)رأيس × أفقي( بصباعني واحدة خانة رقم يطلع إزاي الطالب ندرب :الجزئي والجمع المبارشة القراءة .2 .2
+.)بعض مع 3 و 2 فصل زي( بس محددتني خليتني يجمع
+من المعلوم نطرح ناقص اليل هو الجزء ولو ،األجزاء نجمع ناقص اليل هو Total الـ لو :الذهبية القاعدة نعلمه :)Missing Values( الناقصة القيم إيجاد .3 .3
+.)Total الـ من نطرح وبعدين األول نجمعهم معلوم جزء من أكرت فيه ولو( Total الـ
+وفي ،بس واحد رقم ناقصه اليل العمود أو بالصف نبدأ ،)A, B, C, D, E( كتري حروف فيها اليل الجداول في :بطريقتني والتحقق المتسلسلة الشفرة فك .4 .4
+.مرة واألعمدة مرة الصفوف بجمع )Grand Total( الكيل اإلجمايل من نتحقق اآلخر
+What does (B)" وسؤال ،)الصغري - الكبري( الفرق وحساب ،"أكرب؟ أيهما" زي الفهم بأسئلة نختم :)Difference & Represent( والمقارنة التفسري أسئلة .5 .5
+.بالكلمات الخانة وصف بيطلب اليل "?represent
+Rule & Core Focus
+A two-way table organizes data into rows and columns. To find a missing Total, ADD the parts in that row or column. To find a
+missing Part, SUBTRACT the known part(s) from the Total. The Grand Total (bottom-right) must be the same whether you add
+the row totals or the column totals.
+الصف بني تقاطع بنعمل خانة أي لقراءة .)Columns( وأعمدة )Rows( صفوف في البيانات بينظم التجاهني ذو الجدول :مسرت يا إيه عىل نركز 🎯
+اإلجمايل ،اآلخر وفي .Total الـ من المعلوم بنطرح ناقص اليل هو جزء ولو األجزاء؛ بنجمع ناقص اليل هو Total الـ لو :ناقص رقم فيه ولو .والعمود
+!األعمدة مجاميع أو الصفوف مجاميع جمعنا سواء الرقم نفس يطلع الزم تحت اليمني الركن في )Grand Total( الكيل
+📐 Bar Graph, Scale & Tally Marksالتكرار وعالمات والمقياس البياني الرسم
+0
+2
+4
+6
+8
+Red (4)
+Blue (8)
+Green (5)
+Tally Marks & Scale
+Red: |||| = 4
+Blue: ||||/ ||| = 8 (Most)
+Green: ||||/ = 5 (Halfway 4–6!)
+Key Words & Classroom Terms
+Table — )باألرقام البيانات لتنظيم( جدول
+كاملة الصورة نشوف عشان باألرقام البيانات بيل ّص الجدول إن للطلبة ّح
+و
+.بسهولة
+Row — )لليمني الشمال من — أفقي( صف
+.األفقي ب التجاه Row كلمة يربطوا عشان السبورة عىل ًأفقي بإيدك حركة اعمل
+Column — )لتحت فوق من — رأيس( عمود
+.ًرأسي واقفة إنها يفتكروا عشان البيت عمود أو النور بعمود ش ّهها
+Total — الكيل المجموع / اإلجمايل
+بنجمع ناقصة ولو ،الجزء نجيب عشان منها بنطرح موجودة لو :السحرية الكلمة دي
+.نجيبها عشان
+Difference — )الصغري ناقص الكبري نطرح( الفرق
+.األول الكبري ًودايم )Subtraction( طرح عملية معناها Difference إن ف ّرهم
+Represent — )الخانة معىن( عن بيع رّ / ُم ّل
+مني؟ بتاعة دي الخانة يعين — "?What does (B) represent" لسؤال ًجد مهمة
+Together — )المحددتني القيمتني نجمع( ًمع
+.بس محددة خانات هيجمعوا إنهم يعرفوا السؤال في يشوفوها لما
+
+Prepared by Mr. Ali Ashraf • Page 71
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are learning how to organize data in tables. A table uses
+rows and columns to show numbers clearly so we can see the whole
+picture at once!
+بنستخدم ليه وارشح السبورة عىل بسيط جدول برسم الدرس ابدأ 🎯
+.)باألرقام كاملة الصورة نشوف عشان( الجداول
+🗣️ To read one box in the table, use two fingers: put one finger on the
+row, one finger on the column, and slide them until they meet!
+وصباع الصف عىل صباع( بالتقاطع المبارشة القراءة طريقة ع ّمهم 🎯
+.)العمود عىل
+🗣️ Remember the golden rule: Missing Total? ADD the parts! Missing
+Part? SUBTRACT the known parts from the Total!
+السبورة عىل مختلفني بلو ني الناقص والجزء اإلجمايل قاعدة ث ّت 🎯
+.)Part للـ والطرح Total للـ الجمع(
+🗣️ Look at the bottom-right corner — that's the Grand Total! You can
+check it in two ways: add the row totals, and add the column totals. They
+MUST give the exact same number!
+يراجعوا عشان بطريقتني الكيل اإلجمايل من التحقق خدعة ارشحلهم 🎯
+.المتحان في لنفسهم
+🗣️ When a question asks: 'What does (B) represent?', don't just write
+the number! Read the row label and the column label together to tell
+what that box means.
+ميتلخبطوش عشان "?What does (B) represent" سؤال عىل د ّبهم 🎯
+.المعىن بدل الرقم ويكتبوا
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Row-Column Intersection (Crosshair Method)المبارشة الخلية لقراءة )رأيس × أفقي( التقاطع طريقة
+.)1 فصل في المانجو بيحبوا اليل عدد :زي( محددة واحدة خلية قيمة يطلب السؤال لما نستخدمها؟ إمىت
+1. Put one finger on the required Row label (e.g., Class 1). 2. Put
+your other finger on the required Column label (e.g., Mango). 3.
+Slide both fingers straight until they meet at one box — that
+number is your answer.
+عىل وصباع المطلوب الصف عىل صباع :الجدول عىل صباعني بنستخدم
+هو ده المربع .واحد مربع في يتقابلوا ما لحد بيهم ونميش ،المطلوب العمود
+.حساب أي غري من بالظبط اإلجابة
+⚡ Horizontal & Vertical Addition (Finding Totals)
+)Total( اإلجمايل إليجاد والرأيس األفقي الجمع طريقة
+.بعض مع محددتني فئتني مجموع أو ،كامل عمود ،كامل صف إجمايل يطلب لما نستخدمها؟ إمىت
+1. Check where the word 'Total' is located (at the end of the row or
+bottom of the column). 2. Add all the numbers in that line to get
+the missing Total. 3. For a partial group (e.g., Classes 2 and 3
+only), add ONLY those two cells, not the whole row.
+العمود آخر في لو ،أفقي نجمع الصف آخر في لو :فني Total كلمة عىل بندور
+الخليتني نجمع ،)3 و 2 فصل ًمث( بس حاجتني مجموع طلب ولو .رأيس نجمع
+!كله الصف ومناخدش بس دول
+⚡ Subtraction from Total (Part-Whole Method)
+)A, B, C حرف( الناقص الجزء إليجاد اإلجمايل من الطرح طريقة
+.موجود عموده أو صفه بتاع واإلجمايل الجدول جوه ناقص حرف فيه يكون لما نستخدمها؟ إمىت
+1. Identify the line (row or column) that has the Total and only ONE
+missing number. 2. If there are 2 parts: Missing Part = Total -
+Known Part. 3. If there are 3 or more parts: Add all known parts
+first, then subtract their sum from the Total.
+الصف نفس في فاضية واحدة خانة وفيه موجود )Total( اإلجمايل يكون لما
+.)Total - Known( اإلجمايل من المعلوم الجزء بنطرح بس خانتني لو :العمود أو
+مجموعهم نطرح وبعدين األول المعلومة األجزاء نجمع ،خانتني من أكرت لو
+.Total الـ من
+⚡ Chain-Solving & Two-Way Grand Total
+Check
+التحقق + )األول أكرت معطيات معاه اليل حل( المتسلسلة الشفرة فك طريقة
+بطريقتني
+.)عصري أنواع 4 أو فصول 3 جداول زي( ناقصة قيمة من أكرت فيها اليل المعقدة أو الكبرية الجداول في نستخدمها؟ إمىت
+1. Scan all rows and columns to find a line with ONLY ONE missing
+value and solve it first. 2. Use that new number to unlock the next
+row or column. 3. Check the Grand Total (bottom-right corner) by
+adding Row Totals AND adding Column Totals — both sums MUST be
+equal!
+عىل دور !وخالص بالرتتيب تميش أوعى ،ناقصة كتري حروف فيه الجدول لو
+باقي هيفتحلك وهو ،األول وحله بس واحد رقم ناقصه اليل العمود أو الصف
+)Grand Total( تحت اليمني الركن في اليل الرقم من اتأكد ،اآلخر وفي .الجدول
+يطلعوا الزم ،مرة األعمدة ومجاميع مرة الصفوف مجاميع اجمع :بطريقتني
+!بالظبط الرقم نفس
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 72
+)عمود مع صف تقاطع( المبارشة القراءة 💡
+Ex 1
+From the Favorite Juices table (p.163), find the number
+of students who like Mango juice in Class (1).
+1. Locate the row 'Mango'. 2. Locate the column 'Class (1)'. 3. Follow
+them until they intersect at 12.
+Answer: 12 students
+Class (1) عىل التاني وصباعه Mango عىل صباعه يحط الطالب لخ يّ ⚠️
+.يتقابلوا ما لحد ويقربهم
+)رأيس/أفقي جمع( الفصول كل عرب فئة إجمايل إيجاد 💡
+Ex 2
+From the Favorite Juices table (p.163), find the total
+number of students who like Mango juice in all 3 classes.
+1. Find the Mango values for Class (1), Class (2), and Class (3): 12, 18,
+and 10. 2. Add them together: 12 + 18 + 10 = 40.
+Answer: 40 students
+إنهم يتأكدوا عشان Total الـ صف أو عمود عىل يبصوا إنهم ن ّههم ⚠️
+.الصح التجاه في ماشيني
+)!كله الصف مش( فقط محددتني لفئتني جزئي جمع 💡
+Ex 3
+From the Favorite Juices table (p.163), find the number
+of students who like Apple juice in Classes (2) and (3)
+together.
+1. Find Apple juice in Class (2) = 12. 2. Find Apple juice in Class (3) =
+8. 3. Add only these two numbers: 12 + 8 = 20 (do NOT include Class
+1).
+Answer: 20 students
+خ ّيهم .)30=8+12+10( كله الصف يجمع الطالب إن هنا غلطة أشهر ⚠️
+.بس المطلوبة الفصول حوالني دايرة يحطوا
+)بالطرح( ناقص وجزء )بالجمع( ناقص إجمايل إيجاد 💡
+Ex 4
+In Class (1), Boys = 25, Girls = (A), Total = 45. In Class
+(2), Boys = 22, Girls = 23, Total = (B). Find (A) and
+(B). (p.164)
+1. (A) is a missing part, so subtract from Total: 45 - 25 = 20. 2. (B) is
+a missing Total, so add the parts: 22 + 23 = 45.
+Answer: (A) = 20 girls, (B) = 45 students
+.تحت واألجزاء ،فوق اإلجمايل :)Fact Family( الحقائق بمثلث اربطها ⚠️
+بطريقتني الكيل اإلجمايل من التحقق + المتسلسل الحل 💡
+Ex 5
+Continue Example 2 (p.164): Class (3) has Boys = (C),
+Girls = 13, Total = 30. Total Boys = (D), Total Girls = 56,
+Grand Total = (E). Find (C), (D), and (E).
+1. Find (C) first because Class (3) only has one missing number: 30 -
+13 = 17. 2. Now find (D) by adding all boys: 25 + 22 + 17 = 64. 3. Find
+(E) in two ways to check: 64 + 56 = 120, and 45 + 45 + 30 = 120.
+Answer: (C) = 17, (D) = 64, (E) = 120
+اليل بالخط ًدايم يبدأ ع ّمه !هيتعطل )C( قبل )D( يجيب حاول الطالب لو ⚠️
+.واحد رقم ناقصه
+)فأكرث أجزاء 3( الفئات متعدد جدول في ناقصة خانة إيجاد 💡
+Ex 6
+In a row with 4 categories and a Total (similar to p.168):
+Total = 70, and the three known categories are 18, 13,
+and 15. Find the missing category.
+1. Add all known parts in the row: 18 + 13 + 15 = 46. 2. Subtract the
+sum from the Total: 70 - 46 = 24.
+Answer: 24 students
+ما قبل األول المعلوم نجمع الزم :169 و 168 ص تدريبات في مهم تح ّي ⚠️
+.Total الـ من نطرح
+)Represent( الخانة معىن وتفسري )Difference( الفرق حساب 💡
+Ex 7
+From Example 2 (p.164): What is the difference between
+the numbers of boys (25) and girls (20) in Class (1)?
+And what does (B) represent?
+1. Difference = Larger - Smaller = 25 - 20 = 5 students. 2. Look at
+(B)'s row/column labels: it is at the Total of Class (2), so (B)
+represents the total number of students in Class (2).
+Answer: Difference = 5 students; (B) represents the total
+number of students in Class (2).
+كتابة مجرد مش ،الخانة بترشح إنجلزيي جملة عايز represent سؤال إن ن ّه ⚠️
+.45 الرقم
+
+Prepared by Mr. Ali Ashraf • Page 73
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Table Orientation Flip (Rows vs. Columns Swap)
+كصفوف محطوطة الفصول 166 ص تمرين في أما ،)الفصل إلجمايل ًرأسي فجمعنا( كأعمدة محطوطة الفصول ،)163 ص( Example 1 جدول في
+والعمود الصف عنوان عىل بص :الذهبية القاعدة ."رأيس ًدايم الفصل" أو "أفقي ًدايم الفصل" إن الطالب تحفظ أوعى !)الفصل إلجمايل ًأفقي فجمعنا(
+.Total كلمة ورا واميش
+⭐ Grand Total Two-Way Verification Trap
+مجموع أو( الفصول إجمايل مجموع = المدرسة وإجمايل )Boys + Girls = Total :ًمث( الفئات إجمايل = الفصل إجمايل إن عىل الطالب بيدرب الكتاب
+.ًفور يراجعها الزم قبلها خلية في طرح أو جمع غلطة عنده يبقى ،مختلفني رقمني وطلع بالطريقتني حسبها الطالب لو .)البنات إجمايل + األوالد إجمايل
+⭐ Partial Sum vs. Full Row/Column Total
+أو "Apple juice in Classes (2) and (3) together" :زي بس فئتني يطلب السؤال لما بيغلطوا ،Total الـ يجيبوا عشان كله الصف يجمعوا بيتعودوا لما الطلبة
+.بالخطأ كله الصف ميجمعوش عشان الجمع قبل الرصاص بالقلم المطلوبة الفئات يحددوا الزم ."girls in Classes (1) and (2)"
+⭐ "What is the difference" Subtraction Order
+الكبري يطرح ًدايم الطالب نعلم الزم !التاني الرقم من أصغر بيكون السؤال في المذكور األول الرقم ًأحيان ،"...What is the difference between" أسئلة في
+.وخالص بالرتتيب وميطرحش ،)Larger - Smaller( الصغري ناقص
+⭐ "What does (B) represent?" — Meaning, Not Just the Number!
+الرقم بيحسب الشاطر الطالب ."?What does the number for (B) represent" :)169 ،168 ،167 ،165 ،164 ص( الدرس تدريبات كل في الكالسيكي السؤال
+The total number of :ًمث( العمود عنوان + الصف عنوان ندمج :الخانة توصف جملة طالب ،الرقم طالب مش هنا السؤال !فينقص ،بس الرقم ويكتب
+.)students in Class 2
+⭐ Missing Part in a Multi-Category Row (3+ Parts)
+الزم ،الصف في ناقصة خانة نجيب عشان .Total عمود + )Mango, Apple, Guava, Other ًمث( فئات 4 فيه بيكون )169 و 168 ص( المعقدة الجداول في
+!Total الـ من بس واحد رقم ويطرح المعلومة الفئات يجمع بينىس الطلبة من كتري .Total الـ من نطرحهم وبعدين األول المعلومة فئات 3 الـ نجمع
+✏️ Note: In any two-way table, always start with a row or column that has only ONE missing number, and double-check your Grand Total both
+ways (across and down)!
+وفي ،بس واحد رقم ناقصه اليل بالخط ابدأ ،منك ضاع رقم ولو .عمود وإجمايل صف إجمايل فيه ًدايم :الخريطة زي التجاهني ذو الجدول ،بطل يا 💡
+!تحت اليمني الركن في األعمدة مجموع = الصفوف مجموع إن اتأكد اآلخر

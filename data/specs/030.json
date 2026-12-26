@@ -1,0 +1,86 @@
+{
+ "lesson_title_en": "Subtracting Three Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "A monkey had 8 bananas. He ate 4 bananas, then ate 3 more bananas. How many bananas are left?",
+   "answer_en": "1 banana",
+   "caption_ar": "القرد معاه 8 موزات، شطبنا 4 الأول وبعدين 3، يتبقى موزة واحدة.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 8,
+       "label": "bananas"
+      }
+     ],
+     "op": "-",
+     "crossed": 7
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Subtract step-by-step from left to right: 7 - 2 - 3 = ?",
+   "answer_en": "2",
+   "caption_ar": "بنطرح من الشمال لليومين: بنرجع لورا خطوتين من 7 لحد 5، وبعدين 3 خطوات لحد 2.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 10,
+     "step": 1,
+     "jumps": [
+      [
+       7,
+       5
+      ],
+      [
+       5,
+       2
+      ]
+     ],
+     "marks": [
+      2,
+      5,
+      7
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Bassem has 16 LE. He bought juice for 6 LE, then sweets for 2 LE. What is the remainder with him?",
+   "answer_en": "8 LE",
+   "caption_ar": "الـ 16 جنيه بنشيل منها 6 للعصير و2 للحلويات عشان نعرف الباقي كام.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Juice",
+       "value": 6
+      },
+      {
+       "label": "Sweets",
+       "value": 2
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": 16,
+     "total_label": "Total LE"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Sama had 15 pounds. She spent 5 pounds on a pen, then spent 3 pounds on an eraser. How much money is left with her?",
+  "answer_en": "7 pounds"
+ },
+ "teacher_tip_ar": "علم ولادك يرسموا قوس تحت أول رقمين ويكتبوا ناتجهم الصغير فوقيهم بلون مختلف، ده بيمنع نسيان الرقم الثالث خالص!",
+ "misconception_ar": "البدء بالطرح من اليمين للشمال زي (2 - 4) في مسألة 9 - 4 - 2. فكرهم دايمًا إن الطرح اتجاهه شمال ليمين."
+}

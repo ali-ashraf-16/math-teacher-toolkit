@@ -1,0 +1,45 @@
+You are an expert primary-school math teacher and visual designer. Below is the raw extracted text of ONE lesson from an Egyptian teacher prep book (Grades 1-4, English-medium math with Egyptian Arabic explanations). NOTE: Arabic text was extracted in VISUAL order, so Arabic words within a line appear reversed; read them right-to-left. The English parts (Ex 1, Ex 2 ... worked examples, rules, board script) are normal.
+
+TASK: Design ONE "Illustrated Board Card" page for this lesson that adds pictures to the examples/word problems that most need a picture, plus one useful teaching addition.
+
+Choose 3 or 4 examples from the lesson (prefer word problems and examples that are hard to understand without a drawing). For each, output a diagram using ONLY these types and params. Use the EXACT numbers from the example; diagrams must be mathematically correct and match the example's answer.
+
+Diagram types:
+- number_line: {"start":int,"end":int,"step":int,"jumps":[[from,to],...],"marks":[int,...]}  (end-start <= 40 ticks after step; jumps drawn as arcs labelled +n/-n)
+- ten_frame: {"counts":[int,...]}  (1-3 frames, each count 0-10; second color shows added part if "added":[int,...] given)
+- objects: {"groups":[{"count":int,"label":str}],"op":"+"|"-"|"none","crossed":int}  (simple dots/circles, total <= 30; crossed = number crossed out for subtraction)
+- equal_groups: {"groups":int,"per_group":int,"label":str}  (groups*per_group <= 60; circles with dots)
+- array: {"rows":int,"cols":int}  (<= 12x12)
+- base_ten: {"thousands":int,"hundreds":int,"tens":int,"ones":int}  (each <= 9)
+- place_value: {"number":int}  (up to 9 digits; chart with columns)
+- clock: {"hour":int,"minute":int,"label":str}  or elapsed: {"start":"H:MM","end":"H:MM"} with type "elapsed_time"
+- elapsed_time: {"start":"H:MM","end":"H:MM"}  (two clocks + duration arrow)
+- bar_model: {"parts":[{"label":str,"value":number_or_null}],"total":number_or_null,"total_label":str}  (null = unknown "?")
+- compare_bars: {"bars":[{"label":str,"value":number}],"unit":str,"difference_label":str}
+- vertical_op: {"a":int,"b":int,"op":"+"|"-"|"x"}  (column method with carries/borrows computed automatically)
+- long_division: {"dividend":int,"divisor":int}
+- ruler: {"start":number,"end":number,"unit":"cm"|"m"|"in","label":str}  (object drawn above a ruler; end-start<=20)
+- area_grid: {"width":int,"height":int,"unit":str,"show":"area"|"perimeter"|"both"}  (<=15 each)
+- rectangle: {"width":number,"height":number,"unit":str,"show":"area"|"perimeter"|"both","unknown":"width"|"height"|null}
+- bar_chart: {"title":str,"labels":[str],"values":[number],"scale":int}
+- pictograph: {"title":str,"labels":[str],"values":[int],"key":int}
+- tally: {"labels":[str],"values":[int]}
+- containers: {"items":[{"label":str,"amount":number,"max":number}],"unit":str}  (capacity)
+- position_row: {"items":[str],"highlight":int,"direction":"left"|"right"}  (ordinal positions, highlight is 1-based)
+- factor_pairs: {"n":int}  (rainbow of factor pairs, n<=100)
+- skip_count: {"start":int,"step":int,"count":int}  (hops on a number line)
+- steps: {"lines":[str]}  (ONLY when no picture fits, e.g. order of operations; 2-5 short math lines)
+
+Output STRICT JSON:
+{
+ "lesson_title_en": "short lesson title",
+ "visuals":[
+   {"ex":"Ex 2","problem_en":"the example rewritten as a short clear problem (<= 25 words)","answer_en":"final answer, short","caption_ar":"جملة قصيرة بالعامية المصرية تشرح الرسمة للمدرس (<= 14 كلمة)","diagram":{"type":"...", "params":{...}}}
+ ],
+ "quick_check":{"question_en":"one new exit-ticket question in the same style (not copied)","answer_en":"..."},
+ "teacher_tip_ar":"نصيحة تدريس عملية قصيرة بالعامية المصرية للسبورة (<= 25 كلمة)",
+ "misconception_ar":"أشهر غلطة للطلبة في الدرس وإزاي نعالجها (<= 22 كلمة)"
+}
+Arabic fields must be correct, natural Egyptian Arabic in normal logical order. Keep all labels short (<= 12 chars where possible). Return JSON only.
+
+LESSON TEXT:

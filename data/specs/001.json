@@ -1,0 +1,71 @@
+{
+ "lesson_title_en": "How Many? (One-to-One Correspondence)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Look at the 4 bananas. Color the same number of apples out of 5 apples.",
+   "answer_en": "Color 4 apples",
+   "caption_ar": "بنعد الموز ونلون نفس العدد بالظبط تفاح من غير زيادة.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 4,
+       "label": "Bananas"
+      },
+      {
+       "count": 4,
+       "label": "Apples"
+      }
+     ],
+     "op": "none",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "There are 3 birds. Choose the strip with the same number of colored circles.",
+   "answer_en": "Strip with 3 colored circles",
+   "caption_ar": "عد الطيور واختار الشريط اللي فيه نفس العدد من الدوائر.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      3
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Complete drawing hearts to match the 4 colored circles. There are 2 hearts already.",
+   "answer_en": "Draw 2 more hearts",
+   "caption_ar": "عد الدوائر المتلونة وكمل رسم القلوب عشان يوصلوا لـ 4.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 2,
+       "label": "Existing ♥"
+      },
+      {
+       "count": 2,
+       "label": "Draw ♥"
+      }
+     ],
+     "op": "none",
+     "crossed": 0
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 5 stars. If you have 3 circles colored, how many more circles do you need to color to match?",
+  "answer_en": "2 more circles"
+ },
+ "teacher_tip_ar": "ابدأ دايماً بحاجة ملموسة زي الأقلام والغطا عشان الطالب يفهم يعني إيه واحد قصاد واحد قبل الورقة والقلم.",
+ "misconception_ar": "الطلبة بيرسموا العدد المطلوب كله من الأول في أسئلة الإكمال بدل ما يكملوا على المرسوم."
+}

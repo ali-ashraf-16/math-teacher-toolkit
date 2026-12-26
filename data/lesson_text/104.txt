@@ -1,0 +1,220 @@
+Prepared by Mr. Ali Ashraf • Page 75
+UNIT 4 · AREA AND PERIMETER
+Lesson 2
+Book pp. 145–151
+Finding Area (Rectangle & Square)
+2027 المعاصر | )1 ت يرم( ي
+ئ
+الاب ت دا الرا ب ع فالص — )والمر ب ع المست طيل( ةالمساح إ ي ج اد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+نفسه هو الشكل جوه المربعات ّع إن بعينه يشوف الطالب عشان )145 ص( األرضية وتبليط سامح بقصة نبدأ :)القانون إىل ّالع من( البرصي التمهيد .1 .1
+.)m², cm²( المربعة الوحدات ونع ّفه ،العرض × الطول رضب ناتج
+قبل القانون كتابة مع )A = s × s / side length × itself( المربع وقانون )A = l × w( المستطيل قانون بني نفرق :)والمربع المستطيل( المساحة قانونا .2 .2
+.مسألة كل في التعويض
+حوالني المحيط :الفرق يثبت الطالب عشان )148و 146 ص( الشكل لنفس بعض مع الت ني تطلب مسائل نحل :)المحيط vs المساحة( الحاسم التميزي .3 .3
+.)مربعة وحدة( الشكل جوه والمساحة )عادية وحدة( الشكل
+بمساحة مستطيل مساحة ومقارنة )dimensions, measures ... by ..., cover, glass, carpet( الكالم مفاتيح عىل ندربهم :والمقارنات الكالمية المسائل .4 .4
+.)150 ص 15 سؤال( مربع
+إلثبات العوامل أزواج نستخدم ،المحيط أو الممكنة األبعاد ويطلب )24 أو 36 أو 12 ًمث( المساحة يدينا لما :)العوامل أزواج( والتحدي العكيس التفكري .5 .5
+.المحيط في تختلف ممكن المساحة متساوية األشكال إن
+Rule & Core Focus
+Area of Rectangle: A = l × w (length × width) | Area of Square: A = s × s (side length × itself). Always measure area in square
+units (m², cm², mm², km²).
+المستطيل في .)²( مربعة تكون الزم والوحدة بعض في ُعدين فبنرضب ،للشكل الداخيل السطح تغطية معناها المساحة :مسرت يا إيه عىل نركز 🎯
+.نفسه × الضلع طول نرضب المربع وفي ،العرض × الطول نرضب
+📐 Perimeter, Area & Complex L-Shape Splitالمركبة األشكال وتقسيم والمساحة المحيط
+L = 8 cm
+W = 5 cm
+P = (L + W) × 2 = 26 cm
+A = L × W = 40 cm²
+4
+6
+Total Bottom = 10
+3
+Missing = 10 − 4 = 6
+A1 = 24
+A2 = 18
+Key Words & Classroom Terms
+Area (A) — )الداخيل السطح لتغطية المربعة الوحدات عدد( المساحة
+رمز وعلمهم ،جوه من األرضية بتغطي اليل "السجادة أو البالط" بكلمة اربطها
+.الوحدة فوق )²( الرتبيع
+Square units (m², cm², mm², km²) — / مربع مرت( مربعة وحدة
+)مربع سنتيمرت
+.)عرض × طول( بعض في ُعدين رضبنا معناها الوحدة فوق الصغرية 2 الـ إن ارشح
+Length (l) & Width (w) — )المستطيل أبعاد( والعرض الطول
+.1 رقم مع مايتلخبطش عشان واضح أو مائل بخط مكتوب l الـ حرف خيل
+Side length (s) — )للمربع( الضلع طول
+.)s( بس واحد رقم فبنحتاج ،متساوية أضالعه كل المربع إن أكد
+Itself — )نفسه × الضلع :المربع مساحة قانون في( نفسه
+!المتحانات في و الختيارات األكمل أسئلة في بتيجي أساسية كلمة
+Dimensions — )والعرض الطول( األبعاد
+أو "Its dimensions are 10 m and 8 m" زي الكالمية المسائل في بتيجي
+."measures 8 m by 6 m"
+Perimeter (P) — )الخارج من الشكل حول المسافة( المحيط
+.)رضب( Area = Inside ،)جمع( Perimeter = Around :ًدايم نبه
+
+Prepared by Mr. Ali Ashraf • Page 76
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Last lesson we learned Perimeter — walking AROUND the outside of
+a shape. Today, we are going INSIDE! Area is the number of square units
+needed to cover the inside surface of a figure.
+عشان والمساحة )األول الدرس( المحيط بني رسيعة بمقارنة ابدأ 🎯
+.دقيقة أول من األوالد دماغ في تفصلهم
+🗣️ Look at Sameh's floor: 4 rows of 6 square tiles. Instead of counting
+1, 2, 3... up to 24, we can multiply! So for any rectangle: Area = length
+× width, or A = l × w. And we write the answer in square units, like m² or
+cm².
+،ارضب ثم واحد صف ّوع السبورة عىل 6 × 4 مستطيل شبكة ارسم 🎯
+.لوحدهم المستطيل بقانون يقتنعوا عشان
+🗣️ What about a square? All four sides are equal, so we call the side 's'.
+The formula is Area = side length × itself, or A = s × s. Be careful: for
+Perimeter we do 4 × s, for Area we do s × s!
+إيه؟ نسميهم ،بعض قد والعرض الطول لو :واسألهم للمربع انتقل 🎯
+.itself كلمة عىل وركز s × s واكتب
+🗣️ Now, detective challenge! Suppose the area is 12 square meters.
+What could the dimensions be? Ask yourself: which two numbers
+multiply to give 12? Let's list them: 1 × 12, 2 × 6, and 3 × 4. Same area,
+but look — they have DIFFERENT perimeters!
+منهم واطلب m² 12 المساحة اكتب :العايل التفكري لمستوى اطلع 🎯
+.مستطيل كل ومحيط الممكنة األبعاد يجيبوا
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Method 1: Counting Square Units (Grid Method)
+)الشبكة( المربعة الوحدات ّع طريقة
+.)شبكة( مربعات إىل ًمقسم ًشك السؤال يعطي عندما أو للمفهوم التمهيد عند نستخدمها؟ إمىت
+1. Cover the inside surface of the shape with unit squares (1 × 1). 2.
+Count all the unit squares row by row, or multiply (number of rows
+× squares in each row). 3. Write the answer in square units (e.g., 24
+square meters = 24 m²).
+بنعد :ًعملي مساحة إيه يعين يفهم الطالب عشان الدرس بداية في نستخدمها
+المساحة هو يطلع اليل والعدد ،صف صف الشكل جوه اليل المربعات
+.المربعة بالوحدة
+⚡ Method 2: Using the Area Formulas
+)والمربع المستطيل( المبارش القانون طريقة
+.جاهزة األبعاد وجود عند الكالمية والمسائل الدرس مسائل من %90 في نستخدمها؟ إمىت
+1. Identify the shape: Rectangle (l and w) or Square (side s). 2.
+Write the formula first: - Rectangle: A = l × w - Square: A = s × s
+3. Substitute the given numbers and multiply. 4. Attach the correct
+SQUARE unit (cm², m², mm², km²).
+،القانون نكتب ،)مربع وال مستطيل( الشكل نحدد :الرسيعة األساسية الطريقة
+.الوحدة فوق )²( الرتبيع نحط حاجة وأهم ،نرضب ،باألرقام نع ّض
+⚡ Method 3: Factor Pairs Method (Reverse Area to Dimensions &
+Perimeter)
+إىل المساحة من :العكسية المسألة( العوامل أزواج طريقة
+)والمحيط األبعاد
+.)رقمني بني محصور محيط( التحدي مسألة أو ،المحيط إيجاد أو ،ممكنة مستطيالت رسم ويطلب المساحة يعطي عندما نستخدمها؟ إمىت
+1. Given the Area A, list all factor pairs (two numbers whose product
+equals A). 2. Each factor pair (l, w) represents a possible
+rectangle. 3. If the problem asks for Perimeter, apply P = 2 × (l +
+w) for each pair. 4. Filter by any extra condition (e.g., perimeter
+between 20 cm and 30 cm).
+نفسنا بنسأل :المحيط أو الممكنة األبعاد ويطلب جاهزة المساحة يد ين لما
+نحسب وبعدين ،العوامل أزواج كل ونكتب "المساحة؟ يدينا كام × كام"
+.المسألة رشط يحقق اليل ونختار زوج لكل المحيط
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 77
+كالمية مسألة + القانون مقابل ّالع( المستطيل مساحة .1 💡
+)... measures ... by بكلمة
+Ex
+1
+A rectangular banquet table measures 8 meters by 6
+meters. What is the area of the glass needed to cover
+it?
+1. Identify shape: Rectangle (l = 8 m, w = 6 m). 2. Write formula: A = l
+× w. 3. Substitute & multiply: A = 8 × 6 = 48 m².
+Answer: A = 48 m²
+w و l = 8 يعين "by 6 8" وإن ،مساحة معناها "cover the top" إن نبههم ⚠️
+.= 6
+)s × s استخدام( مبارشة المربع مساحة .2 💡
+Ex 2
+A square picture has a side length of 9 cm. Find the area
+of the glass needed to cover it.
+1. Identify shape: Square (s = 9 cm). 2. Write formula: A = s × s. 3.
+Substitute & multiply: A = 9 × 9 = 81 cm².
+Answer: A = 81 cm²
+.بس المحيط في بنرضبها 4 الـ !4 × 9 مش 9 × 9 رضبنا إننا أ ّد ⚠️
+في الفرق تثبيت( الشكل لنفس ًمع والمحيط المساحة إيجاد .3 💡
+)والوحدة القانون
+Ex
+3
+Find the area and perimeter of a square with side length
+10 mm.
+1. Area: A = s × s = 10 × 10 = 100 mm² (square unit). 2. Perimeter: P
+= 4 × s = 4 × 10 = 40 mm (linear unit).
+Answer: A = 100 mm², P = 40 mm
+mm و للمساحة mm² :بعض جنب الوحدتني عىل يبص الطالب خيل ⚠️
+.للمحيط
+)ومربع مستطيل( مساحتني بني المقارنة .4 💡
+Ex 4
+Which is greater: the area of a rectangle with dimensions
+7 cm and 5 cm, or the area of a square with side length
+6 cm?
+1. Rectangle area: A = 7 × 5 = 35 cm². 2. Square area: A = 6 × 6 = 36
+cm². 3. Compare: 36 cm² > 35 cm². So the square is greater.
+Answer: The square has the greater area (36 cm² > 35 cm²).
+األرقام نقارن مينفعش ،نقارن وبعدين األول المساحتني نحسب الزم ⚠️
+!بالنظر
+الممكنة األبعاد إىل المساحة من :العكسية المسألة .5 💡
+)العوامل أزواج( والمحيط
+Ex
+5
+The area of a rectangular piece of paper is 12 m². What
+are the possible dimensions and the perimeter of each?
+1. Find factor pairs of 12: (1, 12), (2, 6), (3, 4). 2. Calculate P = 2 × (l
++ w) for each: - 1 m and 12 m -> P = 2 × (1 + 12) = 26 m - 2 m and 6
+m -> P = 2 × (2 + 6) = 16 m - 3 m and 4 m -> P = 2 × (3 + 4) = 14 m
+Answer: Possible dimensions & perimeters: (1 m × 12 m -> P =
+26 m), (2 m × 6 m -> P = 16 m), (3 m × 4 m -> P = 14 m)
+3 طلعت )12( المساحة نفس :الجديد المنهج في محورية فكرة دي ⚠️
+!مختلفة محيطات
+المحيط عىل رشط مع معلومة مساحة :التحدي مسألة .6 💡
+)150 ص 17 سؤال(
+Ex
+6
+What is the length of a rectangle if its area is 24 cm²
+and its perimeter is between 20 cm and 30 cm?
+1. List factor pairs of 24: (1, 24), (2, 12), (3, 8), (4, 6). 2. Find the
+perimeter of each: - 1 × 24 -> P = 2 × (1 + 24) = 50 cm (too big) - 2 ×
+12 -> P = 2 × (2 + 12) = 28 cm (between 20 and 30 -> l = 12 cm) - 3 ×
+8 -> P = 2 × (3 + 8) = 22 cm (between 20 and 30 -> l = 8 cm) - 4 × 6 -
+> P = 2 × (4 + 6) = 20 cm (equals 20, not strictly between 20 and 30)
+Answer: Length = 12 cm (P = 28 cm) or Length = 8 cm (P = 22
+cm)
+،زوج كل في األطول الضلع هو )length( الطول إن األذكياء للطالب وضح ⚠️
+.cm 12 أو cm 8 فبنختار "30و 20 بني" مش 20 وإن
+)المربعة الوحدة فخ( المخادع الختيارات سؤال .7 💡
+Ex 7
+The area of a rectangle with length 6 km and width 4
+km equals ____. (A. 24 km | B. 36 km | C. 36 | D. 24
+km²)
+1. Calculate Area: A = 6 × 4 = 24. 2. Check unit: Area must have
+square units -> km², NOT km. 3. Choose D. 24 km².
+Answer: D. 24 km²
+A هتختار ² الـ نسيت لو :اإلدارات امتحانات في مضمون فخ ده قولهم ⚠️
+!الدرجة وتضيع
+
+Prepared by Mr. Ali Ashraf • Page 78
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Unit Trap: Linear Units vs. Square Units (km vs. km²)
+تكون الزم وحدتها المساحة أما ،طول ألنه )cm, m, km( عادية وحدته المحيط .)؟km² 24 وال km 24 :151 ص 3 سؤال زي( الختيارات أسئلة في فخ أشهر
+.)cm², m², km², mm²( مربعة
+⭐ Formula Confusion Trap: Perimeter Choices Inside an Area MCQ
+المترسع الطالب !المساحة سؤال اختيارات جوه )10 + 20( المحيط ونص )60( المحيط وناتج )10 × 2 + 20 × 2( المحيط قانون بيحطلك ،151 ص 6 سؤال في
+.Area = Multiply, Perimeter = Add around :نبههم .يرضب ما بدل بيجمع
+⭐ "Itself" vs. "4" in Square Formulas
+4 ومش height ومش width مش ،)نفسه( "itself" هي الدقيقة اإلجابة ، _____ × Area of square = side length :قالك لو ،"اخرت" أو "أكمل" مسائل في
+.)!المحيط بتاعة 4 الـ(
+⭐ Word-Problem Clues: "Dimensions / Cover" = Area, "Around" = Perimeter
+احسب ًفور معناها "cover a table / carpet / glass / floor" وكلمة .)l and w( والعرض الطول معناها "measures 8 m by 6 m" أو "dimensions" كلمة
+.)Perimeter( المحيط معناها "around / fence / frame" أما !المحيط مش )Area( المساحة
+⭐ Strict "Between" Condition in Reverse Area Challenge (A = 24, 20 < P < 30)
+3×8 ->( ،)2×12 -> P=28( ،)P=50 >- 24×1( :هي 24 عوامل أزواج .سم 30و 20 بني ومحيط ²سم 24 مساحة :)150 ص 17 سؤال( التحدي مسألة في
+أو )28 محيط( سم 12 طول هي 30و 20 بني للمحيط الصحيحة فاإلجابات ،"30و 20 بني" مش بالضبط 20 محيطها 6×4 إن الحظ .)4×6 -> P=20( ،)P=22
+.)22 محيط( سم 8 طول
+⭐ Same Area ≠ Same Perimeter
+ما كل .)m 14 غري m 16 غري m 26( ًتمام مختلف محيطهم بس )مربعة وحدة 36 أو m² 12 ًمث( بالظبط المساحة نفس ليهم يكون مستطيلني ممكن
+!بيصغر محيطه ،المربع من قرب الشكل
+✏️ Note: Perimeter walks AROUND the shape (add, linear units); Area COVERS the inside (multiply, square units: m², cm²). Rectangle: A = l × w
+| Square: A = s × s | Reverse Area: find factor pairs!
+A للمستطيل .)cm², m² :مربعة بوحدة نرضب( الشكل جوه اليل البالط = المساحة — )cm, m :عادية بوحدة نجمع( الشكل حوالني اليل السور = المحيط 💡
+.)المساحة؟ = كام × كام( العوامل أزواج عىل دور ،األبعاد وعايز المساحة معاك ولو ،A = s × s وللمربع ،= l × w

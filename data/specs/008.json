@@ -1,0 +1,71 @@
+{
+ "lesson_title_en": "The Number Zero (0)",
+ "visuals": [
+  {
+   "ex": "Ex 8",
+   "problem_en": "Cancel 1 apple in the group. Write the number of the left items.",
+   "answer_en": "0",
+   "caption_ar": "لما نشطب التفاحة الوحيدة اللي حيلتنا، مش هيفضل حاجة يعني صفر.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 1,
+       "label": "apple"
+      }
+     ],
+     "op": "-",
+     "crossed": 1
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Which two numbers make 10? Find the missing part with 4.",
+   "answer_en": "4 and 6 make 10",
+   "caption_ar": "إطار العشرة بيوضح إن 4 دوائر و6 دوائر كمان يملوا الإطار كله.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      4
+     ],
+     "added": [
+      6
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Concept",
+   "problem_en": "Show the position of 0 on the number line to find what is smaller than 1.",
+   "answer_en": "0 is smaller than 1",
+   "caption_ar": "الصفر بييجي قبل الواحد على خط الأعداد، وهو أصغر منه ومن كل الأعداد.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 5,
+     "step": 1,
+     "jumps": [
+      [
+       1,
+       0
+      ]
+     ],
+     "marks": [
+      0,
+      1
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Write the number of colored circles in digits and words: (O O O O O)",
+  "answer_en": "0 (zero)"
+ },
+ "teacher_tip_ar": "ابدأ بتمثيل قبضة إيدك المقفولة واسألهم كام صباع مرفوع؟ وخليهم يربطوا شكل القبضة بالصفر دايماً.",
+ "misconception_ar": "الطلبة بتعد كل الدوائر الفاضية وتكتب 5 بدل 0 لما يجيلهم سؤال عد الدوائر الملونة."
+}

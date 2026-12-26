@@ -1,0 +1,81 @@
+{
+ "lesson_title_en": "Numbers Greater Than 20 (21–39 & Tens/Ones)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Circle objects in groups of 10, then write how many: 2 full groups of 10 and 5 single objects.",
+   "answer_en": "25",
+   "caption_ar": "بنحوط مجموعات من 10 عشان نسهل العد، وبنعد الفكة لوحدها.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 10,
+       "label": "Tens"
+      },
+      {
+       "count": 10,
+       "label": "Tens"
+      },
+      {
+       "count": 5,
+       "label": "Ones"
+      }
+     ],
+     "op": "none",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Complete: 20 and ___ make 27.",
+   "answer_en": "7",
+   "caption_ar": "النموذج الشريطي بيوضح تفكيك العدد لـ 20 في العشرات و 7 في الآحاد.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Tens",
+       "value": 20
+      },
+      {
+       "label": "Ones",
+       "value": null
+      }
+     ],
+     "total": 27,
+     "total_label": "Whole"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Five children are in a line. What position is Maram from the front if she is second?",
+   "answer_en": "2nd",
+   "caption_ar": "الترتيب من اتجاه الطابور بيحدد مكان كل طفل بالأعداد الترتيبية.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "1st",
+      "Maram (2nd)",
+      "3rd",
+      "Mazen (4th)",
+      "5th"
+     ],
+     "highlight": 2,
+     "direction": "left"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: 30 and ___ make 38. Also, write which number is greater: 38 or 29.",
+  "answer_en": "8; 38 is greater (3 Tens > 2 Tens)"
+ },
+ "teacher_tip_ar": "خليهم يمثلوا العشرات بحزم عصي والآحاد بعصي فكة، ويرسموها على السبورة لتثبيت مفهوم القيمة المكانية البصرية قبل الرموز.",
+ "misconception_ar": "بيكتبوا 3 في العشرات كـ 3 بدل 30 في جمل الجمع زي 3+4=34، علمهم إن خانة العشرات قيمتها دايماً معاها صفرها."
+}

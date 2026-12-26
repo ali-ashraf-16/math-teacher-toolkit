@@ -1,0 +1,237 @@
+Prepared by Mr. Ali Ashraf • Page 116
+UNIT 6 · FACTORS AND MULTIPLES
+Lesson 6
+Book pp. 226–233
+Relationships Between Factors and Multiples
+)Relationships Between Factors and Multiples( توالمض اعف ا العوامل ب ين تالعلاق ا :6 الدرس · 6 ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+هم العاملني إن بعينه يشوف الطالب عشان )Factor Rainbow( العوامل قوس مع 6 = 6 × 1 و 6 = 3 × 2 بمثال ابدأ :الرضب بمعادلة البرصي التمهيد .1 .1
+.الناتج هو والمضاعف ،بيترضبوا اليل
+،العدد ≤ العامل إن يثبتوا عشان "?Is 24 a factor of 8" و "?Is 2 a factor of 12" بني التفرقة عىل الطالب د ّب :)كبري vs صغري( التجاه لخبطة كرس .2 .2
+.)الصفر باستثناء( العدد ≥ والمضاعف
+.)7 و 7 زي لنفسه ومضاعف عامل( نفسه والعدد ،)للكل مشرتك مضاعف( والصفر ،)للكل مشرتك عامل( الواحد قاعدة ارشح :الثالث الخاصة الحقائق .3 .3
+.)مشرتكة عوامل / مشرتكة مضاعفات( }24 ,16{ أو }16 ,4 ,2{ بني العالقة عن جملتني يكتبوا الطالب لخ يّ :)Making Connections( عدد من أكرث ربط .4 .4
+الوحدة تقييم أسئلة عىل رسيعة ومراجعة )False / Incorrectly( السلبية الختيارات ومسائل Multiples Riddles بـ اختم :الوحدة وتقييم األلغاز حل .5 .5
+.)G.C.F والـ األولية األعداد(
+Rule & Core Focus
+If a × b = c (where a, b, c are whole numbers and a, b ≠ 0), then a and b are FACTORS of c, and c is a MULTIPLE of both a and b.
+Remember: 1 is a factor of every number, 0 is a multiple of every number, and every non-zero number is both a factor and a
+multiple of itself.
+هو والناتج ،للناتج )Factors( عوامل هما المرضوبان العددان :الرضب جملة في التجاه فهم هي األساسية القاعدة :مسرت يا إيه عىل نركز 🎯
+أي )3( ،األعداد لكل مشرتك مضاعف الصفر )2( ،األعداد لكل مشرتك عامل الواحد )1( :ذهبية حقائق ثالث تثبيت مع .منهما لكل )Multiple( مضاعف
+.لنفسه ومضاعف عامل هو الصفر غري عدد
+Key Words & Classroom Terms
+Factor — )معني عدد إلنتاج ُرضب اليت األعداد أحد( عامل
+.)باقي بدون جواه بيدخل( العدد بيساوي أو صغري Factor الـ إن ًدايم ف ّرهم
+Multiple — )صحيح عدد أي في العدد رضب ناتج( مضاعف
+.)الصفر عدا ما ،العدد يساوي أو( بيكرب المضاعف :Multiply بكلمة اربطها
+Factor Rainbow — للعوامل قزح قوس
+.عامل أي ماننساش عشان بقوس بعض في بيترضبوا عاملني كل فيه بنوصل
+Common factor of all numbers — لجميع المشرتك العامل
+)1 وهو( األعداد
+.)العدد نفس = عدد أي × 1( الرضب في األعداد كل صديق الواحد
+Common multiple of all numbers — لجميع المشرتك المضاعف
+)0 وهو( األعداد
+.)0 = 0 × عدد أي( ألن للكل مضاعف الصفر
+G.C.F. (Greatest Common Factor) — األكرب المشرتك العامل
+)أ.م.ع(
+.)بينهم مشرتك رقم أكرب( لعددين المشرتكة العوامل من بنطلعه
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at this multiplication fact: 3 × 8 = 24. The numbers we
+multiply, 3 and 8, are FACTORS of 24. The product, 24, is a MULTIPLE of
+3 and 8.
+أدوارها األرقام فوق واكتب السبورة عىل بسيطة رضب بمسألة ابدأ 🎯
+.ًبرصي تثبت عشان
+🗣️ Let’s check the direction! Is 24 a factor of 8? No! 24 is bigger than
+8, so 24 is a MULTIPLE of 8, not a factor. Factors are smaller than or
+equal to the number.
+لخبطة تكرس عشان الفصل مع عايل بصوت لالتجاه رسيع اختبار اعمل 🎯
+.والصغري الكبري
+🗣️ Three golden facts to remember: First, 1 is the common factor of
+ALL numbers. Second, 0 is the common multiple of ALL numbers
+because any number times 0 equals 0. Third, 7 is BOTH a factor of 7
+and a multiple of 7 because 7 × 1 = 7!
+وخليهم قصريتني بجملتني نفسه والعدد والواحد الصفر قاعدة ارشح 🎯
+.وراك يرددوها
+🗣️ Let’s solve a riddle together: An even number between 20 and 30
+with factors 1, 2, 7, and 14. Since 14 is a factor, our number must be a
+multiple of 14. Let’s count by 14s: 14, 28, 42. Which one is between 20
+and 30? 28!
+خطوة الحتم الت تص ّي إزاي و ّيهم ،السبورة عىل لغز تحل لما 🎯
+.بخطوة
+
+Prepared by Mr. Ali Ashraf • Page 117
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Multiplication Equation Mapping
+)المبارش الربط( الرضب معادلة طريقة
+.)?Is 6 a factor of 24 :مثل( عددين بني العالقة عن تسأل أو أعداد 3 بني تربط اليت متعدد من و الختيار اإلكمال أسئلة في ُستخدم نستخدمها؟ إمىت
+1. Write the multiplication fact: a × b = c. 2. Label the two numbers
+being multiplied (a and b) as FACTORS of c. 3. Label the product (c)
+as a MULTIPLE of both a and b. 4. Check direction: smaller/equal
+number → factor of; larger/equal number → multiple of (except
+0, which is a multiple of every number).
+8 والـ 3 الـ من سهمني ارسم ،24 = 8 × 3 زي رضب مسألة تشوف ما أول
+Multiple of 3 and واكتب 24 الناتج عىل وسهم ،Factors of 24 عليهم واكتب
+.التجاه يعكس إنه الطالب تمنع طريقة أرسع دي .8
+⚡ Factor Rainbow & T-Chart
+T (Factor Rainbow & T-Chart) الـ وجدول للعوامل القزح قوس
+.عددين بني G.C.F الـ إيجاد أو ،Factor Rainbow رسمة في الناقص العامل إيجاد أو ،عدد عوامل جميع إليجاد ُستخدم نستخدمها؟ إمىت
+1. Start with 1 × N at the ends of the rainbow (or top of the T-
+chart). 2. Test 2, 3, 4... in order to find all factor pairs that multiply
+to N. 3. Stop when factors repeat or meet in the middle. 4. Every
+number in the rainbow is a factor of N, and N is a multiple of every
+number in the rainbow.
+.عامل أي ماننساش عشان )...4 ،3 ،2( بالرتتيب ونميش ،نفسه والعدد 1 بـ نبدأ
+لكل Multiple هو الكبري والعدد ،الكبري للعدد Factor هو القوس جوه رقم كل
+عوامل جميع أو الناقص العامل إيجاد أسئلة في ًجد مفيدة .القوس جوه رقم
+.30
+⚡ Step-by-Step Constraint Filtering (For Riddles)
+)Constraint Filtering( األلغاز لحل المتدرجة التصفية طريقة
+.رشط من أكرث تجمع اليت )Challenge( التحدي ومسائل Multiples Riddles مسائل جميع في ُستخدم نستخدمها؟ إمىت
+1. Pick the strongest/narrowest clue first (usually the range, e.g.,
+"between 10 and 20", or "factor of 24"). 2. List all candidates in that
+range or factor list. 3. Filter by the second clue (e.g., "multiple of
+4"). 4. Filter by parity or remaining clues (even/odd, multiple of
+another number). 5. Verify the final number against EVERY clue in
+the riddle.
+دايرة في األعداد بيحرص اليل بالرشط ابدأ ًدايم ،)Riddles( األعداد ألغاز في
+،جنب عىل الحتم الت اكتب .)24 عوامل أحد أو ،20 و 10 بني :زي( صغرية
+لعدد مضاعف ،فردي/زوجي( الرشوط باقي مع ماينفعش اليل اشطب وبعدين
+.اللغز في كلمة كل مع المختار العدد راجع اآلخر في .)تاني
+⚡ Listing Multiples & Finding Common Multiples
+)Common Multiples Listing( المشرتكة المضاعفات قائمة
+."multiple of X and Y together" مسائل حل أو عددين بني مشرتك مضاعف عن البحث عند ُستخدم نستخدمها؟ إمىت
+1. List multiples of the first number starting from 0 (or from the
+number itself if looking for > 0): N, 2N, 3N... 2. List multiples of
+the second number in the same range. 3. Circle the numbers that
+appear in BOTH lists (common multiples). 4. Apply any extra
+condition (even, odd, or within a specific range).
+مضاعفات بنكتب ،)12 و 8 أو 5 و 3 زي( لعددين مشرتك مضاعف يطلب لما
+أو( الصغري عىل بيقبل فيهم مني نشوف وبعدين ،أقل ألنها األول الكبري
+.للطالب كبري ومجهود وقت بيوفر ده .)الصغري جدول في موجود
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+ومضاعف عوامل إىل الرضب معادلة ترجمة 💡
+Ex 1
+If 3 × 8 = 24, then 3 and 8 are ___ of 24, and 24 is
+___ of each of 3 and 8.
+Identify the multiplied numbers (3 and 8) as factors, and the product
+(24) as a multiple.
+Answer: factors; a multiple
+وعىل M (Multiple) فوقه ويكتب الناتج عىل دايرة يحط الطالب من اطلب ⚠️
+.F (Factor) المرضوبني الرقمني
+)Making Connections( أعداد 3 بني الربط 💡
+Ex 2
+Write at least two sentences describing the relationships
+between 2, 4, and 16.
+1. Check how 2 relates to 4 and 16 (2 × 2 = 4, 2 × 8 = 16). 2. Check how
+4 relates to 16 (4 × 4 = 16). 3. Write clear factor/multiple sentences.
+Answer: 16 is a multiple of 2 and 4; 2 and 4 are factors of 16; 4
+and 16 are multiples of 2.
+أو "each of" كلمة يستخدموا الطالب وش ّع ،صحيحتني جملتني أي اقبل ⚠️
+.تقوى الرياضية لغتهم عشان "both"
+
+Prepared by Mr. Ali Ashraf • Page 118
+لآلخر ًمضاعف ليس أحدهما عددين بني الربط 💡
+Ex 3
+Write at least two sentences describing the relationships
+between 16 and 24.
+1. Notice 24 is NOT a multiple of 16. 2. Find their common factors: 1, 2,
+4, 8. 3. State that both are multiples of 2, 4, or 8, or find a common
+multiple like 48.
+Answer: Both 16 and 24 are multiples of 2, 4, and 8 (or: 2, 4,
+and 8 are common factors of 16 and 24). Also, 48 is a common
+multiple of 16 and 24.
+يدور الزم الطالب ،16 لـ مضاعف يكون ماينفعش 24 لما !ذكية فكرة دي ⚠️
+.8 أو 4 زي بينهم مشرتك قاسم عىل
+نفسه والعدد و التجاه الصفر :الخادعة األسئلة 💡
+Ex 4
+a. Is 0 a multiple of 9? b. Is 24 a factor of 8? c. What
+multiple of 7 is a factor of 7?
+a. 9 × 0 = 0, so 0 is a multiple of 9 (Yes). b. 24 > 8, so 24 cannot divide
+8 evenly (No). c. 7 × 1 = 7, so 7 is both a factor and a multiple of 7.
+Answer: a. Yes b. No c. 7
+ناقشهم .الطالب أخطاء من %90 بتكشف لكنها قصرية أسئلة ثالث ⚠️
+.كله الفصل مع ًشفهي
+للكل المشرتك المضاعف + للكل المشرتك العامل جمع 💡
+Ex 5
+The common factor of all numbers + The common
+multiple of all numbers = ___
+Common factor of all numbers = 1. Common multiple of all numbers =
+0. 1 + 0 = 1.
+Answer: 1 (1 + 0 = 1)
+المضاعف هو الصفر إن نيس الطالب لو !ًجد متكرر امتحان سؤال ⚠️
+.يحله هيقدر مش للكل المشرتك
+نطاق في آخر لعدد وعامل لعدد مضاعف( مزدوج برشط لغز 💡
+)محدد
+Ex
+6
+There is a number between 10 and 20. It is a multiple of
+4 and a factor of 24. What is this number?
+1. Multiples of 4 between 10 and 20: 12, 16. 2. Factors of 24: 1, 2, 3, 4, 6,
+8, 12, 24. 3. The number in both lists is 12 (16 is NOT a factor of 24).
+Answer: 12
+ألن 24 لـ عامل مش لكنه ،20 و 10 وبني 4 لـ مضاعف 16 إن الطالب ن ّه ⚠️
+!باقي فيها 16 ÷ 24
+محدد ونطاق العوامل بعض بمعلومية لغز 💡
+Ex 7
+An even number between 20 and 30. Some of its factors
+include 1, 2, 7, and 14. What is it?
+Since 14 is a factor, the number must be a multiple of 14: 14, 28, 42...
+Between 20 and 30, the only multiple of 14 is 28 (check: 28 is even and
+has factors 1, 2, 7, 14).
+Answer: 28
+ُعطى عامل أكرب عىل يبص ع ّمه ،30 لـ 20 من األرقام كل يجرب ما بدل ⚠️
+!مضاعفاته ويجيب )14(
+لعددين ومضاعف زوجي/فردي برشط لغز 💡
+Ex 8
+The number is an odd number. It is a multiple of 3 and
+5. It is greater than 20. What number is it?
+1. Common multiples of 3 and 5: 15, 30, 45, 60, 75... 2. Greater than 20
+→ eliminate 15. 3. Odd → eliminate 30, 60. 4. Valid answers: 45, 75, ...
+Answer: 45 (or 75, 105...)
+الـ جدول في يكون الزم معناها "multiple of 3 and 5" كلمة إن ف ّرهم ⚠️
+.)15 الـ مضاعفات( بعض مع 5 والـ 3
+)?Which is false( الخاطئة الجملة اكتشاف 💡
+Ex 9
+Which of the following is false? A. 282 is a multiple of 2
+B. 0 is a multiple of 7 C. 3 is a factor of 24 D. 8 is a
+factor of 14
+A is true (282 is even). B is true (0 is a multiple of every number). C
+is true (3 × 8 = 24). D is FALSE (14 is not divisible by 8).
+Answer: D. 8 is a factor of 14
+لـ مضاعف هو زوجي عدد أي !يقسم محتاج مش الطالب ،282 سؤال في ⚠️
+.ًفور 2
+8 عامليه مجموع أويل عدد :الوحدة تقييم فكرة 💡
+Ex 10
+A number that has only two factors and their sum is 8
+is ___.
+A number with only two factors is prime: its factors are 1 and itself
+(p). 1 + p = 8 → p = 7.
+Answer: 7
+،1 أكيد العاملني أحد إن ًفور نرتجمها ،"has only two factors" يقول لما ⚠️
+!نفسه العدد هو واآلخر
+
+Prepared by Mr. Ali Ashraf • Page 119
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ 0 is a multiple of EVERY number, while 1 is a factor of EVERY number (1 + 0 = 1 trap).
+البتدائي المنهج في نفسه غري عدد ألي )Factor( عامل مش الصفر :انتبه لكن .0 = 0 × عدد أي ألن األعداد لجميع المشرتك المضاعف هو الصفر
+.Common factor of all numbers + Common multiple of all numbers = 1 + 0 = 1 :مشهور سؤال بيجي المتحان وفي .)صفر عىل نقسم مانقدرش(
+⭐ Every non-zero number is BOTH a factor and a multiple of itself (e.g., 7 is a multiple of 7 AND a factor of 7).
+7 هي اإلجابة ?What multiple of 7 is a factor of 7 :سأل فلو .)7 = 1 × 7 ألن( الوقت نفس في لنفسه ومضاعف لنفسه عامل هو الصفر غري عدد أي
+!نفسها
+⭐ Directionality trap: "Is 24 a factor of 8?" and "Is 2 a multiple of 4?" — both are NO!
+لـ عامل مش 24 فـ .للصغري Multiple والكبري ،للكبري Factor الصغري :الرتتيب من يتأكدوا الزم .ًتلقائي Yes فيختاروا "and 8 24" يشوفوا لما بيتلخبطوا الطالب
+.4 لـ مضاعف مش 2 و ،8
+⭐ Negative-question trap: "Which of the following is FALSE?" / "determines the relation INCORRECTLY".
+الطالب د ّب !يشوفها صح جملة أول بيختار المترسع الطالب ،"?Which of the following is false" أو "Determine the relation incorrectly" :سؤال في
+.الختيارات يقرأوا ما قبل NOT أو INCORRECTLY أو FALSE كلمة عىل دايرة يحطوا
+⭐ Parity + Range trap in riddles (e.g., 15 < 20 and 30 is even, so an odd multiple of 3 and 5 > 20 must be 45, 75...).
+ده بس( 30 بعده واليل ،)20 من أقل ده بس( 15 هو 5 و 3 لـ مشرتك مضاعف أول ،"An odd number, multiple of 3 and 5, greater than 20" :لغز في
+30 لـ مضاعف تكون الزم اإلجابة ،"Even number, multiple of 3 and 5 together" :سؤال في وبالمثل .45 هي صح إجابة أول يبقى ،)!فردي مش زوجي
+.)الختيارات في 60 زي(
+⭐ Prime number traps in Unit 6 Assessment: 1 is NOT prime; 2 is the only even prime; "two factors whose sum is 8" means 1 + p
+= 8 → p = 7.
+.7 هو العدد → 8 = العدد + 1 يبقى ،"8 ومجموعهما فقط عامالن له عدد" :قال فلو .)نفسه والعدد 1( فقط عامالن له األويل العدد :الوحدة تقييم في
+.فردي أويل عدد أصغر هو 3 و ،الوحيد الزوجي األويل العدد هو 2 و ،)فقط واحد عامل له( ًأولي ليس 1 :افتكر وكمان
+✏️ Note: Factors are the numbers you multiply together; the Multiple is the product you get. Think: Factor × Factor = Multiple!
+!الت ني هما ليهم Multiple هو والناتج ،Factors هم بنرضبهم اليل الرقمني :بالمضاعف العامل بريبط اليل الجرس هو الرضب 💡

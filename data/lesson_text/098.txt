@@ -1,0 +1,251 @@
+Prepared by Mr. Ali Ashraf • Page 49
+UNIT 3 · CONCEPTS OF MEASUREMENT
+Lesson 2
+Book pp. 97–102
+Measuring Mass (ton, kg, g)
+)2027 المعاصر( ي
+ئ
+الاب ت دا الرا ب ع فالص — )الج رام ،الكيلو ج رام ،الطن( ةالكت ل ياس
+ق : ي
+ن
+الث ا الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+.)سيارة ،بيسبول مرضب ،ورق مشبك( واقعية بأمثلة )g, kg, ton( الثالث الوحدات وربط ،Weight وبني بينها والفرق Mass الـ تعريف :والمفهوم التمهيد .1 .1
+القفزة فيها بما الفردي التحويل عىل والتدريب )للكبري الصغري من 1,000 ÷ ،للصغري الكبري من 1,000 ×( التحويل سلم رسم :المبارش التحويل قاعدة .2 .2
+.)ton = 1,000,000 g 1( المزدوجة
+kg, 4( األصفار فخ عىل الشديد الرتكزي مع الوحدات وتركيب )g = 27 kg, 27 g 27,027( األلوف خانة عند الرقم تفكيك :Bar Model والـ المركبة الوحدات .3 .3
+.)63 g = 4,063 g
+.الصغرية الوحدات ذات الكبرية األرقام خدعة لتجنب والتنازيل التصاعدي الرتتيب أو )= , < , >( كتابة قبل الوحدات توحيد :والرتتيب المقارنة .4 .4
+.)kg 2 بـ مريم كرات مقارنة زي( معني بحد مختلفة كتل مجموع ومقارنة )شوفان أكياس 6 زي( الكلية الكتلة حساب :والتطبيق الكالمية المسائل .5 .5
+Rule & Core Focus
+1 ton = 1,000 kg | 1 kg = 1,000 g | 1 ton = 1,000,000 g. Big unit to small unit: multiply by 1,000. Small unit to big unit: divide by
+1,000. Mass stays the same everywhere; weight changes by location.
+الرتكيب عند الصغرية للوحدة خانات 3 لحجز النتباه مع ،)جم ← كجم ← طن( 1,000 بـ ثابتة الكتلة وحدات بني العالقة :مسرت يا إيه عىل نركز 🎯
+.الرتتيب أو المقارنة قبل الوحدات وتوحيد ،والتفكيك
+📐 Metric Conversion Ladder
+)سعة · كتلة · طول( المرتية التحويالت ُّم
+)أكرب( km
+1,000 ×
+m
+10 ×
+dm
+10 ×
+cm
+10 ×
+mm
+Big → Small: MULTIPLY (×) | Small → Big: DIVIDE (÷) | 1 L = 1,000 mL | 1 kg = 1,000 g
+Key Words & Classroom Terms
+Mass — )الجسم في الموجودة المادة كمية( الكتلة
+.مكان أي في ثابتة الكتلة :الوزن وبني بينها الفرق عىل أكد
+Matter — )األجسام منه تتكون ما( المادة
+.Learn صفحة من بسيط تمهيدي مفهوم
+Gram (g) — مشبك مثل جدا الصغرية الكتل قياس وحدة( الجرام
+)الورق
+.)gm( بيكتب المحافظات أسئلة في وأحيانا )g( اختصاره
+Kilogram (kg) — مثل المتوسطة الكتل قياس وحدة( الكيلوجرام
+)البيسبول مرضب
+.جرام 1,000 ويساوي )kg( اختصاره
+Ton — )السيارة مثل جدا الكبرية الكتل قياس وحدة( الطن
+.جرام 1,000,000 أو كيلوجرام 1,000 يساوي
+Weight — )والقمر األرض مثل آلخر مكان من يتغري( الوزن
+.الفهم أسئلة عشان Mass مع مقارنة كمعلومة ارشحه
+Bar Model — الرشيطي النموذج
+.)الباقي + الكبرية الوحدة( تحت والجزئني )الصغرية بالوحدة( فوق الكل
+
+Prepared by Mr. Ali Ashraf • Page 50
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Mass is the amount of matter in an object. We measure mass using
+three metric units: gram (g) for light things like a small paperclip,
+kilogram (kg) for medium things like a baseball bat, and ton for heavy
+things like a car.
+وحدة كل حجم يتخيل الطالب عشان الكتاب من ملموسة بأمثلة ابدأ 🎯
+.األرقام في يدخل ما قبل
+🗣️ 1 ton equals 1,000 kilograms, and 1 kilogram equals 1,000 grams.
+Remember: going from a big unit to a small unit, we multiply by 1,000;
+going from a small unit to a big unit, we divide by 1,000.
+بالرضب يربطوه وخليهم السبورة عىل باألسهم التحويل مخطط ارسم 🎯
+.1,000 في والقسمة
+🗣️ Quick science check: Mass stays the same on Earth and on the
+Moon, while weight changes from one place to another.
+.المفاهيم أسئلة في بتيجي ألنها برسعة والوزن الكتلة جملة عىل أكد 🎯
+🗣️ Watch out for the 3-digit rule! In 4 kg and 63 g, the grams part
+needs 3 digits, so we write 4,063 g — never forget the zero placeholder!
+؟463 g نكتبها ينفع هل :واسألهم السبورة عىل 4 kg, 63 g اكتب 🎯
+.لحظة أول من الشهرية الغلطة تمنع عشان
+🗣️ Never compare numbers with different units! Always convert all
+masses to the same unit first—usually the smallest unit—then compare
+or order.
+كأول قدامهم دي القاعدة حط ،والرتتيب المقارنة ترشح تيجي لما 🎯
+.دايما خطوة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Conversion Arrow Method (× 1,000 / ÷ 1,000)
+)1,000 ÷ / 1,000 ×( األسهم أو السلم طريقة
+.)g = ___ kg 32,000 أو kg = ___ g 9 زي( تانية ووحدة واحدة وحدة بني المبارش التحويل في نستخدمها؟ إمىت
+1. Identify the starting unit and the target unit (ton, kg, g). 2. Big
+unit to small unit → Multiply by 1,000 for each step (ton → kg: ×
+1,000; kg → g: × 1,000; ton → g: × 1,000,000). 3. Small unit to big
+unit → Divide by 1,000 for each step (remove 3 zeros).
+للصغري الكبري من نازل لو :لوحدة وحدة من المبارش التحويل في بنستخدمها
+الصغري من طالع ولو ،)أصفار 3 بزود( 1,000 في برضب )جم ← كجم ← طن(
+يعين خطوتني بنط لجرام طن من ولو .)أصفار 3 بشيل( 1,000 عىل بقسم للكبري
+.1,000,000 في برضب
+⚡ Place-Value / Expanded Form Split Method
+)األلوف خانات( والتفكيك المكانية القيمة طريقة
+.)kg, 63 g = ___ g 4 زي( العكس أو )g = ___ kg, ___ g 27,027 زي( لوحدتني مفردة وحدة من التحويل في نستخدمها؟ إمىت
+1. Split the total number into the thousands group and the
+remaining ones/tens/hundreds group (e.g., 27,027 = 27,000 + 27).
+2. The thousands part becomes the bigger unit (27,000 g = 27 kg).
+3. The remaining 3-digit part stays in the smaller unit (27 g). 4.
+Reverse to combine: multiply the bigger unit by 1,000 and add the
+smaller unit, keeping 3 places for the smaller unit (e.g., 4 kg, 63 g
+= 4,000 + 063 = 4,063 g).
+خانة( الفاصلة عند من الرقم بقسم :المركب للتحويل طريقة أرسع دي
+)خانات 3( الفاصلة بعد واليل ،الكبرية للوحدة بريوح الفاصلة قبل اليل .)األلوف
+3 أحجز الزم )kg, 63 g 4( بجمع لو :والعكس .الصغرية الوحدة في بيفضل
+.g 4,063 وتبقى المئات في صفر فأحط الصغرية للوحدة خانات
+⚡ Bar Model Decomposition Method
+)Bar Model( الرشيطي النموذج طريقة
+.الرشيطي النموذج في الناقص الرقم إيجاد أو Bar Model الـ باستخدام تحويل تطلب المسألة لما نستخدمها؟ إمىت
+1. Draw a bar model: the top bar holds the total mass in the smaller
+unit (e.g., 1,560 g or 5,555 kg). 2. Split the bottom bar into two
+parts: the bigger unit part (1 kg or 5 tons) and the leftover smaller
+unit part (560 g or 555 kg). 3. If the top bar is missing, convert the
+bigger unit to the smaller unit and add the two bottom parts. If a
+bottom part is missing, subtract or split at the thousands place.
+وتحته ،الصغرية بالوحدة الكلية الكتلة فيه فوق كبري مستطيل برنسم
+اليل لو .الصغرية بالوحدة للباقي والتاني الكبرية للوحدة واحد :مستطيلني
+تحت اليل من واحد ولو ،التحويل بعد تحت اليل الت ني بجمع ناقص فوق
+.بطرح أو فوق اليل بفك ناقص
+
+Prepared by Mr. Ali Ashraf • Page 51
+⚡ Repeated Addition / Multiplication + Unit Conversionالتحويل ثم الرضب أو المتكرر الجمع طريقة
+.)kg 2 بـ كرات كتلة مقارنة أو شوفان أكياس 6 كتلة حساب زي( الخطوات متعددة الكالمية المسائل في نستخدمها؟ إمىت
+1. Find the total mass in the given unit using repeated addition
+(grouping pairs to make friendly hundreds/thousands) or
+multiplication. 2. Convert the total mass from grams to kilograms
+and grams by splitting at the thousands place. 3. For comparison
+problems, convert the target benchmark (e.g., 2 kg = 2,000 g) to
+the same unit before comparing.
+الكتل بنجمع :كرة من أكرت أو كيس من أكرت فيها اليل الكالمية المسائل في
+)500 = 250 + 250 زي يسهلوا عشان بعض مع ات ني كل نجمع ممكن( األول
+.المطلوبة بالوحدة نقارنه أو g و kg لـ الناتج نحول وبعدين ،نرضب أو
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)1,000 ×( لصغرية كبرية وحدة من مبارش تحويل .1 💡
+Ex 1
+7 tons = _____ kilograms
+1. Identify direction: ton (big) → kg (small). 2. Multiply by 1,000: 7 ×
+1,000 = 7,000.
+Answer: 7,000 kg
+3 بزنود إننا الطالب ذ ّر .)kg = 9,000 g 9 زي( kg → g لـ الفكرة نفس ⚠️
+.أصفار
+)1,000 ÷( لكبرية صغرية وحدة من مبارش تحويل .2 💡
+Ex 2
+32,000 grams = _____ kilograms
+1. Identify direction: g (small) → kg (big). 2. Divide by 1,000 (remove
+3 zeros): 32,000 ÷ 1,000 = 32.
+Answer: 32 kg
+.أصفار 3 بنشيل .)kg = 19 tons 19,000 زي( kg → ton لـ الفكرة نفس ⚠️
+)Zero-Padding( الصفر فخ مع مفرد إىل مركب تحويل .3 💡
+Ex 3
+4 kg, 63 g = _____ g
+1. Convert kg to g: 4 kg = 4,000 g. 2. Add the remaining grams: 4,000
++ 63 = 4,063 g (0 goes in the hundreds place).
+Answer: 4,063 g
+5 زي واحدة خانة من الرقم لو !المئات خانة في الصفر وضع عىل ركز ⚠️
+. 5,005 kg وتبقى صفرين بنحط tons, 5 kg
+Bar Model الـ باستخدام مركبة إىل مفردة وحدة تفكيك .4 💡
+Ex 4
+Convert 27,027 g into kg and g using a bar model.
+1. Split at the thousands place: 27,027 = 27,000 + 27. 2. Top bar:
+27,027 g. 3. Bottom bars: 27 kg (from 27,000 g) and 27 g.
+Answer: 27 kg, 27 g
+يعين 027( الباقية خانات 3 والـ ،الكبرية للوحدة برتوح )27( األلوف إن وضح ⚠️
+.الصغرية للوحدة برتوح )27
+)Bar Model( الرشيطي النموذج في الناقص الكل إيجاد .5 💡
+Ex 5
+Find the missing whole in the bar model: Top = [ ? g ],
+Bottom parts = [ 4 kg ] and [ 414 g ].
+1. Convert the kg part to grams: 4 kg = 4,000 g. 2. Add the two parts:
+4,000 + 414 = 4,414 g.
+Answer: 4,414 g
+تحت وال )جمع = الكل( فوق الفايض المربع هل يتأكدوا إنهم الطالب نبه ⚠️
+.)طرح أو تفكيك = جزء(
+ثم المجموع حساب( الخطوات متعددة كالمية مسألة .6 💡
+)التحويل
+Ex
+6
+An oat bag has a mass of 250 g. Dalia bought 6 bags.
+What is the total mass of the bags in kilograms and
+grams?
+1. Add 250 six times by grouping pairs: (250 + 250) + (250 + 250) +
+(250 + 250) = 500 + 500 + 500 = 1,500 g (or 6 × 250 = 1,500 g). 2.
+Split into kg and g: 1,500 = 1,000 + 500 = 1 kg, 500 g.
+Answer: 1 kg, 500 g
+رابعة لطلبة جدا الذهين الحساب بيس ّل 500 = 250 + 250 كل تجميع ⚠️
+.ابتدائي
+)= , < , >( مختلفة وحدات بني المقارنة .7 💡
+Ex 7
+Compare: 95 kg [ ? ] 950 g
+1. Convert 95 kg to grams: 95 × 1,000 = 95,000 g. 2. Compare: 95,000
+g > 950 g.
+Answer: > (95 kg > 950 g)
+من أكرب 950 إن في هيتخدع األول حولتش ما لو !الترسع لكشف ممتازة ⚠️
+.95
+)جم ،كجم ،طن( مختلطة بوحدات كتل ترتيب .8 💡
+Ex 8
+Order from least to greatest: 6 kg , 4,769 g , 2 tons ,
+980 kg , 68,000 g
+1. Convert all to grams (or kg): - 6 kg = 6,000 g - 4,769 g = 4,769 g -
+2 tons = 2,000 kg = 2,000,000 g - 980 kg = 980,000 g - 68,000 g =
+68,000 g 2. Order numbers: 4,769 < 6,000 < 68,000 < 980,000 <
+2,000,000. 3. Write the original masses in order: 4,769 g , 6 kg , 68,000
+g , 980 kg , 2 tons.
+Answer: 4,769 g , 6 kg , 68,000 g , 980 kg , 2 tons
+،السؤال في اليل األصلية بالوحدات النهائية اإلجابة يكتبوا دايما فكرهم ⚠️
+.المح ّلة باألرقام مش
+
+Prepared by Mr. Ali Ashraf • Page 52
+محدد بهدف متعددة كتل مجموع مقارنة مسألة .9 💡
+Ex 9
+A basketball is 616 g and a baseball is about 145 g.
+Mariam has 2 basketballs and 2 baseballs in her gym
+bag. Is the mass of the balls more or less than 2 kg?
+Explain.
+1. Find mass of 2 basketballs: 616 + 616 = 1,232 g. 2. Find mass of 2
+baseballs: 145 + 145 = 290 g. 3. Find total mass: 1,232 + 290 = 1,522 g.
+4. Convert 2 kg to grams: 2 kg = 2,000 g. 5. Compare: 1,522 g < 2,000
+g, so it is less than 2 kg.
+Answer: Less than 2 kg (1,522 g < 2,000 g)
+بيطلب السؤال ألن )g < 2,000 g 1,522( الرشح خطوة يكتب الطالب خيل ⚠️
+.Explain
+القياس وحدات باقي عن الكتلة وحدات تميزي .10 💡
+Ex 10
+_____ is a measuring unit of mass. (A. km B. Liter C.
+Hour D. kg)
+1. km measures length, Liter measures capacity, Hour measures time.
+2. kg measures mass.
+Answer: D. kg
+.ببعضها كلها الثالثة الوحدة وحدات يربط رسيع سؤال ⚠️
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Zero-Padding Trap in Compound Units (e.g., 4 kg, 63 g ≠ 463 g; 5 tons, 5 kg ≠ 55 kg)
+للوحدة الفاصلة بعد خانات 3 فيه يكون فالزم 1 kg = 1,000 g ألن ،غلط وده 463 g بيكتبها 4 kg, 63 g يشوف لما الطالب !المتحانات في فخ أكرب
+. 2,002 kg = 2 tons, 2 kg و 5 tons, 5 kg = 5,005 kg في الكالم ونفس . 4,000 + 63 = 4,063 g :الصحيح الحل .الصغرية
+⭐ Mass vs. Weight (Constant vs. Changing by Location)
+.للتاني مكان من بيتغري )Weight( الوزن أما ،)القمر زي األرض عىل( المكان بتغري تتغري ال ثابتة )Mass( الكتلة :)97 ص( الدرس بداية في مهمة مالحظة
+!الختيارات أو والغلط الصح أسئلة في كتري بتيجي
+⭐ Two-Step Jump: 1 Ton = 1,000,000 grams (6 zeros, not 3)
+ينتبه الطالب الزم .)أصفار 6 يعين ،مرتني 1,000 في بنرضب( 1 Ton = 1,000,000 g وبالتايل ، 1 kg = 1,000 g و 1 Ton = 1,000 kg إن ذكر الكتاب
+.يحول ما قبل كويس للوحدتني
+⭐ Comparing & Ordering Trap (e.g., 95 kg vs. 950 g; 8,600 g vs. 86 kg)
+ال 8,600 g :الختيارات في وكمان .بكتري أكرب فهي 95 kg = 95,000 g لكن ،أكرب 950 يفتكر — 950 g و 95 kg مثال !الكبري الرقم بشكل بيتخدع الطالب
+!الرتتيب أو المقارنة قبل األصغر للوحدة ح ّل :القاعدة .) 8,600 g = 8 kg, 600 g بينما ، 86 kg = 86,000 g ألن( 86 kg تساوي
+⭐ Distinguishing Mass Units from Length, Capacity, and Time Units
+الكتلة وحدات إن يمزي الطالب الزم .) kg ( الكتلة مع ) Hour ( والزمن ) Liter ( والسعة ) km ( الطول وحدات بيخلط )102 ص( الختيارات في سؤال أول
+. g, kg, ton هي بس
+⭐ Bar Model Missing Whole vs. Missing Part
+وأحيانا ،) 4,414 g بنجمع ساعتها( 414 g و 4 kg وتحته [ ___ g ] زي ناقص اليل هو )الكل( فوق اليل المستطيل بيكون أحيانا ،2 سؤال 100 ص في
+.) 8 kg األلوف بنفك ساعتها( 400 g و [ ___ kg ] وتحته 8,400 g زي ناقص اليل هو تحت اليل من جزء
+✏️ Note: Always check the units first: multiply by 1,000 going big-to-small, divide by 1,000 going small-to-big, always keep 3 digits for the
+smaller unit (use zero-padding!), and convert to the same unit before comparing or ordering.
+خانة )2 .1,000 عىل اقسم للكبري الصغري ومن 1,000 في ارضب للصغري الكبري من ،األول الوحدات عىل بص )1 :كتلة مسألة أي في متتلخبطش عشان 💡
+.األول األصغر للوحدة كله ح ّل ،والرتتيب المقارنة في )3 !الشمال عىل أصفار حط أرقام 3 من أقل لو — أرقام 3 ليها دايما الصغرية الوحدة

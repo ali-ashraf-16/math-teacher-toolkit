@@ -1,0 +1,53 @@
+{
+ "lesson_title_en": "Place Value & Converting Tens to Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 9",
+   "problem_en": "Write the number shown by 1 hundred block and 3 tens rods in standard form and in words.",
+   "answer_en": "130 (One hundred thirty)",
+   "caption_ar": "ورقة مية ومعاها 3 ورقات عشرة يبقوا 130 من غير آحاد",
+   "diagram": {
+    "type": "base_ten",
+    "params": {
+     "thousands": 0,
+     "hundreds": 1,
+     "tens": 3,
+     "ones": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Write the number combining 8 hundreds and 2 tens.",
+   "answer_en": "820",
+   "caption_ar": "بنحط 8 في المئات و2 في العشرات والآحاد فاضية فنحط صفر لحفظ الخانة",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 820
+    }
+   }
+  },
+  {
+   "ex": "Ex 10",
+   "problem_en": "Measure a line of 32 mm on a ruler in centimeters.",
+   "answer_en": "3.2 cm (or 3 cm 2 mm)",
+   "caption_ar": "بنبدأ من الصفر على المسطرة ونعد 3 سم ومعاهم شرطتين صغيرين",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 0,
+     "end": 3.2,
+     "unit": "cm",
+     "label": "32 mm"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: How many tens make 540?",
+  "answer_en": "54 tens"
+ },
+ "teacher_tip_ar": "عرف الطلبة إن كلمة tens بتلغي صفر من الرقم لو بنرجع، وبتزود صفر لو بنفك، زي السحر!",
+ "misconception_ar": "الطلبة بتكتب 700 = 7 tens بدل 70. نبههم إن المية فيها 10 عشرات، يبقى نشيل صفر واحد بس."
+}

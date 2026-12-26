@@ -1,0 +1,265 @@
+Prepared by Mr. Ali Ashraf • Page 18
+CHAPTER 2 · VERTICAL ADDITION
+Lesson 5
+Book pp. 51–59
+Vertical Addition (Part 5): Commutative Property of
+Addition
+)2027 المعاصر( ي
+ئ
+الاب ت دا ي
+ن
+الث ا فالص — للج مع ة يالإ بدال ة يالخ اص :)الخ امس الج ز ء( يالرأس لج مع
+ا
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الرتتيب تبديل أن بأنفسهم الطالب ليكتشف )3 + 7 و 7 + 3( السبورة عىل ملونة دوائر أو أقالم استخدام :)Concrete Hook( المحسوس البرصي التمهيد .1 .1
+.)Commutative Property of Addition( القاعدة باسم ربطه مع ،الكيل المجموع ييغ رّ ال
+أو واختيار )54 + ___ = 15 + 54 مثل( المعادالت إكمال عىل الطالب تدريب :)Visual Recognition Without Calculating( "جمع بدون" البرصي التميزي .2 .2
+."مختلفة بأرقام المتساوي المجموع" لفخ التنبيه مع المتكافئة المسائل توصيل
+والتأكيد ،)التجميع إعادة مع ثم تجميع إعادة بدون( الرأيس الجمع مسائل حل :)Vertical Addition + Commutative Partner( الرأيس الجمع في التطبيق .3 .3
+.لها المرافقة اإلبدالية المسألة كتابة ثم ،واحد رقم مع رقمني جمع عند خاصة والعرشات اآلحاد محاذاة عىل
+،)altogether / in total( الجمع عىل الدالة الكلمات استخراج ،الكالمية المسألة قراءة :)Word Problems in Two Ways( بطريقتني الكالمية المسائل .4 .4
+.التميزي كتابة مع مختلفتني بطريقتني الرياضية الجملة وكتابة
+المقلوبة األرقام كشف عىل الرتكزي مع الرتاكمية البيانية والرسوم والمقارنة الختيارات أسئلة حل :)Spiral Check & Traps( لألفخاخ و النتباه التقييم .5 .5
+.التوصيل في رشيك لها ليس اليت والمسائل
+Rule & Core Focus
+In addition, even if you swap the addends, the answer (sum) will be the same. This property is called the commutative property of
+addition: a + b = b + a.
+المسألة ُتبت سواء ،ًأبد الجمع ناتج ييغ رّ ال )المضافني( المجموعني العددين ترتيب تبديل أن هو للدرس األسايس الرتكزي :مسرت يا إيه عىل نركز 🎯
+أي كتابة يستطيع كما ،المضافني تطابق مالحظة بمجرد "الجمع عملية إجراء بدون" المتكافئة المسائل تميزي يستطيع الطالب وأن ،ًرأسي أو ًأفقي
+.بطريقتني جمع مسألة
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Commutative property of addition — للجمع اإلبدالية الخاصية
+يربطون الطالب اجعل — "الناتج تغيري دون المضافني أماكن تبديل" بأنها ُعرف
+.اليدين تبديل بحركة Commutative كلمة
+Addends — )نجمعها اليت األعداد( المضافان
+even if you swap" :يقول الكتاب تعريف ألن addends مصطلح استخدام ًجد مهم
+."the addends
+Swap — األماكن يب ّل / تبديل
+.قلمني أو طالبني مكان بتبديل ًعملي ارشحها القاعدة؛ لفهم مفتاحية كلمة
+Without calculating / Without adding — بدون / حساب بدون
+جمع
+دون ًفور بعينيه اإلبدال سيستخدم أنه يعين فهذا ،العبارة هذه الطالب يرى عندما
+.يجمع أن
+Mathematical sentence — )المعادلة( الرياضية الجملة
+،"Write the mathematical sentence in two ways" :الكالمية المسائل في ُطلب
+.مختلفني برتتيبني يكتبها أي
+Altogether / In total / Total number — / المجموع في / ًمع
+اإلجمايل
+.)Word Problems( الكالمية المسائل في الجمع عملية عىل دالة كلمات
+
+Prepared by Mr. Ali Ashraf • Page 19
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at the board: 3 + 7 = 10, and 7 + 3 = 10. Did the answer
+change when we swapped the numbers? No! This is called the
+Commutative Property of Addition.
++ 7( ب ّلها ثم )دوائر 7 + دوائر 3( السبورة عىل مرسوم بسيط بمثال ابدأ 🎯
+.اإلنجلزيي المصطلح ق ّم ثم الكيل؟ العدد يتغ رّ هل :واسألهم )3
+🗣️ The numbers we add are called addends. In addition, even if you
+swap the addends, the answer stays the same! Without calculating,
+complete: 54 + 15 = ___ + 54.
+يكملوا أن اسألهم ثم ،معهم وكررها "addends" لكلمة نظرهم و ّه 🎯
+.يجمعوا ما بدون المعادلة
+🗣️ Careful! 25 + 16 = 41, and 20 + 21 = 41 too. Does 20 + 21 show the
+commutative property of 25 + 16? No! We must swap the EXACT same
+addends: 16 + 25.ٍ
+متسا مجموعهما مسألتني كل ليس :المشهور للفخ هنا ن ّههم 🎯
+.الفكرة لتثبيت المثال هذا اكتب !ًإبدا يعتربان
+🗣️ Now let's try vertical addition! Always line up Ones under Ones and
+Tens under Tens. If 47 + 28 = 75, then swapping them vertically—28 +
+47—also gives 75!
+ثم عمودية مسألة واكتب )Vertical Addition( الرأيس للجمع انتقل 🎯
+.وتحت فوق الرقمني تبديل بعد أختها اكتب
+🗣️ In word problems, when they ask for 'two ways', write Method 1: first
+number + second number, and Method 2: swap them! Don't forget the
+unit word in your final answer!
+طريقتني وكتابة الرقمني استخراج عىل د ّبهم ،الكالمية المسائل في 🎯
+.التميزي مع للحل
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Direct Swapping (Commutative Property Shortcut)
+)اإلبدالية الخاصية( مبارشة المضافني تبديل طريقة
+.الجمع عملية إجراء بدون المقارنة أو معادلة إكمال أو مكافئة مسألة إيجاد السؤال يطلب عندما نستخدمها؟ إمىت
+1. Identify the two addends (numbers being added). 2. Keep the
+exact same two digits/numbers—do NOT change their values. 3.
+Swap their positions (first becomes second, second becomes first).
+4. The sum stays exactly the same without recalculating.
+،)Without calculating / without adding( "جمع بدون" أسئلة في نستخدمها
+للرقمني فقط ننظر .المعادلة إكمال أو التوصيل أو الختيارات في سواء
+نفسها هي 16 + 25 ًمث :ًتمام القيمة بنفس أماكنهما ونب ّل ،المجموعني
+.25 + 16
+⚡ Standard Vertical Addition (With & Without Regrouping)
+)التجميع إعادة بدون أو مع( القيايس الرأيس الجمع
+.التبادلية الجمع جملة كتابة ثم )Find the sum / Add( الفعيل الناتج حساب السؤال يطلب عندما نستخدمها؟ إمىت
+1. Line up Ones under Ones and Tens under Tens (if one number is
+1-digit, put it under Ones). 2. Add the Ones column first. 3. If Ones
+≥ 10, regroup (carry 1 Ten) to the Tens column. 4. Add the Tens
+column (including any carried 1). 5. Write the commutative partner
+by swapping the top and bottom addends.
+Find the sum, then write another addition" مسائل في نستخدمها
+،ًأو اآلحاد نجمع ،العرشات تحت والعرشات اآلحاد تحت اآلحاد نرص ."problem
+المسألة نفس نكتب ثم ،العرشات خانة عىل 1 نرفع أكرث أو 10 وصلت ولو
+.واحد الناتج أن للتأكد الرقمني تبديل بعد ًأفقي أو ًعمودي
+⚡ Concrete Counters & Part-Part-Whole Model
+)والكل الجزء مخطط / الع ّادات( والكل األجزاء نموذج
+.وكل أجزاء نموذج من جمع مسأليت كتابة مسائل وفي ،للدرس البرصي التمهيد في نستخدمها؟ إمىت
+1. Represent Part 1 and Part 2 with counters or blocks (e.g., 3 red +
+7 blue = 10). 2. Flip the group order (7 blue + 3 red) to visually
+show the total doesn't change. 3. From a Part-Part-Whole diagram
+(Total at top, two parts below), write: Part 1 + Part 2 = Total, and
+Part 2 + Part 1 = Total.
+)المعارص في 55 ص( األشكال أسئلة ولحل الحصة بداية في للتمهيد ممتازة
+لنفس لنصل الجزأين بتبديل جمع مسألتني فنكتب ،وجزأين الكل يعطي حيث
+.الكل
+⚡ Mental Addition (Place Value Splitting) for Quick Checking
+)الرسيع للتحقق( التجزئة أو بالتعويض الذهين الجمع
+.الذهين الجمع في ًأحيان ًأو األكرب العدد نضع لماذا الطالب تعليم عند أو ،الناتج صحة من الرسيع للتحقق نستخدمها؟ إمىت
+1. Split Tens and Ones mentally (e.g., 34 + 26 → 30 + 20 = 50, and
+4 + 6 = 10). 2. Combine them: 50 + 10 = 60. 3. Notice that whether
+you start with 34 or 26 (or the bigger number first: 36 + 15), the
+total is identical.
+أن ًعملي له وتثبت ،الرأيس الجمع ناتج من الرسيع التحقق عىل الطالب تساعد
+بفضل الناتج نفس ويعطي أسهل الذهين الجمع في األكرب بالعدد البدء
+.اإلبدالية الخاصية
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 20
+تساوي فخ( جمع بدون المكافئة المسألة اختيار :1 فكرة 💡
+)المجموع
+Ex
+1
+25 + 16 = 41. Which of the following gives the same
+answer without calculating (using the commutative
+property)? (20 + 21 | 26 + 15 | 16 + 25 | 5 + 36)
+1. Notice the two addends are 25 and 16. 2. Ignore options that merely
+sum to 41 (20+21, 26+15, 5+36). 3. Find the option that swaps the
+exact same addends: 16 + 25.
+Answer: 16 + 25
+هو المطلوب لكن ،ًفع 41 مجموعها الختيارات كل أن الطالب عىل أكد ⚠️
+.فقط مكانهما تبديل مع الرقمني نفس أي "اإلبدالية الخاصية"
+في الناتج إكمال مقابل الناقص المضاف إكمال :2 فكرة 💡
+المعادلة
+Ex
+2
+Complete using the commutative property: a) 54 + ___
+= 15 + 54 b) ___ + 41 = 41 + 32 c) 52 + 17 = 69, then
+17 + 52 = ___
+1. In (a), 54 is on both sides; the missing addend is 15. 2. In (b), 41 is on
+both sides; the missing addend is 32. 3. In (c), both addends (52 and
+17) are already swapped, so the missing number after '=' is the sum:
+69.
+Answer: a) 15 | b) 32 | c) 69
+المضاف نكتب )+( بعد أو قبل كان لو :الفراغ مكان بني للطالب ف ّق ⚠️
+.الناتج نكتب )=( بعد كان ولو ،الناقص
+مخادع عنرص وجود مع جمع بدون التظليل أو التوصيل :3 فكرة 💡
+رشيك بدون
+Ex
+3
+Match the problems that give the same answer without
+calculating: Column A: 40+10, 10+19, 27+5, 16+80, 19+21
+Column B: 10+40, 21+19, 80+16, 5+27
+1. Pair each problem with its swapped partner: 40+10 → 10+40; 27+5
+→ 5+27; 16+80 → 80+16; 19+21 → 21+19. 2. Check 10 + 19: its
+partner 19 + 10 is NOT in Column B, so leave it unmatched.
+Answer: Matches: (40+10 ↔ 10+40), (27+5 ↔ 5+27), (16+80 ↔
+80+16), (19+21 ↔ 21+19). Unmatched: 10+19.
+هناك يكون قد المتبقية؛ أنها لمجرد مسألة أي يوصلوا أال الطالب د ّب ⚠️
+.52 ص 3 مثال في كما رشيك بدون زائد عنرص
+الرقم خانات قلب فخ مع ًرأسي المكافئة المسألة تميزي :4 فكرة 💡Ex 4
+Without adding, circle the vertical problem that gives the
+same answer as (32 + 18): Options: (18 + 32) | (81 +
+23) | (23 + 18) | (32 + 81)
+1. Identify the two addends: 32 and 18. 2. Watch out for reversed digits
+like 23 (instead of 32) and 81 (instead of 18). 3. Circle 18 + 32
+because the exact numbers 32 and 18 are swapped top-to-bottom.
+Answer: 18 + 32 (vertical)
+23 و 32 مثل والعرشات اآلحاد قلب فخ يكرث ،)53 ص( الرأسية المسائل في ⚠️
+.مسموع بصوت ًكام العدد يقرأ أن الطالب من اطلب ؛65 و 56 أو
+رقم + رقمني ومحاذاة التجميع إعادة مع الرأيس الجمع :5 فكرة 💡
+اإلبدال ثم واحد
+Ex
+5
+Find the sum, then write another addition problem that
+shows the commutative property: 75 + 9 ----
+1. Align 9 under 5 (Ones column). 2. Add Ones: 5 + 9 = 14 (write 4,
+carry 1 to Tens). 3. Add Tens: 1 + 7 = 8 → Sum = 84. 4. Swap the
+addends to write the commutative partner: 9 + 75 = 84.
+Answer: Sum = 84; Commutative problem: 9 + 75 = 84
+1 الـ وحمل ،7 الـ تحت وليس 5 الـ تحت 9 الـ وضع :حاجتني عىل هنا ركز ⚠️
+.التجميع إعادة عند العرشات فوق
+Part-Part-( وكل أجزاء نموذج من جمع مسأليت كتابة :6 فكرة 💡
+)Whole
+Ex
+6
+Write two addition problems using the commutative
+property for the number bond: Total = 17, Parts = 12 and
+5.
+1. First addition sentence: Part 1 + Part 2 = Total → 12 + 5 = 17. 2.
+Second addition sentence (swap parts): Part 2 + Part 1 = Total → 5 +
+12 = 17.
+Answer: 12 + 5 = 17 and 5 + 12 = 17
+بني للطالب يربط مربعات؛/دوائر بأشكال 55 ص في موجود التدريب هذا ⚠️
+.اإلبدالية والخاصية والكل الجزء عالقة
+بطريقتني الرياضية الجملة وكتابة الكالمية المسألة :7 فكرة 💡
+التميزي مع
+Ex
+7
+Mohamed has 15 apples, and Ahmed has 36 apples. What
+is the total number of apples they have altogether?
+Write the mathematical sentence in two ways and the
+answer.
+1. Identify the two parts: 15 apples and 36 apples. Keyword: "total /
+altogether" → Addition. 2. First way (Mohamed + Ahmed): 15 + 36 =
+51. Answer: 51 apples. 3. Second way (Ahmed + Mohamed): 36 + 15 = 51.
+Answer: 51 apples.
+Answer: Method 1: 15 + 36 = 51 (51 apples) Method 2: 36 + 15
+= 51 (51 apples)
+57( األول الناتج في طفيف مطبعي خطأ به 52 ص في الكتاب أن إىل أرش ⚠️
+.بابتسامة ذلك عىل الطالب ن ّه !الطريقتني في 51 هو والصحيح ،)51 بدل
+جمع بدون اإلبدالية الخاصية باستخدام المقارنة :8 فكرة 💡
+Ex 8
+Choose the correct answer: 40 + 17 is (greater than / less
+than / equal to) 17 + 40
+1. Compare the addends on both sides: 40 and 17 on the left; 17 and 40
+on the right. 2. Since they are the exact same addends swapped, the
+sums are equal without adding. 3. Choose: equal to.
+Answer: equal to
+للحساب اللجوء دون للدرس الطالب فهم من للتأكد وممتاز رسيع سؤال ⚠️
+.مرة كل في
+
+Prepared by Mr. Ali Ashraf • Page 21
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Equal-Sum Distractors (Same Answer ≠ Commutative Property)
+ويضع ،41 = 16 + 25 :ًمث !ًفع الناتج نفس يساوي مجموعها خيارات الممتحن يضع ،)56 ص و 51 ص مثل( الختيارات أسئلة في !الدرس في فخ أشهر
+الوحيدة اإلجابة وهنا ،"using the commutative property" :يقول السؤال لكن !41 مجموعهم كلهم .)25 + 16( و )15 + 26( و )21 + 20( :الختيارات في
+.82 + 10 = 81 + 11 وليس ،الصحيح اإلبدال هي 45 + 23 = 23 + 45 :56 ص سؤال في وبالمثل .فقط المضافني نفس ب ّلنا ألننا 25 + 16 هي الصحيحة
+⭐ Unmatched Distractors & Reversed-Digit Traps (e.g., 13 vs 31, 56 vs 65)
+تدريب في 9 + 12 أو ،52 ص 3 مثال في 19 + 10 مثل( متطابق رشيك لها ليس مسألة توجد ،)54 ،53 ،52 ص( "Circle in each row" أو "Match" مسائل في
+وال برتكزي الرقمني يقرأوا أن الطالب ن ّه .)vs 81 + 23 32 + 18( أو )vs 31 + 25 25 + 13( أو )vs 65 56( مثل العني لخداع الخانات مقلوبة أرقام أو ،)3
+.المسائل كل بتوصيل يترسعوا
+⭐ Missing Addend vs. Missing Sum in Equations
+ثم كاملة المعادلة يعطي ًوأحيان ،)24 اإلجابة( 36 + ___ = 24 + 36 :الناقص المضاف يطلب ًأحيان :)56 ص( اإلكمال أسئلة في المطلوبني بني للفرق انتبه
+.بدقة بعدها وما قبلها وما )=( عالمة اقرأ .)!52 وليس 69 اإلجابة( ___ = then 17 + 52 ,69 = 17 + 52 :التبديل بعد الناتج يطلب
+⭐ Misaligning 2-Digit + 1-Digit Vertical Addition
+في( 7 الـ تحت 9 الـ ويكتب الطالب يخطئ قد ،)55-54 ص في 6 + 81 أو 4 + 94 أو 9 + 75 مثل( واحد رقم من وعدد رقمني من عدد بني الرأيس الجمع في
+.رضورية الصحيحة المحاذاة لكن الناتج ييغ رّ ال )75 + 9( الرتتيب تبديل أن وتذكريهم ،ًدائم اآلحاد تحت اآلحاد محاذاة يجب !)العرشات
+⭐ Comparison Without Calculating (40 + 17 vs 17 + 40)
+اختالف مع متطابقان المضافني ألن جمع بدون ًفور )equal to( هي اإلجابة ،)is ___ 17 + 40 17 + 40 :57 ص مثل( اإلبدال باستخدام المقارنة أسئلة في
+.فقط الرتتيب
+⭐ Forgetting the Second Mathematical Sentence or Unit Label in Word Problems
+الطالب كتب لو ."Write the mathematical sentence in two ways and the answer" :رصاحة السؤال يطلب ،)57 ،56 ،55 ،52 ص( الكالمية المسائل في
+ينقص Answer الـ بجانب )apples, children, strawberries, flowers, fish, books, balloons( التميزي كتابة نيس ولو ،الدرجة نصف يفقد فقط واحدة طريقة
+.ًأيض
+✏️ Note: In addition, you can swap the addends and the sum stays the same—just make sure they are the EXACT same two numbers, not just any
+numbers with the same sum!
+أماكن في بالضبط الرقمني نفس يعين التبديل :انتبه لكن — "!هو ما زي ثابت يفضل والناتج ،األرقام ب ّل" :معناها الجمع في اإلبدالية الخاصية 💡
+!واحد مجموعهم رقمني أي مش ،مختلفة

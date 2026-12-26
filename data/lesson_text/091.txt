@@ -1,0 +1,315 @@
+Prepared by Mr. Ali Ashraf • Page 18
+UNIT 1 · PLACE VALUE
+Lesson 8
+Book pp. 47–55
+Rounding Rules (Midpoint & Rounding Strategy)
+)2027 المعاصر( ي
+ئ
+الاب ت دا الرا ب ع فالص — ) ة ي نالمكا ةوالق ي م فالمن ت ص ةن ق ط ة ي جتي
+استرا( ب يالت ق ر واعد
+ق
+ :الث امن الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+approximately( ونطقه ≈ الرمز وتقديم ،)Estimate( والتقدير )Exact( الدقيقة القيمة بني الفرق :)47 ص Roller Coaster مثال( اليومية بالحياة التمهيد .1 .1
+.)equals
+العدد موقع وتحديد ،)5( المنتصف إيجاد ،والنهاية البداية تحديد ،األعداد خط رسم :)Midpoint Strategy( المنتصف نقطة باسرتاتيجية البرصي الفهم بناء .2 .2
+.ًتمام المنتصف عىل الوقوع حالة فيها بما
+أن والتأكيد )Circle, look next door, 5 or higher / 4 or less( الكتاب قافية تطبيق :)Place Value Strategy( المكانية القيمة باسرتاتيجية الرسعة إتقان .3 .3
+.ينقصه وال هو كما الرقم يبقي لألسفل التقريب
+مثل المنتصف عند أنها توهمك اليت واألعداد ،)13,999,999 و 999,999( 9 الرقم مع المتتايل الرتحيل ح الت :)Error Alerts( الذهنية الفخاخ معالجة .4 .4
+.700,500
+/أكرب تكوين أو الصيغ وتحويل ،معطى لناتج يقرب عدد وأصغر أكرب إيجاد ،ًعكسي إليها المق َّرب المزنلة تحديد :الوحدة بتقييم والربط العليا التفكري مهارات .5 .5
+.التقريب قبل )الصفر وجود مع( عدد أصغر
+Rule & Core Focus
+Rounding Rule: Circle the digit in the target place value, then look next door (underline the digit to its right). If it is 5 or higher,
+add 1 to the circled digit (regroup if it is 9). If it is 4 or less, let the circled digit rest. Change all digits to the right of the
+rounding place to zero. On a number line, numbers at or above the midpoint round up; numbers below the midpoint round down.
+لفهم األعداد خط عىل المنتصف نقطة اسرتاتيجية )1( :متكاملتني اسرتاتيجيتني عىل تعتمد للتقريب الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+النتباه مع( 1 نزيد فأكرث 5 كانت إذا اليمني؛ عىل جارتها إىل وانظر ،المطلوبة المزنلة حول دائرة ضع :المكانية القيمة اسرتاتيجية )2(و ،والبعد القرب
+.ًأصفار يصبح اليمني عىل ما وكل ،هو كما الرقم يظل فأقل 4 كانت وإذا ،)9 الرقم كان إذا التسمية إلعادة
+📐 Number Line Jump Strategyاألعداد خط عىل القفز
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+5+
+Start at 3 → Jump 5 Right (+) → Land on 8
+Key Words & Classroom Terms
+Estimate — )الفعلية القيمة من قريبة قيمة إيجاد( التقدير
+وال Approximately أو About مثل كلمات نرى عندما نستخدمه أننا للطالب ّح
+و
+.ًدقيق ًرقم نحتاج
+Round / Approximately equals (≈) — إىل يق ّب / التقريب
+باإلنجلزيية نطقه عىل د ّبهم .)ًتقريب يساوي( "approximately equals" ≈ الرمز ُقرأ
+.مسألة كل قراءة عند
+Midpoint — المنتصف نقطة
+األعداد خط عىل مضاعفني بني ًتمام المسافة منتصف في تقع اليت النقطة
+.)التقريب مزنلة تيل اليت الخانة في 5 بالرقم تبدأ ًدائم(
+Round up — لألعىل التقريب
+الخانة عىل 1 نزيد أي )9 ,8 ,7 ,6 ,5( فأكرث 5 المجاور الرقم يكون عندما نستخدمه
+.المطلوبة
+Round down — لألسفل التقريب
+Let it( هو كما يظل الرقم أن يعين بل !1 طرح يعين ال "Round down" :بشدة نبه
+.ًأصفار تصبح يمينه عىل واألرقام )rest
+Regroup — الرتحيل / التسمية إعادة
+عىل اليت للخانة 1 ونر ّل 0 فنكتب ،10 فيصبح لألعىل 9 الرقم تقريب عند تحدث
+.يساره
+
+Prepared by Mr. Ali Ashraf • Page 19
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ "Look at this roller coaster: it is exactly 2,181 meters long. If your
+friend asks, 'About how long is it?', do you need the exact number? No!
+We can estimate by rounding. We write 2,181 ≈ 2,000, and we read this
+symbol as 'approximately equals'."
+بالحياة الدرس لربط )47 ص( الكتاب في األفعواني القطار بقصة ابدأ 🎯
+.≈ رمز وتقديم اليومية
+🗣️ "Strategy 1 is the Midpoint Strategy. To round 2,181 to the nearest
+thousand, ask yourself: which two thousands is 2,181 between? 2,000 and
+3,000! What is halfway in the middle? 2,500 — that is our midpoint.
+Where does 2,181 sit? Below 2,500! So it is closer to 2,000."
+نقطة اسرتاتيجية لتوضيح السبورة عىل ًرأسي أعداد خط ارسم 🎯
+.ًأو )Midpoint Strategy( المنتصف
+🗣️ "Strategy 2 is the Place Value Strategy. Repeat our rhyme after
+me: 'Circle the digit, look next door. 5 or higher? Add one more. 4 or
+less? Let it rest!' And don't forget: all digits to the right become
+zeroes!"
+معك يردد الفصل واجعل المكانية القيمة اسرتاتيجية إىل اآلن انتقل 🎯
+.الكتاب من الشهرية القافية
+🗣️ "Watch out for the 9-trap! Look at 999,999 rounded to the nearest
+Ten Thousand. Circle the 9 in Ten Thousands, look next door: 9 is 5 or
+higher, so add 1! 9 + 1 = 10. Can we squeeze 10 in one place? No! Write 0
+and regroup 1 to the Hundred Thousands: 9 + 1 = 10 again! So 999,999
+rounds all the way to 1,000,000!"
+عىل مختلف بلون واكتبه )Error Alert( 9 الرقم فخ عند توقف 🎯
+.السبورة
+🗣️ "Challenge question: What is the least whole number that rounds to
+300,000? Remember, the midpoint 250,000 rounds UP to 300,000! And
+what is the greatest? 349,999 — because one more (350,000) would jump
+to 400,000!"
+التجاه في المنتصف قاعدة لتثبيت عدد وأصغر أكرب بتحدي اختم 🎯
+.العكيس
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Midpoint Strategy (Number Line)
+)األعداد خط( المنتصف نقطة اسرتاتيجية
+."Draw the number line, label the midpoint" أو "Use the midpoint strategy" :ًرصاح السؤال يطلب وعندما ،الفهم لبناء الدرس رشح بداية في نستخدمها؟ إمىت
+1. Identify the target place value and find the two benchmark
+multiples (lower benchmark and upper benchmark) that the number
+lies between. 2. Draw a vertical or horizontal number line with the
+lower benchmark at the bottom/left and the upper benchmark at
+the top/right. 3. Find and label the exact midpoint halfway between
+the two benchmarks (e.g., ends in 5 in the next place to the right).
+4. Plot the given number on the number line relative to the
+midpoint. 5. If the number is below the midpoint, round down to the
+lower benchmark; if it is at or above the midpoint, round up to the
+upper benchmark. Write the result using ≈.
+أو لألعىل نق ّب ولماذا التقريب لمعىن البرصي الفهم لرتسيخ ُستخدم
+بني 2,181 ًمث( المطلوبة للمزنلة متتاليني مضاعفني بني العدد نضع .لألسفل
+المنتصف تحت 2,181 أن وبما ،)2,500( المنتصف نقطة نحدد ،)3,000 و 2,000
+المنتصف عند ًتمام العدد وقع وإذا .2,000 ≈ الناتج يكون ،2,000 لـ وأقرب
+.)300,000( لألعىل ًدائم نرفعه ،)ألف مائة ألقرب 250,000 مثل(
+⚡ Place Value Strategy (Circle & Look Next Door)
+)والجار الدائرة( المكانية القيمة اسرتاتيجية
+.متعدد من الختيار وأسئلة ،9 الرقم مع التسمية إعادة وح الت ،)والمليارات الماليني( الكبرية األعداد ،الرسيع للتقريب نستخدمها؟ إمىت
+1. If the number is in word or expanded form, convert it to standard
+form first. 2. Find the digit in the requested rounding place and
+CIRCLE it. 3. UNDERLINE the digit immediately to its right ("look
+next door"). 4. Apply the rule: - If the underlined digit is 5 or
+greater (5, 6, 7, 8, 9) → Round UP: add 1 to the circled digit
+(regroup to the left if the circled digit is 9). - If the underlined
+digit is 4 or less (0, 1, 2, 3, 4) → Round DOWN ("let it rest"): keep
+the circled digit unchanged. 5. Replace all digits to the right of the
+circled digit with zeros (0). Keep all digits to the left unchanged
+(unless regrouped from a 9).
+الماليني( الكبرية لألعداد المتحانات في ًاستخدام واألكرث األرسع الطريقة
+عىل الذي الرقم تحت ًوخط ،المطلوبة المزنلة رقم حول دائرة نضع .)والمليارات
+ُعيد 9 كان ولو( بدائرة المحاط الرقم عىل 1 نزيد فأكرث 5 لو :مبارشة يمينه
+الرقم يظل فأقل 4 ولو ،)1,000,000 ← 999,999 مثل التالية للخانة التسمية
+.أصفار إىل اليمني عىل األرقام كل ُح ّل ثم ،هو كما
+
+Prepared by Mr. Ali Ashraf • Page 20
+⚡ Reverse Rounding Strategy (Find the Place or Original Range)
+)األصيل العدد إيجاد أو المزنلة تحديد( العكيس التقريب
+.)عدد وأصغر أكرب( التحدي وأسئلة ،"..إىل يقرب الذي العدد اخرت" ،"المزنلة أكمل" أسئلة في نستخدمها؟ إمىت
+Case A — Identify the rounding place (e.g., 25,638 ≈ 26,000): 1.
+Compare the original number and the rounded number from left to
+right. 2. Find the LAST non-zero digit (or the rightmost digit where
+rounding/change occurred before the trailing zeros begin). 3. That
+digit's place value is the rounding place (here, the 6 in Thousands
+place). Case B — Find numbers that round to a target T at place P
+(e.g., 300,000 at Hundred Thousands): 1. Least whole number = T −
+(half of 1 unit of place P) → e.g., 300,000 − 50,000 = 250,000. 2.
+Greatest whole number = T + (half of 1 unit of place P − 1) → e.g.,
+300,000 + 49,999 = 349,999.
+أو "العدد؟ إليها ُّب اليت المزنلة هي ما" :مثل العليا التفكري أسئلة لحل
+إىل يقرب صحيح عدد وأصغر أكرب ما" أو "312,000 إىل تقرب أعداد 5 اكتب"
+،المزنلة لمعرفة لصفر تتحول لم خانة آخر عن يبحث أن الطالب نع ّم ."؟300,000
+.واألقىص األدنى الحد إليجاد المزنلة نصف قاعدة يستخدم أو
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+ص — )لألسفل تقريب( المنتصف نقطة اسرتاتيجية :1 الفكرة 💡
+47
+Ex
+1
+Round 2,181 to the nearest thousand using the midpoint
+strategy.
+1. 2,181 is between 2,000 and 3,000. 2. The midpoint is 2,500. 3. 2,181 <
+2,500, so it is closer to 2,000. 4. 2,181 ≈ 2,000.
+Answer: 2,000 meters
+2,181 أن ًبرصي الطالب ليالحظ الكتاب في كما ًرأسي األعداد خط ارسم ⚠️
+.2,500 أسفل
+48 ص — )لألعىل تقريب( المنتصف نقطة اسرتاتيجية :2 الفكرة 💡
+1b مثال
+Ex
+2
+Use the midpoint strategy to round 9,360 to the nearest
+100.
+1. 9,360 is between 9,300 and 9,400. 2. The midpoint is 9,350. 3. 9,360 >
+9,350, so it is closer to 9,400. 4. 9,360 ≈ 9,400.
+Answer: 9,400
+عىل الحفاظ مع المئات لخانة والنهاية البداية استخراج عىل الطالب د ّب ⚠️
+.)400 و 300 وليس 9,400 و 9,300( األلوف خانة
+س 50 ص — )5 =( ًتمام المنتصف نقطة عىل الوقوع :3 الفكرة 💡
+10a
+Ex
+3
+Draw the number line, label the midpoint, and round
+250,000 to the nearest Hundred Thousand.
+1. 250,000 is between 200,000 and 300,000. 2. The midpoint is
+250,000. 3. Since 250,000 is right on the midpoint (digit to the right is
+5), round UP. 4. 250,000 ≈ 300,000.
+Answer: 300,000
+Add one → 5 = 5( لألعىل تتجه ًدائم المنتصف نقطة :القاعدة أكد ⚠️
+.)more
+50 ص — األعداد خط منتصف في الخادعة 500 الـ فخ :4 الفكرة 💡
+10b س
+Ex
+4
+Round 700,500 to the nearest Hundred Thousand using
+the midpoint strategy.
+1. 700,500 is between 700,000 and 800,000. 2. The midpoint is 750,000
+(not 700,500!). 3. Since 700,500 < 750,000 (the Ten Thousands digit is
+0 < 5), it rounds DOWN. 4. 700,500 ≈ 700,000.
+Answer: 700,000
+عرشة هي بها نحكم اليت الخانة ؛500 رؤية عند يترسعوا أال الطالب نبه ⚠️
+!المئات وليس )0( اآلالف
+51 ص — )كبرية أعداد( 1 طرح بدون لألسفل التقريب :5 الفكرة 💡
+1.4 س 52 ص و 8 س
+Ex
+5
+Round 34,089 to the nearest Ten Thousand.
+1. Circle 3 (Ten Thousands place). 2. Underline 4 (Thousands place,
+next door). 3. 4 < 5, so let 3 rest (keep it 3). 4. Change all digits to the
+right to 0 → 30,000.
+Answer: 30,000
+،الرشقية ،سويف بين( المحافظات امتحانات في يتكرر سؤال أكرث هذا ⚠️
+!20,000 أو 34,000 اختيار من احذر ؛)القاهرة
+2c مثال 48 ص — 9 الـ ترحيل مع المليارات تقريب :6 الفكرة 💡
+Ex 6
+Use the place value strategy to round 3,697,852,721 to
+the nearest Ten Million.
+1. Circle 9 (Ten Millions place). 2. Underline 7 (Millions place). 3. 7 ≥
+5, so add 1 to 9 → 10; write 0 and regroup 1 to Hundred Millions (6 + 1
+= 7). 4. Replace digits to the right with zeros → 3,700,000,000.
+Answer: 3,700,000,000
+أثناء ينساها وال هي كما )3( المليار خانة عىل يحافظ الطالب أن تأكد ⚠️
+.9 الـ ترحيل
+
+Prepared by Mr. Ali Ashraf • Page 21
+48 ص — خانات عدة عرب 9 للـ متتالية ترحيل سلسلة :7 الفكرة 💡
+2f مثال
+Ex
+7
+Round 13,999,999 to the nearest Hundred.
+1. Circle 9 (Hundreds place). 2. Underline 9 (Tens place). 3. 9 ≥ 5 →
+add 1 to Hundreds 9 → 10, regrouping ripples left through Thousands,
+Ten Thousands, Hundred Thousands, up to Millions (3 + 1 = 4). 4. Result:
+14,000,000.
+Answer: 14,000,000
+بعدها ليل وتر ّل 10 فتصبح 1 تزيد 9 كل :الدومينو بلعبة للطالب شبهها ⚠️
+.4 فتصبح 3 للـ تصل حىت
+2 س 51 ص — )المزنلة اسم تحديد( العكيس التقريب :8 الفكرة 💡Ex 8
+25,638 ≈ 26,000 (rounding to the nearest ______).
+1. Compare 25,638 and 26,000. 2. The trailing zeros start after the
+Thousands place (where 5 changed to 6). 3. Therefore, it was rounded
+to the nearest Thousand.
+Answer: Thousand
+األصفار قبل ثبتت أو تغريت صفرية غري خانة آلخر ننظر أننا فهمهم من تأكد ⚠️
+.)Hundred المئات تكون 6,400 ≈ 6,438 وفي( الجديدة
+51 ص — )MCQ( معطى لناتج يقرب الذي العدد تحديد :9 الفكرة 💡
+11 س
+Ex
+9
+Which answer could be rounded to 120,000 when rounded
+to the nearest Ten Thousand? (A. 125,678 | B. 116,034 |
+C. 112,625 | D. 20,789)
+1. Test each choice to nearest Ten Thousand: - A. 125,678 → 130,000 -
+B. 116,034 → 120,000 (circled 1, next door 6 ≥ 5 → 2) - C. 112,625 →
+110,000 - D. 20,789 → 20,000 2. Correct answer: B. 116,034.
+Answer: B. 116,034
+و 115,000 بني عدد عن نبحث :برسعة اختيار كل اختبار عىل الطالب د ّب ⚠️
+.124,999
+— 300,000 لـ يقرب صحيح عدد وأصغر أكرب تحدي :10 الفكرة 💡
+12 س 50 ص
+Ex
+10
+Challenge: What is the greatest whole number that
+rounds to 300,000? What is the least?
+1. Assuming rounding to the highest place (Hundred Thousands): 2.
+Least whole number that rounds up to 300,000 is the midpoint between
+200,000 and 300,000 → 250,000. 3. Greatest whole number that
+rounds down to 300,000 is one less than the next midpoint (350,000)
+→ 349,999.
+Answer: Greatest: 349,999 | Least: 250,000
+النطاق أن ّح
+و ؛"312,000 إىل تقرب أعداد 5 اكتب" )11( بسؤال اربطها ⚠️
+.312,499 إىل 311,500 من )11( في
+عدد أصغر/أكرب تكوين( الخطوات متعددة مسألة :11 الفكرة 💡
+4.2 س 53 ص — )التقريب ثم بالصفر
+Ex
+11
+Use the digits 7, 4, 2, 0, 3, 5, 6, 8 to make the greatest
+number and smallest number you can, then round each to
+the nearest Million.
+1. Greatest number (digits descending): 87,654,320. - Nearest Million:
+circle 7, next door 6 ≥ 5 → 88,000,000. 2. Smallest number (smallest
+non-zero digit first, then 0, then ascending): 20,345,678. - Nearest
+Million: circle 0, next door 3 < 5 → 20,000,000.
+Answer: Greatest: 87,654,320 ≈ 88,000,000 | Smallest:
+20,345,678 ≈ 20,000,000
+في الصفر وضع عدم عىل ر ّز !األوىل الوحدة تقييم من ًجد مهم سؤال ⚠️
+.عدد أصغر تكوين عند اليسار من خانة أول
+
+Prepared by Mr. Ali Ashraf • Page 22
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ "Round Down" Does NOT Mean Subtract 1 (e.g., 34,089 to nearest Ten Thousand)
+أو 20,000 يكتبون ،آالف عرشة ألقرب 34,089 في ًمث !بدائرة المحاط الرقم من 1 طرح يعين "لألسفل التقريب" أن يظنوا أن الطالب أخطاء أشهر من
+.30,000 ← ًأصفار يصبح يمينه عىل وما )let it rest( هو كما يظل 3 الرقم :الصواب .34,000
+⭐ Domino / Chain Regrouping with 9s ("Error Alert": 999,999 and 13,999,999)
+تستمر وقد ،اليسار عىل اليت للخانة 1 ونر ّل 0 نضع بل !الخانة داخل 10 نكتب ال ،فأكرث 5 يمينه عىل الذي والرقم 9 هو بدائرة المحاط الرقم يكون عندما
+.)14,000,000 ← مائة ألقرب( 13,999,999 و )1,000,000 ← آالف عرشة ألقرب( 999,999 في كما خانات عدة عرب الرتحيل سلسلة
+⭐ Exact Midpoint (= 5) vs. Misleading 5s (250,000 vs. 700,500 to nearest Hundred Thousand)ً
+دائم المنتصف نقطة :الثابتة القاعدة .)مليون ألقرب 7,556,462 أو ،ألف مائة ألقرب 250,000 مثل( ًتمام المنتصف نقطة يساوي اليمني عىل 5 الرقم
+المنتصف تحت تقع لذا )!5 وليس( 0 يمينها وعىل 7 هي المطلوبة فالخانة ،ألف مائة ألقرب 700,500 في أما .)Add one more → 5 = 5( لألعىل ُقرب
+!500 بوجود الطالب ينخدع أال انتبه — 700,000 إىل وتقرب 750,000
+⭐ Identifying the Rounding Place When the Circled Digit Didn't Change (6,438 ≈ 6,400)ً
+جرب ًصفر تصبح لم خانة آخر نحدد :الصواب !تتغري لم 4 الـ أن ينىس أو "عرشة ألقرب" ويقول لألصفار فقط الطالب ينظر ،6,400 ≈ 6,438 :مثل سؤال في
+ينتهي األصيل الرقم كان إذا أما .)Hundred( مائة ألقرب ← ًأصفار بعدها ما وأصبح هي كما 4 الـ ظلت ،5 من أقل )3( العرشات رقم أن وبما ،)4 = المئات(
+.للسياق ننتبه ،)9,360 مثل( ًأص بصفر
+⭐ Greatest & Least Whole Number Rounding to 300,000 (Challenge Q12)
+مئات( صفرية غري مزنلة أكرب به ُقصد ،المزنلة السؤال يحدد ال عندما ،"؟300,000 إىل يقرب صحيح عدد وأصغر أكرب ما" :)50 صفحة( التحدي سؤال في
+.)!400,000 إىل تقرب 350,000 ألن 350,000 وليس( 349,999 هو واألكرب ،250,000 المنتصف نقطة هو األصغر :)األلوف
+⭐ Multi-Step Exam Trap: Form Greatest/Smallest Number (with 0) or Standard Form FIRST, Then Round
+:الفخ .مليون ألقرب تقريبهما ثم )الصفر منها( معطاة أرقام من عدد وأصغر عدد أكرب تكوين يطلب :)4.2 سؤال 53 صفحة( األوىل الوحدة تقييم أسئلة في
+تحويل وكذلك .)20,000,000( التقريب ثم )20,345,678( الصفر ثم ًأو صفري غري رقم أصغر وضع يجب !عدد أصغر تكوين عند اليسار عىل الصفر وضع
+.التقريب قبل القياسية إىل الممتدة أو اللفظية الصيغة
+✏️ Note: Circle the target, look next door: 5 or more adds 1 (watch out for 9s regrouping!), 4 or less lets it rest (never subtract 1!), and every
+digit to the right turns to zero.
+وتذ ّر ،)خط وتحته يمينها عىل الذي( "ال ُق ِّرر الجار"و )دائرة عليها نضع اليت( "التقريب مزنلة" بني للطالب ف ّق :أخطاء دون الدرس هذا لتدريس رس أهم 💡
+قبل عدد أصغر تكوين عند )3( ،لليسار 1 ير ّل الزيادة عند 9 الرقم )2( ،ينقصه وال هو كما الرقم يبقي لألسفل التقريب )1( :المتحان في الفخاخ ثالثي ًدائم
+!ًأبد بالصفر نبدأ ال التقريب

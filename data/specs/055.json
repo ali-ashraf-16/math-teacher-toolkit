@@ -1,0 +1,62 @@
+{
+ "lesson_title_en": "Vertical Addition & Subtraction: Missing Digits & Word Problems",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Add 14 + 538 using the vertical method. Align the digits correctly by their place value.",
+   "answer_en": "552",
+   "caption_ar": "الخانات لازم تترص صح من اليمين! الآحاد تحت الآحاد والعشرات تحت العشرات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 538,
+     "b": 14,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Subtract 800 - 36 using vertical subtraction with borrowing across zero.",
+   "answer_en": "764",
+   "caption_ar": "الصفر معندوش؟ نخبط على المئات! الـ 800 هتبقى 7 مئات، و9 عشرات، و10 آحاد.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 800,
+     "b": 36,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "A school has 960 students. If 6 students are absent, how many students attended?",
+   "answer_en": "954 students",
+   "caption_ar": "كلمة 'absent' بتعرفنا إننا هنطرح الجزء الغايب من الكل عشان نجيب الحاضرين.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Absent",
+       "value": 6
+      },
+      {
+       "label": "Attended",
+       "value": null
+      }
+     ],
+     "total": 960,
+     "total_label": "Total Students"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A bakery made 400 cupcakes. They sold 25 of them. How many cupcakes are left?",
+  "answer_en": "375 cupcakes (400 - 25 = 375)"
+ },
+ "teacher_tip_ar": "علم ولادك قصة 'خبط على الجار' للتدريب على الاستلاف عبر الأصفار، وخليهم يكتبوا الحروف فوق الأعمدة عشان المحاذاة تثبت في دماغهم.",
+ "misconception_ar": "الطلبة بيطرحوا الصغير من الكبير بالعكس لما يستسهلوا (زي 0 - 6 يكتبوها 6). فكرهم: 'لو فوق أصغر، لازم نستلف فورًا!'"
+}

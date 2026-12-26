@@ -1,0 +1,231 @@
+Prepared by Mr. Ali Ashraf • Page 83
+CHAPTER 8 · DIVISION WITH REMAINDERS
+Lessons 1 & 2
+Book pp. 188–197
+Division with a Remainder & Checking the Answer
+)Division with a Remainder & Checking the Answer( ةالإ ج اب ةصح من ق
+لت حق
+وا ي
+ق
+ب با ةالق سم
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+Dividend, Divisor,( األربعة القسمة جملة أركان وتسمية ،المتساوي والتوزيع بالرسم الباقي مفهوم تعريف :)تفاحة 14 الـ قصة( الملموس التمهيد .1 .1
+. R < Divisor قاعدة مع )Quotient, Remainder
+إليجاد طرحه ثم ،عليه المقسوم جدول في المقسوم من أصغر رضب ناتج أكرب إيجاد عىل الطالب تدريب :)Times Table( الرضب لجدول الرسم من النتقال .2 .2
+.الباقي
+.ًذهني بالطرح الرضب لربط R = Dividend - (Divisor × Quotient) عىل رسيع تدريب :الناتج بمعلومية فقط الباقي إيجاد .3 .3
+صغر رغم حسابي خطأ أو ،عليه المقسوم من أكرب باقي( الفخاخ وكشف ًمع الرشطني تعليم :)Checking( األخطاء واكتشاف القسمة صحة من التحقق .4 .4
+.)الباقي
+وحل ) R = 0 ( الصفر حالة مع (D × Q) + R = Dividend التحقق معادلة تطبيق :)الناقص عليه المقسوم أو المقسوم إيجاد( العكسية المسائل .5 .5
+.الختيارات أسئلة
+Rule & Core Focus
+1. Division with a remainder: Find the largest product in the Divisor's Times Table smaller than the Dividend, then Remainder =
+Dividend - Largest Product. 2. Golden Check Rule (Both conditions must hold): (a) Remainder < Divisor (b) (Divisor × Quotient) +
+Remainder = Dividend
+مضاعف أكرب( عليه المقسوم رضب جدول باستخدام والباقي القسمة ناتج إيجاد :أساسيتني فكرتني عىل الدرسني تركزي :مسرت يا إيه عىل نركز 🎯
+(× عليه المقسوم وأن ،عليه المقسوم من أصغر الباقي يكون أن :يتجزآن ال برشطني الرياضية الجملة صحة من التحقق ثم ،)المقسوم من أصغر
+.الناتج) + المقسوم = الباقي
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+Key Words & Classroom Terms
+Dividend — )لألشياء الكيل العدد( المقسوم
+.÷ عالمة قبل وبييجي المسألة في رقم أكرب ًدايم ده إن أكد
+Divisor — )المتساوية المجموعات عدد( عليه المقسوم
+.جواه بندور اليل الرضب جدول صاحب ده
+Quotient — )مجموعة كل نصيب( القسمة خارج
+.= عالمة بعد بنكتبه اليل الناتج
+Remainder (R) — )للتوزيع يكفي وال المتبقي الجزء( الباقي
+.عليه المقسوم من أصغر يكون ًدايم والزم ،R بحرف بنخترصه
+Division Sentence — الرياضية القسمة جملة
+.divided by 3 equals 4 remainder 2 14 :ُقرأ
+Checking the Answer — اإلجابة صحة من التحقق
+.R = Dividend + )Divisor × Quotient( ثم R < Divisor :بخطوتني يتم
+
+Prepared by Mr. Ali Ashraf • Page 84
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Suppose we have 14 apples and we share them equally among 3
+children. Each child gets 4 apples, and 2 apples are left over! We cannot
+share 2 apples equally among 3 children.
+،السبورة عىل دوائر 3 وارسم أطفال 3 عىل تفاحة 14 الـ بقصة ابدأ 🎯
+.2 يتبقى ما لحد بالتساوي ووزع
+🗣️ We write this as a Division Sentence: 14 ÷ 3 = 4 remainder 2. Here,
+14 is the Dividend, 3 is the Divisor, 4 is the Quotient, and 2 is the
+Remainder. Read it with me: '14 divided by 3 equals 4 remainder 2.'
+.اإلنجلزيي باسمه رقم كل عىل وشاور كبري بخط القسمة جملة اكتب 🎯
+🗣️ Golden Rule: The remainder MUST always be smaller than the
+divisor! Why? Because if 3 apples were left, each child could get 1 more
+apple!
+طفل كل ندي نقدر عشان أل؟ ليه ؟4 أو 3 يكون الباقي ينفع :اسألهم 🎯
+.باألحمر القاعدة واكتب !زيادة تفاحة
+🗣️ To divide without drawing, use the Divisor's Times Table! For 23 ÷ 3,
+look at the 3 Times Table. What is the largest product smaller than 23?
+It is 21 (3 × 7 = 21). So the quotient is 7, and Remainder = 23 - 21 = 2.
+الطرح خطوة واكتب ، 23 ÷ 3 مثال عىل الرضب جدول طريقة اعرض 🎯
+.واضحة
+🗣️ How do we check our answer? Two steps! Step 1: Is Remainder <
+Divisor? Step 2: Does (Divisor × Quotient) + Remainder = Dividend?
+Both must be true!
+مع يتحققوا الزم برشطني "بول يس تحقيق" كـ بالرضب القسمة اربط 🎯
+.بعض
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Equal Sharing / Visual Grouping Model
+)للمقدمة( بالرسم المتساوي التوزيع طريقة
+.)3 ÷ 14 مثل( صغرية أرقام مع الصفر من المفهوم لتوضيح الدرس تمهيد في نستخدمها؟ إمىت
+1. Draw circles for the Divisor (number of groups). 2. Share the
+Dividend (total objects) one by one equally into each group. 3. Stop
+when the remaining objects are fewer than the number of groups. 4.
+Count objects in one group (Quotient) and objects left outside
+(Remainder).
+إيه يعين يفهم الولد عشان السبورة عىل دقايق 5 أول في بيها بنبدأ ديً
+دايم الباقي ليه بعينه ويعرف ،األرقام في يدخل ما قبل )Remainder( "باقي"
+.)Divisor( عليه المقسوم من أصغر
+⚡ Times Table Lookup Method
+)والباقي القسمة ناتج إيجاد( الرضب جدول طريقة
+.)5 ÷ 24 أو 3 ÷ 23 مثل( المبارشة القسمة مسائل حل عند نستخدمها؟ إمىت
+1. Look at the Divisor's Times Table. 2. Find the largest product that
+is smaller than (or equal to) the Dividend. 3. The factor multiplied
+by the Divisor is the Quotient. 4. Subtract: Remainder = Dividend -
+Largest Product. 5. Verify that Remainder < Divisor.
+من أقل رقم أكرب إيه ،عليه المقسوم رضب جدول في :الطالب بنسأل
+المقسوم بني والفرق ،)Quotient( الناتج هو رضبناه اليل الرقم المقسوم؟
+.)Remainder( الباقي هو الرضب وناتج
+⚡ Direct Remainder Method (Given Quotient)الناتج بمعلومية فقط الباقي إيجاد طريقة
+.بالفعل مكتوب الناتج يكون لما "Find the remainder" أسئلة في نستخدمها؟ إمىت
+1. Multiply Divisor × Quotient. 2. Subtract the product from the
+Dividend: Remainder = Dividend - (Divisor × Quotient).
+:)___ R 2 = 6 ÷ 13 زي( بس الباقي وتطلب جاهز الناتج تديك المسألة لما
+- 13( المقسوم من واطرحهم )12 = 2 × 6( الناتج في عليه المقسوم ارضب
+.)1 = 12
+⚡ Two-Condition Inverse Check Method
+)Checking the Answer( الرشطني ذات التحقق طريقة
+.قسمة مسألة أي حل بعد أو "Correct the mistakes" أو "Check the answer" أسئلة في نستخدمها؟ إمىت
+1. Condition 1: Check if Remainder < Divisor. (If R >= Divisor, the
+answer is automatically WRONG). 2. Condition 2: Compute (Divisor
+× Quotient) + Remainder. 3. Check if the result equals the
+Dividend. Both conditions must be true!
+المقسوم يساوي أو من أكرب الباقي لو !بعض مع يتحققوا الرشطني الزم
+الباقي ولو !الرقم نفس طلعوا والجمع الرضب لو حىت غلط المسألة ،عليه
+برضه ،المقسوم بيساوي مش (Divisor × Quotient) + R ناتج بس أصغر
+.غلط
+
+Prepared by Mr. Ali Ashraf • Page 85
+⚡ Reverse / Missing-Number Method
+)العكسية العملية( الناقص العدد إيجاد طريقة
+.Quiz الـ وأسئلة "Complete to make a correct mathematical sentence" أسئلة في نستخدمها؟ إمىت
+- Missing Dividend (___ ÷ D = Q R r): Dividend = (Divisor ×
+Quotient) + Remainder. - Missing Divisor (Dividend ÷ ___ = Q R
+r): 1. Subtract the Remainder from the Dividend: Dividend -
+Remainder. 2. Divide the result by the Quotient: Divisor = (Dividend
+- Remainder) ÷ Quotient.
+في عليه المقسوم ارضب :)ناقص المقسوم( األول في الفايض المربع لو
+من الباقي اطرح :عليه المقسوم هو الفايض المربع لو .الباقي واجمع الناتج
+.الناتج عىل اقسم وبعدين ،األول المقسوم
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+األسايس بالمفهوم القسمة جملة أركان تسمية 💡
+Ex 1
+Share 14 apples equally among 3 children. Write the
+division sentence and name each part.
+14 ÷ 3 = 4 remainder 2. Dividend = 14, Divisor = 3, Quotient = 4,
+Remainder = 2. Check: 2 < 3 (valid).
+Answer: Quotient = 4, Remainder = 2 (4 R 2)
+divided by 3 equals 4 14" :باإلنجلزيي القراءة يرددوا الطالب لخ يّ ⚠️
+."remainder 2
+الرضب بجدول والباقي الناتج إيجاد 💡
+Ex 2
+Calculate: 23 ÷ 3 = ___ remainder ___
+1. In the 3 Times Table, largest product < 23 is 3 × 7 = 21. 2. Quotient
+= 7. 3. Remainder = 23 - 21 = 2.
+Answer: 7 remainder 2 (7 R 2)
+.23 من أكرب ألنها )8 × 3( 24 يختاروش ما نبههم ⚠️
+الناتج بمعلومية فقط الباقي إيجاد 💡
+Ex 3
+Find the remainder: 36 ÷ 8 = 4 R ___
+1. Multiply Divisor × Quotient: 8 × 4 = 32. 2. Subtract from Dividend:
+36 - 32 = 4.
+Answer: R = 4
+.التحقق درس نبدأ ما قبل والباقي الرضب بني العالقة يثبت تدريب أرسع ده ⚠️
+عليه المقسوم => الباقي لكن صح الحساب :األول التحقق فخ 💡
+Ex 4
+Check and correct: 15 ÷ 2 = 5 remainder 5 (and compare
+with 72 ÷ 9 = 7 remainder 9)
+1. Arithmetic check: (2 × 5) + 5 = 15 (matches dividend!). 2.
+Remainder check: 5 > 2 (FAILS! Remainder is bigger than Divisor). 3.
+Correct answer: 15 ÷ 2 = 7 remainder 1. (For 72 ÷ 9 = 7 R 9, R =
+Divisor fails -> 8 R 0).
+Answer: Incorrect! Correction: 15 ÷ 2 = 7 R 1 (and 72 ÷ 9 = 8 R
+0)
+R <( األول الرشط عىل يبص يتعود الطالب الزم !الحصة في مثال أهم ده ⚠️
+.يرضب ما قبل )Divisor
+غلط الحساب لكن أصغر الباقي :الثاني التحقق فخ 💡
+Ex 5
+Check and correct: 27 ÷ 6 = 3 remainder 2
+1. Remainder check: 2 < 6 (passes). 2. Arithmetic check: (6 × 3) + 2 =
+18 + 2 = 20 ≠ 27 (FAILS!). 3. Correct answer: 6 × 4 = 24, 27 - 24 = 3
+-> 4 remainder 3.
+Answer: Incorrect! Correction: 27 ÷ 6 = 4 remainder 3
+(Divisor × يكملوا الزم صغري؛ شكله الباقي إن يكتفوش ما علمهم ⚠️
+.Quotient) + Rً
+كام التحقق كتابة ثم المسألة حل 💡
+Ex 6
+Find the quotient and remainder, then check: 47 ÷ 7 =
+___
+1. 7 × 6 = 42 < 47; 47 - 42 = 5 -> 6 R 5. 2. Check: 5 < 7, and (7 × 6) + 5
+= 42 + 5 = 47.
+Answer: 6 remainder 5; Check: (7 × 6) + 5 = 47
+. (7 × 6) + 5 = 42 + 5 = 47 :منظم Check الـ سطر كتابة عىل دربهم ⚠️
+)عكسية مسألة( الناقص المقسوم إيجاد 💡
+Ex 7
+Complete: ___ ÷ 6 = 7 remainder 2
+Dividend = (Divisor × Quotient) + Remainder = (6 × 7) + 2 = 42 + 2 =
+44.
+Answer: 44
+= الـ جنب اليل بنرضب ،األول في اليل الكبري الرقم نرجع عشان :قولهم ⚠️
+.الباقي ونزود بعض في
+صفر باقي مع ناقص مقسوم :خاصة حالة 💡
+Ex 8
+Complete: ___ ÷ 3 = 6 remainder 0
+Dividend = (3 × 6) + 0 = 18 + 0 = 18.
+Answer: 18
+القانون بنفس والحل ،باقي مفيش إن معناها Remainder 0 إن وضح ⚠️
+.ًجد عادي
+
+Prepared by Mr. Ali Ashraf • Page 86
+)Quiz( الناقص عليه المقسوم إيجاد 💡
+Ex 9
+Complete: 18 ÷ ___ = 4 remainder 2
+1. Remove the remainder from the dividend: 18 - 2 = 16. 2. Divide by
+the quotient: 16 ÷ 4 = 4. 3. Check: 18 ÷ 4 = 4 R 2 (2 < 4 and 4×4+2=18).
+Answer: 4
+األول الباقي بنطرح ،عليه المقسوم نجيب عشان :Quiz الـ في ممزية فكرة ⚠️
+.الناتج عىل نقسم وبعدين
+MCQ الـ في الصحيحة التحقق عبارة اختيار 💡
+Ex 10
+How can you check that 47 ÷ 6 = 7 R 5? [Options:
+6+7+5, 6+7×5, (6×7)+5]
+Multiply Divisor × Quotient first, then add Remainder: (6 × 7) + 5 = 42
++ 5 = 47.
+Answer: (6 × 7) + 5
+7 × مش 6 × 7 نرضب الزم ؛6 + 7 × 5 المموه الختيار من حذرهم ⚠️
+.5
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The "Arithmetic Passes, Rule Fails" Trap: 15 ÷ 2 = 5 R 5 or 72 ÷ 9 = 7 R 9
+R ألن فشل األول الرشط إن تنبههم الزم !صح المسألة فيفتكر (9 × 7) + 9 = 72 أو (2 × 5) + 5 = 15 ويجد يرضب الطالب !المتحانات في فخ أشهر
+. 72 ÷ 9 = 8 R 0 و 15 ÷ 2 = 7 R 1 :التصحيح .) 9 = 9 و 5 > 2 ( Divisor من أصغر مش
+⭐ The "Remainder Looks Good, Math Is Wrong" Trap: 27 ÷ 6 = 3 R 2
+.ًدايم الرشطني نطبق الزم . (6 × 3) + 2 = 20 ≠ 27 لكن !يحسب ما غري من صح فيقول )6 < 2( الباقي عىل يبص الطالب
+⭐ Overshooting in the Times Table (Picking a product larger than the dividend)
+يكون الرقم الزم :عليهم أكد .) 3 × 8 = 24 يختار 23 ÷ 3 في ًمث( المقسوم من أكرب لو حىت وخالص رقم أقرب بيختاروا كتري طالب ،الرضب جدول في
+.بالسالب يطلعش ما الباقي عشان ) 21 < 23 ( المقسوم من أصغر
+⭐ Remainder = 0 Edge Case: ___ ÷ 3 = 6 remainder 0
+. (3 × 6) + 0 = 18 :ًجد عادي والحل ،باقي بدون تامة قسمة معناه ) ___ ÷ 3 = 6 R 0 زي( صفر يطلع الباقي لما
+⭐ Tricky MCQ Check Expressions: (6 × 7) + 5 vs 6 + 7 × 5
+بنرضب ًدايم إننا معاهم ركز . 6 + 7 × 5 أو 6 + 7 + 5 زي مضللة اختيارات بيجيب ،)? 47 ÷ 6 = 7 R 5 How can you check :زي( الختيارات أسئلة في
+. (6 × 7) + 5 أقواس جوه األول Divisor × Quotient
+✏️ Note: Golden Rule: Every division with a remainder must pass TWO guards—Guard 1: Remainder < Divisor, and Guard 2: (Divisor × Quotient) +
+Remainder = Dividend. If either guard says NO, the answer is wrong!
+R <( عليه المقسوم من أصغر يكون الزم الباقي :األول الحارس — الباب عىل واقفني حارسني ليها بباقي القسمة :للدرسني الذهبية القاعدة 💡
+!غلط اإلجابة ،رفض بس واحد حارس لو . (Divisor × Quotient) + Remainder = Dividend :التاني والحارس ،)Divisor

@@ -1,0 +1,86 @@
+{
+ "lesson_title_en": "Subtraction with Zero (0)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "There are 3 cars. You took 0 cars. Write the subtraction sentence.",
+   "answer_en": "3 - 0 = 3",
+   "caption_ar": "لما نطرح صفر مش بنشطب على حاجة والعدد بيفضل ثابت زي ما هو.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 3,
+       "label": "cars"
+      }
+     ],
+     "op": "-",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "There are 4 ducks. You took 4 ducks. Write the subtraction sentence.",
+   "answer_en": "4 - 4 = 0",
+   "caption_ar": "لما نطرح العدد من نفسه بنشطب على الكل والباقي بيكون صفر.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 4,
+       "label": "ducks"
+      }
+     ],
+     "op": "-",
+     "crossed": 4
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "There are 6 birds. ALL 6 flew away. How many birds are left?",
+   "answer_en": "6 - 6 = 0 birds",
+   "caption_ar": "كلمة ALL بتعرفنا إننا هنطرح نفس العدد والناتج دايماً هيكون صفر.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "flew away",
+       "value": 6
+      },
+      {
+       "label": "left",
+       "value": 0
+      }
+     ],
+     "total": 6,
+     "total_label": "total birds"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "There are 5 balls in the basket. You didn't take any. How many are left?",
+   "answer_en": "5 - 0 = 5 balls",
+   "caption_ar": "عبارة didn't take any معناها صفر طرح والعدد بيفضل ثابت.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      5
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 7 apples on a tree. You didn't eat any. Write the subtraction sentence and find how many are left.",
+  "answer_en": "Subtraction sentence: 7 - 0 = 7. Answer: 7 apples."
+ },
+ "teacher_tip_ar": "استخدم حركة الإيد المقفولة لتمثيل الصفر، وخلي الأولاد يكرروا: نطرح صفر يفضل هو هو، نطرح نفسه يتبقى صفر!",
+ "misconception_ar": "الطلبة بتعد الباقي بس وتكتبه كأول رقم في الطرح. فكرهم دايماً إن أول رقم هو الكل قبل الشطب."
+}

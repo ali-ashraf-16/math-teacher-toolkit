@@ -1,0 +1,305 @@
+Prepared by Mr. Ali Ashraf • Page 92
+CHAPTER 8 · VERTICAL ADDITION & SUBTRACTION
+Lessons 3, 4 & 5
+Book pp. 224–234
+3-Digit Addition/Subtraction with Regrouping &
+Associative Property
+) فالاست لا( ج ميع
+لت
+ا ةإعاد مع أرق ام 3 لـ يالرأس الطرح :5و 4و 3 الدروس · 8 الف صل
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+)عرشات 10 = مئة 1( المكانية القيمة مربعات باستخدام 45 - 128 بمثال نبدأ :)224 ص - 3 الدرس( فقط المئات من التجميع وإعادة البرصي التمهيد .1 .1
+.فاضية تبقى لما المئات في الصفر كتابة عدم عىل التأكيد مع ،لعرشات بتتفك المية إزاي بعينه يشوف الطالب عشان
+المسألة نفس في مرتني الستالف عىل يتدرب الطالب عشان 89 - 150 لمثال ننتقل :)226 ص - 4 الدرس( المئات ثم العرشات :المزدوج التجميع إعادة .2 .2
+.)للعرشات المئات من وبعدين ،األول لآلحاد العرشات من(
+باب عىل خبط" بقصة ونرشحها ،24 - 100 و 85 - 102 زي العرشات في 0 وجود حالة نقدم :)227 ص - 5 الدرس( الصفر عرب الستالف :األكرب التحدي .3 .3
+.10 مش 9 لـ بتتحول العرشات إن يفتكر عشان "للمئات فراح ،حاجة ملقاش العرشات
+- 104 زي أرقام 3 من واحد رقم طرح خاصة( لرأسية األفقية المسائل تحويل عىل الطالب ندرب :)233–230 ص( الكالمية والمسائل والمقارنة التطبيقات .4 .4
+.)left, difference, how many more( الدالة بكلماتها الكالمية والمسائل ،المتساوية النواتج بني والربط )= ، > ، <( المقارنة مسائل حل ثم ،)9
+،الطرح ناتج في العرشات خانة رقم تحديد مثل( المتحانات في الذكاء بأسئلة نختم :)234–233 ص - Quiz & Sheet 23( الثغرات وسد الرتاكمي التقييم .5 .5
+.)Sheet 23 في L/dL/mL السوائل وسعة المكانية القيمة وأسئلة
+Rule & Core Focus
+In vertical subtraction, always align Ones under Ones, Tens under Tens, and Hundreds under Hundreds. Subtract from right to
+left (Ones, then Tens, then Hundreds). Whenever a top digit is smaller than the bottom digit, regroup 1 unit from the next
+greater place value (1 Ten = 10 Ones, 1 Hundred = 10 Tens). If you need to regroup for Ones and the Tens place is 0, first
+regroup 1 Hundred as 10 Tens, then regroup 1 Ten as 10 Ones (leaving 9 Tens and 0 Hundreds).
+للعرشات المئات من استالف )1( :متدرجة ح الت ثالث في التجميع إعادة مع الرأيس الطرح هو للدرس األسايس الرتكزي :مسرت يا إيه عىل نركز 🎯
+فتتحول لآلحاد العرشات من ثم للعرشات المئات من( الصفر عرب الستالف )3( ،للعرشات المئات من ثم لآلحاد العرشات من مزدوج استالف )2( ،فقط
+.الكالمية والمسائل المقارنة في ذلك تطبيق مع ،)9 إىل العرشات
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Vertical Subtraction — الرأيس الطرح
+.)Ones under Ones( بالظبط بعض تحت الخانات كتابة عىل أكد
+Regrouping — )الستالف( التجميع إعادة
+تبديل( الريايض المعىن بتوضح ألنها القديمة Borrow بدل Regroup كلمة نستخدم
+.)عرشات 10 بـ مئة 1
+Difference — )الطرح ناتج( الفرق
+."?What is the difference" :الكالمية والمسائل Quiz الـ أسئلة في ًجد مهمة
+Mathematical sentence — الرياضية الجملة
+.بس الناتج مش )85 = 40 - 125 :مثال( بالعالمات كاملة المسألة يكتب يعين
+Unit — )المسألة تميزي( الوحدة
+المسألة في الناتج جنب تتكتب الزم — pounds, students, stickers, pages زي
+.الكالمية
+Place value / Value — الرقم قيمة / مكانية قيمة
+القيمة فهي Value أما ،)Hundreds( الخانة اسم Sheet 23: Place value لـ مهمة
+.)200( باألصفار
+L / dL / mL (Capacity) — )السعة وحدات( مليلرت / ديسيلرت / لرت
+.Sheet 23: 1 L = 10 dL = 1000 mL لـ رسيعة مراجعة
+
+Prepared by Mr. Ali Ashraf • Page 93
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ First, write the two numbers vertically: Ones under Ones, Tens
+under Tens, and Hundreds under Hundreds. Always start from the Ones
+place!
+فني؟ من نبدأ ًدايم واسألهم ،باأللوان السبورة عىل الخانات برتتيب ابدأ 🎯
+.)Ones الـ من(
+🗣️ Look at the Tens: 2 is smaller than 4. Is 2 enough to subtract 4? No!
+So we knock on the Hundreds door and regroup 1 Hundred as 10 Tens.
+Now we have 12 Tens and 0 Hundreds. 12 minus 4 equals 8!
+العرشات لكن ،تمام اآلحاد إن بنوضح ،)45 - 128( األوىل الحالة في 🎯
+.المئات من مساعدة محتاجة
+🗣️ There are no Hundreds left to subtract, so don't write anything in
+the Hundreds place. The answer is 83, not 083!
+.الشمال عىل بيتكتب مش اآلخر في المئات في 0 الـ إن عليهم نبه 🎯
+🗣️ In 150 minus 89, 0 Ones is not enough to subtract 9. Regroup 1 Ten
+as 10 Ones: 10 minus 9 is 1. Now Tens has 4 left. Is 4 enough to subtract
+8? No! Regroup 1 Hundred as 10 Tens: 14 minus 8 is 6!
+ومرة لآلحاد مرة :مرتني استالف بنعمل ،)89 - 150( التانية الحالة في 🎯
+.للعرشات
+🗣️ Watch out! In 102 minus 85, Ones needs help, so we knock on the
+Tens door—oh no, Tens is ZERO! We can't borrow from zero! So first,
+regroup 1 Hundred as 10 Tens. Now Tens has 10 and can give 1 Ten to
+Ones, leaving 9 Tens and 12 Ones!
+خبط :)85 - 102( الصفر عرب الستالف !كلها الحصة في جملة أهم 🎯
+.للمئات فرتجع ،0 تالقيها العرشات عىل
+🗣️ When you write a subtraction sentence for a word problem, always
+start with the greater number, and don't forget to write the unit in
+your final answer!
+يكتبوا ما قبل الذهبية بالقاعدة فكرهم ،الكالمية المسائل في 🎯
+.الرياضية الجملة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Method (with Regrouping)
+)الستالف / التجميع إعادة( القياسية الرأسية الطريقة
+.و المتحانات الكتاب في واألفقية الرأسية الطرح مسائل كل في نستخدمها؟ إمىت
+1. Align Ones under Ones, Tens under Tens, and Hundreds under
+Hundreds. 2. Subtract Ones first. If top Ones < bottom Ones,
+regroup 1 Ten as 10 Ones. 3. If Tens is 0 and you need to regroup
+for Ones, regroup 1 Hundred as 10 Tens first, then 1 Ten as 10 Ones
+(leaving 9 Tens). 4. Subtract Tens. If top Tens < bottom Tens,
+regroup 1 Hundred as 10 Tens. 5. Subtract Hundreds (if 0 remains,
+leave blank).
+عىل نأكد الزم .الرتم وامتحانات المعارص كتاب في األساسية الطريقة دي
+الرقم وشطب )Ones -> Tens -> Hundreds( لليسار اليمني من الخانات ترتيب
+.ميتلخبطش الطالب عشان بوضوح فوقه الجديد الرقم وكتابة القديم
+⚡ Place Value Blocks (Base-Ten Drawing)
+)والعرشات المئات تكسري( المكانية القيمة مكعبات نموذج
+.الصفر عرب الستالف فكرة في بيغلطوا اليل للطالب أو األويل الرشح في البرصي للفهم نستخدمها؟ إمىت
+1. Draw the greater number using squares (Hundreds), rods (Tens),
+and dots (Ones). 2. If you need more Ones, cross out 1 rod (Ten)
+and draw 10 dots (Ones). 3. If you need more Tens, cross out 1
+square (Hundred) and draw 10 rods (Tens). 4. Cross out the number
+being subtracted and count what is left.
+*ليه* يفهم الطالب عشان )224 صفحة في كما( الحصة بداية في ًجد ممتازة
+.خطوات حفظ مجرد مش ،عرشات 10 العرشات بتدي المية
+⚡ Mental Compensation (Subtracting from 100 or 100s)
+)100 من الطرح لتسهيل اإلضافة أو الطرفني من 1 طرح( الذهين التعويض
+.مضاعفاتها أو 100 من الطرح عند خاصة ،ًذهني الناتج لمراجعة نستخدمها؟ إمىت
+1. For problems like 100 - 24 or 102 - 85, subtract 1 from both
+numbers to avoid borrowing across zero (e.g., 100 - 24 becomes 99
+- 23 = 76). 2. Or count up from the smaller number to 100 using
+friendly tens (24 + 6 = 30, 30 + 70 = 100, so 6 + 70 = 76).
+من 1 ننقص ،100 من بنطرح لو !ثواني في اإلجابة لمراجعة ًجد ذكية طريقة
+فبنستخدمها ،استالف أي مفيهاش )76 = 23 - 99 تبقى 24 - 100( الرقمني
+.صح الرأيس حلنا إن للتأكد
+
+Prepared by Mr. Ali Ashraf • Page 94
+⚡ Fact Family / Inverse Addition Check
+)العكيس الجمع / الحقائق عائلة( العكسية بالعملية التحقق
+.اإلجابة صحة من للتأكد طرح مسألة أي من النتهاء بعد نستخدمها؟ إمىت
+1. After finding the difference (Top - Bottom = Answer), add the
+Answer + Bottom number. 2. If the sum equals the Top number,
+your subtraction is 100% correct! Example: 150 - 89 = 61 -> Check:
+61 + 89 = 150.
+،المطروح + الناتج اجمع :المتحان في "لنفسه مصحح" يبقى إنه الطالب بنعود
+.%100 صح حلك يبقى منه المطروح طلع لو
+⚡ Open Number Line (Counting Up)
+)القريبة لألعداد( األعداد خط عىل التصاعدي العد
+.الرسيعة المقارنة أسئلة في أو صغري الرقمني بني الفرق يكون لما نستخدمها؟ إمىت
+1. Start at the smaller number on the left. 2. Jump to the next
+friendly ten, then jump by tens/ones until you reach the greater
+number. 3. Add all your jumps together to find the difference.
+Example: 102 - 85 -> 85 (+5) -> 90 (+10) -> 100 (+2) -> 102. Total
+jumps = 5 + 10 + 2 = 17.
+بتخيل ،)98 - 107( أو )85 - 102( زي بعض من قريبني الرقمني لو ًجد مفيدة
+.استالف أخطاء غري ومن بذكاء يحلها الطالب
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+في 0 كتابة عدم مع( فقط للعرشات المئات من الستالف .1 💡
+)المئات
+Ex
+1
+Subtract using vertical method: 128 - 45
+1. Ones: 8 - 5 = 3. 2. Tens: 2 < 4, regroup 1 Hundred as 10 Tens -> 0
+Hundreds, 12 Tens. 12 - 4 = 8. 3. Hundreds: 0 (leave blank).
+Answer: 83
+.0 فيها نكتب ال الناتج في المئات في الفاضية الخانة إن الطالب نبه ⚠️
+للعرشات المئات ثم لآلحاد العرشات :المزدوج الستالف .2 💡
+Ex 2
+Subtract using vertical method: 150 - 89
+1. Ones: 0 < 9, regroup 1 Ten -> 4 Tens, 10 Ones. 10 - 9 = 1. 2. Tens: 4 <
+8, regroup 1 Hundred -> 0 Hundreds, 14 Tens. 14 - 8 = 6.
+Answer: 61
+عشان 14 ويكتب 4 الـ يشطب وبعدين ،4 ويكتب 5 الـ يشطب الطالب خيل ⚠️
+.ميتلخبطش
+)العرشات خانة في 0 وجود( الصفر عرب الستالف .3 💡
+Ex 3
+Subtract vertically: 102 - 85
+1. Ones: 2 < 5, and Tens is 0. 2. Regroup 1 Hundred as 10 Tens -> 0
+Hundreds, 10 Tens. 3. Regroup 1 Ten as 10 Ones -> 9 Tens, 12 Ones. 4.
+Ones: 12 - 5 = 7. Tens: 9 - 8 = 1.
+Answer: 17
+ادى وبعدين 10 بقى الصفر" :السبورة عىل كرر !الدرس في مثال أهم ⚠️
+."9 فبقى 1 اآلحاد
+)متتاليني صفرين( 100 من الطرح .4 💡
+Ex 4
+Subtract using the vertical method: 100 - 24
+1. Regroup 1 Hundred -> 0 Hundreds, 10 Tens. 2. Regroup 1 Ten -> 9
+Tens, 10 Ones. 3. Ones: 10 - 4 = 6. Tens: 9 - 2 = 7.
+Answer: 76
+.76 = 23 - 99 :العكسية بالطريقة ًذهني يتأكدوا علمهم ⚠️
+صفر فيه أرقام 3 من مكون عدد من واحد رقم من عدد طرح .5 💡
+Ex 5
+Subtract using the vertical method: 104 - 9
+1. Align 9 directly under 4 (Ones place). 2. Regroup 1 Hundred -> 0
+Hundreds, 10 Tens -> 9 Tens, 14 Ones. 3. Ones: 14 - 9 = 5. Tens: 9 - 0 =
+9.
+Answer: 95
+!العرشات تحت 9 الـ ميحطوش عشان للرأسية األفقية التالميذ كتابة راقب ⚠️
+)= ، > ، <( المقارنة ثم طرح مسأليت حل .6 💡
+Ex 6
+Subtract, then compare using >, <, or = : (160 - 80) ___
+(119 - 71)
+1. Left side: 160 - 80 = 80. 2. Right side: 119 - 71 = 48. 3. Compare: 80
+> 48.
+Answer: 80 > 48
+،العالمة يحطوا ما قبل المسألتني تحت أو فوق الناتجني يكتبوا الزم ⚠️
+!بالعني التخمني ممنوع
+)Match equal results( المتساوية النواتج ومطابقة طرح .7 💡
+Ex 7
+Subtract, then match the equal results: 187 - 99 and 163
+- 75
+1. Compute 187 - 99 = 88. 2. Compute 163 - 75 = 88. 3. Both equal 88,
+so match them together.
+Answer: 100 - 37 = 63 (matched pairs share the same
+difference, e.g. 187 - 99 = 88 and 163 - 75 = 88)
+يوصلوا وبعدين ،األول العمودين في اليل المسائل كل يحلوا دربهم ⚠️
+.المتشابهني
+الجملة كتابة مع )Total - Part :وجزء الكل( كالمية مسألة .8 💡
+والوحدة
+Ex
+8
+On a school trip, the total number of students is 136. 64
+of them are girls. How many boys are on the trip? Write
+the mathematical sentence and the answer.
+1. Start with the greater number (Total = 136). 2. Subtract the known
+part (Girls = 64): 136 - 64 = 72. 3. Write the unit: 72 boys.
+Answer: Mathematical sentence: 136 - 64 = 72 | Answer: 72
+boys
+.الباقي الجزء نجيب عشان طرح الحل إن معروف جزء + Total كلمة اربط ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 95
+)"How many more... than"( للمقارنة كالمية مسألة .9 💡
+Ex 9
+Ahmed saved 159 pounds, and his sister saved 89 pounds.
+How many more pounds did Ahmed save than his sister?
+1. Identify "How many more... than" as a subtraction/difference clue. 2.
+159 - 89 = 70. 3. Answer: 70 pounds.
+Answer: Mathematical sentence: 159 - 89 = 70 | Answer: 70
+pounds
+How many" إن وضح !جمع ويفتكروها "more" كلمة بيسمعوا الطالب ⚠️
+.)طرح( الفرق معناها "more ... than
+"What is the difference" بكلمة كالمية مسألة .10 💡
+Ex 10
+The museum had 147 visitors on Saturday and 93 visitors
+on Sunday. What is the difference between the number
+of visitors on both days?
+1. "Difference" means subtract greater - smaller. 2. 147 - 93 = 54. 3.
+Answer: 54 visitors.
+Answer: Mathematical sentence: 147 - 93 = 54 | Answer: 54
+visitors
+.الصغري ناقص الكبري طرح معناها difference كلمة إن أكد ⚠️
+ناتج في العرشات خانة رقم إيجاد :)Quiz( مركب سؤال .11 💡
+الطرح
+Ex
+11
+What digit is in the Tens place of the result of 123 -
+100?
+1. Subtract first: 123 - 100 = 23. 2. Look at the Tens place of 23 -> the
+digit is 2.
+Answer: 2 (from 123 - 100 = 23, Tens digit is 2)
+الخانة رقم هات وبعدين ،األول اطرح :خطوتني من ده السؤال إن فهمهم ⚠️
+.المطلوبة
+حافظ الصفر ،العرشات تحويل :)Sheet 23( تراكمية مراجعة .12 💡
+Place Value و Value بني والفرق ،الخانة
+Ex
+12
+Complete: (1) 260 = ___ tens. (3) The number that is
+50 more than 950 is ___. (4) Five hundred six written in
+digits as ___. (7) If the value of the digit 2 is 200, then
+its place value is ___.
+(1) 260 has 26 tens (drop one zero). (3) 950 + 50 = 1000. (4) Five
+hundred six = 506 (0 in Tens). (7) Value 200 -> Place value is
+Hundreds.
+Answer: (1) 26 tens | (3) 1000 | (4) 506 | (7) Hundreds
+.الشهرية المتحانات في بتقع اليل Sheet 23 تريكات أهم دي ⚠️
+والطرح بطريقتني السعة كتابة :)Sheet 23( تراكمية مراجعة .13 💡
+mL و dL و L بالـ
+Ex
+13
+Complete by writing the capacity in two ways (e.g., 1 L
+and 3 dL) and converting L / dL / mL.
+1. Remember: 1 L = 10 dL, 1 dL = 100 mL, 1 L = 1000 mL. 2. Way 1:
+Separate units (e.g., 1 L, 3 dL). 3. Way 2: Single smaller unit (10 dL + 3
+dL = 13 dL).
+Answer: Example (1 L, 3 dL): way (1) 1 L, 3 dL | way (2) 13 dL
+(or 1300 mL)
+حل قبل )L -> dL -> mL( السعة وحدات سلم عىل رسيعة مراجعة اعمل ⚠️
+.Sheet 23
+
+Prepared by Mr. Ali Ashraf • Page 96
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Borrowing Across Zero (e.g., 102 - 85 or 100 - 24) leaving Tens as 0 or 10 instead of 9
+أو هي ما زي 0 العرشات ويسيب 12 اآلحاد ويخيل المئات في 1 الـ بيشطب ،)24 - 100 أو 85 - 102 زي( العرشات في 0 يالقي لما الطالب !غلطة أشهر
+.0 ومش 10 مش 9 تبقى الزم فالعرشات ،1 اآلحاد تدي العرشات وبعدين ،10 العرشات بتدي المية إن نؤكد الزم !10 يخليها
+⭐ Misaligning 1-Digit Subtrahends (e.g., 104 - 9)
+.بس Ones الـ تحت يكتبها الزم !بالغلط المئات أو العرشات تحت 9 الـ بيكتب الطالب ،ًأفقي )8 - 123 أو 9 - 104 زي( واحد رقم من مكون عدد نطرح لما
+⭐ Writing a Leading Zero in Hundreds Place (083 instead of 83)
+.83 يتكتب الناتج ،083 نكتب بالش — "don't write anything in Hundreds" :بينبه المعارص كتاب ،)83 = 45 - 128 زي( الستالف بعد 0 تصبح المئات لما
+⭐ Two-Step Question: Digit vs. Value in Result (Sheet/Quiz)
+الرقم قيمة يختار أو كله الناتج ويختار بيطرح ًأحيان الطالب "?... - What digit is in the Tens place of the result of 123" :)233 صفحة( Quiz الـ أسئلة في
+.digit in the Tens place :المطلوب يقرأ الزم .)6( نفسه الرقم يختار ما بدل )60 ًمث(
+⭐ Place Value vs. Value & Total Tens Trap (Sheet 23)
+في الفكرة نفس !)260 في الكيل العرشات عدد( 26 بدل )العرشات خانة( 6 بيكتب المترسع الطالب 260 = ___ tens سؤال :)234 صفحة( Sheet 23 في
+.200 مش Hundreds اإلجابة If the value of the digit 2 is 200, then its place value is ___
+⭐ Zero Placeholder in Word-to-Digit Form & Crossing 1000
+more than 50" كمان .ًجد مهم خانة حافظ العرشات في الصفر . 560 ومش 56 مش 506 بتتكتب "Five hundred six" :)234 صفحة( Sheet 23 في
+.)أرقام 4 الـ بداية( 1000 لـ بتوصلنا "950
+⭐ Capacity Conversions: L, dL, and mL (Sheet 23)
+L = 1 و ،dL = 100 mL 1 و ،L = 10 dL 1 إن يفتكر الطالب الزم .)mL( والمليلرت )dL( والديسيلرت )L( اللرت بني بتجمع السعة أسئلة :)234 صفحة( Sheet 23 في
+.)الرسم حسب بالمليلرت أو( 13 dL أو 1 L, 3 dL ًمث يكتبها يقدر بطريقتني السعة يكتب ولما ،1000 mL
+⭐ Word Problem Order & Missing Unit (Start with Greater Number)
+الطرح في :الذهبية القاعدة .بالرتتيب المسألة يقرأ لما )125 - 40( األول الصغري الرقم بيكتب ًأحيان الطالب ،)233و 232و 225 صفحة( الكالمية المسائل في
+.اإلجابة في )pounds, boys, stickers, pages( الوحدة نكتب ومننساش ،)Greater number first( الكبري بالرقم نبدأ ًدايم
+✏️ Note: Always align Ones, Tens, and Hundreds, start from the Ones, and when borrowing across zero, remember: Hundreds gives 10 to Tens,
+then Tens gives 1 to Ones and stays 9! Always check your subtraction with addition.
+األول المئات عىل بنخبط ،صفر العرشات ولو .أل وال يكفي فوق اليل هل ونشوف Ones بالـ بنبدأ ،نطرح لما :النهاردة ألوالدنا نعلمها قاعدة أعظم 💡
+.%100 صح حلنا إن نتأكد عشان تحت اليل الرقم مع الناتج نجمع ًودايم !9 هي وتفضل 1 اآلحاد تدي العرشات وبعدين ،10 العرشات تدي عشان

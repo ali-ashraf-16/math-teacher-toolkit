@@ -1,0 +1,260 @@
+Prepared by Mr. Ali Ashraf • Page 27
+CHAPTER 3 · VERTICAL SUBTRACTION
+Lessons 3 & 4
+Book pp. 70–78
+Vertical Subtraction (Parts 3 & 4): With Regrouping
+(Borrowing)
+) ثالث ال الف صل( ٤ و ٣ الدروس - ) فالاست لا( ج ميع
+لت
+ا ةإعاد مع يالرأس الطرح
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+آحاد 2 إن يكتشفوا الطلبة وخيل ،آحاد ومربعات عرشات أعمدة شكل عىل 25 - 42 بمثال ابدأ :)بنستلف؟ ليه( المكعبات/بالرسم المفهومي التمهيد .1 .1
+.آحاد 10 لـ واحد عرشات عمود فبنفك ،5 منها ناخد متكفيش
+إن يثبتوا عشان 89 - 98 حالة عىل ادخل ًفور وبعدها ،الخانات فوق والكتابة الشطب خطوات ارشح :العرشات في الصفر قاعدة + الرأسية القاعدة .2 .2
+.)09 مش 9 نكتب( الشمال عىل مبيتكتبش العرشات في الصفر
+اآلحاد ومحاذاة الصفر استالف يظبطوا عشان 7 - 23 و 8 - 40 و 24 - 60 عىل د ّبهم :)واحد رقم من مكون رقم طرح + اآلحاد في الصفر( الخاصة الح الت .3 .3
+.اآلحاد تحت
+عشان "الخطأ اكتشف" ومسائل )20 - 80 مقابل 26 - 65 زي( "استالف؟ تحتاج مسألة أي" سؤال معاهم حل :)عميق فهم( األخطاء واكتشاف التميزي .4 .4
+.العرشات تنقيص ونسيان بالمقلوب الطرح يتجنبوا
+Which has more, and by how( سؤالني أم والمسائل ،)left, remain, how many more( الطرح كلمات عىل ط ّق :الرتاكمي والربط الكالمية المسائل .5 .5
+.البياني والرسم التوصيل بمسائل واختم ،)?many
+Rule & Core Focus
+When the Ones digit of the top (first) number is smaller than the Ones digit of the bottom (second) number, regroup 1 Ten into
+10 Ones and add them to the Ones place (so Tens decreases by 1, and Ones increases by 10). Then subtract Ones, then Tens. If
+the Tens difference is 0, do not write it.
+نطرح مينفعش ،)تحت اليل( التاني العدد في اآلحاد رقم من أصغر )فوق اليل( األول العدد في اآلحاد رقم يكون لما :مسرت يا إيه عىل نركز 🎯
+فرق ولو .العرشات ثم اآلحاد نطرح وبعدين ،)10 تزيد واآلحاد 1 تقل العرشات يعين( اآلحاد خانة في 10 بـ ونفكه العرشات خانة من 1 بنستلف !علطول
+.الشمال عىل منكتبهوش ،0 طلع العرشات
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Regrouping (Borrowing) — )الستالف( التجميع إعادة
+مش المعىن يفهم الطالب عشان "وحدات لعرش عرشة بنفك" :بالعامية ارشحها
+."استالف" كلمة بس
+Not enough Ones — )من أصغر( كافية ليست
+.تحت آحاد من أصغر يكون فوق آحاد لما :القرار بيها بتبدأ اليل السحرية العالمة
+Ones place / Tens place — العرشات خانة / اآلحاد خانة
+.عرشات تحت عرشات ،آحاد تحت آحاد :الرأيس الرتتيب عىل ًدايم أكد
+Difference — )الطرح ناتج( الفرق
+!اطرح معناها و الختيارات الكالمية المسائل في ًجد مهمة مفتاحية كلمة
+Remain / Left — الباقي / المتبقي
+.)76 و 72 صفحة( الكالمية المسائل في الطرح كلمات أشهر من
+How many more ... than ... — )للمقارنة( ... عن ... يزيد كم
+!تجمع مش ،الصغري ناقص الكبري اطرح ًدايم معناه مقارنة سؤال
+
+Prepared by Mr. Ali Ashraf • Page 28
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at the Ones column: 2 minus 5. Can I take 5 from 2? No! 2 is
+smaller than 5—not enough Ones!
+،تحت آحاد من أصغر فوق آحاد :حقيقية بمشكلة انتباههم بجذب ابدأ 🎯
+إيه؟ نعمل واسألهم
+🗣️ So we knock on the Tens door! We borrow 1 Ten and regroup it into
+10 Ones. Cross out 4 Tens, write 3 Tens. Now 2 Ones plus 10 Ones
+equals 12 Ones!
+الـ عىل اشطب ،السبورة عىل "العرشات باب عىل التخبيط" حركة اعمل 🎯
+.12 تبقى 2 الـ جنب 10 الـ وحط ،3 واكتب 4
+🗣️ Now subtract the Ones: 12 minus 5 equals 7. Next, subtract the
+Tens: 3 minus 2 equals 1. So 42 minus 25 equals 17!
+.كله الفصل مع عايل بصوت العرشات وبعدين اآلحاد اطرح 🎯
+🗣️ Watch out! In 98 minus 89, the Tens become 8 minus 8 equals 0.
+Remember: when the Tens difference is zero, we do NOT write 09—we
+just write 9!
+.89 - 98 زي مسألة في الشمال عىل الصفر لقاعدة نبههم 🎯
+🗣️ When you stack 23 minus 7 vertically, put the 7 under the Ones—
+under the 3—never under the Tens!
+عىل أكد ،)7 - 23 زي( واحد رقم طرح أو األفقية المسائل في 🎯
+.الصح المحاذاة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Algorithm (With Regrouping)
+)التجميع إعادة / الستالف( القياسية الرأسية الطريقة
+.و المتحان الكتاب في واألفقي الرأيس الطرح مسائل لكل األساسية الطريقة نستخدمها؟ إمىت
+1. Stack the numbers vertically: greater number on top, Ones under
+Ones, Tens under Tens. 2. Check the Ones: if Top Ones < Bottom
+Ones, borrow 1 Ten from the Tens digit (cross it out and subtract
+1). 3. Add 10 to the Top Ones digit. 4. Subtract the Ones, then
+subtract the Tens. Omit 0 if the Tens difference is 0.
+تحته والصغري فوق الكبري الرقم برنص :المنهج في األساسية الطريقة دي
+اليل آحاد من أصغر فوق اليل آحاد لو .)عرشات تحت وعرشات آحاد تحت آحاد(
+10 ونحط ،)1 وننقصها العرشات عىل نشطب( العرشات من 1 نستلف ،تحت
+،0 طلعت العرشات ولو .العرشات ثم اآلحاد نطرح وبعدين ،اآلحاد عىل
+.الشمال عىل منكتبوش
+⚡ Place Value Blocks / Base-Ten Drawing
+)بالرسم واآلحاد العرشات( المكانية القيمة مكعبات طريقة
+.الستالف قاعدة ميبصمجش الطالب عشان المفهومي والرشح التمهيد في نستخدمها؟ إمىت
+1. Draw the top number using Tens sticks (| ) and Ones
+dots/squares (.). 2. Try to cross out the Ones needed. If there are
+not enough Ones, cross out 1 Ten stick and draw 10 new Ones dots in
+the Ones column. 3. Cross out the remaining Ones and Tens of the
+second number. 4. Count what is left.
+استلفناه اليل 1 الـ "ليه" يفهم الطالب عشان الحصة بداية في ًجد ممتازة
+اآلحاد ولما ،آحاد ومربعات عرشات أعمدة الكبري الرقم نرسم !10 بقى
+الرقم نشطب وبعدين ،آحاد 10 لـ ونفكه واحد عرشات عمود نكرس ،متكفيش
+.الباقي ونعد التاني
+⚡ Mental Math (Split Tens & Ones / Compensation)
+)التعويض أو العرشات تجزئة( الذهين الحساب طريقة
+.ًذهني الناتج صحة من وللتحقق الرسيعة للمراجعة نستخدمها؟ إمىت
+1. Keep the first number whole. 2. Subtract the Tens of the second
+number first. 3. Subtract the Ones in two easy hops (first down to a
+friendly Ten, then the rest). Example for 42 - 25: 42 - 20 = 22 ->
+22 - 2 = 20 -> 20 - 3 = 17.
+العرشات ونطرح األول الرقم بنثبت :الرسيعة للمراجعة أو الشاطرين للطلبة
+.سهل عرشة لمضاعف نوصل عشان خطوتني عىل اآلحاد نطرح وبعدين ،األول
+تبقى الباقية 3 الـ نشيل ،20 تبقى 2 نشيل ،22 تبقى 20 نشيل :25 - 42 ًمث
+.17
+⚡ Number Line (Counting Up or Counting Back)
+)التنازيل أو التصاعدي العد( األعداد خط طريقة
+.)0 يساوي العرشات في الفرق مسائل مثل( بعضهما من قريبني الرقمان يكون عندما نستخدمها؟ إمىت
+Counting Up (great when numbers are close, e.g., 98 - 89): 1. Start
+at the smaller number (89). 2. Jump to the next Ten (+1 to 90). 3.
+Jump to the larger number (+8 to 98). 4. Add the jumps: 1 + 8 = 9.
+ما بدل !49 - 58 أو 89 - 98 زي بعض من قريبني يكونوا الرقمني لما ًجد تحفة
+تمن 98 لـ 90 ومن ،)1+( ن ّة 90 لـ 89 من :للكبري الصغري من نعد ،نستلف
+!9 الفرق يبقى ،)8+( ن ّات
+⚡ Inverse Check Using Fact Family (Addition)
+)العكيس الجمع( الحقائق بعائلة التحقق
+."Find the mistake" مسائل في األخطاء الكتشاف أو طرح مسألة أي حل بعد نستخدمها؟ إمىت
+1. Take your answer (Difference) and add it to the bottom number
+(Subtrahend). 2. If the sum equals the top number (Minuend), your
+subtraction is 100% correct! Example: 42 - 25 = 17 -> Check: 17 +
+25 = 42.
+الرقم + الناتج يجمع :لوحده يراجع عشان المتحان في للطالب سالح أقوى
+.%100 صح حله يبقى فوق اليل الكبري الرقم طلع لو ،الصغري
+
+Prepared by Mr. Ali Ashraf • Page 29
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+من رقم - خانتني من رقم( ب الستالف األسايس الرأيس الطرح .١ 💡
+)خانتني
+Ex
+1
+Subtract using vertical method: 42 - 25 = ...
+1. Ones: 2 < 5, regroup 1 Ten -> 4 Tens becomes 3 Tens, 2 Ones
+becomes 12 Ones. 2. Subtract Ones: 12 - 5 = 7. 3. Subtract Tens: 3 - 2
+= 1.
+Answer: 17
+3 ويكتب 4 الـ عىل يشطب الطالب خيل :)70 صفحة( األسايس المثال ده ⚠️
+.ميتلخبطش عشان فوقها 12 ويكتب 2 الـ عىل ويشطب ،فوقها
+)صفر يساوي العرشات فرق لما( العرشات خانة اختفاء .٢ 💡
+Ex 2
+98 - 89 = ...
+1. Ones: 8 < 9, borrow 1 Ten from 9 -> 9 becomes 8, 8 becomes 18. 2.
+Subtract Ones: 18 - 9 = 9. 3. Subtract Tens: 8 - 8 = 0 (do not write 0
+in the Tens place).
+Answer: 9
+وممكن !فقط 9 الناتج ،09 منكتبش إننا أكد :73 و 70 صفحة فكرة ⚠️
+.)9 = 98 لـ 89 من( قريبني األعداد خط عىل إنهم توريهم
+)اآلحاد خانة في الصفر( العرشة مضاعفات من الستالف .٣ 💡
+الناقص الجزء وإيجاد
+Ex
+3
+A box contains 60 balls. 24 of them are blue, and the
+rest are red. How many red balls are there?
+1. Mathematical sentence: 60 - 24. 2. Ones: 0 < 4, borrow 1 Ten from 6
+-> 6 becomes 5, 0 becomes 10. 3. Subtract Ones: 10 - 4 = 6. 4. Subtract
+Tens: 5 - 2 = 3.
+Answer: 36 red balls
+!10 يبقى عشان يستلف الزم اآلحاد في الصفر :72 و 71 صفحة فكرة ⚠️
+.الجزء ناقص الكل طرح معناها "the rest" وكلمة
+"عن يزيد كم" مقارنة + )اآلحاد محاذاة( واحد رقم من عدد طرح .٤ 💡Ex 4
+Bassem saw 23 birds, and Eman saw 7 birds. How many
+more birds did Bassem see than Eman?
+1. Mathematical sentence: 23 - 7. 2. Align 7 under 3 (Ones place);
+leave Tens under 2 empty. 3. Ones: 3 < 7 -> borrow 1 Ten (2 becomes
+1, 3 becomes 13). 4. Ones: 13 - 7 = 6; Tens: bring down 1 -> 16.
+Answer: 16 birds
+،اآلحاد في الواحد الرقم محاذاة مهارة بني بتجمع :74 و 72 صفحة فكرة ⚠️
+.طرح معناها "How many more... than" إن وفهم
+قبل التفكري مهارة( ال أم استالف تحتاج المسألة هل تحديد .٥ 💡
+)الحل
+Ex
+5
+Which of the following problems requires regrouping? A.
+23 - 11 B. 96 - 35 C. 65 - 26 D. 80 - 20
+Check Ones digits (Top vs Bottom): A: 3 >= 1 (No) B: 6 >= 5 (No) C: 5
+< 6 (YES! Regrouping needed) D: 0 = 0 (No, even though there is a 0!)
+Answer: C. 65 - 26
+4 الـ يحل محتاج مش الطالب :77 صفحة كويز في ًجد ذكي سؤال ⚠️
+بالك وخيل تحت؟ اليل من أصغر فوق اليل هل :اآلحاد عىل بس يبص ،مسائل
+!20 - 80 فخ من
+)Error Analysis( وتصحيحه الخطأ اكتشاف .٦ 💡
+Ex 6
+Find the mistake in 92 - 25 = 73, then correct it.
+1. Spot the mistake: 2 < 5, so you cannot do 5 - 2 = 3! You must
+regroup. 2. Correct solution: Borrow 1 Ten from 9 -> 8 Tens and 12
+Ones. 3. 12 - 5 = 7, and 8 - 2 = 6 -> 67.
+Answer: Correct answer: 67 (Mistake: subtracted 5 - 2 = 3
+backwards without regrouping)
+هل( زميله غلطة عىل بيدور "دكتور" يبقى الطالب د ّب :77 صفحة فكرة ⚠️
+.)العرشات؟ ينقص نيس وال بالمقلوب؟ طرح
+)وبكم؟ أكرث أ ّهما( جزئني من كالمية مقارنة مسألة .٧ 💡
+Ex 7
+There are 60 sheets of red paper and 46 sheets of blue
+paper. Which color of paper has more sheets, and by how
+many?
+1. Compare: 60 > 46, so Red paper has more. 2. Mathematical sentence:
+60 - 46. 3. Regroup: 5 Tens, 10 Ones -> 10 - 6 = 4, 5 - 4 = 1 -> 14
+sheets.
+Answer: Red paper has more, by 14 sheets.
+اسم يكتبوا :السؤالني عىل يجاوبوا الطلبة نبه :78 و 76 صفحة فكرة ⚠️
+.بالتميزي الطرح ناتج + األكرب اللون
+الجمع مع ب الستالف الطرح دمج( المتكافئة التعبريات توصيل .٨ 💡
+)العادي والطرح
+Ex
+8
+Find the result, then match: 48 - 39 with (30, 82, 9)
+and match it to its equal expression among (20 + 10, 14
+- 5, 56 + 26).
+1. Solve 48 - 39 = 9 (regroup: 18 - 9 = 9, 3 - 3 = 0). 2. Solve 14 - 5 = 9.
+3. Match 48 - 39 -> 9 -> 14 - 5.
+Answer: 48 - 39 matches 14 - 5 (both = 9)
+األول طرف كل يحسب الطالب بتعلم :)تراكمية مراجعة( 78 صفحة فكرة ⚠️
+.بس باستالف طرح المسائل كل إن حتة وبتكرس ،يوصل وبعدين
+
+Prepared by Mr. Ali Ashraf • Page 30
+الحسابية بالعمليات والربط البياني الرسم قراءة .٩ 💡
+Ex 9
+Observe the "Favorite Color" graph (p.78) and find: most
+preferred color, two equal colors, color preferred by 2
+students, less preferred (blue or green), and total
+students who prefer red and yellow.
+1. Count symbols/bars for each color carefully. 2. Compare counts for
+most / least / equal. 3. For "total number of students who prefer red
+and yellow", ADD the count of Red + count of Yellow.
+Answer: Total = Red + Yellow (read counts from graph and
+add)
+how many" بني يفرق الطالب بتفكر عشان ًجد مهمة :78 صفحة فكرة ⚠️
+.البياني الرسم واقع من )جمع( "total number" و )طرح( "more
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Subtracting Bottom-from-Top Backwards (e.g., 92 - 25 -> doing 5 - 2 = 3)
+،"لتحت فوق من" بنطرح ًدايم إننا نأكد الزم !3 = 2 - 5 وطرح قالبها فريوح "متنفعش" لنفسه فيقول ،فوق 5 - 2 يالقي الطالب !العالم في غلطة أشهر
+.ًأبد األرقام نقلب وممنوع
+⭐ Forgetting to Reduce the Tens Digit After Borrowing
+28 = 64 - 82 الختيارات مسألة زي( 17 بدل 27 الناتج فيكتب !1 وينقصها العرشات عىل يشطب ينىس بس ،)12 تبقى 2( صح لآلحاد 10 يستلف الطالب
+.)77 صفحة في الغلط
+⭐ Writing a Leading Zero in the Tens Place (09 instead of 9)
+!بس 9 نكتب ،09 منكتبش 0 العرشات فرق لو :واضحة 70 صفحة في القاعدة .)0 = 8 - 8( 0 بتطلع العرشات ،47 - 55 أو 89 - 98 زي مسائل في
+⭐ Misaligning a 1-Digit Subtrahend Under the Tens Place (e.g., 23 - 7)
+ومكانه ،)Ones( آحاد ده لوحده الرقم إن ننبه الزم !)العرشات في( 2 الـ تحت 7 الـ يكتب ساعات ،رأيس لـ 9 - 71 أو 7 - 23 زي أفقية مسألة يحول ييجي لما
+.فاضية تحته والعرشات اآلحاد تحت
+⭐ Subtracting from Zero in the Ones Place (e.g., 60 - 24 or 40 - 8)
+1 يستلف فالزم ،"حاجة وال" معناه الصفر إن نفهمهم الزم !0 = 4 - 0 أو 4 = 4 - 0 وتقول بتتلخبط الطلبة بعض ،8 - 40 أو 24 - 60 زي 0 يكون اآلحاد لما
+.10 يبقى عشان العرشات من
+⭐ Trap Question: Thinking 80 - 20 Requires Regrouping Because of the Zero
+فيها يفتكر 20 - 80 في الصفر يشوف الطالب .26 - 65 مع 20 - 80 يجيب ،"?Which problem requires regrouping" :)77 صفحة( الختيارات سؤال في
+.محتاجة اليل هي 26 - 65 في 6 < 5 إنما ،استالف محتاج مش 0 = 0 - 0 لكن !استالف
+⭐ Two-Part Comparison Word Problems ("Which has more, and by how many?")
+/اللون اسم يكتب الزم بينقص؛ بس "14" كتب الطالب لو !جزئني من سؤال ده "?Which color has more, and by how many" :78 و 76 صفحة مسائل في
+.الفرق وبعدين )Red / First library( األول األكرب المكتبة
+⭐ MCQ Distractors Using Sum Instead of Difference (e.g., 73 + 26 = 99) & Mixed Operations Matching
+ما بدل يجمع اليل الطالب يلخبط عشان الختيارات في 99 بيحط "?What is the difference between 73 and 26" عن يسأل لما )77 صفحة( الختيارات في
+.)42 - 72 = 10 + 20( 78 صفحة زي طرح مع جمع توصيل يطلب أو ،يطرح
+✏️ Note: Check the Ones first: Top smaller than Bottom? Stop, knock on Tens, borrow 10, and cross out Tens - 1 BEFORE you subtract!
+!رقم أي تطرح ما قبل 1 العرشات وانقص ،10 استلف ،العرشات عىل خبط !ستوب :تحت اليل من أصغر فوق اليل اآلحاد تشوف ما أول 💡

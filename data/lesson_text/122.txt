@@ -1,0 +1,251 @@
+Prepared by Mr. Ali Ashraf • Page 149
+UNIT 7 · MULTIPLICATION & DIVISION
+Lesson 11
+Book pp. 283–291
+Division and Multiplication (Checking & Word Problems)
+) ة يالكلام والمسائل ، ة ي نالمكا ةالق ي م ، ج
+ت
+الن ا من ق
+لت حق
+ا( بوالض ر ةالق سم :11 الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+إن يفهم الطالب عشان 4 ÷ 736 األقالم مسألة أو )Fact Family( الحقائق بمثلث نبدأ :)Inverse Operations( العكسية العمليات بمفهوم التمهيد .1 .1
+.الحل قبل اإلجابة معقولية بيحدد )Estimation( التقدير وإن ،بعض عكس والقسمة الرضب
+لمعادلة ويحولها )Partial Products( الجزئية الرضب نواتج أو )Area Model( المساحة نموذج يقرأ إزاي الطالب نو ّي :والقسمة الرضب نماذج بني الربط .2 .2
+.)العلوي العامل = الجانيب العامل ÷ الكيل المجموع( مطابقة قسمة
+من أقل أرقامه يكون الناتج إمىت يعرفوا عشان عليه بالمقسوم الشمال من رقم أول مقارنة عىل ندربهم :القسمة خارج أرقام وعدد المكانية القيمة .3 .3
+.الناتج في رقم أول وضع ومكان ،المقسوم
+÷ 2,748 زي( باقي فيها ومسائل )3 ÷ 3,021 زي( الناتج وسط في صفر فيها مسائل نحل :الباقي مع التحقق + "الناتج في الصفر" وفخ المطولة القسمة .4 .4
+.المقسوم = الباقي + )عليه المقسوم × الناتج( :التحقق قاعدة ونث ّت ،)9
+.)?How many are left( فقط الباقي عن بتسأل أو الكيل الناتج بتطلب سواء متنوعة حياتية بمسائل نختم :الباقي وتفسري الكالمية المسائل .5 .5
+Rule & Core Focus
+Multiplication and division by the same number are inverse (opposite) operations — one undoes the other. • Exact Check:
+Quotient × Divisor = Dividend • Remainder Check: (Quotient × Divisor) + Remainder = Dividend (where Remainder < Divisor) •
+Fewer-Digits Rule: A quotient has fewer digits than the dividend if and only if the first digit of the dividend is LESS than the
+divisor.
+لو الباقي وزودنا( عليه المقسوم في القسمة خارج رضبنا لو :)Inverse Operations( عكسيتان عمليتان والقسمة الرضب :مسرت يا إيه عىل نركز 🎯
+!عليه بالمقسوم الشمال من رقم أول بمقارنة نقسم ما قبل الناتج أرقام عدد نعرف نقدر وكمان .األصيل للمقسوم نرجع الزم )موجود
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+Key Words & Classroom Terms
+Inverse / Opposite Operations — )متضادتان( عكسيتان عمليتان
+وتوزع؛ بتفك والقسمة ،وبيجمع ببيك رّ الرضب :Undo زرار زي إنها للوالد ارشحها
+.التانية بتلغي واحدة
+Dividend — )بيتقسم اليل الكبري العدد( المقسوم
+بيت جوه أو )÷( عالمة قبل وبيجي ،القسمة مسألة في رقم أكرب هو ًدايم
+.القسمة
+Divisor — )عليه بنقسم اليل( عليه المقسوم
+.جدوله بنس ّع اليل وده ،القسمة بيت بره واقف أو )÷( عالمة بعد اليل الرقم
+Quotient — )القسمة ناتج( القسمة خارج
+.)=( عالمة بعد أو القسمة بيت فوق بتطلع اليل اإلجابة
+Remainder (R) — القسمة باقي
+من أصغر يكون ًدايم والزم ،بالتساوي يتقسم ومينفعش اآلخر في بيتبقى اليل
+.عليه المقسوم
+Estimate / Reasonable — اإلجابة معقولية / التقدير
+.منطقي حلنا إن ونتأكد كام ًتقريب الناتج نعرف عشان األول في التقدير بنستخدم
+Area Model / Partial Products / Partial Quotients — نموذج
+الجزئية القسمة نواتج / الجزئية الرضب نواتج / المساحة
+وربطهم والقسمة الرضب لتسهيل المكانية القيمة حسب األرقام تفكيك طرق
+.ببعض
+Standard Algorithm — )المطولة القسمة( المعيارية الخوارزمية
+.)D-M-S-B( ن ّل ،اطرح ،ارضب ،اقسم :الرسيعة الرأسية الطريقة
+
+Prepared by Mr. Ali Ashraf • Page 150
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, mathematicians! Today we discover a superpower:
+Multiplication and division are inverse operations — one operation
+undoes the other! If 4 × 184 = 736, then 736 ÷ 4 = 184.
+واكتب ،عكسيتني كعمليتني والقسمة الرضب بني البسيط بالربط ابدأ 🎯
+.دماغهم في تثبت عشان البورد عىل دي الجملة
+🗣️ Whenever we solve a division word problem like 736 ÷ 4, we use our
+3-Step Plan: Step 1: Estimate to know a reasonable range. Step 2:
+Divide to find the exact answer. Step 3: Multiply to check our work!
+تبدأ ما قبل )4 ÷ 736( األقالم مسألة عىل التالتية الحل خطة ع ّفهم 🎯
+.الحسابات
+🗣️ Look at the first digit of the dividend before you divide! In 834 ÷ 3,
+8 is greater than 3, so the quotient has 3 digits. In 346 ÷ 5, 3 is less
+than 5, so we must combine 34 tens — that means the quotient will have
+FEWER digits (only 2 digits)!
+رقم أول مقارنة( القسمة قبل الناتج أرقام بعدد التنبؤ حيلة ع ّمهم 🎯
+.)عليه بالمقسوم الشمال من
+🗣️ Watch out for two traps! Trap 1: When you bring down a digit and it
+is smaller than the divisor, write 0 in the quotient to hold its place!
+Trap 2: When there is a remainder, always check using (Quotient ×
+Divisor) + Remainder = Dividend!
+.التحقق وقت الباقي نسيان وفخ الناتج في الصفر لفخ نبههم 🎯
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ 1. Estimation Using Benchmark Multiples (Reasonableness Check)
+)اإلجابة معقولية لتحديد( عليه المقسوم بمضاعفات التقدير
+."___ The quotient is between ___ and" :بيسأل اختياري سؤال أو قسمة مسألة أي بداية في نستخدمها؟ إمىت
+1. Look at the dividend and the divisor. 2. Find two easy benchmark
+multiples of the divisor (usually × 10, × 100, or × 1,000) that
+surround the dividend. 3. Divide both benchmarks by the divisor to
+get the range of the quotient. 4. Compare your exact quotient to
+this range to confirm it is reasonable.
+للمقسوم سهلني مضاعفني بني )Dividend( المقسوم بنحرص ،نقسم ما قبل
+لما .)4 ÷ 736 مسألة في 800 و 400 زي( األصفار باستخدام )Divisor( عليه
+إن يتأكد الطالب بيخيل ده .200 و 100 بني بيكون الناتج ،4 عىل نقسمهم
+.غلط ومش منطقية 184 إجابته
+⚡ 2. Standard Algorithm for Division (Long Division)
+)المطولة القسمة( للقسمة المعيارية الخوارزمية
+.والدقيقة الرسيعة المسائل في أو "Solve using the standard algorithm" يطلب لما نستخدمها؟ إمىت
+1. Compare the first digit of the dividend with the divisor to decide
+where to place the first digit of the quotient. 2. Follow the 4-step
+cycle: Divide (D) → Multiply (M) → Subtract (S) → Bring down (B).
+3. If a brought-down digit makes a number smaller than the divisor,
+write 0 in the quotient above that digit before bringing down the
+next digit. 4. Repeat until no digits remain; any leftover less than
+the divisor is the Remainder (R).
+اليل ن ّل ،اطرح ،ارضب ،اقسم :D-M-S-B( المنهج في األساسية الطريقة دي
+مع رقمني أول بناخد ،عليه المقسوم من أصغر األول الرقم لو .)الدور عليه
+نزلنا ولو .)بيقل الناتج أرقام فعدد( التاني الرقم فوق الناتج نكتب ونبدأ بعض
+ما قبل فوقه الناتج في 0 نحط الزم ،عليه المقسوم من أصغر ولقيناه رقم
+!بعده اليل الرقم نزنل
+⚡ 3. Partial Quotients Strategyالجزئية القسمة نواتج اسرتاتيجية
+.الكبرية القسمة لتبسيط بديلة كطريقة أو "Use the partial quotient algorithm" يطلب السؤال لما نستخدمها؟ إمىت
+1. Subtract large, friendly multiples of the divisor (e.g., × 100, ×
+50, × 10) from the dividend. 2. Write each partial quotient to the
+right (or side) of the division bar. 3. Keep subtracting until the
+remaining amount is less than the divisor (this is the remainder). 4.
+Add all partial quotients together to get the final quotient.
+بنسحب :المطولة القسمة في بيتلخبطوا اليل للطلبة ًجد مريحة دي الطريقة
+،400 = 4 × 100 ًمث( عليه المقسوم من "سهلة مجموعات" المقسوم من
+نواتج نجمع .)16 = 4 × 4 بعدين ؛16 يتبقى ،320 = 4 × 80 بعدين ؛336 يتبقى
+.)184 = 4 + 80 + 100( الجزئية القسمة
+⚡ 4. Matching Area Model / Partial Products to Divisionقسمة إىل الجزئية الرضب نواتج أو المساحة نموذج من التحويل
+."Write the division problem that matches the multiplication problem" أسئلة في نستخدمها؟ إمىت
+1. Add all the partial products inside the area model (or vertical
+partial-product list) to find the total product — this becomes the
+Dividend. 2. Identify the single-digit factor on the side — this is the
+Divisor. 3. Add the expanded top numbers (e.g., 500 + 10 + 8 = 518)
+— this is the Quotient. 4. Write the matching division equation:
+Dividend ÷ Divisor = Quotient.
+رضب نواتج أو )Area Model( مساحة نموذج فيها جايبلك اليل المسائل في
+مجموع :المطابقة القسمة مسألة اكتب وبيقولك )Partial Products( جزئية
+هو الجنب في اليل والرقم ،)الكبري الرقم( المقسوم هو المستطيل جوه اليل
+.القسمة خارج هو فوق اليل األرقام ومجموع ،عليه المقسوم
+
+Prepared by Mr. Ali Ashraf • Page 151
+⚡ 5. Multiplication Check (Inverse Operation)
+)باقي وبوجود باقي بدون( بالرضب القسمة من التحقق
+."...Which expression can be used to check" الختياري أسئلة وفي ،قسمة تخلص ما بعد مسألة كل في نستخدمها؟ إمىت
+1. Exact division (no remainder): Multiply Quotient × Divisor. It
+must equal the Dividend. 2. Division with remainder: Multiply
+(Quotient × Divisor), then add the Remainder (+ R). It must equal
+the Dividend. 3. Verify that the Remainder is strictly smaller than
+the Divisor (R < Divisor).
+لو .عليه المقسوم في الناتج بنرضب :%100 صح القسمة إن نتأكد عشان
+في الناتج نرضب ،)R( باقي فيه لو .بالظبط المقسوم يطلع الزم ،باقي مفيش
+.المقسوم يطلع عشان )R +( الباقي نجمع وبعدين عليه المقسوم
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+تحقق + قسمة + تقدير( الثالثية بالخطة كالمية مسألة 💡
+)بالرضبEx 1
+There are 736 crayons to be divided among boxes. Each
+box holds 4 crayons. How many boxes are needed?
+Estimate, divide, and check.
+1. Estimate: 736 is between 400 and 800. 400 ÷ 4 = 100 and 800 ÷ 4 =
+200 → quotient is between 100 and 200. 2. Divide: 736 ÷ 4 = 184
+(Reasonable, since 184 is between 100 and 200). 3. Check by
+multiplication: 184 × 4 = 736.
+Answer: 184 boxes (Check: 184 × 4 = 736)
+عشان بعض جنب )والجزئية المطولة( القسمة طريقيت للطالب ارسم ⚠️
+.4 × 184 ارضب وبعدها ،184 الناتج لنفس بيوصلوا الت ني إن يشوف
+قسمة لمعادلة المساحة نموذج / الجزئية الرضب نواتج تحويل 💡
+Ex 2
+Write the division problem that matches the partial
+products: 518 × 3 broken into (24 + 30 + 1,500 = 1,554),
+and an area model for 105 × 7 showing 700 and 35.
+1. Total product (Dividend) = 1,554; Factor (Divisor) = 3; Other factor
+(Quotient) = 518 → 1,554 ÷ 3 = 518. 2. For the area model: Add inside
+rectangles 700 + 35 = 735 (Dividend); Side = 7 (Divisor); Top = 100 +
+5 = 105 (Quotient) → 735 ÷ 7 = 105.
+Answer: 1,554 ÷ 3 = 518 (and 735 ÷ 7 = 105 for the area
+model)
+بتدينا نجمعها لما المستطيل جوه اليل الرضب نواتج إن للوالد ارشح ⚠️
+."عليه المقسوم" هو الجنب في اليل والرقم ،"المقسوم"
+ال أم المقسوم من أقل الناتج أرقام عدد هل تحديد 💡
+Ex 3
+Which problem has a quotient with fewer digits than the
+dividend: 834 ÷ 3 or 346 ÷ 5? Estimate and solve.
+1. Compare first digit with divisor: • 834 ÷ 3: 8 > 3 → quotient starts
+in hundreds (3 digits, NOT fewer). Estimate: 600÷3=200 to
+900÷3=300. Exact: 278. • 346 ÷ 5: 3 < 5 → cannot divide 3 by 5, must
+use 34 tens → quotient starts in tens (2 digits, FEWER than 3).
+Estimate: 300÷5=60 to 350÷5=70. Exact: 69 R1.
+Answer: 346 ÷ 5 has fewer digits (2 digits, between 60 and 70,
+exact: 69 R1); 834 ÷ 3 has the same 3 digits (between 200 and
+300, exact: 278).
+حط ،أصغر رقم أول لو :عليه والمقسوم رقم أول عىل )<( عالمة اعمل ⚠️
+!أقل أرقامه هيكون ناتجها ألن ًفور المسألة حوالني دايرة
+القسمة خارج وسط في الصفر فخ 💡
+Ex 4
+Solve and check: 3,021 ÷ 3 = ___
+1. 3 ÷ 3 = 1. 2. Bring down 0: 0 ÷ 3 = 0 (write 0 in hundreds place). 3.
+Bring down 2: 2 < 3, so 2 ÷ 3 = 0 (write 0 in tens place!). 4. Bring down
+1 to make 21: 21 ÷ 3 = 7 (write 7 in ones place). 5. Quotient = 1,007.
+Check: 1,007 × 3 = 3,021.
+Answer: 1,007 (Check: 1,007 × 3 = 3,021)
+17 طلعها طالب فلو ،)1,000 = 3 ÷ 3,000( األول التقدير يتوقعوا خليهم ⚠️
+!1,000 من قريب يكون الزم الناتج ألن غلط حله إن ًفور هيعرف 107 أو
+والجمع بالرضب التحقق صيغة + باقي وجود مع القسمة 💡
+Ex 5
+Solve 2,748 ÷ 9 and write the expression used to check
+the solution.
+1. 2 < 9, take 27: 27 ÷ 9 = 3 (hundreds). 2. Bring down 4: 4 < 9, write 0
+in tens place. 3. Bring down 8 to make 48: 48 ÷ 9 = 5 (5 × 9 = 45),
+remainder 48 − 45 = 3. 4. Quotient = 305 R3. 5. Check: (305 × 9) + 3 =
+2,745 + 3 = 2,748.
+Answer: 305 R3; Check expression: (305 × 9) + 3 = 2,748
+األول نرضب !التحقق في يضيع ينفعش ما )R( الباقي :ًدايم ف ّرهم ⚠️
+.الباقي نجمع وبعدين
+فقط الباقي عن تسأل كالمية مسألة 💡
+Ex 6
+If 37 oranges are distributed equally among 5 plates, how
+many oranges will be left?
+1. Divide: 37 ÷ 5 = 7 R2 (since 7 × 5 = 35, and 37 − 35 = 2). 2. The
+question asks "how many oranges will be left?", which is the Remainder
+= 2 oranges.
+Answer: 2 oranges will be left.
+will" أما ،طبق كل نصيب ده 7 !الختياري في 7 يختارش ما إنه الطالب ن ّه ⚠️
+.2 = الباقي معناها "be left
+
+Prepared by Mr. Ali Ashraf • Page 152
+القسمة مسميات وتحديد المجهول العامل إيجاد 💡
+Ex 7
+1) In 6 × b = 42, find b. 2) If 50 ÷ 10 = 5, what is the
+divisor?
+1. Use inverse operation: b = 42 ÷ 6 = 7. 2. Identify parts of 50 ÷ 10 =
+5: 50 is the Dividend, 10 is the Divisor, 5 is the Quotient. So the divisor
+is 10.
+Answer: b = 7; Divisor = 10
+عىل مبارش تطبيق وده ،)6 ÷ 42( ًفور بالقسمة تتحل b = 42 × 6 المعادلة ⚠️
+.العكسية العمليات
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Fewer Digits in the Quotient Rule (First Digit < Divisor)
+مثل( عليه المقسوم من أصغر المقسوم في الشمال من رقم أول يكون لما :فقط واحدة حالة في المقسوم من أقل أرقامه عدد يكون القسمة خارج
+دي !المقسوم أرقام عدد نفس بيكون الناتج ،)3 > 8 ألن 3 ÷ 834 مثل( عليه المقسوم ≥ رقم أول لو أما .)3 مش رقمني من فالناتج ،5 < 3 ألن 5 ÷ 346
+.ًجد مشهورة امتحانات نقطة
+⭐ The "Zero in the Quotient" Trap (Placeholder Zero)
+في 0 يحط بينىس الطالب ،)5 ÷ 505 أو 3 ÷ 922 أو 3 ÷ 3,021 في زي( عليه المقسوم من أصغر الجديد العدد ويكون المطولة القسمة في رقم نزنل لما
+0 بـ مكانه نحجز ،القسمة يقبلش وما يزنل رقم أي" :نأكد ًدايم !1007 أو 107 بدل 17 الناتج فيطلع ،طول عىل بعده اليل الرقم وبيزنل ده الرقم فوق الناتج
+."!األول فوق
+⭐ Forgetting "+ Remainder" When Checking Division
+!256 × 28 وترضب تتلخبط أو ،)4 +( الباقي تجمع وتنىس 9 × 28 بتختار الطلبة ،"?Which expression checks 256 ÷ 9 = 28 R4" زي الختياري أسئلة في
+.Remainder = Dividend + )Quotient × Divisor( :الذهبية القاعدة
+⭐ Remainder Must Be Less Than the Divisor (R < Divisor)
+يكمل والزم غلط قسمته يبقى ،7 أو 8 باقي 7 ÷ 48 في طلعله الطالب لو .)R < Divisor( عليه المقسوم من أصغر يكون الزم )Remainder( الباقي ًدايم
+.قسمة
+⭐ Confusing Dividend, Divisor, and Quotient Vocabulary
+Quotient و ،)10 = عليه المقسوم( Divisor ،)50 = المقسوم( Dividend بني بتتلخبط الطلبة ،"___ If 50 ÷ 10 = 5, then the divisor is" :زي أسئلة في
+.)بيقسم اليل( Divisor = Divider ،)الكل( Dividend = Total :بالمعىن نربطهم الزم .)5 = الناتج(
+⭐ Remainder-Only Word Problems ("How many are left?")
+الناتج مش )2( الباقي هي المطلوبة اإلجابة ،)R2 7 = 5 ÷ 37 زي( "?How many oranges/pounds will be left" بتسأل اليل اللفظية القسمة مسائل في
+.كويس المسألة في جملة آخر يقرأ الطالب الزم !)7(
+✏️ Note: Multiplication and division are inverse operations: division solves the problem, estimation confirms it is reasonable, and multiplication
+(+ remainder) proves it is 100% correct!
+هو )الباقي +( والرضب ،الصح الطريق في إنك بيطمنك والتقدير ،المسألة بتحل القسمة :)عكسيتان عمليتان( واحدة لعملة وجهان والقسمة الرضب 💡
+!%100 صح إجابتك إن الضمان شهادة

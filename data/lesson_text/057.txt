@@ -1,0 +1,542 @@
+Prepared by Mr. Ali Ashraf • Page 106
+CHAPTER 9 · MENTAL MATH STRATEGIES
+Lesson 2
+Book pp. 254–265
+Mental Math Strategies (Part 2): Front-End, Friendly
+Numbers & Missing Values
+ةومرا ج ع ة ق يالصد والأ عداد ب الت ف كيك والطرح لج مع
+ا — ) ي
+ن
+الث ا الج ز ء( ي
+الذ هن بالحسا تتي ج يا
+استرا :)الت اسع الف صل( ي
+ن
+الث ا الدرس
+Sheet 26
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الذي األساس ألنها )...40 ,30 ,20( العرشة ومضاعفات )10=4+6 مثل( العرشة لمكمالت رسيعة مراجعة :)العرشة ومضاعفات العرشة مكونات( التهيئة .١.1
+.التفكيك طرق كل عليه ُبىن
+الصغري تفكيك أو ،وآحاد عرشات إىل الكبري العدد تفكيك( 7 + 26 مثال عىل الجمع طريقيت رشح :)257-256 ،254 ص( الذهين الجمع اسرتاتيجيات :ًأو .٢.2
+.76 + 7 مثل الرتتيب تبديل لحالة التنبيه مع ،)عرشة لمضاعف للوصول
+40 وليس 12 و 30( الكبري العدد تفكيك فخ عىل الرتكزي مع ،8 - 42 مثال عىل الطرح طريقيت رشح :)259-258 ،255 ص( الذهين الطرح اسرتاتيجيات :ًثاني .٣.3
+.8 - 80 مثل عرشة مضاعف من الطرح حالة ثم ،)2 و
+إىل )got on / got off / left / in total( المفتاحية الكلمات ترجمة عىل الطالب تدريب :)261-260 ص( الختيارات في الفهم وأسئلة الكالمية المسائل .٤.4
+.نفسها التفكيك خطوات عن تسأل اليت الختيارات أسئلة وحل ،رياضية جملة
+الصيغة ،والسعة الوقت تحويل ،التجميع بإعادة الرأيس والطرح الجمع ،األقواس( المتنوعة المسائل حل :)262 ص( Sheet 26 الرتاكمية المراجعة .٥.5
+.)األعداد وخط ،التنازيل الرتتيب ،الممتدة
+Rule & Core Focus
+To add or subtract mentally, split either the larger number (into a multiple of 10 and ones/teens) or split the smaller number to
+make/reach a friendly multiple of 10.
+عرشة أو ،الجمع في آحاد + عرشات( الكبري العدد نفكك أن إما :األعداد في التفكري مرونة هي للدرس األساسية الفكرة :مسرت يا إيه عىل نركز 🎯
+.الطرح في السابقة 10 للـ نزنل أو الجمع في التالية 10 للـ لنكمل الصغري العدد نفكك أو ،)الطرح في العرشة فوق عدد + أقل
+📐 Number Line Jump Strategyاألعداد خط عىل القفز
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+5+
+Start at 3 → Jump 5 Right (+) → Land on 8
+Key Words & Classroom Terms
+Mental Math Strategies — الذهين الحساب اسرتاتيجيات
+والقلم الورقة استخدام بدون بعقلنا نحسب تعين Mental كلمة أن الطالب ع ّف
+.طويلة رأسية خطوات في
+Split — العدد تقسيم / تفكيك
+.)3 و 4 إىل 7 تفكيك مثل( جزأين إىل ًعدد تقسم كأنك اليدين حركة استخدم
+Multiple of 10 — 10 العدد مضاعف
+Friendly" أو "النظيفة األرقام" وس ّها ...40 ,30 ,20 ,10 :ًرسيع معهم راجع
+."numbers
+Clever way — الرسيعة / الذكية الطريقة
+التفكري عىل الطالب لتشجيع "Using a clever way" بعبارة المعارص كتاب في تتكرر
+.األصابع عىل العد من ًبد الذهين
+Mathematical sentence — الرياضية الجملة
+كتابة وليس )45 = 8 + 37( مثل نفسها المسألة كتابة تعين ،الكالمية المسائل في
+.فقط الناتج
+Deciliter (dL) / Milliliter (mL) — ملليلرت / ديسيلرت
+.dL = 100 mL 1 أن ذ ّرهم :)Sheet 26( الرتاكمية المراجعة في مهمة
+
+Prepared by Mr. Ali Ashraf • Page 107
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we will learn clever mental math strategies! Instead of
+counting on our fingers, we will split one number to make adding and
+subtracting super easy and fast.
+بدون بالعقل الرسيع الحساب :الدرس هدف وإبراز الطالب بتحفزي ابدأ 🎯
+.األصابع عىل عد
+🗣️ Look at 26 + 7. Way 1: Split the larger number 26 into 20 and 6.
+Add the ones: 6 + 7 = 13, then 13 + 20 = 33. Way 2: Let's make a
+friendly 30! 26 needs 4 to make 30, so split 7 into 4 and 3. First, 26 + 4
+= 30, then 30 + 3 = 33!
+تفكيك :جنب إىل ًجنب الطريقتني وارشح السبورة عىل 7 + 26 اكتب 🎯
+.الصغري وتفكيك الكبري
+🗣️ Now let's subtract: 42 - 8. Can we split 42 into 40 and 2? No,
+because 2 is smaller than 8! So we split 42 into 30 and 12. Now 12 - 8 =
+4, and 30 + 4 = 34. Or Way 2: Split 8 into 2 and 6 to match the ones
+digit 2. Subtract 42 - 2 = 40, then 40 - 6 = 34!
+.2 و 40 إىل 42 تفكيك عدم لسبب بقوة ون ّههم 8 - 42 للطرح انتقل 🎯
+🗣️ In word problems, look for action words: 'got on' or 'in total' means
+ADD; 'gave away', 'left', or 'got off' means SUBTRACT. Always write the
+full mathematical sentence and the unit in your answer!
+الرياضية الجملة كتابة عىل أ ّد ،)260 ص( الكالمية المسائل حل عند 🎯
+.بالتميزي اإلجابة ثم كاملة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Addition Way 1: Split the Larger Number (Tens + Ones / Front-End)
+)آحاد + عرشات( الكبري العدد تفكيك :للجمع األوىل الطريقة
+.الطالب عىل ًسه اآلحاد جمع يكون عندما )واحد رقم من عدد + رقمني من عدد( الذهين الجمع في ُستخدم نستخدمها؟ إمىت
+1. Split the 2-digit number into a multiple of 10 (tens) and ones. 2.
+Add the ones together. 3. Add the result to the tens (multiple of
+10).
+= 7 + 6 :ًأو اآلحاد نجمع .6 و 20 إىل 26 الكبري العدد نفكك :7 + 26 مثال في
+عندما ممتازة الطريقة هذه .33 = 20 + 13 :العرشات مع الناتج نجمع ثم .13
+.العرشات إضافة ثم ًأو صغريين رقمني جمع الطالب ّل
+يف
+⚡ Addition Way 2: Make a Multiple of 10 (Friendly Numbers — Split
+Smaller Number)
+األعداد( عرشة مضاعف تكوين :للجمع الثانية الطريقة
+)الصديقة
+.4 + 47 أو 6 + 89 مثل ،)9 أو 8 أو 7 مثل( 10 من ًقريب الكبري العدد آحاد يكون عندما ممتازة نستخدمها؟ إمىت
+1. Check how many the larger number needs to reach the next
+multiple of 10. 2. Split the smaller number into that needed amount
+and the remaining part. 3. Add to reach the multiple of 10, then add
+the remaining part.
+نجمع .3 و 4 إىل 7 فنفكك ،30 إىل ليصل 4 يحتاج 26 العدد :7 + 26 مثال في
+العرشة مكونات مفهوم تعزز الطريقة هذه .33 = 3 + 30 ثم ،30 = 4 + 26
+.ًجد ًرسيع الحساب وتجعل )Make a Ten(
+⚡ Subtraction Way 1: Split the Larger Number (Multiple of 10 +
+Teen Number)
+عدد + عرشة مضاعف( الكبري العدد تفكيك :للطرح األوىل الطريقة
+)المطروح من أكرب
+.)8 - 80 مثل( العرشة مضاعفات من الطرح عند أو ،المطروح العدد من أصغر الكبري العدد آحاد يكون عندما الذهين الطرح في ُستخدم نستخدمها؟ إمىت
+1. Split the larger number into a multiple of 10 and a 2-digit
+number (10 + ones) that is greater than the number being
+subtracted. 2. Subtract the small number from that teen number.
+3. Add the remaining multiple of 10 to the result.
+عرشة نأخذ بل !8 من أصغر 2 ألن 2 و 40 إىل 42 نفكك ال :8 - 42 مثال في
+:العرشات نضيف ثم ،4 = 8 - 12 نطرح .12 و 30 إىل 42 فنفكك ،لآلحاد كاملة
+إىل 80 نفكك :8 - 80 مثل عرشة مضاعف من الطرح حالة وفي .34 = 4 + 30
+.72 = 2 + 70 ثم ،2 = 8 - 10 فنطرح ،10 و 70
+⚡ Subtraction Way 2: Reach a Multiple of 10 (Friendly Numbers — Split
+Smaller Number)
+تفكيك( العرشة لمضاعف الوصول :للطرح الثانية الطريقة
+)الصغري العدد
+.الصغري العدد تفكيك بعد األوىل الخطوة عن تسأل اليت الختيارات أسئلة في ومفضلة ًجد رسيعة نستخدمها؟ إمىت
+1. Split the smaller number into two parts: the first part equals the
+ones digit of the larger number, and the second is the rest. 2.
+Subtract the first part from the larger number to land on a
+multiple of 10. 3. Subtract the remaining part from that multiple
+of 10.
+2 - 42 ًأو نطرح .6 و 2 إىل 8 فنفكك ،2 هو الكبري العدد آحاد :8 - 42 مثال في
+.34 = 6 - 40 الباقي نطرح ثم ،)نظيف عرشة لمضاعف وصلنا( 40 =
+
+Prepared by Mr. Ali Ashraf • Page 108
+⚡ Standard Vertical Algorithm (Regrouping & Borrowing)
+)المراجعة في األرقام متعددة للمسائل( القياسية الرأسية الطريقة
+.)Sheet 26( المراجعة ورقة في التجميع إعادة مع أرقام ثالثة أو رقمني من عددين وطرح جمع في ُستخدم نستخدمها؟ إمىت
+1. Align digits by place value (Ones under Ones, Tens under Tens,
+Hundreds under Hundreds). 2. Add or subtract starting from the
+Ones column. 3. Regroup (carry 1 ten) in addition if Ones ≥ 10, or
+borrow 1 ten (10 ones) in subtraction if top Ones < bottom Ones.
+نكتب( 17 = 8 + 9 اآلحاد نجمع :38 + 69 مثل )Sheet 26( المراجعة أسئلة في
+أقل 4 :36 - 84 وفي .107 الناتج ،10 = 3 + 6 + 1 ثم ،)العرشات فوق 1 ونرفع 7
+،4 = 3 - 7 و 8 = 6 - 14 ثم ،14 هي 4 وتصبح ،7 فتصبح 8 من 1 فنستلف 6 من
+.48 الناتج
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)آحاد + عرشات( الكبري العدد تفكيك :جمع 💡
+Ex 1
+26 + 7 = ___ (Way 1)
+Split 26 into 20 and 6 -> Add ones: 6 + 7 = 13 -> Add tens: 13 + 20 =
+33
+Answer: 33
+.الحساب قبل ًبرصي الطالب لرياها )6 و 20( 26 تحت فرعني ارسم ⚠️
+)الصديقة األعداد( عرشة مضاعف تكوين :جمع 💡
+Ex 2
+47 + 4 = ___ (Way 2)
+47 needs 3 to make 50 -> Split 4 into 3 and 1 -> 47 + 3 = 50 -> 50 + 1
+= 51
+Answer: 51
+!4 الـ من 3 نأخذ ًإذ ،3 اإلجابة ؟50 للـ لتصل 47 الـ ينقص كم :الطالب اسأل ⚠️
+)اإلبدالية الخاصية( ًأو مكتوب الصغري العدد :جمع 💡
+Ex 3
+7 + 76 = ___
+Split 7 into 3 and 4 -> 76 + 4 = 80 -> 80 + 3 = 83 (or split 76 into 70
+and 6 -> 7 + 6 = 13 -> 70 + 13 = 83)
+Answer: 83
+العدد ًدائم نكمل الطريقة؛ يغري ال الجمع في األرقام ترتيب أن الطالب ن ّه ⚠️
+.األكرب
+)المطروح من أكرب عدد + أقل عرشة( الكبري العدد تفكيك :طرح 💡
+Ex 4
+42 - 8 = ___ (Way 1)
+Split 42 into 30 and 12 (not 40 and 2) -> 12 - 8 = 4 -> 30 + 4 = 34
+Answer: 34
+30 الـ مع الناتج نجمع ثم ،الطرح نستطيع ولذلك 8 من أكرب 12 أن أكد ⚠️
+.المتبقية
+عرشة لمضاعف للزنول الصغري العدد تفكيك :طرح 💡
+Ex 5
+52 - 3 = ___ (Way 2)
+Split 3 into 2 (same as ones of 52) and 1 -> 52 - 2 = 50 -> 50 - 1 = 49
+Answer: 49
+نطرح ثم ،50 إىل لنصل ًأو 2 الـ من نتخلص :"اآلحاد تصفري" خطوة نسميها ⚠️
+.الباقي
+)خاصة حالة( عرشة مضاعف من طرح 💡
+Ex 6
+80 - 8 = ___
+Split 80 into 70 and 10 -> 10 - 8 = 2 -> 70 + 2 = 72
+Answer: 72
+إىل 80 الـ نفكك لذا ،ًأص صفر اآلحاد ألن اآلحاد تصفري طريقة تنفع ال هنا ⚠️
+.10 و 70
+)جمع( كالمية مسألة 💡
+Ex 7
+37 people were on the bus. 8 more people got on at a
+stop. How many people are on the bus now?
+Mathematical sentence: 37 + 8 -> Split 8 into 3 and 5 -> 37 + 3 = 40 -
+> 40 + 5 = 45
+Answer: 45 people
+.الجمع فنستخدم الركاب عدد زاد تعين "got on" كلمة ⚠️
+)طرح( كالمية مسألة 💡
+Ex 8
+Ahmed has 24 apples. He gave his brother 6 apples. How
+many apples are left with Ahmed?
+Mathematical sentence: 24 - 6 -> Split 6 into 4 and 2 -> 24 - 4 = 20 ->
+20 - 2 = 18
+Answer: 18 apples
+.الطرح عىل تدل "left" و "gave" كلمات ⚠️
+الجمع في العدد تفكيك كيفية :متعدد من اختيار 💡
+Ex 9
+When calculating 28 + 7 mentally, how can you split the
+number 7? (A. 2 and 5 | B. 3 and 4 | C. 1 and 6 | D. 4
+and 3)
+28 needs 2 to reach 30 -> Split 7 into 2 and 5.
+Answer: A. 2 and 5
+الطالب د ّب النهائي؛ الناتج وليس السرتاتيجية فهم يقيس السؤال هذا ⚠️
+.بدقة المطلوب قراءة عىل
+بالتفكيك الطرح في األوىل الخطوة :متعدد من اختيار 💡
+Ex 10
+When calculating 82 - 6 mentally, what is the first step
+after splitting the number 6? (A. Subtract 4 from 80 |
+B. Subtract 2 from 82 | C. Add 4 and 82 | D. Add 2 and
+82)
+Split 6 into 2 and 4 -> First step is 82 - 2 = 80 (Subtract 2 from 82).
+Answer: B. Subtract 2 from 82
+.األوىل وليس الثانية الخطوة هو 80 من 4 طرح !انتبه ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 109
+100 من والطرح ًأو األقواس :Sheet 26 مراجعة 💡
+Ex 11
+100 - (6 + 15) = ___
+Parentheses first: 6 + 15 = 21 -> Then subtract from 100: 100 - 21 =
+79
+Answer: 79
+قبل ًأو بداخلها ما ونحسب نفتحها ،المغلق الصندوق مثل األقواس ⚠️
+.100 من الطرح
+)ًرأسي( التجميع بإعادة والطرح الجمع :Sheet 26 مراجعة 💡
+Ex 12
+69 + 38 = ___ and 84 - 36 = ___
+69 + 38: 9+8=17 (write 7, carry 1) -> 1+6+3=10 -> 107. | 84 - 36:
+borrow 1 ten from 8 (becomes 7), 4 becomes 14 -> 14-6=8, 7-3=4 ->
+48.
+Answer: 107 and 48
+نسيان عدم مع الرتاكمية المراجعة في الرأسية بالطريقة رسيع تذكري ⚠️
+.المستلف أو المحمول الواحد
+)والدقائق الساعات( الوقت تحويل :Sheet 26 مراجعة 💡
+Ex 13
+1 hour, 20 minutes = ___ minutes
+1 hour = 60 minutes -> 60 + 20 = 80 minutes
+Answer: 80 minutes
+.ًدائم دقيقة 60 الكاملة الساعة :الحائط عىل بالساعة اربطها ⚠️
+الرقم وقيمة المعكوسة الممتدة الصيغة :Sheet 26 مراجعة 💡Ex 14
+9 + 20 + 500 = ___ | The value of the digit 5 in 567 is
+___
+9 ones + 2 tens + 5 hundreds = 529 | Digit 5 is in Hundreds place ->
+Value = 500
+Answer: 529 | 500
+يضعون بل )!خطأ 925( العشوائي بالرتتيب األرقام يكتبوا أال الطالب ن ّه ⚠️
+.الصحيحة خانته في رقم كل
+)mL و dL إىل mL( السعة تحويل :Sheet 26 مراجعة 💡
+Ex 15
+340 mL = ___ dL, ___ mL
+1 dL = 100 mL -> 340 mL = 300 mL + 40 mL = 3 dL, 40 mL
+Answer: 3 dL, 40 mL
+dL = 100 1 ألن مبارشة الديسيلرت عدد يعطينا الملليلرت في المئات رقم ⚠️
+.mL
+بالعرشات األعداد وخط التنازيل الرتتيب :Sheet 26 مراجعة 💡
+Ex 16
+Descending order: 765, 88, 790, 216 | Number line: 550,
+___, 570, 580, ___
+Count digits first: 88 is 2-digit (smallest), then compare
+hundreds/tens: 790 > 765 > 216 > 88. | Number line jumps by +10: 550,
+560, 570, 580, 590.
+Answer: Order: 790, 765, 216, 88 | Marks: 560, 590
+نعد ،)لتحت فوق من Descending = Downstairs( التنازيل الرتتيب في ⚠️
+.88 بالرقم نخدع ال حىت ًأو الخانات
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Splitting the larger number in subtraction into (30 + 12) instead of (40 + 2)
+40 الـ من عرشة نأخذ أننا تنبيهه يجب !8 - 2 أمام ًعاجز يقف ثم 2 و 40 إىل 42 الطالب يفكك أن األشهر الخطأ ،)8 - 42 مثل( األوىل بالطريقة الطرح في
+.8 من أكرب الثاني الجزء يكون حىت ،12 و 30 فتصبح لآلحاد لنعطيها
+⭐ Commutative addition order: 1-digit number written first (e.g., 7 + 76)
+تفكيك بإمكانهم فيظل ،)Commutative( إبدايل الجمع أن د ّبهم .الطالب بعض يرتبك ،)49 + 9( أو )76 + 7( مثل الجمع في ًأو الصغري العدد يأتي عندما
+.80 إىل 76 الـ ليكملوا )3 + 4 >- 7( الصغري تفكيك أو )6 + 70 >- 76( الكبري العدد
+⭐ Subtracting from a multiple of 10 (e.g., 80 - 8, 90 - 9)
+تفكيك( الثانية بالطريقة أما .72 = 2 + 70 ثم ،2 = 8 - 10 نطرح ثم ،10 و 70 إىل 80 الـ ُفكك ،7 - 70 أو 9 - 90 أو 8 - 80 مثل عرشة مضاعف من الطرح عند
+!صفر اآلحاد ألن هنا مفيدة فغري )الصغري
+⭐ Conceptual MCQs asking for the split parts or the FIRST step (e.g., 28 + 7, 82 - 6)
+Subtract 2 from 82 :اإلجابة "؟6 تفكيك بعد األوىل الخطوة ما ،6 - 82 في" :مثل !الخطوات تخترب بل ،فقط الناتج تخترب ال 261 الصفحة في الختيارات أسئلة
+.ًأو 82 الـ آحاد من للتخلص 4 و 2 إىل 6 نفكك ألننا ،)80 من 4 طرح وليس(
+⭐ Parentheses first in 100 - (6 + 15)
+الشائع الخطأ .)79 = 21 - 100( 100 من الطرح ثم )21 = 15 + 6( ًأو األقواس داخل ما حساب يجب ،)15 + 6( - 100 مثل أقواس وجود عند :Sheet 26 في
+!15 جمع ثم 6 - 100 طرح هو
+⭐ Reversed Expanded Form (9 + 20 + 500) & Value vs. Place Value
+= الرقم قيمة( Value بني للفرق انتبه وكذلك .529 = المئات ثم العرشات ثم باآلحاد تبدأ فهي )500 + 20 + 9( مثل المعكوسة الممتدة الصيغة لرتتيب انتبه
+.)Hundreds = المكانية القيمة( Place Value و )500
+⭐ Measurement conversions: 1 hr = 60 min, 1 dL = 100 mL, and Ruler not starting at 0
+.mL = 3 dL, 40 mL 340 لذا ،)mL( ملليلرت 100 = )dL( ديسيلرت 1 :السعة وفي .)hour, 20 minutes = 80 minutes 1 فـ( دقيقة 60 = ساعة 1 :التحويالت في
+.cm = 10 mm 1 أن وتذكر ،النهاية من البداية اطرح الصفر عند يبدأ لم وإذا ،الصفر عند القلم بداية أن ًدائم تأكد :المسطرة وفي
+⭐ Descending order trap: 2-digit number (88) among 3-digit numbers
+:ًأو الخانات ّبع ذ ّرهم !8 بـ يبدأ ألنه 88 بالرقم الطالب ينخدع ًأحيان ،216 ,790 ,88 ,765 :)لألصغر األكرب من = Descending( التنازيل الرتتيب سؤال في
+.أرقام 3 من المكونة باألعداد مقارنة ًدائم األصغر هو )88( رقمني من المكون العدد
+
+Prepared by Mr. Ali Ashraf • Page 110
+✏️ Note: In mental math, either split the larger number to work with the ones first, or split the smaller number to make a clean multiple of 10
+—master both ways and pick the fastest one!
+عىل تد ّب .ًنظيف عرشة مضاعف لتصنع الصغري العدد تفكك أو ،ًأو اآلحاد مع لتتعامل الكبري العدد تفكك أن إما :الذهين والطرح الجمع في 💡
+!لعقلك األرسع واخرت ،الطريقتني
+
+Grade 3 · Teacher's Master Prep Edition
+Grade 3 Math Teacher's Master
+Prep
+Every rule, hidden detail, solution method, board script & exam trick
+WARM-UP · MULTIPLICATION CONCEPT
+CHAPTER 1 · RULES OF MULTIPLICATION
+CHAPTER 2 · TIME AND DURATION
+CHAPTER 3 · DIVISION
+CHAPTER 4 · ADDITION AND SUBTRACTION
+CHAPTER 5 · LENGTH
+CHAPTER 6 · ORGANIZING DATA
+CHAPTER 7 · MENTAL MATH
+CHAPTER 8 · DIVISION WITH REMAINDERS
+CHAPTER 9 · NUMBERS BIGGER THAN 10,000
+CHAPTER 10 · VERTICAL MULTIPLICATION (PART 1)
+وحدة/درس 30( للمعلم شامل تحضري — )Term 1( البتدائي الثالث الصف — المعلم تحضري مذكرة
+)فكرة أي حذف بدون
+Prepared by Mr. Ali Ashraf
+
+Prepared by Mr. Ali Ashraf • Page 2
+WARM-UP · MULTIPLICATION CONCEPT
+Warm-Up
+Book pp. 9–13
+Multiplication Concept & Times Table Foundations
+)Warm-Up: Multiplication Concept & Times Table( بالض ر ج داول وت أسي س بالض ر مف هوم
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+يفتكروا عشان 3 + 3 + 3 + 3 = 12 يجمعوا الطالب وخيل ،تفاحات 3 طبق كل في أطباق 4 برسم ابدأ :)Repeated Addition( المتكرر بالجمع التمهيد .1 .1
+.ومجهود وقت محتاج المتكرر الجمع إن
+Number of Groups × Number in Each :الجملة أجزاء ووضح ،المتكرر للجمع كاختصار )times( × عالمة قدم :ومصطلحاته الرضب مفهوم تقديم .2 .2
+.)12 = 3 × 4( Group = Product
+المتكرر الجمع يحولوا د ّبهم وبعدها ،)كوبايات 5 × صفوف 3( العصري كوبايات مثال ارشح :العكيس والتحويل )Rows( والصفوف للمصفوفات النتقال .3 .3
+.) 8 + 8 + 8 + 8 + 8 = 5 × 8 زي( والعكس لرضب
+4 × 6 = 6 زي اإلبدال وخاصية ،n − 10 بطريقة 9 جدول ،5 جدول ،المحايد 1 جدول( الرسيعة األنماط راجع :)Tables 1 to 9( الرضب جداول وتثبيت مراجعة .4 .4
+.)× 4
+عىل التنبيه مع ،القصة من "مجموعة كل في العدد"و "المجموعات عدد" استخراج عىل د ّبهم :)Word Problems( الكالمية المسائل عىل التطبيق .5 .5
+. two days زي بالحروف المكتوبة األرقام
+Rule & Core Focus
+Multiplication is repeated addition used to find the total in equal groups: (Number of Groups) × (Number in Each Group) =
+Product. The sign (×) is read as "times".
+كام عندنا األول بنعد .)Equal Groups( متساوية تكون المجموعات إن برشط المتكرر للجمع رسيع اختصار هو الرضب :مسرت يا إيه عىل نركز 🎯
+عليه هنبين اليل األساس ده .)Product( النهائي للناتج نوصل عشان الواحدة المجموعة جوه العنارص عدد في نرضبه وبعدين ،)صف كام أو( مجموعة
+.9 لـ 1 من الرضب جداول
+📐 Analog Clock Reading & Elapsed Timeالزمنية المدة وحساب الساعة قراءة
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+)Short=Hour, Long=Min( 3:00
+hr 30 min 1 +
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+)Half Past / Elapsed( 4:30
+Key Words & Classroom Terms
+Multiplication (×) — )متساوية لمجموعات متكرر جمع( الرضب
+.نرضب مينفعش متساوية مش المجموعات لو ؛Equal Groups بكلمة ًدايم اربطها
+Times — )× الرضب عالمة قراءة( مرات / في
+."times 3 4" :عايل بصوت 4 × 3 يقرأوا د ّبهم
+Repeated Addition — المتكرر الجمع
+.الرضب في األول الرقم هو التكرار مرات وعدد ،بالجمع بيتكرر الرقم نفس إن ّح
+و
+Equal Groups — متساوية مجموعات
+.بالظبط العدد نفس فيه يكون الزم صف أو طبق كل :للرضب األسايس الرشط
+Multiplicand / Number of Groups — األول العامل / المرضوب
+)المجموعات عدد(
+Number of( الصفوف أو المجموعات عدد بيمثل األول الرقم هنا المنهج في
+.)Groups / Rows
+Multiplier / Number in Each Group — العامل / فيه المرضوب
+)مجموعة كل في العنارص عدد( الثاني
+.الواحد الصف أو الواحدة المجموعة جوه عنرص كام بيمثل الثاني الرقم
+Product — )النهائي الناتج( الرضب حاصل
+.Sum اسمه الجمع في ما زي ،Product اسمه الرضب في الناتج إن أكد
+Row (in an Array) — )المصفوفة في( صف
+بإيدك أفقي سهم ارسم — لليمني الشمال من )أفقي( بالعرض بيميش الصف
+.السبورة عىل
+
+Prepared by Mr. Ali Ashraf • Page 3
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, heroes! Look at the board: if I have 4 plates and 3
+apples on each plate, how can I find the total? We can add: 3 + 3 + 3 + 3
+= 12. That's called Repeated Addition!
+الطويل الجمع إن يكتشفوا يخليهم السبورة عىل بسيط بسؤال ابدأ 🎯
+.أرسع الرضب وإن متعب
+🗣️ Instead of writing 3 four times, math gives us a shortcut called
+Multiplication! We write: 4 × 3 = 12. We read this sign (×) as "times".
+Here, 4 is the number of groups, 3 is the number in each group, and 12
+is the Product!
+وعىل )×( عالمة عىل وشاور المتكرر الجمع تحت الرضب جملة اكتب 🎯
+.واسمه رقم كل
+🗣️ What if the items are in rows, like juice cups? 3 rows with 5 cups in
+each row. Repeated addition: 5 + 5 + 5 = 15. Multiplication: 3 rows times
+5 in each row equals 15!
+الصفوف فكرة توضح عشان دوائر 5 صف كل في صفوف 3 ارسم 🎯
+.التمارين حل قبل )Rows(
+🗣️ Now you try! If I write 8 + 8 + 8 + 8 + 8, don't count the 8s wrong!
+Count how many 8s we have: five 8s! So the multiplication sentence is 5
+× 8 = 40.
+عشان لرضب متكرر جمع من للتحويل الرسيع التحدي بسؤال اختم 🎯
+.مركزين إنهم تتأكد
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Repeated Addition Method
+)Repeated Addition( المتكرر الجمع
+.الصفر من يحسبه وعايز الرضب جدول ناتج ينىس الطالب لما أو )Two ways( بطريقتني الحل يطلب السؤال لما نستخدمها؟ إمىت
+1. Identify how many equal groups there are (or how many rows). 2.
+Identify how many items are in each group. 3. Add the group size to
+itself repeatedly, as many times as the number of groups. 4. Write
+the matching multiplication sentence: Groups × Size = Total.
+وبعدين ،عنرص كام فيها مجموعة وكل ،متساوية مجموعة كام عندنا بنحدد
+دي .المجموعات بعدد نفسه عىل مجموعة كل في العنارص عدد نجمع
+.الحفظ قبل الرضب معىن الطالب بتفهم اليل األساسية الطريقة
+⚡ Skip Counting Method
+)Skip Counting( بالقفز العد
+.طويل متكرر جمع كتابة غري من برسعة متوسطة أو صغرية أعداد رضب حاصل نحسب لما نستخدمها؟ إمىت
+1. Look at the second factor (the number in each group) or pick the
+easier factor to count by. 2. Hold up fingers equal to the other
+factor (the number of groups). 3. Skip count aloud by that number
+for each finger until you reach the final number.
+ونعد صوابع 3 نطلع :صوابعنا عىل بالقفز بنعد ،5 + 5 + 5 نجمع ما بدل
+.5 و 4 و 3 و 2 جداول في وممتازة رسيعة طريقة .)15 ،10 ،5( خمسات
+⚡ Equal Groups & Array Drawing
+)Arrays( والمصفوفات المتساوية المجموعات :البرصي النموذج
+.مجموعة كل في العنارص وعدد المجموعات عدد بني يتلخبط الطالب لما أو الكالمية المسائل في نستخدمها؟ إمىت
+1. Draw circles/plates for the number of groups (or horizontal rows
+for an array). 2. Draw the same number of dots/items inside each
+group (or in each row). 3. Count all items or skip count row by row
+to find the product.
+بتخيل دي .بالظبط العدد نفس فيها )Array( منتظمة صفوف أو أطباق برنسم
+5و )5 × 3( 5 في صفوف 3 بني الفرق وبتوضح ،بعنيه الرضب يشوف الطالب
+.)3 × 5( 3 في صفوف
+⚡ Commutative Flip & Mental Compensation (×10 − n)
+)9 جدول ًخاص( الذهين والتعويض اإلبدال خاصية
+.9 و 8 و 7 و 6 زي الكبرية األرقام مع ًخصوص )Times Table( الرسيعة الرضب جدول أكمل مسائل في نستخدمها؟ إمىت
+1. If the first number is bigger or harder, flip the factors (e.g., 4 × 9
+= 9 × 4). 2. For × 9 facts: multiply the other number by 10, then
+subtract that number once (e.g., 9 × 6 = 10 × 6 − 6 = 60 − 6 = 54).
+3. For × 1 facts: any number × 1 stays the exact same number.
+:السهل 10 بجدول ًذهني يحسبها أو ،4 × 9 يقلبها يقدر ،9 × 4 نايس الطالب لو
+8 و 7 و 6 جداول في الطالب بتنقذ دي .36 تبقى 4 ينقص وبعدين 40 = 4 × 10
+.9 و
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 4
+)وتفاح أطباق( بطريقتني المتساوية المجموعات .1 💡
+Ex 1
+Bassem placed 4 plates with 3 apples on each plate.
+Find the total in two ways.
+1. Repeated Addition: 3 + 3 + 3 + 3 = 12 apples. 2. Multiplication: 4
+(plates/groups) × 3 (apples in each) = 12 apples.
+Answer: 12 apples
+ميعكسش عشان نقط 3 دائرة كل وجوه دوائر 4 يرسم الطالب من اطلب ⚠️
+.المتكرر الجمع في الرقمني
+)Rows × Items in Each Row( والصفوف المصفوفات .2 💡
+Ex 2
+Laila arranged juice cups in 3 rows, placing 5 cups in
+each row. Find the total in two ways.
+1. Repeated Addition: 5 + 5 + 5 = 15 cups. 2. Multiplication: 3 (rows) ×
+5 (cups per row) = 15 cups.
+Answer: 15 cups
+إن ووضح )مجموعة( Plate/Group و )أفقي صف( Row بني للطالب ف ّق ⚠️
+.الفكرة بنفس بيتحلوا الت ني
+رضب جملة إىل المتكرر الجمع تحويل .3 💡
+Ex 3
+Complete: 8 + 8 + 8 + 8 + 8 = ___ × ___ = ___
+1. Count how many times 8 is repeated: 5 times. 2. Write the number
+of groups first (5), then the repeated number (8): 5 × 8. 3. Find the
+product: 40.
+Answer: 5 × 8 = 40
+رقم أي يكتب ما قبل قدامه مكتوبة "8" كام بإصبعه يعد الطالب لخ يّ ⚠️
+.8 × 8 ويكتب ميغلطش عشان
+)المربع ،اإلبدال ،1 المحايد( الخاصة الرضب جدول حقائق .4 💡
+Ex 4
+Complete: (a) 1 × 9 = ___ (b) 4 × 6 = ___ (c) 9 × 9 =
+___
+(a) Identity of 1: 1 group of 9 is 9 → 1 × 9 = 9. (b) Commutative/Skip
+count: 4 × 6 = 6 × 4 = 24. (c) Square fact (Table 9): 10 × 9 − 9 = 90 − 9
+= 81.
+Answer: 1 × 9 = 9, 4 × 6 = 24, 9 × 9 = 81
+)الرقم نفس بيطلع 1 × رقم أي :المراية( 1 جدول قاعدة معاهم راجع ⚠️
+.9 جدول وحيلة
+Hidden Word( بالحروف مكتوب رقم فيها كالمية مسألة .5 💡
+)Number
+Ex
+5
+Mahmoud runs 3 laps around the field every day. How
+many laps does he run in two days?
+1. Spot the hidden number word: "two" means 2 days (2 groups). 2.
+Each day he runs 3 laps (3 in each group). 3. Multiply: 2 × 3 = 6 laps
+(or 3 + 3 = 6).
+Answer: 6 laps
+pair أو two زي أرقام عىل بتدل اليل الكلمات تحت خط يحطوا الطالب د ّب ⚠️
+.سهلة درجة ميضيعوش عشان week أو
+)والكتب األرفف( مبارشة كالمية مسألة .6 💡
+Ex 6
+Emad has a bookcase with 4 shelves, with 8 books on
+each shelf. What is the total number of books?
+1. Number of shelves (groups) = 4. 2. Books on each shelf = 8. 3. Total
+books = 4 × 8 = 32 books.
+Answer: 32 books
+الـ وعايزين الكالمية المسألة في each كلمة شفت لو" :الطالب اسأل ⚠️
+!Multiplication :اإلجابة "إيه؟ نستخدم ،total
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Equal Groups Requirement (No Multiplication for Unequal Groups)
+)4 + 3( عادي جمع ده يبقى ،تفاحات 4 فيه تاني وطبق تفاحات 3 فيه طبق لو .بالظبط )Equal Groups( متساوية المجموعات لو غري مينفعش الرضب
+!ًأبد رضب ومش
+⭐ Counting Addends vs. Addend Value (8 + 8 + 8 + 8 + 8 ≠ 8 × 8)
+عدد( 5 × 8 = 40 فيبقى )مرات 5( األول التكرارات عدد نعد الصح ! 8 × 8 ويكتبوا بيتلخبطوا الطالب بعض ، 8 + 8 + 8 + 8 + 8 زي المتكرر الجمع في
+.)المتكررة القيمة × المجموعات
+⭐ Numbers Written as Words in Word Problems ("two days")
+أو منها باله مياخدش ممكن المترسع الطالب ! 2 بالرقم مش بالحروف مكتوبة two كلمة ،) two days for 3 laps every day ( محمود مسألة في
+.بالحروف المكتوبة األرقام تحت دايرة يحطوا نعودهم الزم .لوحده 3 رقم عند يقف
+⭐ Identity Property (1 × n = n) vs. Adding 1 or Zero Property (0 × n = 0)
+زي بيفضل 1 × رقم أي :)Identity( الرضبي المحايد هو الواحد إن نأكد الزم . 1 يكتب أو 1 + 9 = 10 يفتكرها ًأحيان الطالب : 1 × 9 في كالسيكية لخبطة
+.) 0 × 9 = 0 ( 0 = رقم أي × الصفر أما ،) 1 × 9 = 9 ( هو ما
+⭐ 4 × 3 vs. 3 × 4 in Visual Models & Repeated Addition
+3 + 3 + 3 +( 3 واحدة كل في مجموعات 4 معناها 4 × 3 :بعض زي مش المتكرر والجمع الرسم في لكن ،) 12 ( الناتج نفس بيدوا 3 × 4 و 4 × 3
+.الرسمة برتتيب نلزتم الزم "Find in two ways" سؤال في .) 4 + 4 + 4 ( 4 واحدة كل في مجموعات 3 معناها 3 × 4 بينما ،)3
+✏️ Note: Multiplication is a fast shortcut for adding equal groups: always ask "How many equal groups?" times "How many in each group?"
+!الواحدة المجموعة جوه العنارص عدد في وارضبه ،األول المجموعات عد :المتساوية للمجموعات المتكرر للجمع ذكي اختصار هو الرضب 💡

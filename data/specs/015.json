@@ -1,0 +1,82 @@
+{
+ "lesson_title_en": "Subtraction (Part 1): Taking Away",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "There are 6 apples in total, and 4 are crossed out. Write the subtraction sentence.",
+   "answer_en": "6 - 4 = 2",
+   "caption_ar": "عد كل التفاح الأول (المشطوب والسليم) عشان تبدأ جملة الطرح صح.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 6,
+       "label": "apples"
+      }
+     ],
+     "op": "-",
+     "crossed": 4
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Draw circles and cross out to subtract: 7 - 3.",
+   "answer_en": "4",
+   "caption_ar": "ارسم 7 دوائر في صف واحد منظم، واشطب على 3 عشان يتبقى 4.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 7,
+       "label": "circles"
+      }
+     ],
+     "op": "-",
+     "crossed": 3
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Solve the vertical subtraction: 9 minus 6.",
+   "answer_en": "3",
+   "caption_ar": "الرقم الكبير دايماً فوق في الطرح الرأسي، والناتج بيتكتب تحت الخط.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 9,
+     "b": 6,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Which subtraction sentence matches a picture of 6 shapes with 2 crossed out?",
+   "answer_en": "6 - 2 = 4",
+   "caption_ar": "أشهر فخ! بنعد كل الأشكال الأول ونطرح المشطوب منها.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 6,
+       "label": "shapes"
+      }
+     ],
+     "op": "-",
+     "crossed": 2
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Write the subtraction sentence for a picture with 8 stars where 3 stars are crossed out.",
+  "answer_en": "8 - 3 = 5"
+ },
+ "teacher_tip_ar": "اربط كلمة Take away بحركة إيد بتبعد الحاجة، وخليهم يعملوا دايرة حول العلامة (+ أو -) قبل ما يحلوا.",
+ "misconception_ar": "الطلاب بيكتبوا الباقي أول رقم في الطرح بدل الكل. فكرهم دايماً: بنبدأ بأكبر رقم (كلهم مع بعض)."
+}

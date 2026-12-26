@@ -1,0 +1,89 @@
+{
+ "lesson_title_en": "Numbers up to 20 & Ordinal Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Circle 10 stars, then count the ones left outside to find the total of 14 stars.",
+   "answer_en": "14 stars",
+   "caption_ar": "الرسمة بتوضح حوطنا ١٠ نجوم في دايرة وفضل ٤ نجوم برة.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 10,
+       "label": "10 Group"
+      },
+      {
+       "count": 4,
+       "label": "Ones"
+      }
+     ],
+     "op": "none",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "There are 16 blocks in total. If 10 blocks are visible, how many blocks are hidden under the cup?",
+   "answer_en": "6 blocks",
+   "caption_ar": "نموذج الشريط بيساعد الولاد يشوفوا الجزء المستخبي من الكل بسهولة.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Visible",
+       "value": 10
+      },
+      {
+       "label": "Hidden",
+       "value": null
+      }
+     ],
+     "total": 16,
+     "total_label": "Total Blocks"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "In a line of 17 children, Amgad is 13th from the front. What is his position from the back?",
+   "answer_en": "5th from the back",
+   "caption_ar": "توضيح ترتيب أمجد الـ ١٣ من قدام والـ ٥ من ورا في طابور.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "7th",
+      "8th",
+      "9th",
+      "10th",
+      "11th",
+      "12th",
+      "13th",
+      "14th",
+      "15th",
+      "16th",
+      "17th"
+     ],
+     "highlight": 13,
+     "direction": "left"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete: 18 is 10 and [ ]. What is the missing number?",
+  "answer_en": "8"
+ },
+ "teacher_tip_ar": "وقف ٥ طلاب في طابور وخليهم يعدوا ترتيبهم من قدام ومن ورا عشان يفهموا إن الترتيب بيتغير حسب نقطة البداية.",
+ "misconception_ar": "الطلبة بتطرح الترتيب من الكل مباشرة لإيجاد الترتيب العكسي. علمهم يطرحوا ويزودوا ١ لتفادي الخطأ."
+}

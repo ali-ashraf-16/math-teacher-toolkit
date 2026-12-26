@@ -1,0 +1,284 @@
+Prepared by Mr. Ali Ashraf • Page 44
+UNIT 3 · CONCEPTS OF MEASUREMENT
+Lesson 1
+Book pp. 92–96
+Measuring Length (km, m, dm, cm, mm)
+)الأ ول الدرس( الق ياس مف اهي م : ة ثالث ال ةالوحد — )km, m, dm, cm, mm( الطول ياس
+ق
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+،m = باب أو طالب طول ،cm/dm = ذرة كوز أو قلم ،mm = نملة( واقعي بمثال وحدة كل ربط :)Benchmarks( المناسبة الوحدة واختيار الحيس التمهيد .1 .1
+.طول مش سعة وحدة اللرت إن التنبيه مع )km = مدينتني بني مسافة
+/ الصغري يرضب الكبري( قاعدة وترسيخ ،)km, m, dm, cm, mm( الخمسة الوحدات ترتيب :والمتعدد المبارش التحويل قاعدة وإتقان المرتي ُّم
+ال رسم .2 .2
+.والمتعددة الواحدة الخطوة في األصفار ّع عىل التدريب مع )الكبري عىل يتقسم الصغري
+فخ عىل مبارشة أمثلة رضب مع ،الجمع ثم الكبرية الوحدة فك عىل الطالب تدريب :)Expand & Add( صغرية واحدة وحدة إىل المركبة الوحدات تحويل .3 .3
+.)m, 16 dm 4( 10 عن الزيادة وفخ )km, 12 m 12( الناقص الصفر
+،m للـ أرقام 3 آخر ،cm للـ رقمني آخر( العالقة أصفار عدد حسب الرقم تقسيم الطالب تعليم :)Bar Model( الرشيطي النموذج باستخدام العكيس التفكيك .4 .4
+.)cm لـ التحويل عند mm للـ واحد رقم وآخر
+الكالمية الرضب بمسائل التحويل ربط ثم ،ًأو الوحدات بتوحيد التصاعدي والرتتيب المقارنة مسائل حل :)الكالمية والمسائل الرتتيب( المتقدم التطبيق .5 .5
+.بدقة المعطيات وقراءة
+Rule & Core Focus
+Metric Length Units from largest to smallest: km → m → dm → cm → mm. • 1 km = 1,000 m | 1 m = 10 dm | 1 dm = 10 cm | 1
+cm = 10 mm • Shortcuts: 1 m = 100 cm = 1,000 mm | 1 km = 10,000 dm = 100,000 cm • Larger unit → Smaller unit: MULTIPLY
+(add zeros: ×10, ×100, ×1,000). • Smaller unit → Larger unit: DIVIDE (remove zeros: ÷10, ÷100, ÷1,000). • Compound to Single:
+Convert the larger unit first, then ADD the smaller unit. • Single to Compound (Bar Model): Split by place value (last 2 digits for
+cm if converting to m, last 3 digits for m if converting to km, last 1 digit for mm if converting to cm).
+القاعدة .mm ثم cm ثم dm ثم m ثم km :للصغري الكبري من بالرتتيب وحدات 5 من واحد ُّم عىل مبين كله الدرس :مسرت يا إيه عىل نركز 🎯
+m,( الباقيني من وحدة كل وبني ،1,000 في بنرضب m و km بني .)أصفار نشيل( الكبري عىل بيتقسم والصغري ،)أصفار نزود( الصغري بيرضب الكبري :الذهبية
+جنب األرقام نلزق ممنوع ،نجمع وبعدين األول الكبرية الوحدة نفك الزم :المركبة الوحدات وفي .فقط 10 في بنرضب بعدها واليل )dm, cm, mm
+!بعض
+📐 Measuring Length & Broken-Ruler Trickالمكسورة المسطرة وتريكة بالمسطرة الطول قياس
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+Pencil starts at 0 → Length = 7 cm
+!Broken Ruler Trap ⚠️
+From 2 to 9 → 9 − 2 = 7 cm
+!m = 100 cm | 1 cm = 10 mm | Always align at 0 (or Subtract End − Start) 1
+
+Prepared by Mr. Ali Ashraf • Page 45
+Key Words & Classroom Terms
+Length — )نقطتني بني المسافة( الطول
+الرتفاع أو بالعرض سواء ،آلخره اليشء أول من القياس هو الطول إن ع ّفهم
+.)depth( العمق أو )height(
+Kilometer (km) — )الطويلة للمسافات طول وحدة أكرب( كيلومرت
+.km = 1,000 m 1 :النيل نهر طول أو المحافظات بني بالسفر اربطه
+Meter (m) — )والكبرية المتوسطة لألطوال األساسية الوحدة( مرت
+m = 100 cm = 10 1( الصغرية الذرة نبتة طول أو الفصل باب طول ًتقريب مقاسه
+.)dm
+Decimeter (dm) — )سنتيمرت 10 = المرت ُرش( ديسيمرت
+كوز أو اليد كف بعرض اربطه اليومية؛ حياتنا في مستخدم مش ألنه بينسوه الطلبة
+.)cm = 2 dm 20( الذرة
+Centimeter (cm) — )والكتاب القلم زي الصغرية لألشياء( سنتيمرت
+.m = 100 cm 1 و dm = 10 cm 1 المدرسية؛ الطالب مسطرة عىل موجود
+Millimeter (mm) — الدقيقة لألشياء طول وحدة أصغر( ملليمرت
+)ًجد
+النملة طول زي ،cm = 10 mm 1 المسطرة؛ عىل رقمني كل بني ًجد الصغرية الرشط
+.الذرة حبة أو
+Convert — )أخرى وحدة إىل قياس وحدة من( يح ّل
+."Complete" أو "Convert" السؤال رأس في بتيجي ًدايم
+Bar Model — )واألجزاء الكل لتمثيل( الرشيطي النموذج
+.)cm 45 و m 8 وتحت ،فوق cm 845 :ًمث( تحت والجزئني ،فوق الكل
+Ascending Order — )األكرب إىل األصغر من( تصاعدي ترتيب
+قبل الوحدات نوحد والزم ،لفوق تحت من السلم طلوع زي "Ascending" إن ف ّرهم
+.الرتتيب
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at your ruler. The tiny spaces between the lines are
+millimeters (mm) — about the size of an ant. From 0 to 1 is a
+centimeter (cm). Ten centimeters make a decimeter (dm). A big step
+or the height of a door handle is about 1 meter (m). And traveling from
+Cairo to Alexandria is measured in kilometers (km).
+ما قبل الفصل جوه الطالب إيد في ملموسة بحاجة الوحدات بربط ابدأ 🎯
+.رقم أي تكتب
+🗣️ Let's draw our Metric Ladder from top to bottom: km, m, dm, cm,
+mm. Remember the golden rule: Going DOWN from a larger unit to a
+smaller unit, we MULTIPLY. Going UP from a smaller unit to a larger
+unit, we DIVIDE.
+كمرجع الحصة طول وسيبه السبورة يمني عىل المرتي السلم ارسم 🎯
+.برصي
+🗣️ From km to m, we multiply by 1,000 (add 3 zeros). From m to dm,
+dm to cm, or cm to mm, each step is times 10 (add 1 zero). So from m
+to cm is two steps: 10 times 10 equals 100! Let's try: 8 m = 800 cm, and
+5 km = 5,000 m = 500,000 cm.
+.الخطوات والمتعددة المبارشة التحويالت في األصفار نعد إزاي وضح 🎯
+🗣️ Now watch this carefully! For compound units like "12 km, 12 m",
+DO NOT glue the numbers together! Expand the larger unit first, then
+add: 12 km = 12,000 m, plus 12 m = 12,012 m. What about "4 m, 16 dm"?
+4 m = 40 dm, plus 16 dm = 56 dm — NOT 416!
+أشهر تمنع عشان "متلزقش ،واجمع افك" فكرة عىل هنا أوي ركز 🎯
+.المتحان في غلطتني
+🗣️ Now let's go backward using a Bar Model! To split 845 cm into m
+and cm, remember 1 m = 100 cm (2 zeros). So the last 2 digits stay as
+centimeters (45 cm), and the 8 goes to meters (8 m). For 29,603 m
+into km and m, 1 km = 1,000 m (3 zeros), so the last 3 digits stay as
+meters (603 m) and 29 goes to kilometers!
+حسب الخانات تقسيم وع ّمهم السبورة عىل الرشيطي النموذج ارسم 🎯
+.التحويل أصفار
+All Possible Solution Methods (الممكنة الحل طرق كل)
+
+Prepared by Mr. Ali Ashraf • Page 46
+⚡ The Metric Conversion Ladder (Staircase Method)
+)الصعود عند والقسمة الزنول عند الرضب( المرتي ُّس ّم
+ال طريقة
+.)m إىل mm أو cm إىل km تحويل زي( الخطوات والمتعددة المبارشة التحويالت كل في ُستخدم نستخدمها؟ إمىت
+1. Draw the 5-step ladder from top to bottom: km → (×1,000) → m
+→ (×10) → dm → (×10) → cm → (×10) → mm. 2. Going DOWN
+(larger unit to smaller unit): MULTIPLY by the product of all step
+factors between the two units (e.g., m to cm is 2 steps of ×10, so
+×100; km to cm is ×1,000 × 100 = ×100,000). 3. Going UP (smaller
+unit to larger unit): DIVIDE by the product of the step factors (e.g.,
+mm to m is ÷10 ÷10 ÷10 = ÷1,000).
+:لتحت فوق من السبورة عىل السلم نرسم .التحويالت لكل األم الطريقة دي
+لو .)10 بـ درجة كل( dm، cm، mm وبعدين ،)1,000 الفرق( m بعده ،فوق km
+،)األصفار نجمع أو الخطوات عدد نعد( بنرضب لصغرية كبرية وحدة من نازلني
+بتمنع دي الطريقة .)أصفار نطري( بنقسم لكبرية صغرية من طالعني ولو
+.m لـ mm أو dm لـ km زي المركبة التحويالت في اللخبطة
+⚡ Zero-Counting & Place-Value Shifting Method
+)األصفار حذف أو إضافة( المكانية والقيمة األصفار ّع طريقة
+.واضحة أصفار فيه الرقم يكون لما وأكمل )MCQ( الختيارات أسئلة في الرسيع للحل ممتازة نستخدمها؟ إمىت
+1. Count the total zeros between the two units: - km ↔ m: 3 zeros
+(1,000) - m ↔ cm: 2 zeros (100) - m ↔ dm / dm ↔ cm / cm ↔
+mm: 1 zero (10) - m ↔ mm: 3 zeros (1,000) - km ↔ cm: 5 zeros
+(100,000) 2. Larger → Smaller: Append that many zeros to the
+right. 3. Smaller → Larger: Cross out that many zeros from the
+right.
+لو !األصفار ّيع ،ويقسم يرضب ما بدل :المتحان في للطلبة ًجد رسيعة طريقة
+األصفار يشطب أكرب لوحدة رايح ولو ،اليمني عىل األصفار يزود أصغر لوحدة رايح
+تبقى صفر نزود ← واحد صفر cm لـ dm من ← dm = ? cm 62 :ًمث .اليمني من
+تبقى صفرين نشطب ← صفرين m لـ cm من ← cm = ? m 3,000 و .cm 620
+.m 30
+⚡ Expand-and-Add Method (Compound to Single Unit)
+)صغرية واحدة وحدة إىل مركبة وحدات من للتحويل( والجمع الفك طريقة
+.صغرية واحدة وحدة إىل )بعض مع وحدتني( مركب طول تحويل عند نستخدمها؟ إمىت
+1. Convert ONLY the larger unit into the target smaller unit. 2.
+Keep the smaller unit as it is. 3. Add the two values vertically or
+mentally, paying strict attention to zero placeholders. Example: 12
+km, 12 m = 12,000 m + 12 m = 12,012 m. Example: 4 m, 16 dm = 40
+dm + 16 dm = 56 dm.
+ممنوع ،)m, 16 dm 4 أو km, 12 m 12 زي( بوحدتني مكتوب طول ييجي لما
+الوحدة ونزنل ،األول الكبرية الوحدة نفك الزم !بعض جنب الرقمني يلزق الطالب
+اليل الوحيدة الطريقة دي .عادي جمع نجمعهم وبعدين ،هي ما زي الصغرية
+الوحدة في 10 من األكرب الرقم وفخ الناقصة األصفار فخ من الطالب بتحمي
+.الصغرية
+⚡ Bar Model & Place-Value Splitting (Single Unit to
+Compound Units)
+إىل صغرية وحدة من( المكانية بالقيمة والتجزئة الرشيطي النموذج طريقة
+)مركبة وحدات
+.)Bar Model( الرشيطي النموذج مسائل في أو ،مركبتني وحدتني إىل صغرية وحدة تفكيك عند نستخدمها؟ إمىت
+1. Identify the conversion factor between the two target units: - m
+and cm (factor 100): split the last 2 digits for cm, and all
+remaining digits to the left for m. - km and m (factor 1,000): split
+the last 3 digits for m, and all remaining digits to the left for km. -
+dm and cm OR cm and mm (factor 10): split the last 1 digit for the
+smaller unit, and all remaining digits to the left for the larger unit.
+2. Place the total at the top of the Bar Model, and the two parts in
+the bottom boxes.
+الرشيطي النموذج بنستخدم ،cm و m لـ cm 845 زي واحد رقم نحول عشان
+= المرت :الوحدتني لعالقة بنبص .جزئني وتحت ،فوق الكيل الرقم :)Bar Model(
+،cm (45 cm) للـ نحطهم )والعرشات اآلحاد( رقمني آخر بناخد يعين ،سم 100
+3 آخر بناخد m و km لـ m بنحول ولو .m (8 m) للـ يروح الشمال عىل والباقي
+للـ فقط واحد رقم آخر بناخد mm و cm لـ mm ولو .km للـ والباقي m للـ أرقام
+!cm للـ والباقي mm
+⚡ Unify-Units Method (Comparing, Ordering & Word Problems)
+)الكالمية والمسائل والرتتيب للمقارنة( الوحدات توحيد طريقة
+.الخطوات متعددة الكالمية المسائل وفي والمقارنة والتنازيل التصاعدي الرتتيب أسئلة في نستخدمها؟ إمىت
+1. Read all lengths in the problem and underline each unit. 2.
+Convert EVERY length to the SAME unit (usually the smallest unit
+in the problem, or meters/centimeters if convenient) so all
+numbers are compared fairly. 3. Compare or perform the
+arithmetic (+, −, ×) on the unified numbers, then convert the final
+answer to the unit(s) requested by the question.
+الغلطة ،الكالمية المسائل أو )Ascending / Descending( الرتتيب أسئلة في
+ال" :هنا الذهبية القاعدة !الوحدات وينىس األرقام يقارن الطالب إن القاتلة
+وحدة ألصغر األرقام كل نحول ."الوحدات توحد ما قبل تجمع وال تقارن
+اإلجابة في نكتبهم وبعدين ،المسألة نحل أو نرتبهم ،السؤال في موجودة
+.ترتيبهم طلب السؤال لو األصلية بصورتهم
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 47
+)Benchmarks( المناسبة الوحدة اختيار 💡
+Ex 1
+Choose the best unit to measure: (a) Height of a
+student, (b) Length of the Nile River, (c) Length of an
+ant.
+1. Height of a student is medium/tall (around 1 to 1.5 m) → Meter. 2.
+Length of the Nile River is a huge distance → Kilometer. 3. Length of
+an ant is tiny (less than 1 cm) → Millimeter.
+Answer: a. Meter (m) | b. Kilometer (km) | c. Millimeter (mm)
+يضحكوا عشان "بالكيلومرت؟ النملة طول نقيس ينفع هل" :الطلبة اسأل ⚠️
+.المناسبة وحدته له مقاس كل إن ويفهموا
+)ًوإياب ًذهاب( الخطوات المتعدد التحويل 💡
+Ex 2
+Complete: (a) 8 km = _____ dm, (b) 9,000 mm =
+_____ cm = _____ m.
+(a) km → m is ×1,000 (8,000 m), then m → dm is ×10 → 80,000 dm
+(total 4 zeros added). (b) mm → cm is ÷10 (remove 1 zero) → 900
+cm. Then cm → m is ÷100 (remove 2 zeros) → 9 m.
+Answer: a. 80,000 dm | b. 900 cm = 9 m
+ألنهم بالذات دول السؤالني في المرتي السلم عىل الخطوات يعدوا د ّبهم ⚠️
+.واحدة لخطوة مبارش تحويل مش
+)Zero Placeholder( الناقص الصفر فخ مع مركبة وحدات 💡
+Ex 3
+12 km, 12 m = _____ m
+1. Convert 12 km to meters: 12 × 1,000 = 12,000 m. 2. Add the
+remaining 12 m: 12,000 + 12 = 12,012 m.
+Answer: 12,012 m
+وخليهم "غلط؟ دول ليه" واسألهم السبورة عىل 12,120 و 1212 اكتب ⚠️
+.صفر فيها يكون الزم المئات خانة إن يكتشفوا
+)Overflow( 10 عن الزيادة فخ مع مركبة وحدات 💡
+Ex 4
+4 m, 16 dm = _____ dm
+1. Convert 4 m to decimeters: 4 × 10 = 40 dm. 2. Add 16 dm: 40 + 16 =
+56 dm.
+Answer: 56 dm
+بنحطهم مش 16 + 40 بنجمع ألننا ًتمام غلط 416 إن أكد !ذهيب مثال ⚠️
+.بعض جنب
+الخانات عدد باختالف )Bar Model( الرشيطي بالنموذج التفكيك 💡Ex 5
+Split into compound units: (a) 29,603 m = ___ km, ___
+m | (b) 897 mm = ___ cm, ___ mm
+(a) 1 km = 1,000 m (3 zeros) → take the last 3 digits for m (603 m),
+and the rest for km (29 km). (b) 1 cm = 10 mm (1 zero) → take ONLY
+the last 1 digit for mm (7 mm), and the rest for cm (89 cm).
+Answer: a. 29 km, 603 m | b. 89 cm, 7 mm
+أرقام 3 آخر ناخد إننا بني الفرق يالحظوا عشان بعض جنب المثالني حط ⚠️
+.)cm/mm( فقط واحد رقم وآخر )km/m(
+)Unify Units( مختلفة بوحدات التصاعدي الرتتيب 💡
+Ex 6
+List in ascending order: 8 m, 8,000 cm, 8 km, 8 mm.
+1. Convert all to mm (the smallest unit): - 8 mm = 8 mm - 8 m =
+8,000 mm - 8,000 cm = 80,000 mm - 8 km = 8,000,000 mm 2. Order
+from smallest to largest: 8 mm < 8,000 mm < 80,000 mm < 8,000,000
+mm. 3. Write the original values in order: 8 mm, 8 m, 8,000 cm, 8 km.
+Answer: 8 mm, 8 m, 8,000 cm, 8 km
+النهائية اإلجابة في يكتبوا ،المحولة األرقام يرتبوا ما بعد إنهم نبههم ⚠️
+.السؤال في اليل األصلية الصيغ
+)Distractor( مضلل رقم مع الخطوات متعددة كالمية مسألة 💡
+Ex 7
+Carpenter ants can be up to 3 cm long. If 100,000 ants
+lined up end to end and each ant is 1 cm long, how many
+meters long is the line? How many kilometers?
+1. Ignore the distractor "3 cm"; use the actual length given ("1 cm"). 2.
+Total length in cm = 100,000 × 1 = 100,000 cm. 3. Convert cm to m (÷
+100, remove 2 zeros): 100,000 ÷ 100 = 1,000 m. 4. Convert m to km (÷
+1,000, remove 3 zeros): 1,000 ÷ 1,000 = 1 km.
+Answer: 1,000 m, which is 1 km
+يتأكدوا ما بعد )cm 3( الزيادة المعلومة عىل خفيف بخط يشطبوا علمهم ⚠️
+.cm 1 هو المسألة في الحقيقي الرشط إن
+
+Prepared by Mr. Ali Ashraf • Page 48
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ 4 m, 16 dm ≠ 416 dm (Overflow Trap in Compound Units)
+40 نجمع وبعدين dm 40 لـ m 4 الـ نفك إننا الصح .)!الختيارات في موجود وده( 416 ويكتب 16 الـ جنب 4 الـ بيلزق المترسع الطالب !المتحانات في فخ أشهر
+!ًأبد األرقام متلزقش ،واجمع افك ًدايم .dm 56 = 16 +
+⭐ 12 km, 12 m = 12,012 m & 5 km, 5 m = 5,005 m (Zero-Placeholder Trap)
+عشان خانات 3 ياخد m الـ الزم( m 12,012 تطلع m 12 عليها نجمع ،km = 12,000 m 12 :الصح .12,120 أو 1212 بيكتب الطالب !الناقص الصفر فخ
+.)5,050 ومش 55 مش( km, 5 m = 5,005 m 5 في الفكرة ونفس .)مرت 1,000 الكيلومرت
+⭐ 897 mm = 89 cm, 7 mm (NOT 8 cm, 97 mm)
+mm = 89 cm, 7 897 فـ !cm للـ بريوح كله والباقي )اآلحاد( فقط واحد رقم آخر بياخد mm الـ يعين ،)واحد صفر( 10 بينهم العالقة ،mm و cm لـ mm نفك لما
+.cm, 97 mm 8 ومش ،mm
+⭐ "liter" Distractor in Length Multiple-Choice Questions
+!)Length( الطول مش )Capacity( السعة قياس وحدة اللرت .كتمويه الختيارات وسط "liter" موجود ،)MCQ #1( النملة لطول وحدة أفضل اختيار سؤال في
+.mm بالـ بيتقاس طولها النملة
+⭐ Reading-Carefully Distractor: "up to 3 cm long... if each ant is 1 cm long"
+If each ant is 1" :بيقول المسألة نفس في بس ،cm 3 لـ بيوصل طوله النجار نمل إن سطر أول في بيقول النص :)4d ،95 ص( الكالمية النمل مسألة في
+.السؤال في الفعيل الرشط يقرأوا نعلمهم الزم !1 بدل 3 في بيرضب برتكزي بيقرأ مش اليل الطالب ."centimeter long
+⭐ 1 km = 100,000 cm (5 zeros, NOT 1,000 cm)
+في ظهرت ودي .)!1,000 مش ،أصفار 5( cm 100,000 = 100 × 1,000 = الكيلومرت يبقى ،cm 100 = مرت وكل ،km = 1,000 m 1 :كبار خطوتني عرب التحويل
+.)4e# و 4c#( النمل مسألة وفي )13#( 96 ص جدول
+⭐ 8,000 cm vs. 8 km Trap in Ordering Mixed Units
+cm أو mm لـ الوحدات نوحد لما !km 8 من أكرب cm 8,000 إن هيفتكر بس الرقم عىل بص لو الطالب ،)m, 8,000 cm, 8 km, 8 mm 8( التصاعدي الرتتيب في
+.ضخم بفارق األكرب فهي ،km = 800,000 cm 8 و ،cm = 80 m 8,000 أما ،m = 800 cm 8 إن هنكتشف
+✏️ Note: Before you convert or compare, ask two questions: Am I going from larger to smaller (multiply/add zeros) or smaller to larger
+(divide/remove zeros)? And for compound units: ALWAYS expand and add — never glue digits together!
+؟)أصفار وأشطب أقسم( للكبري الصغري من طالع وال )أصفار وأزود أرضب( للصغري الكبري من نازل أنا هل سؤالني؛ نفسك اسأل :تقارن أو تح ّل ما قبل 💡
+!ًأبد األرقام متلزقش ،وأجمع الكبرية افك :بعض مع وحدتني ولو

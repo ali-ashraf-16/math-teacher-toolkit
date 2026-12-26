@@ -1,0 +1,247 @@
+Prepared by Mr. Ali Ashraf • Page 74
+CHAPTER 7 · MENTAL MATH
+Lesson 1
+Book pp. 172–178
+Mental Math of Addition (Breaking Apart, Compensation
+& Rounding)
+1 الدرس 7 الف صل — )ةالعش ر وإكمال ، ض
+الت عو ي ،الت ف كي ك( ي
+الذ هن لج مع
+ا
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+عرض مع ،)فقط العرشات وجمع اآلحاد تثبيت( 10 للـ مضاعف + رقمني من عدد جمع :حالة أسهل ورشح )مكانية قيمة أعىل( الذهبية بالقاعدة التمهيد .1 .1
+.ًثاني فيه يكون آخر ومثال ًأو 10 الـ مضاعف فيه يكون مثال
+إكمال :ًثاني ،ًأو اآلحاد وجمع وآحاد لعرشات األكرب العدد تفكيك :ًأو( بوضوح الطريقتني تعليم :واحد رقم من عدد + رقمني من عدد جمع إىل النتقال .2 .2
+.)10 للـ مضاعف ألقرب للوصول األصغر العدد بتفكيك العرشة
+عىل اآلحاد ثم ًأو العرشات وإضافة ،وآحاد عرشات إىل )الثاني أو األول( فقط واحد عدد تفكيك عىل الطالب تدريب :رقمني من عددين جمع إىل التدرج .3 .3
+.48و 29 مثل العرشة من القريبة لألرقام )Compensation( التعويض اسرتاتيجية تقديم مع ،الجديد الناتج
+.الذهين الجمع عبارات مع )eight tens أو ones and 6 tens 7 مثل( والمكانية اللفظية الصيغ تدمج اليت )= أو < أو >( المقارنة مسائل حل .4 .4
+.الشائعة الفخاخ وكشف الفهم لتثبيت متعدد من الختيار وأسئلة )Find the mistake( "وصححه الخطأ اكتشف" بتدريب الختام .5 .5
+Rule & Core Focus
+When adding mentally, think about the highest place value first: (1) To add a multiple of 10, keep the ones and add the tens; (2)
+To add 2-digit + 1-digit, either split the 2-digit number into tens and ones, or split the 1-digit number to make a multiple of 10;
+(3) To add two 2-digit numbers, split ONE number into tens and ones, add the tens first, then add the ones.
+إىل التفكيك عرب األرقام وتسهيل )العرشات( مكانية قيمة بأعىل البدء هي الجمع في الذهين للحساب الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.10 الـ مضاعفات جمع عند اآلحاد ثبات عىل الحفاظ مع ،العرشة إكمال أو وآحاد عرشات
+📐 Number Line Jump Strategyاألعداد خط عىل القفز
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+5+
+Start at 3 → Jump 5 Right (+) → Land on 8
+Key Words & Classroom Terms
+Mental Math — الذهين الحساب
+وليس األرقام لتسهيل العقل استخدام يعين الذهين الحساب أن الطالب ذ ّر
+.التقليدي الرأيس الجمع
+Place Value (Highest Place Value) — أعىل( المكانية القيمة
+)مكانية قيمة
+.اآلحاد قبل ًأو )العرشات( خانة ألكرب ننظر ًدائم كله؛ الدرس مفتاح هي
+Multiple of 10 — 10 العدد مضاعف
+.الجمع في ًجد وسهلة ...40 ,30 ,20 ,10 مثل بصفر تنتهي أرقام
+Split / Decompose — العدد يقسم / يفكك
+إىل العدد لتفكيك المعارص رشح في بالتبادل الكلمتني نستخدم اإلنجلزيية في
+.وآحاد عرشات
+Tens and Ones — واآلحاد العرشات
+.)3 وليس tens = 30 3( وقيمته الخانة في الرقم بني للفرق الطالب ن ّه
+Compensation / Rounding — عرشة ألقرب التقريب / التعويض
+.48 أو 29 مثل الكاملة العرشة من القريبة لألعداد ذكية اسرتاتيجية
+
+Prepared by Mr. Ali Ashraf • Page 75
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are doing Mental Math for Addition! Remember our golden
+rule: always think about the highest place value first.
+واكتبها األساسية الدرس لقاعدة انتباههم تلفت قصرية بجملة ابدأ 🎯
+.السبورة عىل
+🗣️ Look at 23 + 40. One number is a multiple of 10. What is the trick?
+Keep the ones! The 3 stays 3. Now add the tens: 2 tens plus 4 tens
+equals 6 tens. So the answer is 63!
+حول ودائرة )اآلحاد( 3 الـ تحت ًخط وضع ،السبورة عىل 40 + 23 اكتب 🎯
+.)العرشات( 4و 2
+🗣️ Now let's try 26 + 7. Method 1: split 26 into 20 and 6. Add the ones
+first: 6 + 7 = 13. Then add 20: 13 + 20 = 33. Method 2: make a friendly
+10! 26 needs 4 to reach 30, so split 7 into 4 and 3. 26 + 4 = 30, and 30 +
+3 = 33!
+الطالب ليختار جنب إىل ًجنب الطريقتني واعرض 7 + 26 إىل انتقل 🎯
+.له األسهل
+🗣️ When adding two 2-digit numbers like 24 + 48, split ONLY ONE
+number into tens and ones. Let's split 48 into 40 and 8. First add the
+tens: 24 + 40 = 64. Now add the remaining 8 to 64: 64 + 8 = 72!
+وحذرهم ،فقط واحد عدد تفكيك وارشح السبورة عىل 48 + 24 اكتب 🎯
+.مرتني األصيل العدد عىل الجمع من
+🗣️ Be Math Detectives! Someone solved 32 + 13 by doing 32 + 10 = 42
+and 32 + 3 = 35. Wait—did they use 32 twice? Yes! After 32 + 10 = 42,
+you must add the 3 to 42, so 42 + 3 = 45!
+منهم واطلب )35=3+32 و 42=10+32( الشائع بالخطأ 13 + 32 اكتب 🎯
+.كأبطال الخطأ اكتشاف
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Method 1: Keep the Ones, Add the Tens (Adding Multiples of 10)
+)كاملة عرشات إضافة( ثابتة بآحاد الجمع :األوىل الطريقة
+.)الثاني أو األول هو 10 الـ مضاعف كان سواء( 10 للعدد مضاعف مع رقمني من مكون عدد جمع عند نستخدمها؟ إمىت
+1. Identify the number that is a multiple of 10 (ends in 0). 2. Keep
+the ones digit of the other number unchanged. 3. Add only the tens
+digits together and write the new tens digit before the ones digit.
+نث ّت .)40 ،30 ،20 مثل( 10 الـ مضاعفات من العددين أحد يكون لما نستخدمها
+3 الـ نث ّت 40 + 23 في :مثال .فقط العرشات ونجمع ،هي كما اآلحاد خانة
+مضاعف لو الفكرة ونفس .63 الناتج فيكون ،عرشات 6 = 4 + 2 ونجمع
+.73 = 13 + 60 مثل ًأو جاء العرشة
+⚡ Method 2: Split the Larger 2-Digit Number (Place Value
+Split)
++ رقمني لجمع( وآحاد عرشات إىل األكرب العدد تفكيك :الثانية الطريقة
+)رقم
+.العرشات إضافة ثم ًأو اآلحاد جمع الطالب يفضل عندما خاصة ،واحد رقم من عدد مع رقمني من عدد جمع عند نستخدمها؟ إمىت
+1. Split the 2-digit number into its tens value and ones value
+(expanded form). 2. Add the ones together first. 3. Add the tens
+value to that sum to get the final answer.
+6( ًأو اآلحاد نجمع .6 + 20 إىل 26 األكرب العدد نفكك :7 + 26 مثل مسألة في
+تعتمد الطريقة هذه .)33 = 20 + 13( العرشات مع الناتج نجمع ثم ،)13 = 7 +
+.العرشات نسيان عدم وتضمن المكانية القيمة عىل
+⚡ Method 3: Make a Multiple of 10 (Bridging to Ten)
+)10 للـ مضاعف لتكوين األصغر العدد تفكيك( العرشة إكمال :الثالثة الطريقة
+.)9 أو 8 أو 7 أو 6 آحاده( 10 الـ مضاعف من ًقريب األول العدد يكون عندما واحد رقم من عدد مع رقمني من عدد جمع عند نستخدمها؟ إمىت
+1. Look at the 2-digit number and find how much it needs to reach
+the next multiple of 10. 2. Split the 1-digit number into two parts:
+the needed amount and the remainder. 3. Add the needed amount to
+make a multiple of 10, then add the leftover part.
+إذن .4 تحتاج "؟30 للـ توصل عشان كام تحتاج 26 الـ" نسأل :7 + 26 مسألة في
+47 الـ :4 + 47 وفي .33 = 3 + 30 ثم ،30 = 4 + 26 نجمع .3و 4 إىل 7 الـ نفكك
+.51 = 1 + 50 الناتج ليصبح ،1و 3 إىل 4 الـ فنفكك ،50 إىل لتصل 3 تحتاج
+⚡ Method 4: Split One 2-Digit Number into Tens and Ones (Adding
+Two 2-Digit Numbers)
+أو األول( الرقمني ذي العددين أحد تفكيك :الرابعة الطريقة
+وآحاد عرشات إىل )الثاني
+.)المعارص كتاب في األساسية الطريقة وهي( رقمني من مكون منهما كل عددين جمع عند نستخدمها؟ إمىت
+1. Choose either the first or the second 2-digit number and split it
+into tens and ones. 2. Add the whole other number to the tens part
+first (thinking of the highest place value). 3. Add the remaining
+ones part to that intermediate sum.
+:يفككه عدد أي اختيار حرية للطالب ،48 + 24 مسألة في
+4 + 68 ثم ،68 = 48 + 20 نجمع .4و 20 إىل 24 نفكك :)األول تفكيك( أ الخيار -
+.72 =
++ 64 ثم ،64 = 40 + 24 نجمع .8و 40 إىل 48 نفكك :)الثاني تفكيك( ب الخيار -
+.72 = 8
+!الوسيط الناتج عىل الجمع نكمل بل ،مرتني األصيل العدد عىل نجمع أال المهم
+
+Prepared by Mr. Ali Ashraf • Page 76
+⚡ Method 5: Compensation & Rounding (Add a Friendly Ten, Then
+Adjust)
+ثم كاملة عرشة إضافة( والتقريب التعويض :الخامسة الطريقة
+)الطرح
+.)9 أو 8 آحاده( العرشة مضاعف من ًجد ًقريب العددين أحد يكون عندما ذكية إثرائية كاسرتاتيجية نستخدمها؟ إمىت
+1. Round a number ending in 8 or 9 up to the nearest multiple of 10.
+2. Add the friendly multiple of 10 mentally. 3. Subtract the extra
+amount you added at the start.
+نقرب :48 + 24 أو 29 + 53 مثل مسائل في ومفيدة رسيعة ذهنية اسرتاتيجية
+.82 = 1 - 83 :الزائد 1 الـ نطرح ثم ،83 = 30 + 53 فنجمع ،)1 زدنا( 30 إىل 29 الـ
+2 نطرح ثم ،74 = 50 + 24 فنجمع ،)2 زدنا( 50 إىل 48 الـ نقرب 48 + 24 وفي
+.72 الناتج فيكون
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)ًثاني أو ًأو موقعه( 10 للـ مضاعف جمع 💡
+Ex 1
+Calculate mentally: (a) 23 + 40 (b) 60 + 13
+(a) Keep ones (3), add tens (2 + 4 = 6) -> 63. (b) Keep ones (3), add
+tens (6 + 1 = 7) -> 73.
+Answer: 63 and 73
+الـ مضاعف تحديد المهم القاعدة؛ يغري ال العددين ترتيب أن للتالميذ ّح
+و ⚠️
+.اآلخر العدد آحاد وتثبيت 10
+وآحاد لعرشات األكرب العدد بتفكيك رقم + رقمني 💡
+Ex 2
+Calculate mentally by splitting the larger number: 89 + 6
+1. Split 89 into 80 and 9. 2. Add ones: 9 + 6 = 15. 3. Add tens: 15 + 80 =
+95.
+Answer: 95
+العرشات في 8 الـ بأن ًدائم ذ ّره ؛80 من ًبد 8 يكتب قد التلميذ أن انتبه ⚠️
+.80 قيمتها
+)األصغر العدد تفكيك( العرشة بإكمال رقم + رقمني 💡
+Ex 3
+Calculate mentally by making a multiple of 10: 47 + 4
+1. 47 needs 3 to reach 50. 2. Split 4 into 3 and 1. 3. Add 47 + 3 = 50,
+then 50 + 1 = 51.
+Answer: 51
+وتصل جديدة عرشة لتصنع 3 الـ صديقتها 7 الـ :10 العدد بمكونات اربطها ⚠️
+.50 لـ
+بالضبط كاملة عرشة يعطي رقم + رقمني 💡
+Ex 4
+Calculate mentally: 74 + 6
+1. Split 74 into 70 and 4. 2. Add ones: 4 + 6 = 10. 3. Add tens: 70 + 10 =
+80.
+Answer: 80
+من العرشات فزتيد كاملة 10 تك ّن 6 + 4 أن عىل التلميذ لتدريب رائع مثال ⚠️
+.0 تصبح واآلحاد 80 إىل 70
+)التعويض + بالطريقتني( رقمني من عددين جمع 💡
+Ex 5
+Calculate mentally using two ways: 24 + 48
+Way 1 (Split 24): 20 + 48 = 68, then 68 + 4 = 72. Way 2 (Split 48): 24 +
+40 = 64, then 64 + 8 = 72. Bonus (Compensation): 24 + 50 - 2 = 74 - 2
+= 72.
+Answer: 72
+كحيلة التعويض واعرض ،الثاني أو األول تفكيك اختيار حرية للطالب اترك ⚠️
+.50 من قريبة 48 ألن رسيعة
+اللفظي والعرشات اآلحاد ترتيب خدعة مع المقارنة 💡
+Ex 6
+Compare (> , < , =): 7 ones and 6 tens ___ 19 + 40
+1. Convert "7 ones and 6 tens" carefully: 6 tens = 60, 7 ones = 7 -> 67
+(NOT 76!). 2. Mental sum: 19 + 40 = 59 (keep 9, add 1+4=5). 3.
+Compare: 67 > 59.
+Answer: < (67 > 59, wait: 7 ones and 6 tens = 67, 19 + 40 = 59,
+so 67 > 59)
+خانة كتابة عىل التالميذ د ّب التمرين؛ في للفهم كاشف سؤال أقوى هذا ⚠️
+.الكلمات قراءة عند اآلحاد ثم ًأو العرشات
+خاطئ وتفكيك مرتني األصيل العدد عىل الجمع :األخطاء تحليل 💡Ex 7
+Find the mistake and correct it: 32 + 13 -> Step 1: 32 +
+10 = 42, Step 2: 32 + 3 = 35, Answer = 77.
+Mistake: The student added 32 twice and added 42 + 35. Correction:
+Split 13 into 10 and 3. Step 1: 32 + 10 = 42. Step 2: Add 3 to the new
+sum (42 + 3 = 45).
+Answer: 45 (Error: added 32 twice instead of adding 3 to 42)
+)42( الجديد الناتج من يخرج بسهم الثانية الخطوة تمثيل الطالب من اطلب ⚠️
+.32 من وليس
+التفكيك خطوات( المفاهيمية متعدد من الختيار أسئلة 💡
+)الذهين
+Ex
+8
+(a) When calculating 37 + 24 mentally, how can you
+split 24? [A. 4 and 20 | B. 9 and 15 | C. 2 and 22 | D. 1
+and 23] (b) When calculating 26 + 53 mentally, what is
+the first step after splitting 53? [A. Add 26 and 50 | B.
+Add 53 and 2 | C. Add 26 and 5 | D. Add 53 and 20]
+(a) Choose A (4 and 20) because mental math splits by place value
+(tens and ones). (b) Choose A (Add 26 and 50) because we add the
+highest place value (50, not 5) first.
+Answer: A. 4 and 20; A. Add 26 and 50
+لتثبيت "؟24 مجموعهما أن مع 15و 9 تنخ رَ لم لماذا" :التالميذ اسأل ⚠️
+.المكانية القيمة حسب التفكيك مفهوم
+
+Prepared by Mr. Ali Ashraf • Page 77
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Reversed Place Value Words: "7 ones and 6 tens" vs "19 + 40"
+)tens أم ones( الخانة اسم قراءة ًدائم يجب !67 تساوي tens 6 و ones 7 أن الصحيح لكن ،76 فيكتبها 6 ثم 7 يرى التلميذ !المقارنة أسئلة في متكرر فخ
+.العدد كتابة قبل
+⭐ Splitting Digit Instead of Value: Writing 3 instead of 30 when splitting 37
+.الذهين الجمع في )3 وليس 30( بقيمتها ُكتب أن يجب العرشات .7و 30 من ًبد 7و 3 ويكتب البعض يخطئ ،وآحاد عرشات إىل 37 مثل عدد تفكيك عند
+⭐ Adding the Base Number Twice (Double-Counting Error in Decomposition)
+!77 = 35 + 42 يجمع ثم 35 = 3 + 32 ثم 42 = 10 + 32 :منفصلتني خطوتني بعمل ًأحيان يخطئ فإنه ،3و 10 إىل 13 التلميذ فكك إذا ،13 + 32 مسألة في
+.أخرى مرة 32 عىل وليس )45 = 3 + 42( الجديد الناتج عىل 3 الـ جمع هو الصحيح
+⭐ Wrong Decomposition Sum: Splitting 18 into 10 and 10 instead of 10 and 8
+.الجمع قبل األصيل العدد يساوي الجزأين مجموع أن ًدائم التأكد يجب !8و 10 من ًبد 10و 10 إىل 18 فيفكك التلميذ يخطئ ،18 + 25 مسألة في
+⭐ MCQ Trap — Valid Sums That Are NOT Place-Value Splits (37 + 24)
+الحساب في لكن ،24 مجموعها )23و 1 ،22و 2 ،15و 9 ،20و 4( الختيارات كل "ذهني ً؟ 24 + 37 حساب عند 24 تفكك كيف" :متعدد من الختيار سؤال في
+.الجمع لتسهيل )and 20 4( المكانية القيمة حسب التفكيك نختار الذهين
+⭐ Mixed Formats in Comparison (Word Form & Tens Form vs Addition Expression)
+ثم )50 ،80 ،46( قيايس لعدد اللفظية الصيغة تحويل ًأو يجب ،24 + 18 مثل جمع بناتج لمقارنتها "tens 5" أو "eight tens" أو "Forty-six" تحويل عند
+.)= أو < أو >( عالمة وضع قبل بدقة الذهين الجمع حساب
+⭐ Forgetting to Keep the Ones Digit in Multiples of 10 (e.g., 54 + 30 = 87 error)
+كما اآلحاد ث ّت :هي العرشة مضاعفات في القاعدة أن ينىس أو ،84 من ًبد 87 الناتج ليصبح اآلحاد فيغري ًأحيان الطالب فيها يخطئ 30 + 54 مثل مسائل
+.)Keep the ones( هي
+✏️ Note: Think of the highest place value first: split ONE number into tens and ones, add the tens, then add the ones — and when adding a
+multiple of 10, always keep the ones!
+اآلحاد تث ّت أن َتن وال — اآلحاد ثم ًأو العرشات وأضف ،وآحاد عرشات إىل فقط ًواحد ًعدد فكك :مكانية قيمة بأكرب ًدائم ابدأ ،الذهين الجمع في 💡
+!العرشة مضاعفات مع الجمع عند ًتمام

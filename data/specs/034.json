@@ -1,0 +1,86 @@
+{
+ "lesson_title_en": "Vertical Addition Without Regrouping",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Add 15 + 24 using the vertical method.",
+   "answer_en": "39",
+   "caption_ar": "الجمع الرأسي: بنرتب الآحاد تحت الآحاد والعشرات تحت العشرات ونجمع من اليمين.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 15,
+     "b": 24,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Add 32 + 5 using the vertical method.",
+   "answer_en": "37",
+   "caption_ar": "الرقم المفرد (5) مكانه دايماً في الآحاد تحت الـ 2 مش العشرات!",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 32,
+     "b": 5,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "A basket has 28 apples and 31 oranges. What is the total number of fruits?",
+   "answer_en": "28 + 31 = 59 fruits",
+   "caption_ar": "نموذج الشريط بيوضح الجزء والجزء عشان نجيب الكل بالجمع.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Apples",
+       "value": 28
+      },
+      {
+       "label": "Oranges",
+       "value": 31
+      }
+     ],
+     "total": 59,
+     "total_label": "Total fruits"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "You climbed 6 steps of the stairs. There are 30 steps remaining. How many steps in total?",
+   "answer_en": "30 + 6 = 36 steps",
+   "caption_ar": "العد التصاعدي على خط الأعداد بيسهل جمع رقم مفرد مع مضاعفات الـ 10.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 30,
+     "end": 40,
+     "step": 1,
+     "jumps": [
+      [
+       30,
+       36
+      ]
+     ],
+     "marks": [
+      30,
+      36
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the mistake and correct it: 41 + 7 written with 7 under 4, giving 111.",
+  "answer_en": "Mistake: 7 is placed in Tens instead of Ones. Correct: 41 + 7 = 48."
+ },
+ "teacher_tip_ar": "خليهم يرسموا خط وهمي يفصل بين الآحاد والعشرات في الأول، ويفضلوا يغنوا 'الآحاد تحت الآحاد والعشرات تحت العشرات'.",
+ "misconception_ar": "الطلبة بيكتبوا الرقم المفرد تحت العشرات (زي 20+4=60). فكرهم دايماً إن الآحاد بتبدأ من اليمين وهو بيتها الوحيد."
+}

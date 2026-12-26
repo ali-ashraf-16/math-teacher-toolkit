@@ -1,0 +1,205 @@
+Prepared by Mr. Ali Ashraf • Page 36
+CHAPTER 3 · DIVISION
+Lessons 2 & 3
+Book pp. 85–96
+Sharing and Division & Special Cases (0 and 1)
+)٧٢٠٢ المعاصر( ١ ترم ي
+ئ
+الاب ت دا ثالث ال فالص — )1 و 0 ةالخ اص تالحالا تإ ش ارا مع( ةالق سم توحالا ةوالق سم ةالمش ارك :٣ و ٢ الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+مع ،)Dividend المقسوم( القسمة جملة مفردات ومراجعة األساسية القسمة وحقائق الرضب جدول تنشيط :)85 ص( الرسيعة والمراجعة التمهيد .1 .1
+.) 5 ÷ 5 = 1 مثل( 1 الـ لح الت الرسيعة اإلشارة
+العدد نفس باستخدام )Case 2( "األشخاص عدد إيجاد"و )Case 1( "الفرد نصيب إيجاد" بني الفرق تقديم :)87-86 ص( للقسمة األساسيتني الحالتني رشح .2 .2
+.بالقفز ّبالع الرضب جدول مسائل وحل ،)برتقالة 18( اإلجمايل
+إيجاد أو الواحدة القطعة طول إيجاد إما — ) m و cm ( القياس لمسائل الحالتني نفس نقل :)88 ص( األرشطة وتقطيع األطوال عىل القسمة تطبيق .3 .3
+.القطع عدد
+.)Case 2 و Case 1( بالطريقتني معطاة قسمة جملة من كاملة مسألة كتابة عىل الطالب تدريب :)94 و 89 ص( الكالمية المسائل تأليف .4 .4
+المسألة سياق من ) ÷ أو × أو - أو + ( الصح العملية اختيار عىل الطالب تدريب :)95 و 90-89 ص( الفخاخ وكشف األربع العمليات بني التميزي .5 .5
+.التمويه لكلمات و النتباه
+Rule & Core Focus
+Case 1 (Finding Share of Each): Share of each = Total ÷ Number of groups/people. Case 2 (Finding Number of Groups/People):
+Number of groups/people = Total ÷ Share of each.
+عدد عارفني لو :والتميزي المعىن في الفرق بس ،)الموجود الرقم ÷ اإلجمايل بنقسم( واحدة العملية الحالتني في :مسرت يا إيه عىل نركز 🎯
+.األشخاص عدد بنجيب الفرد نصيب عارفني ولو ،الفرد نصيب بنجيب األشخاص
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+Key Words & Classroom Terms
+Division / Mathematical sentence — القسمة جملة / القسمة
+الرياضية
+Dividend ÷ :مكوناتها ومراجعة ÷ لإلشارة divided by نطق عىل أكد
+.Divisor = Quotient
+Equally / Share equally — ٍمتسا توزيع / بالتساوي
+ما التساوي غري من قسمة؛ المسألة إن للطالب بتقول اليل األوىل الرس كلمة
+.نقسم نقدرش
+Share of each person — )األوىل الحالة( فرد كل نصيب
+ياخد واحد كل عايزين ،األشخاص عدد ومعانا الكل معانا :بـ الطالب ذهن في اربطها
+.كام
+Number of people / Number of pieces — عدد / األشخاص عدد
+)الثانية الحالة( المجموعات
+كام هيك ّي نعرف عايزين ،كام هياخد واحد كل ومعانا الكل معانا :بـ اربطها
+.شخص
+Dividend — )اإلجمايل العدد( المقسوم
+.) 42 ÷ 7 = 6 في 42 زي( القسمة جملة بيه بنبدأ اليل اإلجمايل العدد هو ًدايم
+Given information & Required — والمطلوب ال ُعطيات
+ما قبل المطلوب السؤال عىل ودائرة المعطاة األرقام تحت خط يحط الطالب ع ّد
+.الحل يكتب
+
+Prepared by Mr. Ali Ashraf • Page 37
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, champions! Today we have 18 oranges. Look at the
+two ways I can share them: First, I give them equally to 3 friends — how
+many oranges does each friend get? Second, I give 6 oranges to each
+friend — how many friends can share? Both use division!
+بنفس الحالتني ّح
+يو حياتي بمثال السبورة عىل رسيع بتمهيد ابدأ 🎯
+.أرقام يكتب ما قبل بالفرق يحس الطالب عشان )برتقالة 18( األرقام
+🗣️ Case 1: Share of each person = Total ÷ Number of people → 18 ÷ 3
+= 6 oranges. Case 2: Number of people = Total ÷ Share of each person
+→ 18 ÷ 6 = 3 people. Notice we ALWAYS start with the Total!
+لوخ يّ ،مختلفني بلو ني السبورة عىل بعض جنب القاعدتني اكتب 🎯
+.Total (18) بالـ بدأنا الحالتني في إننا يالحظوا الطلبة
+🗣️ Now imagine a 35 cm ribbon. If we cut it into 5 equal pieces, how
+long is each piece? 35 ÷ 5 = 7 cm. What if we cut a 40 cm ribbon into
+pieces of 8 cm each? 40 ÷ 8 = 5 pieces!
+ما عشان األسلوب بنفس )الرشيط تقطيع( بالقياس القسمة اربط 🎯
+. cm و ribbon كلمة تيجي لما يتفاجئوش
+🗣️ Can you be the teacher and write a story for 10 ÷ 5? Option 1:
+Share 10 coloring books equally among 5 children. Option 2: Give 5
+coloring books to each child. Both give 10 ÷ 5 = 2!
+إزاي ووريهم ، 10 ÷ 5 جملة من مسألة يألف طالب تخيل بإنك اختم 🎯
+.للكتابة طريقتني ليها
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Think of the Times Table (Skip Counting / Bar Model)
+)بالقفز ّالع( الرضب جدول في التفكري طريقة
+.البرصي الفهم وبناء الرضب بجدول القسمة لربط الثالث الصف في البسيطة القسمة مسائل كل مع ُستخدم نستخدمها؟ إمىت
+1. Identify the total (dividend) and the known factor (divisor). 2.
+Skip count by the divisor (using a segmented bar or fingers) until
+you reach the total. 3. Count how many jumps/segments you made
+— that number is the quotient.
+في المربعات رشيط زي( بيها بيرشح المعارص كتاب اليل األساسية الطريقة دي
+5 ع ّينا ،) 3, 6, 9, 12, 15 ( 3 بالـ بالقفز بنعد : 15 ÷ 3 في ًمث .)2 و 1 مثال
+.الرضب جدول بيحفظوا لسه اليل الوالد مع ممتازة . 5 الناتج يبقى ،قفزات
+⚡ Inverse Multiplication Fact (Missing Factor)
+)القسمة عكس الرضب( العكسية العالقة طريقة
+.الناتج صحة من الفوري والتحقق للحل الرضب لجدول المتق ني للطلبة طريقة أرسع نستخدمها؟ إمىت
+1. Rewrite the division sentence `Total ÷ Divisor = ?` as a
+multiplication fact: `? × Divisor = Total` (or `Divisor × ? = Total`).
+2. Recall the missing factor from the times table. 3. Check your
+answer by multiplying: `Quotient × Divisor = Total`.
+4" :الطالب نسأل ، 24 ÷ 4 = ? نحل لما :رضب لسؤال القسمة مسألة بنح ّل
+في الناتج برضب ًدايم ونتأكد . 6 الناتج إذن ،) 4 × 6 = 24 ( "؟24 يدينا كام في
+.عليه المقسوم
+⚡ Equal Groups & Operation Modeling
+)األربع العمليات بني للتميزي( المتساوية المجموعات نموذج
+.)6 و 5 أمثلة( الكالمية المسائل تأليف ومسائل العمليات بني المقارنة مسائل في ُستخدم نستخدمها؟ إمىت
+1. Check if quantities are being combined (Addition `+`), taken away
+(Subtraction `-`), repeated in equal groups to find a total
+(Multiplication `×`), or split equally / grouped from a total (Division
+`÷`). 2. Draw or visualize the groups to confirm whether you are
+looking for the Total (`×`) or one of the parts (`÷`).
+:)90-89 ص 6 مثال زي( الختيار مسائل في بنستخدمها اليل الطريقة دي
+يبقى اإلجمايل وعايز متساوية مجموعات عندي لو القصة؛ نتخيل أو نرسم
+يبقى لمجموعات ّمه
+بق أو بالتساوي وبو ّعه اإلجمايل معايا لو ،رضب
+.طرح أو جمع يبقى طرح باقي أو زيادة فيه ولو ،قسمة
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)87 ص 1 مثال( الفرد نصيب إيجاد :األوىل الحالة 💡
+Ex 1
+Omar wants to share 15 pencils equally among 3 of his
+friends. How many pencils will each friend get?
+1. Given: Total = 15 pencils, Number of friends = 3. 2. Required: Share
+of each friend. 3. Mathematical sentence: 15 ÷ 3 = 5. 4. Answer with
+unit: 5 pencils.
+Answer: 5 pencils
+5 ويعد ) 3, 6, 9, 12, 15 ( 3 بجدول بالقفز ّالع يستخدم الطالب لخ يّ ⚠️
+. friends مش pencils هو التميزي إن ويتأكد ،قفزات
+)87 ص 2 مثال( األشخاص عدد إيجاد :الثانية الحالة 💡
+Ex 2
+There are 24 strawberries. If you give 4 strawberries to
+each person, how many people can share?
+1. Given: Total = 24 strawberries, Share of each person = 4. 2.
+Required: Number of people. 3. Mathematical sentence: 24 ÷ 4 = 6. 4.
+Answer with unit: 6 people.
+Answer: 6 people
+،4 خد واحد كل عارفني إحنا ،أل الناس؟ عدد عارفني إحنا هل" :الطالب اسأل ⚠️
+." people والتميزي الناس عدد عىل بند ّر يبقى
+
+Prepared by Mr. Ali Ashraf • Page 38
+3 مثال( القطعة طول إيجاد :األوىل الحالة — القياس تطبيق 💡
+)88 ص
+Ex
+3
+If you cut a 35 cm ribbon into 5 pieces of equal length,
+how long is each piece in cm?
+1. Length of each piece = Ribbon Length ÷ Number of pieces. 2.
+Mathematical sentence: 35 ÷ 5 = 7. 3. Answer: 7 cm.
+Answer: 7 cm
+،بالتساوي التوزيع نفسه هو متساوية أجزاء إىل الرشيط تقطيع إن ّح
+و ⚠️
+.) pieces ( قطع عندنا أشخاص بدل بس
+ص 4 مثال( القطع عدد إيجاد :الثانية الحالة — القياس تطبيق 💡
+)88
+Ex
+4
+If you cut a 40 cm ribbon into equal pieces of 8 cm
+each, how many pieces are cut?
+1. Number of pieces = Ribbon Length ÷ Length of each piece. 2.
+Mathematical sentence: 40 ÷ 8 = 5. 3. Answer: 5 pieces.
+Answer: 5 pieces
+،معروف ) 8 cm ( الصغري الطول هنا :قبله واليل ده المثال بني قارن ⚠️
+.) pieces ( القطع عدد والمطلوب
+)89 ص 5 مثال( قسمة جملة من كالمية مسألة تأليف 💡
+Ex 5
+Complete the sentence to create a word problem for `10
+÷ 5`: "There are 10 coloring books. ..."
+Option 1 (Share of each): "... If you divide them equally among 5
+children, how many books does each child get?" -> 10 ÷ 5 = 2 books.
+Option 2 (Number of people): "... If you give 5 books to each child, how
+many children can receive the books?" -> 10 ÷ 5 = 2 children.
+Answer: Option 1: 10 ÷ 5 = 2 books | Option 2: 10 ÷ 5 = 2
+children
+94 ص في الجديدة األرقام عىل بنفسهم النسختني يكتبوا الطلبة ش ّع ⚠️
+.الحالتني بني الفرق يث ّتوا عشان ) 27 ÷ 9 و 12 ÷ 3 مثل(
+)90-89 ص 6 مثال( األربع العمليات بني التميزي 💡
+Ex 6
+Which of the problems use `8 ÷ 4`? A) 8 pencils with
+Youssef and 4 with Rana (total?) B) Divide 8 flowers
+equally among 4 people (each gets?) C) 8 balloons, 4
+flew away (left?) D) 8 boxes, 4 balls in each (total?)
+E) Divide 8 carrots, giving 4 to each rabbit (how many
+rabbits?)
+- A: Total of two different amounts -> Addition (`8 + 4`). - B: Sharing
+equally among 4 people -> Division Case 1 (`8 ÷ 4`). - C: Flew away /
+left -> Subtraction (`8 - 4`). - D: 8 groups of 4 -> Multiplication (`8 ×
+4`). - E: Giving 4 to each rabbit -> Division Case 2 (`8 ÷ 4`).
+Answer: B and E (Case 1 and Case 2 division)
+بتاعتها للعملية جملة كل يرتجم الطالب خيل !امتحانات سؤال أهم ده ⚠️
+قسمة( B/E و )اإلجمايل عايز عشان رضب( D بني التميزي وخاصة ،يختار ما قبل
+.)معانا 8 اإلجمايل عشان
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The "Distributed" Trap: `14 - 7` vs `14 ÷ 7`
+الطلبة بتخدع )distributed( "وزع" كلمة ."معه؟ تبقى كم ،إخوته عىل منها 7 ووزع ،حلوى قطعة 14 كريم اشرتى" :)90 ص( "6 بنفسك حاول" سؤال في
+توزيع فيها يكون الزم القسمة إن الطلبة ن ّه ! 14 - 7 = 7 طرح معناها ")left( تبقى كم ...منها 7" جملة لكن ، 14 ÷ 7 قسمة إنها يفتكروا وتخليهم
+.متساوية مجموعات إىل تقسيم أو للكل بالتساوي
+⭐ Unit Confusion Between Case 1 and Case 2 (e.g., `cm` vs `pieces`, `oranges` vs `people`)
+oranges,( اإلجمايل وحدة نفس بتكون الوحدة )الفرد نصيب( األوىل الحالة في !اآلخر في الصح التميزي وحدة يكتب إنه للطالب الكالمية المسألة في ًدايم
+لو :)Ribbon( الرشيط مسائل في .)people, children, pieces, bags, bouquets( بتكون الوحدة )القطع أو األشخاص عدد( الثانية الحالة في أما ،)pencils, cm
+. pieces تبقى القطع عدد المطلوب ولو ، m أو cm تبقى الوحدة القطعة طول المطلوب
+⭐ Dividend vs Divisor Vocabulary & Special Cases (0 and 1)
+الطلبة إن تأكد ."42 هو )dividend( المقسوم ، 42 ÷ 7 = 6 القسمة جملة في" :الرتتيب سؤال وفي ، 5 ÷ 5 = 1 سؤال )85 ص( المراجعة صفحة في
+يساوي عدد أي عىل وصفر ،) n ÷ 1 = n ( العدد نفس يساوي 1 عىل عدد وأي ،) n ≠ 0 برشط n ÷ n = 1 ( 1 يساوي نفسه عىل عدد أي :إن عارفني
+و )عليه المقسوم( Divisor و )األول في الكبري العدد - المقسوم( Dividend بني يف ّقوا وكمان .ممكنة غري صفر عىل القسمة بينما ،) 0 ÷ n = 0 ( صفر
+.)القسمة ناتج( Quotient
+⭐ Missing "equally" or Wrong Question in Word-Problem Creation
+يكتب ينىس أو ،األوىل الحالة في )بالتساوي( equally كلمة ينىس ممكن الطالب ،)94 وص 88 ص 5 مثال( "كالمية مسألة لتكوين أكمل" مسائل في
+... to each ... How نستخدم Case 2 وللـ ، equally among ... نستخدم Case 1 للـ :الجاهز القالب ع ّمهم .قسمة بدل طرح مسألة يكتب أو ،اآلخر في السؤال
+.many ...?
+✏️ Note: In division word problems, we always start with the Total: divide by the number of groups to find the share of each, or divide by the
+share of each to find the number of groups — and let the question tell you the unit!
+— الصغري عىل الكبري ّم
+ق ًدايم ،بالتساوي وبنو ّع األول في اإلجمايل لو" :بسيطة قاعدة هو للقسمة الكالمية بالمسائل الطالب إقناع في الرس 💡
+."!صح التميزي تكتب عشان األفراد عدد وال الفرد نصيب عىل بتد ّر إنت ر ّز بس

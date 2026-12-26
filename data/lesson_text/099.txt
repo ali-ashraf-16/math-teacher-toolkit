@@ -1,0 +1,239 @@
+Prepared by Mr. Ali Ashraf • Page 53
+UNIT 3 · CONCEPTS OF MEASUREMENT
+Lesson 3
+Book pp. 103–109
+Units of Capacity (L, mL)
+)L, mL — والملليلتر اللتر( ةالسع ياس
+ق توحدا :٣ الدرس · ٣ ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+واختيار ،)بالق ّارة نقطة ٠٢ حوايل( والملليلرت )مياه زجاجة( اللرت بني والتميزي ،الوعاء داخل السائل ككمية )Capacity( السعة تعريف :الحيس التمهيد .١.1
+.وعاء لكل المناسبة الوحدة
+عىل والتدريب ،)10 × خطوات ٣( المرتي النظام ُّم خالل من األلف سبب رشح مع )L = 1,000 mL 1( بالملليلرت اللرت ربط :األساسية التحويل قاعدة .٢.2
+.)1,000 ÷ و 1,000 ×( المبارش التحويل
+األعداد كتابة عىل الرتكزي ثم ،)mL = 47 L, 665 mL 47,665( األلوف فاصلة عند الملليلرتات تفكيك :)Zero-Placeholder( الصفر وفخ المركبة السعات .٣.3
+.)L, 13 mL = 13,013 mL 13 مثل( الخانة حفظ أصفار بإضافة mL الـ خانة في الصغرية
+ثم ،)الستالف أو بالتحويل صحيح لرت من والطرح ،mL 1,000 لـ الوصول عند الرتحيل مع( والملليلرت باللرت السعات وطرح جمع :والمقارنة الحسابية العمليات .٤.4
+.المختلفة السعات ترتيب
+.الحل طريقيت باستخدام )والوقود المياه خزان مثل( الناقصة السعة وإكمال والمتبقي الستهالك مسائل حل :)الكالمية المسائل( الحياتية التطبيقات .٥.5
+Rule & Core Focus
+1 Liter (L) = 1,000 milliliters (mL). Multiply by 1,000 to convert L to mL; divide by 1,000 to convert mL to L.
+،)للكبري الصغري من للتحويل 1,000 ÷ و ،للصغري الكبري من للتحويل 1,000 ×( األلف عالقة هي والملليلرت اللرت بني العالقة :مسرت يا إيه عىل نركز 🎯
+.خانات 3 بأول والملليلرت )thousands( األلوف بخانة اللرتات ربط في كله والرس
+📐 Metric Conversion Ladder
+)سعة · كتلة · طول( المرتية التحويالت ُّم
+)أكرب( km
+1,000 ×
+m
+10 ×
+dm
+10 ×
+cm
+10 ×
+mm
+Big → Small: MULTIPLY (×) | Small → Big: DIVIDE (÷) | 1 L = 1,000 mL | 1 kg = 1,000 g
+Key Words & Classroom Terms
+Capacity — )الوعاء يحتويها أن يمكن اليت السائل كمية( السعة
+األوزان وليس فقط بالسوائل خاصة السعة العصري؛ كوب أو المياه بزجاجة اربطها
+.األطوال أو
+Liter (L) — )الكبرية السعات قياس وحدة( لرت
+.liter 1 سعتها مياه زجاجة :الكتاب في المرجعي والمثال ،)كبري حرف( L رمزه
+Milliliter (mL) — )ًجد الصغرية السعات قياس وحدة( ملليلرت
+من قطرة 20 حوايل :الكتاب في المرجعي والمثال ،)كبرية L و صغرية m( mL رمزه
+.)eyedropper( الق ّارة
+Convert / Conversion — )الوحدات بني( التحويل
+نقسم للكبري الصغري ومن ،)1,000 ×( نرضب للصغري الكبري من :للطالب ثابتة قاعدة
+.)1,000 ÷(
+Regrouping — )mL = 1 L 1,000 كل( الرتحيل / التجميع إعادة
+الطرح وفي ،1,000 تساوي أو عن تزيد mL الـ خانة لما الجمع في بنستخدمها
+.)L = 1,000 mL 1( ب الستالف بنعكسها
+
+Prepared by Mr. Ali Ashraf • Page 54
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Capacity is the amount of liquid a container can hold. A big water
+bottle holds 1 liter (L), while 1 milliliter (mL) is tiny—about 20 drops
+from an eyedropper.
+واسألهم ،الفصل قدام لرت 1 مياه بزجاجة ًعملي السعة بتعريف ابدأ 🎯
+.والملليلرت اللرت بني الفرق يثبتوا عشان الق ّارة عن
+🗣️ Remember our golden rule: 1 L = 1,000 mL. From big to small (L to
+mL), we multiply by 1,000. From small to big (mL to L), we divide by
+1,000.
+× :واضحة أسهم مع السبورة عىل كبري بخط التحويل قاعدة اكتب 🎯
+Big to small: multiply! Small to big:" يرددوا وخليهم ،1,000 ÷ و 1,000
+."!divide
+🗣️ Look at the thousands comma! Everything to the left of the comma
+is Liters, and the 3 digits to the right are milliliters. If mL has fewer
+than 3 digits—like 13 L, 13 mL—we must put a zero placeholder: 13,013
+mL!
+وفخ المركب التحويل ترشح عشان السبورة عىل األلوف فاصلة ارسم 🎯
+.بالظبط أرقام ٣ ياخد الزم mL الـ بيت إن ن ّههم الصفر؛
+🗣️ When adding or subtracting capacities, we have two great
+strategies: either add/subtract L with L and mL with mL (regrouping
+1,000 mL = 1 L), or convert everything to mL first, calculate, then split
+back into L and mL!
+:بطريقتني واحدة مسألة قدامهم حل ،والطرح الجمع عىل تدخل لما 🎯
+واسألهم ،األول mL لـ كله نحول ومرة ،األلف ونر ّل mL و L نفصل مرة
+.الطرح في أسهل طريقة أي
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Direct Multiplication / Division by 1,000
+)البسيط للتحويل( المبارشة والقسمة الرضب طريقة
+.)mL 56,000 أو L 8 مثل( الملليلرت من األلف ومضاعفات كاملة لرتات بني المبارش التحويل عند نستخدمها؟ إمىت
+1. Check direction: L -> mL (big to small) means multiply by 1,000
+(add 3 zeros). 2. Check direction: mL -> L (small to big) means
+divide by 1,000 (remove 3 zeros). 3. Write the final number with the
+target unit.
+رايح لو .األقل عىل أصفار ٣ آخره ملليلرت أو صافي لرت الرقم لو طريقة أرسع دي
+من رايح ولو ،أصفار ٣ ز ّد يعين ٠٠٠٬١ في ارضب )mL( للصغري )L( الكبري من
+.أصفار ٣ شيل يعين ٠٠٠٬١ عىل اقسم )L( للكبري )mL( الصغري
+⚡ Thousands-Place Decomposition (Place-Value Split)
+)المركبة القياس لوحدات( األلوف خانة تفكيك طريقة
+.L, 13 mL 13 أو mL 47,665 مثل )mL( مفردة ووحدة )L, mL( مركبة وحدة بني التحويل عند نستخدمها؟ إمىت
+1. For mL -> L, mL: split the number at the thousands comma. 2. The
+thousands part becomes Liters (L); the remaining 3 digits
+(hundreds, tens, ones) stay as mL. 3. For L, mL -> mL: multiply L by
+1,000 and add mL, keeping 3 digits in the mL period (pad with
+leading zeros if mL < 100).
+شمال عىل اليل :)thousands comma( األلوف لفاصلة يبص الطالب نع ّم
+.الملليلرتات ده )خانات ٣( الفاصلة يمني عىل واليل ،اللرتات ده الفاصلة
+من أقل لو بالظبط؛ خانات ٣ ياخد الملليلرت بيت الزم :mL و L بنجمع لو والعكس
+.خانة حفظ صفرين أو صفر نحط ٠٠١
+⚡ Separate Units Method (Operate L & mL Separately +
+Regroup/Borrow)
+أو( التجميع إعادة مع المنفصل والطرح الجمع طريقة
+)الستالف
+.المبارش الطرح وسهلة متناسبة اللرتات في األرقام تكون لما ًخصوص ،المركبة السعات وطرح جمع مسائل في نستخدمها؟ إمىت
+1. Line up Liters under Liters and milliliters under milliliters. 2. For
+addition: add mL + mL and L + L. If mL >= 1,000, regroup 1,000 mL
+into +1 L. 3. For subtraction: if top mL < bottom mL, borrow 1 L (=
+1,000 mL) from the Liters, add 1,000 to top mL, then subtract.
+بعض مع اللرتات بنجمع .)Example 3( الكتاب في األوىل الطريقة دي
+زيادة L 1 بـ نر ّله ٠٠٠٬١ منها ناخد ٠٠٠٬١ ع ّت الملليلرتات لو بعض؛ مع والملليلرتات
+5 زي موجود مش أو( تحت اليل من أصغر فوق الملليلرت لو الطرح وفي .ل ّرتات
+.عادي نطرح وبعدين mL 1,000 بـ ونفكه L 1 نستلف ،)L - 2,570 mL
+⚡ Convert-All-to-mL Method (Unify Units First)
+)ح ّل ثم الوحدة و ّد( ملليلرت إىل الكيل التحويل طريقة
+.الستالف أخطاء لتفادي )L - 5 L, 245 mL 10 مثل( صحيح لرت من الطرح وفي ،والرتتيب المقارنة مسائل في ًجد ممتازة نستخدمها؟ إمىت
+1. Convert every given capacity into milliliters (mL) using 1 L =
+1,000 mL. 2. Perform the addition, subtraction, or
+comparison/ordering in mL. 3. If the question asks for the answer
+in L and mL (or L), split the final mL result back at the thousands
+comma.
+وهي ،)Example 3 في Another Solution( الكتاب في التانية الطريقة دي
+Order from( الرتتيب مسائل وفي استالف فيه اليل الطرح في للطالب األضمن
+صحيحة أعداد مع نتعامل عشان األول mL لـ كله بنح ّل .)least to greatest
+.مطلوب لو mL و L لـ الناتج نر ّع اآلخر وفي ،نرتب أو نطرح أو نجمع ،عادية
+
+Prepared by Mr. Ali Ashraf • Page 55
+⚡ Metric System Ladder (Enrich Your Knowledge)
+)10÷ و 10× المكانية بالقيمة اللرت ربط( المرتي النظام ُّم
+.)Enrich your knowledge( والكتلة الطول بوحدات السعة وحدات وربط )1,000( التحويل معامل سبب لرشح نستخدمها؟ إمىت
+1. Place Liter (L) at the base (ones) and move 3 steps down to milli-
+(mL): deci (dL), centi (cL), milli (mL). 2. Each step down multiplies
+by 10, so 3 steps = 10 × 10 × 10 = 1,000. 3. Each step up divides by
+10, so 3 steps up = ÷ 1,000.
+:والسنتيمرت المرت زي ٠٠١ مش ملليلرت ٠٠٠٬١ = اللرت *ليه* الطالب إلقناع ُستخدم
+،10× بـ درجة وكل ،)dL -> cL -> mL( درجات ٣ بنزنل Milliliter لـ Liter من ألن
+.1,000 = 10 × 10 × 10 يعين
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)أصفار ٣ حذف( L إىل mL من المبارش التحويل 💡
+Ex 1
+56,000 mL = ___ L
+1. Moving from small (mL) to big (L) -> divide by 1,000. 2. Remove 3
+trailing zeros: 56,000 ÷ 1,000 = 56.
+Answer: 56 L
+560,000 :مثال( األصفار كل مش فقط أصفار ٣ بيشيل الطالب إن تأكد ⚠️
+.)L 56 مش mL = 560 L
+األلوف فاصلة عند mL و L إىل الملليلرت تفكيك 💡
+Ex 2
+47,665 mL = ___ L, ___ mL
+1. Split at the thousands comma: 47,000 mL + 665 mL. 2. Convert
+47,000 mL to 47 L; keep 665 mL.
+Answer: 47 L, 665 mL
+L للـ الشمال :األلوف فاصلة مكان خفيف رأيس خط يحط الطالب خيل ⚠️
+.mL للـ واليمني
+)100 من أقل mL( الخانة لحفظ الصفر فخ مع الرتكيب 💡
+Ex 3
+13 L, 13 mL = ___ mL
+1. Convert 13 L to mL: 13 × 1,000 = 13,000 mL. 2. Add the remaining 13
+mL: 13,000 + 13 = 13,013 mL (keep 0 in the hundreds place!).
+Answer: 13,013 mL
+المئات في صفر محتاجة mL 13 الـ إن نبههم !الدرس في مثال أهم ده ⚠️
+10,006 تبقى L and 6 mL 10 كانت ولو .)013( خانات ٣ الملليلرت بيت عشان
+.)!صفرين( mL
+)بطريقتني( mL = 1 L 1,000 تجميع إعادة مع السعات جمع 💡
+Ex 4
+A truck consumed 1 L, 560 mL of gas in the first hour
+and 1 L, 840 mL in the second hour. Find the total gas
+consumed in L and mL.
+Method 1: (1 L + 1 L) + (560 mL + 840 mL) = 2 L + 1,400 mL = 2 L + 1 L,
+400 mL = 3 L, 400 mL. Method 2: 1,560 mL + 1,840 mL = 3,400 mL = 3 L,
+400 mL.
+Answer: 3 L, 400 mL
+ملليلرتاتها مجموع اليل L, 250 mL + 4 L, 750 mL 3 بمسألة اربطها ⚠️
+.mL غري من صافي L 8 فتبقى بالظبط 1,000 بيساوي
+)الكيل التحويل أو الستالف( كامل لرت من الطرح 💡
+Ex 5
+Doha's fish tank contains 5 L, 245 mL of water. If the
+tank can hold 10 L, how much more water does she need
+to fill it?
+Method 1 (Convert to mL): 10 L = 10,000 mL; 5 L, 245 mL = 5,245 mL.
+Subtract: 10,000 - 5,245 = 4,755 mL = 4 L, 755 mL. Method 2 (Borrow 1
+L): Rewrite 10 L as 9 L, 1,000 mL. Subtract: (9 - 5) L = 4 L, and (1,000 -
+245) mL = 755 mL.
+Answer: 4 L, 755 mL (or 4,755 mL)
+كـ L 10 كتابة أو mL لـ التحويل عىل الطالب شجع ،صافي لرت من الطرح في ⚠️
+.الستالف في ميغلطوش عشان يطرحوا ما قبل الهامش عىل L, 1,000 mL 9
+)واألكمل الختياري فخ( الناتج في المطلوبة الوحدة مراعاة 💡
+Ex 6
+8 liters - 4,000 milliliters = ___ liters
+1. Convert 4,000 mL to liters: 4,000 ÷ 1,000 = 4 L. 2. Subtract in
+liters: 8 L - 4 L = 4 liters. (Or 8,000 - 4,000 = 4,000 mL = 4 L).
+Answer: 4 liters
+فنكتب liters المطلوب هنا لكن ،4,000 الناتج يبقى mL المطلوب كان لو ⚠️
+!فقط 4
+الطول عن وتميزيها للسعة المناسبة القياس وحدة اختيار 💡
+والكتلة
+Ex
+7
+The best unit to measure the capacity of a bottle of oil
+is ___ (A. meter B. liter C. mm D. km)
+1. Oil is a liquid, so we need a unit of capacity (L or mL), not length
+(meter, mm, km). 2. A bottle of oil holds around 1 L or more -> liter.
+Answer: liter (B)
+الطالب بيوقع بس سهل سؤال ده بالمرت؟ الزيت نقيس ينفع هل :اسألهم ⚠️
+.برسعة بيقرا اليل
+لألكرب األصغر من المختلفة السعات ترتيب 💡
+Ex 8
+Order capacities given in mixed units (e.g., L, mL, and L
+& mL) from least to greatest.
+1. Convert every capacity to milliliters (mL) so all have the same unit.
+2. Compare the mL values from smallest to largest. 3. Write the final
+ordered list using the original numbers given in the question.
+Answer: Convert all values to mL first, compare the mL
+numbers, then write the original forms in order from least to
+greatest.
+واكتب ،ترتب ما قبل رقم كل فوق صغري بخط mL بالـ القيمة اكتب ًدايم ⚠️
+.السؤال في جه اليل األصيل الشكل النهائية اإلجابة في
+
+Prepared by Mr. Ali Ashraf • Page 56
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Zero-Placeholder Trap in Compound Units (e.g., 13 L, 13 mL = 13,013 mL; 10 L and 6 mL = 10,006 mL; 2 L + 55 mL = 2,055 mL)
+٣ يكون الزم األلوف فاصلة بعد الملليلرت بيت :الذهبية القاعدة .mL 13,130 أو L, 13 mL = 1,313 mL 13 بيكتب المترسع الطالب !المتحانات في فخ أشهر
+صفر قبله نكتب )mL 55 أو mL 30 أو mL 13 زي( رقمني ولو ،)006( صفرين قبله نكتب )mL 6 زي( واحد رقم الملليلرت لو .)آحاد ،عرشات ،مئات( بالظبط خانات
+.)013( واحد
+⭐ Target-Unit Trap at the End of an Equation (e.g., 8 liters - 4,000 milliliters = ___ liters)
+يح ّل الزم "liters ___" مكتوب لو .)=( عالمة بعد اليل الوحدة عىل يبص ينىس لكن mL 4,000 ويجيب صح بيحل الطالب ،و الختياري األكمل أسئلة في
+.اآلخر في المطلوبة الوحدة عىل دايرة يعملوا الطالب نبه ًدايم !4,000 مش ،فقط 4 لـ الناتج
+⭐ Unit-Category Trap in MCQs (Capacity vs. Length/Mass)
+meter, mm,( طول وحدات الختيارات في بيحط ،)The best unit to measure the capacity of a bottle of oil :الزيت زجاجة سؤال زي( الختياري أسئلة في
+.)Length: m, mm, km( األطوال وقياس )Capacity: L, mL( السوائل قياس بني ًأو يف ّق الزم الطالب .)liter( السعة وحدة وسط )km
+⭐ Exact 1,000 mL Regrouping (e.g., 3 L, 250 mL + 4 L, 750 mL = 8 L)
+0 ويفضل زيادة L 1 لـ كلها تتحول mL 1,000 الـ ،)L, 250 mL + 4 L, 750 mL = 7 L, 1,000 mL 3 زي( بالظبط ٠٠٠٬١ يساوي ومجموعهم ملليلرتات نجمع لما
+.L, 1,000 mL 7 مش صافي L 8 النهائي الناتج يعين ،mL
+⭐ Subtracting from Whole Liters & Digit-Swap Distractors (e.g., 5 L - 2,570 mL and 29,907 vs 29,970)
+من مبارشة األرقام نطرح مينفعش ،)L - 5 L, 245 mL 10 أو L - 2,570 mL 5 زي( كاملة لرتات من مركبة سعة نطرح لما المبارشة أو اللفظية المسائل في
+األرقام لتبديل انتبه الختيارات مقياس في كمان .)L, 1,000 mL 9 نخليها( L = 1,000 mL 1 نستلف أو )10,000 أو 5,000( mL إىل األول اللرتات نفك ما غري
+.L, 970 mL 29 مش mL = 29 L, 907 mL 29,907 زي
+✏️ Note: Think of the thousands comma as the wall between Liters and milliliters: the mL side MUST always have 3 digits (pad with zeros on the
+left if needed), and every 1,000 mL trades for 1 L!
+أو جمع أي وفي ،)٠٠١ من أقل لو الشمال عىل بصفر ك ّل( بالظبط خانات ٣ بياخد األلوف فاصلة بعد الملليلرت بيت :السعة في غلطة وال تضمن عشان 💡
+!L 1 بـ mL 1,000 كل ر ّل أو األول mL لـ كله و ّد ترتيب أو طرح

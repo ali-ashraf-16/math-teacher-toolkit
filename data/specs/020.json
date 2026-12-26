@@ -1,0 +1,86 @@
+{
+ "lesson_title_en": "Comparing Lengths and Starting Lines",
+ "visuals": [
+  {
+   "ex": "Ex 7",
+   "problem_en": "Look at the bars: Orange (4), Green (7), Purple (6), Red (9). The orange bar is shorter than the ___ bar.",
+   "answer_en": "Green (or Purple, Red)",
+   "caption_ar": "العمود البرتقالي أقصر من الأخضر، يعني الأخضر أطول منه.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Orange",
+       "value": 4
+      },
+      {
+       "label": "Green",
+       "value": 7
+      },
+      {
+       "label": "Purple",
+       "value": 6
+      },
+      {
+       "label": "Red",
+       "value": 9
+      }
+     ],
+     "unit": "units"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Heights: Sara (9), Hany (7), Andy (5), Sally (3). Who is taller than Sally and shorter than Hany?",
+   "answer_en": "Andy",
+   "caption_ar": "أندي واقف في النص؛ أطول من سالي وأقصر من هاني.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Sally",
+       "value": 3
+      },
+      {
+       "label": "Andy",
+       "value": 5
+      },
+      {
+       "label": "Hany",
+       "value": 7
+      },
+      {
+       "label": "Sara",
+       "value": 9
+      }
+     ],
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "ex": "Broken Ruler Trap",
+   "problem_en": "A pencil starts at 2 cm and ends at 9 cm on a ruler. What is the length of the pencil?",
+   "answer_en": "7 cm",
+   "caption_ar": "لما المسطرة تكون مكسورة، بنطرح نقطة النهاية ناقص نقطة البداية.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 0,
+     "end": 10,
+     "unit": "cm",
+     "label": "Pencil from 2 to 9"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Rope A is longer than Rope B, and Rope B is longer than Rope C. Which rope is the shortest?",
+  "answer_en": "Rope C"
+ },
+ "teacher_tip_ar": "امسك قلمين في إيدك وخلي واحد متزحلق لفوق واسألهم مين أطول، عشان يستوعبوا أهمية خط البداية المشترك.",
+ "misconception_ar": "الطلاب بيبصوا على الطرف الثاني علطول من غير ما يتأكدوا إن البداية متساوية، وبنعالج ده برسم خط بداية بلون واضح."
+}

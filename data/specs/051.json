@@ -1,0 +1,76 @@
+{
+ "lesson_title_en": "Liter and Capacity (Liters vs. Deciliters)",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Find the amount of water in a 1-L measuring cup filled to the 3rd tick mark from the bottom.",
+   "answer_en": "3 dL",
+   "caption_ar": "كل شرطة في المخبار المدرج بـ 1 ديسيلتر، والماء واصل للشرطة التالتة.",
+   "diagram": {
+    "type": "containers",
+    "params": {
+     "items": [
+      {
+       "label": "1-L Cup",
+       "amount": 3,
+       "max": 10
+      }
+     ],
+     "unit": "dL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Convert 3 L and 6 dL into deciliters (dL).",
+   "answer_en": "36 dL",
+   "caption_ar": "بنحول اللتر لـ ديسيلتر بزيادة صفر (30 ديسيلتر) ونجمع عليه الـ 6 ديسيلتر.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "3 L (30 dL)",
+       "value": 30
+      },
+      {
+       "label": "6 dL",
+       "value": 6
+      }
+     ],
+     "total": 36,
+     "total_label": "36 dL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Compare using >, <, or =: 24 dL [ ] 2 L, 5 dL.",
+   "answer_en": "< (24 dL < 25 dL)",
+   "caption_ar": "حول الطرف اليمين لـ 25 ديسيلتر الأول عشان تقارن الوحدات وهي زي بعض.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "24 dL",
+       "value": 24
+      },
+      {
+       "label": "2 L 5 dL",
+       "value": 25
+      }
+     ],
+     "unit": "dL",
+     "difference_label": "1 dL diff"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Compare using >, <, or =: 40 dL [ ] 4 L",
+  "answer_en": "="
+ },
+ "teacher_tip_ar": "ارسم مخبار مدرج بـ 10 شرط على السبورة عشان توضح إن اللتر متقسم لـ 10 ديسيلتر بصريًا.",
+ "misconception_ar": "الطلبة بتكتب 5 لتر و3 ديسيلتر كـ 503. فكرهم العشرات لتر والآحاد ديسيلتر، يعني 53 ديسيلتر بس."
+}

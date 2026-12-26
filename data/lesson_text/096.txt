@@ -1,0 +1,278 @@
+Prepared by Mr. Ali Ashraf • Page 39
+UNIT 2 · ADDITION & SUBTRACTION STRATEGIES
+Lesson 5
+Book pp. 85–91
+Solving Multistep Story Problems (+ and −)
+)والطرح لج مع
+ا( تالخ طوا ةمت عدد ة يالكلام المسائل حل :الخ امس الدرس · ة ي نالث ا ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+في يتعبوا ما غري من خطوتني إيه يعين يفهموا عشان )أرقام وثالثة رقمني من أعداد( البسيط أمجد بمثال نبدأ :"المخفي السؤال" بفكرة التمهيد .١.1
+.)Bar Model والـ ،المتتايل الطرح ،الطرح ثم الجمع( طرق ٣ الـ ونعرض ،الحساب
+٣ جمع عىل يتدربوا عشان )أرقام و٦ ٥ من أعداد( والمصنع والزوار المكتبة زي لمسائل ننتقل :)Target( "للهدف الوصول" ومسائل كبرية ألعداد التدرج .٢.2
+.األصفار من الستالف مع الطرح ثم أعداد ٤ أو
+وكمان ،"مفرد ناقص مجموع"و "مجموع ناقص مفرد" بني الفرق عىل نركز :المتسلسلة والمسائل )Combined( المجموع مع المقارنة مسائل .٣.3
+.األول عىل مبين التاني )ب و أ( مطلوبني فيها اليل المسائل
+والتحقق Bar Model الـ رسم عىل رسيعة مراجعة + )أعمدة تجميع مقابل صفوف تجميع( القمصان جدول بمسألة نختم :الوحدة وتقييم الجداول تحدي .٤.4
+.التقييم أسئلة زي )Estimation( بالتقدير
+Rule & Core Focus
+To solve a multistep story problem: (1) Find and answer the Hidden Question first (usually combining parts or subtracting the
+first part), (2) Use that new information to answer the Final Question, and (3) Verify with a Bar Model or Estimation.
+خطوة نطرح أو المعلومة األجزاء بنجمع ًغالب( األول نحله الزم "مخفي سؤال" فيها الخطوات متعددة كالمية مسألة أي :مسرت يا إيه عىل نركز 🎯
+.واألجزاء الكل يوضح Bar Model نرسم ونقدر ،النهائي السؤال نجاوب عشان الجديد الناتج نستخدم وبعدين ،)خطوة
+📐 Bar Model & Variable Equationوالمعادالت الرشيطي النموذج
+Total (Whole) = 850
+Known Part = 520
+? = Variable x
+Rule: Whole on Top → ADD parts | Part Missing → SUBTRACT (x = 850 − 520 = 330)
+Key Words & Classroom Terms
+Multistep story problem — الخطوات متعددة كالمية مسألة
+.)مرتني طرح أو ،طرح ثم جمع ًغالب( خطوة من أكرت يعين "Multi" إن لهم ارشح
+Hidden question — )الناقصة المعلومة( المخفي السؤال
+نحله الزم بس كتبهوش ما الكاتب اليل السؤال يط ّع الطالب الزم !الدرس قلب ده
+.األول
+Bar model — الرشيطي النموذج
+في )n( والمجهول )Parts( واألجزاء ،فوق اليل الرشيط في )Whole( الكل ًدايم
+.تحت اليل الرشيط
+Left / Remainder — تبقى كم / المتبقي
+.األجزاء نجمع ما بعد األخرية الخطوة في الطرح عىل بتدل مفتاحية كلمة
+Combined / Joined together — ًمع / ًمع مجموعني
+تتعمل الزم جمع عملية فيه إن يعرفوا مجموعتني أو اسمني بني يشوفوها ما أول
+.األول
+How many more ... than ... — ... عن ... يزيد كم
+وال المفرد :الكبري مني بالنا ناخد بس ،)الصغري ناقص الكبري طرح( المقارنة عىل بتدل
+!المجموع
+Expect / Reach this count — العدد لهذا للوصول / المتوقع
+نطرح فالمطلوب ،األجزاء هو اتحقق واليل ،)Whole( الكيل الهدف ده معناها
+.ناقص اليل نعرف عشان
+
+Prepared by Mr. Ali Ashraf • Page 40
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are detectives! Some story problems have a secret—a
+Hidden Question—that we must unlock first before we can find the final
+answer.
+تشد عشان بمفتاحني مقفول صندوق أو بلعبة المسألة بتشبيه ابدأ 🎯
+.انتباههم
+🗣️ Amgd's book has 290 pages total. He read 96 pages in week 1, and
+129 pages in week 2. Before we find how many pages are left, what is the
+Hidden Question? Yes! How many pages did he read altogether?
+و 96 :األعداد معاهم وح ّط ،السبورة عىل )٥٨ ص( أمجد مثال اكتب 🎯
+.290 و 129
+🗣️ Look at the Bar Model: the Whole book (290) goes on top. The parts
+we know (96 and 129) and the unknown (n) go on the bottom. Let's write
+the equation: 96 + 129 + n = 290.
+| 96 :خانات ٣ وتحت ،290 فوق :السبورة عىل Bar Model الـ ارسم 🎯
+.n | 129
+🗣️ Step 1: 96 + 129 = 225 pages read. Step 2: 290 - 225 = 65 pages
+left! Or subtract step-by-step: 290 - 96 = 194, then 194 - 129 = 65
+pages.
+نتحقق إزاي ووضح )الطرح ثم الجمع( األوىل بالطريقة معاهم حل 🎯
+.المتتايل الطرح بطريقة
+🗣️ Watch out for 'How many more A than B and C combined?' Always
+find B + C first, then compare carefully—check which side is bigger
+before subtracting!
+،مجموع ناقص مفرد( المقارنات في "combined" كلمة لمطب ن ّههم 🎯
+.)مفرد ناقص مجموع أو
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Method 1: Add-Then-Subtract (Find the Hidden Total First) )المخفي السؤال( الكل من اطرح ثم ًأو األجزاء اجمع :األوىل الطريقة
+.)"combined"( مجموع مع المقارنة أو ،)target( لهدف الوصول ،الباقي مسائل كل في ُستخدم نستخدمها؟ إمىت
+1. Identify the Hidden Question: What is the combined total of the
+given parts? 2. Add the known parts together. 3. Subtract that sum
+from the grand total (or compare it with the target/other
+quantity). 4. Write the unit and check reasonableness with
+estimation.
+اليل المعلومة إيه" نفسنا بنسأل :الكتاب في واألشهر األساسية الطريقة دي
+نجيب عشان األول المعلومة األجزاء بنجمع .)المخفي السؤال( "ناقصة؟
+دي .بيه نقارن أو الكيل العدد من ده المجموع نطرح وبعدين ،مجموعهم
+.الطرح قبل بيتجمعوا أعداد ٤ أو ٣ فيه يكون لما ًخصوص طريقة أضمن
+⚡ Method 2: Sequential Subtraction (Subtract Step-by-Step)بخطوة خطوة المتتايل الطرح :الثانية الطريقة
+.)ًمث جزئني( قليلة األجزاء تكون لما )How many are left( "تبقى كم" مسائل في ُستخدم نستخدمها؟ إمىت
+1. Start with the grand total. 2. Hidden Question: Subtract the first
+part from the total to find what remains after step 1. 3. Subtract
+the second part (and third if any) from that remainder to reach the
+final answer.
+بيكون وده( جزء أول منه ونطرح بالكل بنبدأ ،األول األجزاء نجمع ما بدل
+الجزء الباقي من نطرح وبعدين ،)خطوة؟ أول بعد كام اتبقى :المخفي السؤال
+إنها بالك خيل لكن ،التفكري في الطالب مرونة لتقوية ممتازة .وهكذا التاني
+.كتري األجزاء لو تط ّل ممكن
+⚡ Method 3: Bar Model & Variable Equation
+)Bar Model & Equation( والمعادلة الرشيطي النموذج :الثالثة الطريقة
+.مجهول أو مقارنة فيها اليل المسائل لتبسيط أو "Represent using a bar model" السؤال يطلب عندما ُستخدم نستخدمها؟ إمىت
+1. Draw a bar divided into two rows: the TOP bar holds the Whole
+(Total), and the BOTTOM bar is split into the known parts plus the
+unknown variable (e.g., n or x). 2. Write the equation: Part 1 + Part
+2 + n = Whole (or Whole - Combined Parts = n). 3. Add the known
+parts, then solve for n by subtracting their sum from the Whole.
+.)!٤.٢ سؤال ٩٨ ص الوحدة تقييم في ب السم ومطلوبة( عليها ًجد بريكز الكتاب
+لألجزاء بنقسمه تحت واليل ،)Whole( للكل فوق اليل الرشيط برنسم
+وما بعينه العالقة يشوف الطالب بيخيل ده .)n( المجهول الحرف + المعلومة
+.يطرح وال يجمع يتلخبطش
+⚡ Method 4: Table Row/Column Aggregation Before
+Comparing
+األعمدة أو الصفوف تجميع( الجداول اسرتاتيجية :الرابعة الطريقة
+)ًأو
+.خانات عدة عىل موزعتني فئتني بني المقارنة تطلب اليت )Challenge( الجداول مسائل في ُستخدم نستخدمها؟ إمىت
+1. Read the question carefully to see whether you are comparing
+ROWS (e.g., Red vs. Green) or COLUMNS (e.g., Small vs. Large). 2.
+Hidden Question: Sum all entries in the first category, then sum all
+entries in the second category. 3. Subtract the smaller total from
+the larger total to answer "How many more...?".
+بنحدد ،)٧٨ ص القمصان جدول زي( جداول فيها اليل التحدي مسائل في
+كل بنجمع .)وكبري صغري( أعمدة وال )وأخرض أحمر( صفوف بنقارن إحنا األول
+.بعض من المجموعني نطرح وبعدين ،األول لوحده عمود أو صف
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 41
+ص الكتاب مثال( طرق ٣ بـ الباقي مسألة :األساسية الفكرة .١ 💡
+)٥٨
+Ex
+1
+Amgd is reading a book of 290 pages. He reads 96 pages
+in the first week and 129 pages in the second week. How
+many pages are left to read?
+Way 1 (Add then Subtract): 96 + 129 = 225 pages; 290 - 225 = 65
+pages. Way 2 (Sequential Subtraction): 290 - 96 = 194 pages; 194 - 129
+= 65 pages. Way 3 (Bar Model): Top = 290, Bottom = 96 | 129 | n -> 225
++ n = 290 -> n = 65 pages.
+Answer: 65 pages
+الـ طريقة لكن ،الناتج لنفس بيوصلوا طرق التالت إن فاهم الطالب إن تأكد ⚠️
+.المعادلة كتابة في اللخبطة بتمنع Bar Model
+Check your understanding( كبرية وأعداد أجزاء ٣ مع الباقي .٢ 💡
+)٥٨ ص
+Ex
+2
+A library sold 25,325 books in the first week, 19,712 books
+in the second week, and 28,119 books in the third week.
+If the library had 473,590 books, how many books are
+left?
+Hidden question (total sold): 25,325 + 19,712 + 28,119 = 73,156 books.
+Final answer (books left): 473,590 - 73,156 = 400,434 books.
+Answer: 400,434 books
+،اآلحاد تحت اآلحاد بحيث رأس ًا بعض تحت أعداد ٣ الـ يرتبوا عودهم ⚠️
+.كويس )carry( الحمل ويراجعوا
+ص 1c سؤال( "مجموع ناقص مفرد" :بمجموع مفرد مقارنة .٣ 💡
+)٦٨
+Ex
+3
+Sara collected 743 stamps, Bassem collected 198 stamps,
+and Mina collected 357 stamps. How many more stamps
+did Sara collect than Bassem and Mina have combined?
+Hidden question (Bassem & Mina combined): 198 + 357 = 555 stamps.
+Final answer (Sara minus combined): 743 - 555 = 188 stamps.
+Answer: 188 stamps
+األول الت ني فبنجمع ،مجتمعني الت ني من أكرت معها لوحدها سارة هنا ⚠️
+.سارة من نطرحهم وبعدين
+ص 1g سؤال( "مفرد ناقص مجموع" :بمفرد مجموع مقارنة .٤ 💡
+)٧٨
+Ex
+4
+New Valley has a population of 256,088. Matrouh has
+429,999 and South Sinai has 108,951. How many more
+people do Matrouh and South Sinai have combined than
+New Valley?
+Hidden question (Matrouh & South Sinai combined): 429,999 + 108,951 =
+538,950 people. Final answer (combined minus New Valley): 538,950 -
+256,088 = 282,862 people.
+Answer: 282,862 people
+فبنجمع ،الكبري هو المجموع هنا !فات اليل المثال عن ًتمام العكس ⚠️
+.الجديد الوادي منهم نطرح ثم األول المحافظتني
+ص 1d سؤال( أصفار من الستالف مع محدد لهدف الوصول .٥ 💡
+)٦٨
+Ex
+5
+A factory sold 6,580 toys in month 1, 7,214 in month 2,
+and 5,975 in month 3. They expect to sell 25,000 toys by
+the end of month 4. How many toys are needed in month
+4?
+Hidden question (sold in 3 months): 6,580 + 7,214 + 5,975 = 19,769
+toys. Final answer (needed for target): 25,000 - 19,769 = 5,231 toys.
+Answer: 5,231 toys
+25,000 في المتتالية األصفار من الستالف عىل الطالب لتدريب ممتازة ⚠️
+.)10 ،9 ،9 واألصفار ،4 بتبقى 5 الـ(
+)٧٨ ص 1h سؤال( جزأين من متسلسلة مسألة .٦ 💡
+Ex 6
+On Monday, 1,725 ants joined with 22,750 ants, then
+another 6,075 joined. How many ants were in the colony
+on Monday? On Friday there were 50,750 ants. How many
+joined since Monday?
+Part 1 (Monday total): 1,725 + 22,750 + 6,075 = 30,550 ants. Part 2
+(Joined since Monday): 50,750 - 30,550 = 20,200 ants.
+Answer: Monday: 30,550 ants | Joined since Monday: 20,200
+ants
+.التاني الجزء بيه بنحل اليل المفتاح هي األول الجزء إجابة إن للطالب ّح
+و ⚠️
+
+Prepared by Mr. Ali Ashraf • Page 42
+ص 1i سؤال( األقىص الحد من وطرحها متفرقة بنود ٤ تجميع .٧ 💡
+)٧٨
+Ex
+7
+Ahmed had a pie (340 cal) for breakfast, and milk (190
+cal), apple (85 cal), and chicken sandwich (255 cal) for
+lunch. If the daily limit is 2,000 calories, how many more
+can he eat today?
+Hidden question (total calories eaten): 340 + 190 + 85 + 255 = 870
+calories. Final answer (remaining allowance): 2,000 - 870 = 1,130
+calories.
+Answer: 1,130 calories
+= 255 + 85 + 190( :التجميعية الخاصية باستخدام الجمع نسهل ممكن ⚠️
+.2,000 من نطرح وبعدها ،870 = 340 + )530
+ص 2 سؤال( أعمدة مقارنة ثم صفوف مقارنة :الجداول تحدي .٨ 💡
+)٧٨
+Ex
+8
+From the shirts table — Green: Small 15,436, Medium
+33,142, Large 5,347. Red: Small 18,421, Medium 43,218,
+Large 14,132. Find: a) How many more red shirts than
+green shirts? b) How many more small shirts than large
+shirts?
+a) Compare Rows: Total Red = 18,421 + 43,218 + 14,132 = 75,771; Total
+Green = 15,436 + 33,142 + 5,347 = 53,925; Difference = 75,771 -
+53,925 = 21,846 shirts. b) Compare Columns: Total Small = 15,436 +
+18,421 = 33,857; Total Large = 5,347 + 14,132 = 19,479; Difference =
+33,857 - 19,479 = 14,378 shirts.
+Answer: a) 21,846 more red shirts | b) 14,378 more small
+shirts
+بني يفرقوا عشان تاني بلون واألعمدة بلون الصفوف يظللوا الطالب لخ يّ ⚠️
+.)b( والمطلوب )a( المطلوب
+الوحدة تقييم( Bar Model بـ الخطوات متعددة مسألة تمثيل .٩ 💡
+)4.2 سؤال ٩٨ ص
+Ex
+9
+Nader made 18 pieces of falafel. He ate 6 pieces and his
+brother ate 5 pieces. Represent these data using a bar
+model to show how many pieces are left.
+1. Draw Top Bar = 18 (Total). 2. Draw Bottom Bar split into 3 parts: 6 |
+5 | n. 3. Solve: 6 + 5 = 11 -> n = 18 - 11 = 7 pieces left.
+Answer: 7 pieces left (Bar Model: Top = 18; Bottom = 6 | 5 | n)
+ألن ،تحت )n و 5 و 6( أجزاء والتالت ،فوق )18( الكل يكتبوا ًجد مهم ⚠️
+!المحافظات امتحانات في بالنص جه ده السؤال
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ "How many more A than B & C combined" vs. "How many more B & C combined than A"
+السكان مسألة في أما .)357 + 198( - 743 :المجموع من أكرب المفرد يعين ،)مينا + باسم( بـ مقارنة سارة :المطلوب )1c سؤال ٦٨ ص( الطوابع مسألة في
+ن ّه .256,088 - )108,951 + 429,999( :المفرد من أكرب المجموع يعين ،الجديد الوادي بـ مقارنة )سيناء جنوب + مطروح( :المطلوب )1g سؤال ٧٨ ص(
+!الطرح يعكسوش ما عشان "more ... than" كلمة بعد اليل مني يقرأوا الطالب
+⭐ Stopping after answering the Hidden Question
+دايرة يعملوا ع ّدهم !الكل من يطرحوه وينسوا كده عىل ويقفوا )اترصف أو اتقرا اليل مجموع( األوىل الخطوة بيحسبوا المتحان في الطالب من كتري
+.جاوبوه إنهم ويتأكدوا المسألة في النهائي السؤال عىل
+⭐ Target / Expectation / Limit wording ("expect to have", "up to", "needed to reach")
+الحقيقة في هي )1i( "حراري سعر ٢,٠٠٠ أقىص حد" أو )1f( "لألهرامات زائر ٠٥١,٠٠٠" أو )1d( "الرابع الشهر بنهاية لعبة ٥٢,٠٠٠ المتوقع" :زي الهدف مسائل
+.الهدف من نطرحه ثم األول تحقق اليل نجمع الزم .الكبري العدد مع جمع مش ،للهدف للوصول طرح مسائل
+⭐ Two-part chained problems where Part 1 feeds Part 2
+عشان األول الجزء ناتج عىل بيعتمد التاني والجزء ،اإلث ني ليوم أعداد ٣ بتجمع األول الجزء :واحدة مسألة في سؤالني فيها )٧٨ ص 1h( النمل مسألة
+.هيضيع كله التاني الجزء ،األول الجزء جمع في غلط الطالب لو !الجمعة يوم عدد من تطرحه
+⭐ Table comparison switching between Rows and Columns
+فبتجمع )Small vs. Large( عمودين بيقارن )b( سؤال أما ،بالعرض فبتجمع )Red vs. Green( صفني بيقارن )a( سؤال ،)2 سؤال ٧٨ ص( التحدي مسألة في
+.الجدول من بس واحدة خانة ويطرحوا بيتلخبطوا الطالب !بالطول
+⭐ Regrouping across multiple zeros (e.g., 25,000 - 19,769 or 2,000 - 870)
+صفري غري رقم أول من ب الستالف الطالب ف ّر .)2,000 و 150,000 و 25,000 و 16,000 زي( منه المطروح في متتالية أصفار فيها الدرس مسائل أغلب
+.10 لـ اآلحاد في واليل 9 لـ النص في اليل األصفار وتحويل
+⭐ Checking reasonableness with Estimation + Bar Model Whole/Part placement
+التحقق" خطوة ربط .الطرح أو الجمع ناتج معقولية من للتحقق )Rounding( التقريب استخدام عن سؤال فيه )1.7 سؤال ٨٨ ص( الوحدة تقييم في
+.التقييم ألسئلة وبيجهزه والطرح الجمع أخطاء من الطالب بيحمي الكالمية المسألة نهاية في "بالتقريب
+
+Prepared by Mr. Ali Ashraf • Page 43
+✏️ Note: Every multistep story problem is simply two 1-step problems connected by a Hidden Question—find the hidden total or remainder first,
+use a Bar Model when stuck, and never stop before answering the final question!
+في الزقني صغريين مسألتني" الحقيقة في هي طويلة كالمية مسألة كل إن بنفسه يكتشف الطالب إن النهاردة حصة نجاح رس ،عيل مسرت عزيزي 💡
+أي هيحلوا كده .اتلخبطت لو Bar Model ارسم )٣( المخفي؟ السؤال إيه :نفسك اسأل )٢( ،األجزاء عىل حوط )١( :خطوات ٣ الـ قاعدة عىل د ّبهم ."بعض
+!تامة بثقة التقييم أو الكتاب من مسألة

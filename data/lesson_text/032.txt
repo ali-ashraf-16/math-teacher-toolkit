@@ -1,0 +1,273 @@
+Prepared by Mr. Ali Ashraf • Page 2
+CHAPTER 1 · GRAPHS AND CHARTS
+Lessons 1 & 2
+Book pp. 14–23
+Graphs and Charts & Let's Read Graphs
+)Graphs and Charts & Let's Read Graphs( تالب يان ا ةوق راء والج داول ي
+ن
+الب يا التمث يل :٢ و ١ الدرسان
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+كل شطب ،الناقصة األسماء فحص :البياني الرسم بناء خطوات ونعلمهم ،الفصل في بسيط باستبيان نبدأ :)Graph( البياني الرسم وبناء العميل التمهيد .١.1
+.العدد تطابق مراجعة ثم ،ألعىل أسفل من دائرة ورسم صورة
+same( والمتساويني ،)shortest/least( واألصغر ،)tallest/greatest( األكرب يطلعوا ندربهم ،أرقام أي قبل :)Visual Reading( بالعني البياني الرسم قراءة .٢.2
+.)20صـ( األفقي أو الرأيس الرسم في سواء ،فقط بالنظر )height/equal
+عكيس مثال نديهم وكمان ،متلخبط لو األسماء لرتتيب النتباه مع الجدول في ألرقام الدوائر نحول :العكيس و التجاه )Chart( الجدول إىل التحويل .٣.3
+.)22صـ( الجدول في اليل الرقم من الدوائر فيه يملوا
+،ًمع أصناف 3 وجمع "How many more A than B" فخ عىل ًجد ونركز ،)-( الطرح وكلمات )+( الجمع كلمات بني نفرق :والطرح الجمع مسائل شفرة فك .٤.4
+.فقط محددين عنرصين بني والمقارنة
+Rule & Core Focus
+1. A Graph displays and organizes data visually using circles (starting from the bottom up or left to right) so we can compare
+quickly: the tallest/longest is the greatest, the shortest is the least, and same height/length means equal. 2. A Chart displays
+the exact number of each item in a table by counting the circles in the graph. 3. Addition (+) keywords: sum, all, total number,
+together. 4. Subtraction (-) keywords: difference, increase, decrease, left, greater than ... by ..., how many more ... than ....
+وبعدين ،برسعة بالعني نقارن عشان )Graph( بياني رسم إىل )استبيان أو صور( المبعرثة البيانات بنح ّل إننا الدرسني فكرة :مسرت يا إيه عىل نركز 🎯
+.الخادعة الكلمات في نتلخبط ما غري من ومقارنة )-( وطرح )+( جمع مسائل ونحل بالظبط نحسب عشان )Chart( أرقام لجدول نحوله
+📐 Bar Graph, Scale & Tally Marksالتكرار وعالمات والمقياس البياني الرسم
+0
+2
+4
+6
+8
+Red (4)
+Blue (8)
+Green (5)
+Tally Marks & Scale
+Red: |||| = 4
+Blue: ||||/ ||| = 8 (Most)
+Green: ||||/ = 5 (Halfway 4–6!)
+Key Words & Classroom Terms
+Graph — )ًبرصي البيانات وتنظيم لعرض( بياني رسم
+.Graph = Picture/Circles for our eyes :واألعمدة بالصورة للوالد اربطها
+Chart — )باألرقام البيانات لعرض( بيانات جدول
+.Chart = Numbers :دقيق أرقام جدول يعين Chart إن ّح
+و
+Data — معلومات / بيانات
+.Data اسمها الستبيان من جمعناها أعداد أو إجابات أي
+Survey — رأي استطالع / استبيان
+!Survey اسمه ده ،فاكهة أي بتحبوا سألتكم لو :الفصل في اسألهم
+Greatest / Most favorite — ًتفضي األكرث / األكرب
+.البياني الرسم في صف أطول أو عمود بأطول نربطها ًدايم
+Least / Smallest — ًتفضي األقل / األصغر
+.صف أقرص أو عمود بأقرص نربطها ًدايم
+Equal / Same number — العدد نفس / متساوي
+.بالظبط الرتفاع نفس عند واقفني يكونوا عمودين لما
+Total / All / Together / Sum — كلمات( ًمع / الكل / المجموع
+)+ الجمع
+.)+( فوقها ويكتب دايرة يعمل منهم كلمة أي يشوف الطالب ما أول
+Difference / Greater by / How many more / Left — / الفرق
+)- الطرح كلمات( بمقدار ينقص / بمقدار يزيد
+How many more..." ًخصوص ،)-( فوقها ويكتب دايرة يعمل يشوفهم ما أول
+."...than
+
+Prepared by Mr. Ali Ashraf • Page 3
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, champions! Today we are learning about Graphs and
+Charts. A graph helps us display and organize data clearly so we can
+compare quickly and see which item has more or less!
+)المفضلة فاكهتهم ًمث( الفصل في للوالد رسيع بسؤال الحصة ابدأ 🎯
+.Graph بنحتاج كده وعشان ،صعبة المبعرثة األرقام إن وو ّيهم
+🗣️ Step 1: Mark one picture so we don't count it twice. Step 2: Draw
+one circle on the graph starting from the bottom! Step 3: Check that
+every item name is written, and count your circles to make sure they
+match the pictures!
+بإيدك الشطب حركة اعمل ،الصور من السبورة عىل برتسم وانت 🎯
+.مرتني صورة يعدوا وال صورة مايسيبوش يتعودوا عشان قدامهم
+🗣️ Look with your eyes first! Which column is the tallest? That's the
+greatest—the most favorite! Which column is the shortest? That's the
+least! What about two columns at the same height? They are equal!
+الرسم قوة يفهموا عشان ،األول ّع غري من بس بالنظر اسألهم 🎯
+.البياني
+🗣️ Now, what if we want the exact numbers? We use a Chart! Let's
+count the circles in each column and write the exact number in our
+chart—and always read the label first, because the chart order might be
+different!
+.Graph الـ وبني بينه الفرق وارشح )Chart( للجدول دلوقيت انتقل 🎯
+🗣️ Let's check our magic clue words! When you see total, all, sum, or
+together, we ADD (+). When you see difference, left, greater by, or how
+many more A than B, we SUBTRACT (-)!
+يرددوه وخليهم السبورة جنب عىل السحرية الكلمات صندوق اكتب 🎯
+.والطرح الجمع بني مايتلخبطوش عشان معاك
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Mark-and-Draw Bottom-Up Method
+)البياني الرسم بناء( ألعىل أسفل من والرسم الشطب طريقة
+.مبعرثة بطاقات أو صور مجموعة من جديد Graph إنشاء عند نستخدمها؟ إمىت
+1. Check all item names on the graph axis and write any missing
+name. 2. Put a mark (✓ or /) on one picture card. 3. Draw one
+circle (O) above that item's name, starting from the bottom line. 4.
+Repeat until every picture is marked. 5. Check: Total circles drawn
+= Total picture cards.
+بنع ّد .منظم بياني لرسم المبعرثة الصور لتحويل األساسية الطريقة دي
+،مرتني يعدها أو مايتلخبطش عشان ًفور يعدها اليل الصورة يشطب الطالب
+الدوائر عدد إن يراجع اآلخر وفي ،متساوي برتتيب لفوق تحت من الدائرة ويرسم
+.بالظبط الصور عدد قد
+⚡ Visual Height / Length Comparisonالصفوف أو األعمدة لطول البرصية المقارنة
+.عنرصين بني رسيعة مقارنة أو ،)same/equal( المتساوي ،)least/smallest( األصغر ،)most/largest( األكرب :أسئلة إلجابة نستخدمها؟ إمىت
+1. Look at the columns (in a vertical graph) or rows (in a horizontal
+graph). 2. The tallest/longest column has the greatest number
+(most preferred). 3. The shortest column has the least number
+(least preferred). 4. Columns with the exact same height/length
+are equal in number.
+العمود !ثانية في اإلجابة تجيب تقدر الطالب عني ،دائرة كل نعد ما غري من
+،)Least( األصغر هو األقرص والعمود ،)Greatest / Most( األكرب هو األطول
+الرسم ولو .)Equal( متساويني يبقوا الطول في بعض قد اليل والعمودين
+.واألقرص األطول الصف عىل بنبص أفقي
+⚡ Chart Translation & Operation Keywords Methodوالطرح الجمع وكلمات للجدول التحويل طريقة
+.وغلط صح وأسئلة ،والفرق الطرح ومسائل )أصناف ٣ أو صنفني من( الجمع مسائل وحل الدقيقة األعداد إليجاد نستخدمها؟ إمىت
+1. Count the circles in each column/row and write the exact number
+in the chart next to its matching name. 2. Read the question
+carefully and circle the keyword: - Total / All / Together / Sum ->
+Add (+) - Difference / How many more ... than ... / Greater than ...
+by / Increase / Decrease / Left -> Subtract (-) 3. Write the number
+sentence and solve.
+اسم قراءة عىل الرتكزي مع )Chart( الجدول جوه دقيقة ألرقام الدوائر بنحول
+لو :السؤال في "المفتاح كلمة" يمسك الطالب بنع ّم كده بعد .صنف كل
+how أو difference شاف ولو ،يجمع sum أو all أو together أو total شاف
+.الصغري ناقص الكبري يطرح greater by أو many more
+
+Prepared by Mr. Ali Ashraf • Page 4
+⚡ One-to-One Matching on the Graph
+)حفظ بدون للفرق( البياني الرسم عىل ١-لـ-١ التوصيل طريقة
+.الطرح عملية صحة من للتأكد أو للطلبة ًبرصي )Difference / How many more( الفرق مفهوم لتوضيح نستخدمها؟ إمىت
+1. Locate the two columns/rows being compared (e.g., Bicycle and
+Ball). 2. Match each circle in the shorter column with a circle at the
+same level in the taller column. 3. Count the leftover (unmatched)
+circles at the top/end of the taller column. 4. That leftover count is
+the exact difference ("how many more" / "greater by").
+ويفكروا "How many more" كلمة في بيتلخبطوا اليل للوالد عبقرية طريقة
+العمود في بأختها الصغري العمود في دائرة كل ّل
+و :بنقولهم !جمع إنها
+بكده !الفرق ده هو — أخوات مالهاش اليل فوق اليل الزيادة ّوع ،الكبري
+.جمع مش طرح معناها المقارنة إن بعنيه بيفهم الطالب
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+14صـ( الناقص السم اكتشاف + الصور من البياني الرسم إنشاء 💡
+)16صـ و
+Ex
+1
+Survey pictures show: 3 Trains, 5 Buses, 2 Ships, 4 Cars,
+and 6 Airplanes. The graph axis lists: Train, Bus, Ship,
+Car, and one blank space. Complete the missing name
+and draw the graph.
+1. Notice "Airplane" is in the pictures but missing from the axis ->
+write "Airplane" in the blank. 2. Mark each picture one by one and draw
+circles from the bottom up: Train (3), Bus (5), Ship (2), Car (4),
+Airplane (6). 3. Check total: 3 + 5 + 2 + 4 + 6 = 20 circles = 20
+pictures.
+Answer: Missing name: Airplane. Counts: Train (3), Bus (5),
+Ship (2), Car (4), Airplane (6).
+إن ويتأكد ،دائرة أي يرسم ما قبل األول الناقص السم يكتب الطالب لخ يّ ⚠️
+.السفيل الخط نفس من بدأت الدوائر كل
+)22صـ( والعكس الجدول من الرسم إكمال :العكيس التحويل 💡
+Ex 2
+In "Favorite Places to Visit", the graph shows circles for
+Zoo (4), Amusement park (2), and Circus (5), while
+Pyramids and Cinema are empty. The chart already
+shows Pyramids = 3 and Cinema = 6. Complete both!
+1. Graph -> Chart: Count circles for Zoo (4), Amusement park (2),
+Circus (5) and write them in the chart. 2. Chart -> Graph: Read
+Pyramids (3) and Cinema (6) from the chart and draw 3 circles above
+Pyramids and 6 circles above Cinema from the bottom up.
+Answer: Draw 3 circles above Pyramids and 6 circles above
+Cinema; write 4 for Zoo, 2 for Amusement park, 5 for Circus in
+the chart.
+ومن ،للجدول الرسم من :التجاهني في بتشتغل دي الصفحة إن نبههم ⚠️
+!للرسم الجدول
+)20صـ( المختلف الجدول ترتيب + األفقي البياني الرسم 💡
+Ex 3
+A horizontal graph shows: Red (6 circles), Blue (7
+circles), Yellow (4 circles), Green (3 circles), Purple (2
+circles). Complete the chart whose rows are ordered:
+Yellow, Green, Red, Blue, Purple.
+1. Count circles left-to-right for each color in the horizontal graph.
+2. Do NOT copy numbers top-to-bottom! Match each color name in the
+chart carefully: Yellow -> 4, Green -> 3, Red -> 6, Blue -> 7, Purple ->
+2.
+Answer: Red = 6, Blue = 7, Yellow = 4, Green = 3, Purple = 2.
+(Chart: Yellow 4, Green 3, Red 6, Blue 7, Purple 2)
+يكتبوا ما قبل الجدول في األول اللون اسم عىل بصباعهم يمشوا خليهم ⚠️
+!الرتكزي الختبار يتغري مقصود الرتتيب ألن ،الرقم
+)19صـ( فقط محددين عنرصين بني المقارنة 💡
+Ex 4
+From the pets graph: Turtle (6), Cat (8), Rabbit (5),
+Bird (3), Fish (4), Dog (2). Question: Which is less
+preferred, the bird or the rabbit?
+1. Ignore Turtle, Cat, Fish, and Dog—look ONLY at Bird (3) and Rabbit
+(5). 2. Compare: 3 is less than 5. 3. Answer: The bird.
+Answer: The bird is less preferred (3 < 5).
+السؤال :قله ،)كله الرسم في واحد أقل هو عشان( Dog قال الطالب لو ⚠️
+!بالباقي دعوة ماليش )Rabbit و Bird( بس ات ني بني حبسنا
+)18صـ و 15صـ( "Greater than ... by" و "How many more" فخ 💡
+Ex 5
+Using Bananas = 6 and Oranges = 2: How many more
+bananas are there than oranges?
+1. Spot the phrase "How many more ... than ..." -> means find the
+difference -> Subtract (-). 2. Write: Number of bananas - Number of
+oranges = 6 - 2 = 4.
+Answer: 4 more students (6 - 2 = 4).
+يبقى — زيادة موزات ٤ هيتبقى ،برتقال ٢ مع موز ٢ ّل
+و :بالرسم اربطها ⚠️
+.)٤ = ٢ - ٦( طرح
+)22صـ و 21صـ و 15صـ( ًمع أصناف ٣ جمع 💡
+Ex 6
+From the Favorite Toy chart: Kite = 6, Ball = 4, Bicycle
+= 9. Find the total number of students who prefer the
+kite, ball, and bicycle.
+1. Spot the keyword "total number" -> Add (+). 2. Add the three
+numbers: 6 + 4 + 9. 3. Smart mental math tip: Make 10 first! (6 + 4) + 9
+= 10 + 9 = 19.
+Answer: 19 students.
+وبعدين )10 = 4 + 6( األول 10 مجموعهم رقمني عىل يدوروا شجعهم ⚠️
+!ًجد الجمع عليهم هتسهل ،التالت يجمعوا
+
+Prepared by Mr. Ali Ashraf • Page 5
+و 16صـ و 15صـ( فرق حساب بدون المفتوحة المقارنة أسئلة 💡
+)21صـ
+Ex
+7
+From Favorite Toy (Kite 6, Bicycle 9, Doll 4, Ball 4, Car
+2): Which toy is preferred by more than 6 students?
+1. Look for numbers strictly greater than 6 (> 6), not equal to 6. 2.
+Check: Kite is 6 (not more than 6), Bicycle is 9 (9 > 6). 3. Write the
+item name: Bicycle.
+Answer: Bicycle (because 9 > 6).
+وإن ،)!ماتنفعش نفسها 6 يعين( 6 من أكرب يعين "more than 6" إن أ ّد ⚠️
+.رقم مش الصنف اسم هنا اإلجابة
+)21صـ و 19صـ( الحسابي بالتحقق )✗ / ✓( وغلط صح مسائل 💡
+Ex 8
+Given Turtle = 6, Rabbit = 5, Fish = 4. Put (✓) or (✗):
+(a) The total number of students who prefer the turtle
+and the rabbit is 7 students. (b) The number of
+students who prefer the turtle is greater than the
+number who prefer the fish by 2 students.
+For (a): "total" means add -> 6 + 5 = 11. Since 11 != 7, put (✗). For
+(b): "greater than ... by" means subtract -> 6 - 4 = 2. Matches 2, so
+put (✓).
+Answer: (a) False (✗): 6 + 5 = 11, not 7. (b) True (✓): 6 - 4 = 2.
+ما قبل الجملة فوق الصغرية الطرح أو الجمع عملية يكتب الطالب لخ يّ ⚠️
+!مايخمنش عشان )✗( أو )✓( يحط
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The "More" Trap: "How many more A than B?" vs "More than 6"
+أو "?How many more X than Y" )١( :حالتني بني نفرق الزم !ًفور )+( جمع فيفتكرها "greater" أو "more" كلمة يشوف الطالب :المنهج في فخ أشهر
+اليل الصنف اسم عىل بند ّر هنا ،نطرح وال بنجمع مش هنا "?Which item has more than 6" )٢( .)X - Y( طرح يعين مقارنة دي "___ greater than Y by"
+.6 من أكرب عدده
+⭐ Shuffled Order Between Graph and Chart (p.20)
+ترتيبه الجدول بينما )Red, Blue, Yellow, Green, Purple( ترتيبه البياني الرسم 20 صفحة في ًمث !متلخبط بيكون الرتتيب ًأحيان البياني والرسم الجدول في
+!غلط هيبقى كله الحل ،السم يقرأ ما غري من بالرتتيب األرقام نقل الطالب لو .)Yellow, Green, Red, Blue, Purple(
+⭐ Missing Category Label on the Graph Axis
+يكتب وينىس يعد يبدأ اليل الطالب .)19صـ Dog أو ،17صـ Giraffe أو ،16صـ Airplane زي( البياني الرسم محور عىل ناقص صنف اسم بتسيب األسئلة بعض
+!األول كلها األسماء بفحص نبدأ ًدايم .رسم غري من صور يسيب أو هيتلخبط األول الناقص السم
+⭐ Comparing Two Specific Items Only vs Overall Most/Least
+بيجاوب ساعات الطالب — )20صـ( "?Which is more preferred, green or yellow" أو )19صـ( "?Which is less preferred, the bird or the rabbit" :يسأل لما
+.بس السؤال في المذكورين الت ني عىل بنبص إننا نؤكد الزم !كله الرسم في حاجة أكرب أو بأصغر
+⭐ Horizontal Graph Orientation (p.20)
+الرأيس في األطول العمود إن الطالب ند ّب الزم .)لفوق تحت من أعمدة( رأيس مش )لليمني الشمال من صفوف( أفقي البياني الرسم 20 صفحة في
+.متساوية بمسافات لليمني الشمال من بيبدأ األفقي في الرسم وإن ،األفقي في األطول الصف يقابله
+⭐ Bidirectional Completion: Chart -> Graph & Graph -> Chart (p.22)
+مش الطالب يعين !البياني الرسم في ناقصة بتاعتها والدوائر )6 و 3 زي( الجدول جوه جاهزة مكتوبة أرقام في ،)Favorite Places to Visit( 22 صفحة في
+.البياني الرسم في الدوائر بيه ويرسم الجدول من الرقم بياخد ًأحيان ده ،الجدول يمأل عشان الدوائر بيعد بس
+⭐ Drawing Circles Floating or Unevenly Spaced
+أطول يبان ممكن دوائر 4 فيه عمود ،تاني عمود في ضيقة ومسافات عمود في الدوائر بني كبرية فراغات ساب أو ،لتحت فوق من الدوائر رسم الطالب لو
+.والمسافة الحجم في بعض قد وتكون تحت من تبدأ الدوائر الزم !6 فيه عمود من
+✏️ Note: Graphs help our eyes compare quickly; Charts give our brain exact numbers—always match the label first and spot the operation
+keyword!
+وقبل — بدقة ونطرح نجمع عشان لألرقام )Chart( والجدول ،العمود طول من برسعة نقارن عشان للعني )Graph( البياني الرسم :كلمتني في كله الرس 💡
+!المفتاح كلمة وحدد العمود تحت اليل السم اقرأ ،سؤال أي تحل ما

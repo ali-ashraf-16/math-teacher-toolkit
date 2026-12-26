@@ -1,0 +1,247 @@
+Prepared by Mr. Ali Ashraf • Page 23
+UNIT 2 · ADDITION & SUBTRACTION STRATEGIES
+Lesson 1
+Book pp. 56–61
+Properties of Addition (Commutative, Associative,
+Identity)
+الطرح على ت ن طبق لا ولماذا ) جالدم ، يلج مع
+ا المحا يد العن صر ،الإ بدال( لج مع
+ا ة يعمل واص
+خ
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+.المجموع يغري ال الرتتيب تغيري أن الطالب ليكتشف )15 + 10 = 10 + 15( وأحمد سارة بمثال ابدأ :)Commutative( األول والمفهوم التمهيد .١.1
+.)المراية( الجمعي المحايد العنرص هو الصفر أن لرتسيخ )8 = 0 + 8( وشادي ماجد مثال ق ّم :)Additive Identity( الثاني المفهوم .٢.2
+أزواج نختار وكيف ،)6 + 4 + 7( باسم مثال عرب ًأو نجمعه ما تحديد في )Parentheses( األقواس دور ارشح :)Associative( واألقواس الثالث المفهوم .٣.3
+.الذهين الجمع لتسهيل 100 أو 10 تك ّن
+.برسعة لحسابها الدمج ثم المتناغمة األعداد لتقريب ًأو اإلبدال استخدام عىل الطالب د ّب :)Multi-Property Strategy( الخواص بني الدمج .٤.4
+تنطبق ال الثالث الجمع خواص أن إلثبات )واألقواس األعداد خط باستخدام( الطرح عىل خاصية كل باختبار اختم :)?Why NOT Subtraction( الطرح اختبار .٥.5
+.ًأبد الطرح عىل
+Rule & Core Focus
+1. Commutative Property: a + b = b + a (Changing the order of addends does not change the sum). 2. Additive Identity Property:
+a + 0 = 0 + a = a (Adding 0 to any number gives the same number; 0 is the additive identity element). 3. Associative Property: (a
++ b) + c = a + (b + c) (Changing the grouping of addends does not change the sum; always solve inside parentheses first). 4.
+Subtraction Rule: Commutative, Identity, and Associative properties do NOT apply to subtraction (a - b ≠ b - a, no identity, (a -
+b) - c ≠ a - (b - c)).
+المجموع وهيفضل )Identity( صفر ز ّد أو ،)Associative( باألقواس ج ّع ،)Commutative( األماكن ب ّل :ًجد مرن الجمع :مسرت يا إيه عىل نركز 🎯
+!التالتة من خاصية وال مفيهوش الطرح لكن واحد؛
+Key Words & Classroom Terms
+Properties of Addition — صحيحة قواعد( الجمع عملية خواص
+)ًدائم
+.الجمع في صح ًدايم ثابتة قواعد يعين "Properties" إن ع ّفهم
+Commutative Property — يغري ال الرتتيب تغيري( اإلبدال خاصية
+)المجموع
+.مكانه يب ّل/يتحرك يعين "Commute" بكلمة اربطها
+Additive Identity Property — الجمعي المحايد العنرص خاصية
+)صفر إضافة(
+الـ إن وأ ّد ،نفسه يطلع 0 مع يتجمع رقم أي عشان "المراية" الصفر س ّي
+.0 هو Additive Identity Element
+Associative Property — ال األقواس تغيري( التجميع / الدمج خاصية
+)المجموع يغري
+.) ( باألقواس مرتبطة ًودايم ،مع يتجمع/يصاحب يعين "Associate" بكلمة اربطها
+Parentheses ( ) — )ًأو ُج َع ما ُح ِّدد( األقواس
+.First بيتحل Parentheses الـ جوه اليل إن ًدايم ف ّرهم
+Addends / Sum — / )نجمعها اليت األرقام( المضافة األعداد
+المجموع
+و ،)الجمع ناتج( Sum و )بنجمعها اليل األرقام( Addends بني للفرق نبههم
+.)الطرح ناتج( Difference
+
+Prepared by Mr. Ali Ashraf • Page 24
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are learning the Properties of Addition—rules that are
+ALWAYS true! Look at Sara and Ahmed: 15 + 10 = 25, and 10 + 15 = 25.
+So 15 + 10 = 10 + 15. You can swap the order and get the same sum.
+That is the Commutative Property!
+تطلع عشان السبورة عىل وأحمد سارة وحكاية العنوان بكتابة ابدأ 🎯
+.كالمهم من اإلبدال قاعدة
+🗣️ Maged saw 8 fish and Shady saw 0 fish. 8 + 0 = 8. Zero is like a
+mirror—when you add 0 to any number, you get the exact same number!
+We call 0 the Additive Identity Element.
+ده ألن )Zero( الجمعي المحايد العنرص اسم عىل وأكد 8 = 0 + 8 اكتب 🎯
+.مضمون امتحان سؤال
+🗣️ When we have 3 or more addends, like 7 + 4 + 6, we use parentheses
+( ) to show which numbers to add FIRST. (7 + 4) + 6 = 11 + 6 = 17, and 7
++ (4 + 6) = 7 + 10 = 17. Same sum! That is the Associative Property—
+and notice how 4 + 6 = 10 made it super easy!
+كلمة فوقها واكتب ،رقمني حوالني مختلف بلون كبرية أقواس ارسم 🎯
+.FIRST
+🗣️ Wait—do these properties work for subtraction? Let's test! Is 5 - 3
+equal to 3 - 5? No! 5 - 3 = 2, while 3 - 5 is less than 0. What about (5 -
+3) - 2 vs 5 - (3 - 2)? 2 - 2 = 0, while 5 - 1 = 4. And subtraction has NO
+identity because 0 - 8 is not 8. So NONE of these properties apply to
+subtraction!
+واكتب "الطرح؟ في شغالة دي القواعد هل" :رسيع تحدي اعمل 🎯
+.السبورة عىل قدامهم المضادة األمثلة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Direct Grouping Strategy (Associative Property Only)
+)فقط الدمج خاصية( المبارش الذهين التجميع
+.المسألة في بالفعل متجاورة )مئات أو عرشات ُك ِّو ن اليت( المتناغمة األعداد تكون عندما نستخدمها؟ إمىت
+1. Look for two adjacent numbers whose ones digits add up to 10
+(e.g., 12 and 28). 2. Put parentheses ( ) around those friendly
+numbers. 3. Add inside the parentheses first, then add the
+remaining number.
+أصدقاء( 100 أو 10 بيك ّنوا بعض جنب رقمني فيه يكون لما نستخدمها
+وبعدين ،دماغنا في برسعة نجمعهم ،األول أقواس جوه بنحطهم .)العرشة
+.الباقي الرقم عليهم نجمع
+⚡ Swap-Then-Group Strategy (Commutative + Associative)
+)الذكي الجمع( الدمج ثم التبديل اسرتاتيجية
+.)أعداد 4 أو 3 مثل( المسألة في متباعدة المتناغمة األعداد تكون عندما نستخدمها؟ إمىت
+1. Spot friendly numbers that are separated (not next to each
+other). 2. Use the Commutative Property to swap numbers so
+friendly pairs sit side by side. 3. Use the Associative Property to
+put parentheses around each friendly pair. 4. Compute each pair
+inside parentheses first, then find the final sum.
+األماكن نبدل خطوة أول ،بعض عن بعيدة 100 أو 10 بتك ّن اليل األرقام لو
+حواليهم أقواس نحط خطوة وتاني ،بعض جنب نجيبهم عشان )Commutative(
+.األول لوحده قوس كل ونجمع )Associative(
+⚡ Multiple-Grouping Verification Method
+)الدمج من التحقق( تجميع طريقة من بأكرث الحل
+.متعددة تجميع طرق إكمال أو مختلفتني بطريقتني المجموع إيجاد السؤال يطلب عندما نستخدمها؟ إمىت
+1. Keep the numbers in the exact same order (or rearrange if asked
+for multiple ways). 2. Place parentheses around two different
+numbers in each attempt. 3. Always calculate the expression inside
+the parentheses first. 4. Confirm both groupings produce the exact
+same sum.
+نفس بنحل :"Find each sum in two different ways" أسئلة في مطلوب
+اليل ونحسب ،مختلفني رقمني عىل األقواس نحط مرة كل ،مرتني المسألة
+.الحالتني في واحد الناتج إن نثبت عشان األول القوس جوه
+⚡ Subtraction Counterexample & Number Line Testاألعداد وخط المضاد بالمثال الطرح اختبار
+.الطرح عملية عىل الجمع خواص تنطبق ال لماذا إثبات أو رشح عند نستخدمها؟ إمىت
+1. Test Commutative: Compare a - b and b - a on a number line
+(e.g., 5 - 3 = 2, while 3 - 5 is less than 0). 2. Test Identity: Check
+both directions with 0 (8 - 0 = 8, but 0 - 8 is not 8). 3. Test
+Associative: Compute (a - b) - c vs a - (b - c) (e.g., (5 - 3) - 2 = 0,
+while 5 - (3 - 2) = 4). 4. Conclude that none of the addition
+properties apply to subtraction.
+:باألرقام مثال بندي ،الطرح عىل تنطبق ال الجمع خواص إن للطالب نثبت عشان
+،8 يساوي ال 8 - 0 المحايد وفي ،األعداد خط عىل 5 - 3 غري 3 - 5 اإلبدال في
+.ًتمام مختلفني الناتجني فيطلع األول القوس بنحسب الدمج وفي
+
+Prepared by Mr. Ali Ashraf • Page 25
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)اإلبدال( الخاصية وتحديد الناقص العدد إكمال 💡
+Ex 1
+Complete and name the property: 42 + ___ = 18 + 42
+1. Compare both sides: 42 appears on both sides. 2. The missing
+number is 18, swapped in order. 3. Swapping order = Commutative
+property.
+Answer: 18; Commutative property
+اتبدل اليل الرقم ،مزيان كفتني كأنهم الطرفني عىل يبص الطالب نبه ⚠️
+.اإلبدال هو مكانه
+)الدمج( باألقواس الناقص العدد إكمال 💡
+Ex 2
+Complete and name the property: (14 + ___) + 37 = 14
++ (16 + ___)
+1. Notice the order of numbers is the same: 14, 16, 37. 2. Only the
+parentheses moved from the first two numbers to the last two. 3. Fill
+in 16 on the left and 37 on the right. 4. Moving parentheses =
+Associative property.
+Answer: 16 and 37; Associative property
+عشان )37 ثم 16 ثم 14( ماتغريش األرقام ترتيب إن يتأكد الطالب لخ يّ ⚠️
+.اإلبدال وبني بينها يف ّق
+النظري والمفهوم الجمعي المحايد العنرص إكمال 💡
+Ex 3
+Complete: 968 + 0 = 0 + 968 = 968 is ___ property.
+Also, the additive identity element is ___.
+1. Adding 0 to 968 (in either order) leaves 968 unchanged -> Additive
+identity property. 2. The element being added that changes nothing is
+0.
+Answer: 0; 0 is the additive identity element (Additive Identity
+Property)
+واسم )Additive identity property( الخاصية اسم بني الفرق عىل أ ّد ⚠️
+.)0( نفسه العنرص
+)دمج وليس إبدال( أقواس بدون أعداد 3 الـ خدعة 💡
+Ex 4
+Choose the property: 26 + 10 + 34 = 26 + 34 + 10
+1. Check if there are parentheses: No parentheses are used. 2. Check
+what changed: 10 and 34 swapped positions. 3. Changing order =
+Commutative property (even with 3 numbers!).
+Answer: Commutative property
+ع ّمهم ،Associative بيقولوا أرقام 3 يشوفوا ما مجرد !ًجد مشهور فخ ⚠️
+!دمج مفيش = أقواس مفيش :قاعدة
+)المتجاورة األعداد( فقط بالدمج الذهين التسهيل 💡
+Ex 5
+Solve and name the property: 12 + 28 + 30
+1. Notice 12 and 28 are already next to each other and 2 + 8 = 10. 2.
+Group them: (12 + 28) + 30 (Associative property). 3. Add inside
+parentheses: 40 + 30 = 70.
+Answer: 70 (Associative property)ً
+فور بيهم نبدأ يبقى ،10 = 8 + 2 :اآلحاد خانة عىل يدوروا ش ّعهم ⚠️
+.باألقواس
+)متباعدة أعداد( ًمع الدمج ثم اإلبدال استخدام 💡
+Ex 6
+Solve and name the properties: 92 + 321 + 8
+1. 92 and 8 make 100, but they are separated. 2. Swap 321 and 8: 92 + 8
++ 321 (Commutative property). 3. Group friendly numbers: (92 + 8) +
+321 (Associative property). 4. Solve: 100 + 321 = 421.
+Answer: 421 (Commutative & Associative properties)
+ياخدوا عشان )Associative ثم Commutative( الخاصيتني يكتبوا نبههم ⚠️
+.كاملة الدرجة
+متناغمني زوجني في أعداد 4 تجميع تحدي 💡
+Ex 7
+Challenge: Find the sum of 24, 35, 105, and 66 in an easy
+way. Name the property used in each step.
+1. Write the sum: 24 + 35 + 105 + 66. 2. Spot friendly pairs: (24 + 66 =
+90) and (35 + 105 = 140). 3. Reorder: 24 + 66 + 35 + 105 (Commutative
+property). 4. Group both pairs: (24 + 66) + (35 + 105) (Associative
+property). 5. Add inside parentheses: 90 + 140 = 230.
+Answer: 230 (Commutative & Associative properties)ً
+جد الجمع بيس ّل ده !الخطوة نفس في قوسني بنعمل أرقام 4 الـ في ⚠️
+.رقم رقم نجمع ما بدل
+الناتج ثبات من للتحقق تجميع من بأكرث المسألة نفس حل 💡
+Ex 8
+Solve using Associative property: (75 + 25) + 46, 75 +
+(25 + 46), and (75 + 46) + 25
+1. (75 + 25) + 46 = 100 + 46 = 146. 2. 75 + (25 + 46) = 75 + 71 = 146.
+3. (75 + 46) + 25 = 121 + 25 = 146.
+Answer: All equal 146; (75 + 25) + 46 is easiest because 75 +
+25 = 100
+هي )46 + 100( طريقة أول بس ،146 طلعوا طرق التالت إن لهم ّح
+و ⚠️
+.واألرسع األذكى
+
+Prepared by Mr. Ali Ashraf • Page 26
+)مضادة أمثلة( الطرح عىل الجمع خواص تنطبق ال لماذا 💡
+Ex 9
+Does the associative property apply to subtraction? Test
+(5 - 3) - 2 and 5 - (3 - 2).
+1. Left side: (5 - 3) - 2 = 2 - 2 = 0. 2. Right side: 5 - (3 - 2) = 5 - 1 =
+4. 3. Since 0 ≠ 4, the associative property does NOT apply to
+subtraction.
+Answer: Does NOT apply (0 ≠ 4)
+وبإن )الصفر من أصغر 5 - 3 لكن 2 = 3 - 5( اإلبدال بمثال كمان اربطها ⚠️
+.محايد عنرص ملهوش الطرح
+)MCQs( والمشتتات اإلبدال بني الختيارات في التميزي 💡
+Ex 10
+Which represents the commutative property in addition?
+A. 635 + 492 = 492 + 635 B. 0 + 847 = 847 C. (18 + 2)
++ 16 = 36 D. 1 + 131 = 132
+1. Check B: adds 0 -> Additive Identity. 2. Check C: evaluates a sum
+with parentheses -> calculation/associative. 3. Check D: normal
+addition fact. 4. Check A: exact same two addends swapped in order ->
+Commutative property.
+Answer: A. 635 + 492 = 492 + 635
+فيها واليل ،محايد 0 فيها اليل :األول الغلط اإلجابات يستبعد الطالب ع ّم ⚠️
+.عادية جمع مسألة دي بس ناتج
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ "The additive identity element is ___" -> Answer is ALWAYS 0 (not 1, and not the other number in an equation).
+إن نأكد الزم !المعادلة في اليل التاني الرقم يكتب أو ،)1( الرضبي المحايد والعنرص )0( الجمعي المحايد العنرص بني بيتلخبط الطالب !المتحانات في فخ أشهر
+.)Zero( 0 ًدايم هو Additive Identity Element الـ
+⭐ 3-number equation WITHOUT parentheses (e.g., 26 + 10 + 34 = 26 + 34 + 10) is COMMUTATIVE, NOT Associative.
+الدمج !الدمج مش )Commutative( اإلبدال خاصية دي ،بعض مكان اتبدلوا رقمني وفيه ،أقواس غري من أرقام 3 فيها المعادلة لو !خطري برصي فخ
+.الرتتيب نفس بقاء مع التجميع بتغري ) ( أقواس فيه يكون الزم )Associative(
+⭐ Forgetting to name BOTH properties when friendly numbers are not adjacent (e.g., 92 + 321 + 8).
+:الخاصيتني يكتب الزم الطالب ،)4 + 9 + 16 زي( بعض جنب مش المتناغمة واألرقام ،"Solve and name the property or properties" يقول السؤال لما
+.الدرجات في بينقص بس واحدة كتب لو .)4 + 16 عىل أقواس حط ألنه( Associative وبعدين )4 و 9 بدل ألنه( Commutative
+⭐ Why 0 is NOT a subtraction identity even though 8 - 0 = 8.
+وبما ،)a = a - 0 َ a - 0 = a( الناحيتني من يشتغل الزم المحايد :الحاسم الرد "!الطرح في محايد الصفر يبقى ،8 = 0 - 8 ما مسرت يا" :يسأل ذكي طالب ممكن
+.الطرح في محايد عنرص مفيش يبقى ،8 بتساوي مش 8 - 0 إن
+⭐ MCQ look-alikes for Commutative Property (e.g., 3 + 18 = 3 + 11 + 7 or 0 + 847 = 847).
+نفس عىل يدور الطالب نعلم .)132 = 131 + 1( أو )847 = 847 + 0( أو )7 + 11 + 3 = 18 + 3( زي اإلبدال شبه معادالت بيحطوا ،متعدد من الختيار أسئلة في
+.)635 + 492 = 492 + 635 زي( متبدلة أماكنهم بس الطرفني في بالظبط الرقمني
+⭐ Grouping 4 addends into TWO friendly pairs using parentheses simultaneously.
+قوس مش ،200 = 50 + 150 = )13 + 37( + )14 + 136( :متناغمني زوجني نك ّن عشان بنبدل ،14 + 13 + 37 + 136 زي أرقام 4 فيها اليل الدمج مسائل في
+!بس واحد
+✏️ Note: Commutative moves places, Associative moves parentheses, Identity is adding 0 — and ALL THREE work for addition, while NONE work
+for subtraction!
+الطرح لكن ،التالتة بيقبل والجمع — "الصفر" هو الجمعي والمحايد ،"األقواس" يبيغ رّ والدمج ،"األماكن" يبيغ رّ اإلبدال :جملتني في الدرس رس 💡
+!كلهم بريفضهم

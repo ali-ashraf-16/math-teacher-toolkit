@@ -1,0 +1,230 @@
+Prepared by Mr. Ali Ashraf • Page 111
+CHAPTER 10 · VERTICAL MULTIPLICATION (PART 1)
+Lessons 2 & 3
+Book pp. 246–251
+Vertical Multiplication (2-Digit & 3-Digit × 1-Digit)
+)العا ش ر الف صل( 3 و 2 الدروس — )واحد م
+ق
+ر من مكون عدد × أرق ام 3 أو م ين
+ق
+ر من مكون عدد( يالرأس بالض ر
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+األفقية المسألة يرص إزاي الطالب تعليم ثم ،للتقدير )األول الدرس( 100 والـ 10 الـ بمضاعفات الدرس ربط :)Setup & Alignment( والمحاذاة التمهيد .1 .1
+.اليمني من ًدائم والبدء ،بالضبط Ones الـ خانة تحت يكون المفرد الرقم بحيث ًرأسي
+الـ من لحمل انتقل ثم ،التجاه لتثبيت )2 × 41 مثل( carry over بدون بمثال ابدأ :)Digit × 1-Digit-2( بسيط بحمل ثم حمل بدون لرقمني الرأيس الرضب .2 .2
+."الباقي اجمع وبعدين ،األول ارضب" :شعار ترسيخ مع )98 = 2 × 49 مثل( Tens الـ إىل Ones
+وإن ،)300 = 4 × 75 أو 188 = 2 × 94 مثل( أرقام 3 يطلع رقمني رضب ًجد عادي إن ّح
+و :)Digit Product ≥ 100-2( رقمني رضب في المئات اخرتاق .3 .3
+.إضافي حمل بدون كاملة بتكتب األخرية الخانة
+النتقال ثم ،)774 = 3 × 258 مثل( Hundreds الـ خانة عىل القاعدة نفس تطبيق :)Digit × 1-Digit & Regrouping Chain-3( رقم × أرقام 3 إىل التوسع .4 .4
+.)2,608 = 4 × 652 مثل( لأللوف
+،)4,581 = 9 × 509( حمل مع العرشات في صفر ،)... × 450( اآلحاد في صفر :المتحان أفكار ألهم دقائق 10 آخر تخصيص :)Zero Traps( األصفار مصائد .5 .5
+.zero (368 × zero = 0) في والرضب
+Rule & Core Focus
+To multiply a 2-digit or 3-digit number by a 1-digit number vertically: (1) Align the numbers by place value with the 1-digit
+multiplier under the Ones place. (2) Start from the right (Ones place) and move left (Tens, then Hundreds). (3) For each place,
+multiply first, add any carried-over digit, write the Ones digit of the result, and carry over the Tens digit to the next column.
+ارضب خانة كل وفي ،)Ones الـ( اليمني من ًدايم ابدأ ،)اآلحاد تحت اآلحاد( صح الخانات ّر :الرأيس للرضب الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+!carry over الـ اجمع وبعدين األول
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Vertical Multiplication — الرأيس الرضب
+أفقي( Horizontal عكس )العمود زي لتحت فوق من( Vertical كلمة عىل أكد
+.)السطر عىل
+Product — الرضب ناتج
+.الرضب ناتج أوجد يعين "Find the product" :السؤال صيغة في أساسية كلمة
+Place Value — المكانية القيمة
+تحت Tens، Hundreds تحت Ones، Tens تحت Ones :صح األرقام رص في الرس
+.Hundreds
+Carry over / Regroup — )بالباقي نطلع( الحمل / الرتحيل
+للعرشات Carry over ونعمل اآلحاد بنكتب ،أكرث أو 10 يكون خانة في الناتج لما
+.بعدها اليل للخانة
+Ones / Tens / Hundreds — المئات / العرشات / اآلحاد
+.Ones ← Tens ← Hundreds :اليمني من بنبدأ ًدايم
+
+Prepared by Mr. Ali Ashraf • Page 112
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are learning Vertical Multiplication! Rule number one:
+line up the numbers by place value, and put the 1-digit number right
+under the Ones place.
+مسألة أي تحل ما قبل الصغري الرقم ومكان الحل اتجاه بتثبيت ابدأ 🎯
+.المحاذاة لخبطة تمنع عشان
+🗣️ Where do we always start multiplying? From the right—the Ones
+place! Let's say it together: Start from the Ones!
+اليمني من البداية رهبة تكرس عشان جماعي بصوت الفصل اسأل 🎯
+.)باإلنجلزيي القراءة عكس(
+🗣️ Look at 49 times 2. Step 1: Multiply 2 times 9 equals 18. Can I write
+18 in the Ones place? No! Write 8 in the Ones, and carry over 1 to the
+Tens place.
+مختلف لون واستخدم ،بخطوة خطوة السبورة عىل 2 × 49 مثال ارشح 🎯
+.Tens الـ فوق carry over للـ
+🗣️ Step 2: Multiply 2 times 4 equals 8. Now add the 1 we carried over:
+8 plus 1 equals 9. Multiply FIRST, then add the carry-over! So 49 times 2
+equals 98.
+1 الـ جمع قبل األول بيحصل الرضب إن عىل شدد :ًجد حاسمة نقطة 🎯
+.المر ّل
+🗣️ Watch out for the zero in the middle! In 509 times 9: 9 times 9 is 81
+—write 1, carry 8. Now, 9 times 0 is 0, plus 8 equals 8! Don't skip it, and
+don't add an extra zero!
+الفصل وقف ،9 × 509 زي النص في صفر فيها لمسألة تنتقل لما 🎯
+.الصفر في يركزوا عشان لحظة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Algorithm (with Regrouping)
+)Standard Vertical Algorithm( المعيارية الرأسية الطريقة
+.المتحان وفي "Multiply vertically" مسائل جميع في المعتمدة األساسية الطريقة نستخدمها؟ إمىت
+1. Stack the numbers vertically by place value (multi-digit number
+on top, 1-digit multiplier under the Ones). 2. Multiply the 1-digit
+number by the Ones digit; write the Ones digit of the product and
+carry over the Tens digit above the Tens column. 3. Multiply by the
+Tens digit, THEN add the carried-over digit; write the result (or
+carry over again to Hundreds). 4. Repeat for the Hundreds digit.
+× 258 مثال .المعارص وامتحانات الدرس في المطلوبة األساسية الطريقة دي
+2 بالـ ونطلع 4 نكتب( 24 = 8 × 3 نرضب .8 الـ تحت 3 الـ بحيث ًرأسي نرصها :3
+بالـ ونطلع 7 نكتب( 17 تبقى 2 الـ عليها ونجمع ،15 = 5 × 3 بعدين .)5 الـ فوق
+.774 الناتج .7 تبقى 1 الـ عليها ونجمع ،6 = 2 × 3 ًأخري .)2 الـ فوق 1
+⚡ Distributive Property / Expanded Form Method
+)المعىن وتأسيس للفهم( المساحة نموذج / التوزيع طريقة
+.carry over الـ أثناء المكانية القيمة فهم في بيغلط اليل الطالب مع أو للرشح التمهيد في نستخدمها؟ إمىت
+1. Break the multi-digit number into Expanded Form (Hundreds +
+Tens + Ones). 2. Multiply each part separately by the 1-digit
+number. 3. Add all partial products together to get the final
+product.
+مجرد مش "بالباقي بنطلع ليه" يفهم الطالب عشان الحصة بداية في ممتازة
+.774 = 24 + 150 + 600 = 3 × )8 + 50 + 200( نفكها :3 × 258 ًمث .حفظ
+!5 مش 50 قيمتها دي 5 الـ إن بتثبت
+⚡ Partial Products Vertical Method
+)انتقايل جرس( ًرأسي الجزئية الرضب نواتج طريقة
+.regrouping الـ أثناء والجمع الرضب ترتيب في المتعرثين للطالب نستخدمها؟ إمىت
+1. Stack the numbers vertically. 2. Multiply Ones × 1-digit and write
+the full value on line 1. 3. Multiply Tens value × 1-digit and write on
+line 2. 4. Multiply Hundreds value × 1-digit and write on line 3. 5.
+Add the three lines vertically.
+خليه ،"األول carry over الـ أجمع وال األول أرضب" بني ًدايم بيتلخبط طالب لو
+150 وتحتها ،)8×3 من( 24 يكتب 3 × 258 في :لوحده سطر في ناتج كل يكتب
+carry أي بدون 774 يطلع ويجمعهم ،)200×3 من( 600 وتحتها ،)50×3 من(
+.الرضب في over
+⚡ Front-End Estimation Check
+)الناتج من للتحقق األول بالدرس ربط( بالتقدير التحقق
+.ًفور األخطاء الكتشاف )Quiz( متعدد من الختيار أسئلة في ًوخصوص ،مسألة كل حل بعد نستخدمها؟ إمىت
+1. Round the multi-digit number to its greatest place value (nearest
+ten or hundred). 2. Multiply mentally using zeros (Lesson 1 skill). 3.
+Compare the estimate with your vertical answer to spot place-value
+or zero-skipping mistakes.
+تقديرها 9 × 509 ًمث !Choose الـ أسئلة في الطالب بتاعت األمان شبكة دي
+عشان غلطان إنه ًفور هيعرف 45,081 طلعها الطالب لو .4,500 = 9 × 500
+!ألف 45 مش 4,500 من قريب يكون الزم الناتج
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 113
+)No Regrouping( حمل بدون رقمني رضب 💡
+Ex 1
+41 × 2 = ___
+1. Stack 41 on top, 2 under the Ones digit (1). 2. Ones: 2 × 1 = 2. 3.
+Tens: 2 × 4 = 8.
+Answer: 82
+نشتت ما غري من )Ones( اليمني من بنبدأ إننا لتثبيت السبورة عىل مثال أول ⚠️
+.carry over بالـ الطالب
+)Carry to Tens( للعرشات اآلحاد من بحمل رقمني رضب 💡
+Ex 2
+49 × 2 = ___
+1. Ones: 2 × 9 = 18 (write 8, carry 1 to Tens). 2. Tens: 2 × 4 = 8, then 8
++ 1 = 9.
+Answer: 98
+= 1 + 4 يجمع محدش عشان "اجمع ثم األول ارضب" قاعدة عىل هنا أ ّد ⚠️
+.2 في ويرضبها 5
+Overflow from( للمئات بفيض ولكن آحاد حمل بدون رقمني رضب 💡
+)Tens to Hundreds
+Ex
+3
+94 × 2 = ___
+1. Ones: 2 × 4 = 8 (no carry). 2. Tens: 2 × 9 = 18 (write 18 directly
+since there is no Hundreds digit).
+Answer: 188
+الناتج يبقى Ones الـ من carry مفيش إن متعود الطالب :ذكية فكرة ⚠️
+.المئات خانة وتفتح كاملة بتتكتب Tens الـ في 18 الـ إن بنوضح هنا رقمني؛
+)Double Zero Product( ومئات ًأصفار ينتج رقمني رضب 💡
+Ex 4
+75 × 4 = ___
+1. Ones: 4 × 5 = 20 (write 0, carry 2). 2. Tens: 4 × 7 = 28, then 28 + 2
+= 30 (write 30).
+Answer: 300
+.30 من والتاني ،20 من األول :ًجد مهمني دول الصفرين إن الطالب ن ّه ⚠️
+)Double Regrouping Chain( متتالية حمل بسلسلة أرقام 3 رضب 💡Ex 5
+258 × 3 = ___
+1. Ones: 3 × 8 = 24 (write 4, carry 2). 2. Tens: 3 × 5 = 15, + 2 = 17
+(write 7, carry 1). 3. Hundreds: 3 × 2 = 6, + 1 = 7.
+Answer: 774
+الطالب عشان Hundreds الـ فوق ومربع Tens الـ فوق صغري مربع ارسم ⚠️
+.ومايتلخبطش برتتيب المر ّلة األرقام فيهم يحط
+Carry from Tens( فقط للمئات العرشات من بحمل أرقام 3 رضب 💡
+)only
+Ex
+6
+132 × 4 = ___
+1. Ones: 4 × 2 = 8 (no carry). 2. Tens: 4 × 3 = 12 (write 2, carry 1). 3.
+Hundreds: 4 × 1 = 4, + 1 = 5.
+Answer: 528
+فيها خانة كل إن ميتعودش إنه الطالب لتدريب ممتاز ؛Quiz الـ من سؤال ⚠️
+.بقرارها مستقلة خانة كل—مفيش أو حمل
+)Product ≥ 1,000( األلف يتعدى أرقام 3 رضب 💡
+Ex 7
+652 × 4 = ___
+1. Ones: 4 × 2 = 8. 2. Tens: 4 × 5 = 20 (write 0, carry 2). 3. Hundreds: 4
+× 6 = 24, + 2 = 26 (write 26).
+Answer: 2,608
+العدد لقراءة اليمني من أرقام 3 بعد )comma( الفاصلة بوضع ذ ّرهم ⚠️
+.2,608 :بسهولة
+)Zero in the Ones Place( اآلحاد خانة في صفر 💡
+Ex 8
+450 × 3 = ___
+1. Ones: 3 × 0 = 0 (no carry). 2. Tens: 3 × 5 = 15 (write 5, carry 1). 3.
+Hundreds: 3 × 4 = 12, + 1 = 13.
+Answer: 900 (if × 2) / 1,350 (if × 3) — e.g., 450 × 3 = 1,350
+.عادي ويكمل األول في 0 = 0 × 3 :صح بدأ الطالب لو ًجد سهل ⚠️
+)!Internal Zero Trap( حمل وجود مع العرشات خانة في صفر 💡
+Ex 9
+509 × 9 = ___
+1. Ones: 9 × 9 = 81 (write 1, carry 8 to Tens). 2. Tens: 9 × 0 = 0, then 0
++ 8 = 8. 3. Hundreds: 9 × 5 = 45.
+Answer: 4,581
+التقدير .كفخ 4,518 و 45,081 فيها الختيارات !Quiz الـ في مسألة أهم ⚠️
+!ثانية في الفخ بيكشف )4,500 = 9 × 500(
+)Zero Property Trap( ًلفظي مكتوب صفر في الرضب 💡
+Ex 10
+368 × zero = ___
+Apply the Zero Property of Multiplication: any number multiplied by 0
+equals 0. No vertical stacking needed!
+Answer: 0 (zero)
+يبدأ ما قبل "zero" كلمة يلمح الطالب د ّب هنا؛ الرأيس للحل داعي ال ⚠️
+!يحل
+
+Prepared by Mr. Ali Ashraf • Page 114
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Internal Zero Trap (0 in the Tens place + carry-over, e.g., 509 × 9 = 4,581 vs. 45,081)
+8 الـ يكتب أو ،8 الـ يجمع وينىس 0 = 0 × 9 بيرضب الطالب هنا .)الصفر فوق 8 بالـ ونطلع 1 نكتب( 81 = 9 × 9 :ًمث 9 × 509 في !المنهج في غلطة أشهر
+.)الصفر مكان 8 ُكتب( 8 = 8 + 0 ثم ،0 = 0 × 9 :القاعدة !45,081 فتطلع جنبها والصفر
+⭐ Order of Operations with Carry-Over (Adding BEFORE multiplying)
+10 = 2 × 5 ثم 5 = 1 + 4 فيعملوا ،4 الـ فوق 1 معاهم 2 × 49 في ًمث !يرضبوا ما قبل األول بيجمعوه ،الرقم فوق carry over يشوفوا لما الطالب بعض
+.)9 = 1 + 8 وبعدين ،2 × 4 = 8( "!Multiply FIRST, then ADD the carry-over" :السبورة عىل تكرر الزم .)!غلط(
+⭐ Misalignment when converting Horizontal to Vertical (Putting 1-digit under Tens)
+الرقم إن نأكد الزم .)Ones الـ خانة( 5 الـ تحت يكتبها ما بدل )Tens الـ خانة( 7 الـ تحت 4 الـ بيكتب ًأحيان الطالب ،لرأسية 4 × 75 زي أفقية مسألة بنحول لما
+.)اليمني أقىص( Ones الـ تحت بيتكتب ًدايم المفرد
+⭐ Multiplying by "zero" written in words (e.g., 368 × zero = 0, not 368 or 3,680)
+3,680 فتبقى صفر يزود أو )1 في والرضب 0 في الرضب بني بيخلط( 368 ويكتب بيترسع الطالب ،)250 صفحة Quiz في موجودة( zero × 368 زي مسائل في
+.0 = 0 × رقم أي :"الرضب ُد ّر" الصفر إن ذ ّرهم .)10 في رضب كأنه(
+⭐ Multiple Zeros in the Product (e.g., 75 × 4 = 300)
+الصفر يكتب بينىس ساعات الطالب .)30 = 2 + 7 × 4 و 20 = 5 × 4( الرضب نتيجة الناتج في صفر بيظهر ،3,530 = 5 × 706 أو 300 = 4 × 75 زي مسائل في
+.10 للـ مضاعف الناتج يكون لما العرشات صفر أو األخري
+✏️ Note: Line up by place value, start from the Ones on the right, and ALWAYS remember: Multiply FIRST, then ADD the carry-over!
+Multiply FIRST, then ADD( "!الباقي اجمع وبعدين ،األول ارضب" :خانة كل مع وراك الفصل يرددها واحدة جملة في كله ده الدرس نجاح ،عيل مسرت يا 💡
+!جنبه بيتكتب وال بيطرده مش )8 = 8 + ،0 = 0 × 9( رحب بصدر الباقي بيستقبل الصفر إن ن ّههم ،9 × 509 زي النص في صفر لقيت ولو .)!the carry

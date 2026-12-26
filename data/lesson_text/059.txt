@@ -1,0 +1,240 @@
+Prepared by Mr. Ali Ashraf • Page 9
+CHAPTER 1 · RULES OF MULTIPLICATION
+Lesson 2
+Book pp. 21–29
+Properties of Multiplication (Part 2): Distributive &
+Splitting
+)Distributive & Splitting( والت ق سي م التوز ي ع ةخ اصي — ) ي
+ن
+الث ا الج ز ء( بالض ر واص
+خ
+ : ي
+ن
+الث ا الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الرضب جدول إن يحس الطالب عشان ) 4 more than 4 × 7 زي( والنقصان بالزيادة الرضب عىل رسيعة بمراجعة نبدأ :)21 صفحة( والمراجعة التمهيد .1 .1
+.مجموعات فيه ننقص أو نزود وممكن مرن
+العدد أو )Multiplicand( األول العدد ّم
+نق نقدر إننا ّح
+ونو ،الرشيط أو بالرسم 5 × 6 مسألة نعرض :)23-22 صفحات( المرن والتقسيم البرصية الفكرة .2 .2
+.األصيل العدد يساوي مجموعهم برشط ،العدد لنفس صح تقسيمة من أكرت في وإن ،)Multiplier( الثاني
+عالمة مكان عىل ونركز ، a × (b + c) = (a × b) + (a × c) :واضحة رياضية لمعادلة الرسم نحول :)24 صفحة( والمعادالت األقواس لكتابة النتقال .3 .3
+.القوسني بني + وعالمة القوس جوه ×
+األرقام" ترشيح مع ،)التاني يقسم ومرة األول يقسم مرة( مختلفتني بطريقتني المسألة نفس يحل الطالب ندرب :)29-28 صفحات( المزدوج التدريب .4 .4
+.والدقة الرسعة عشان ) 1, 2, 5 ( "الصديقة
+.المتحان فخاخ عىل ونن ّه 27 + 18 زي "العكيس الربط"و "الناقص العدد أكمل" أسئلة نحل :)27-24 صفحات( العكسية واألسئلة األخطاء كشف .5 .5
+Rule & Core Focus
+Distributive Property of Multiplication: To multiply two numbers, you can break up either the multiplicand or the multiplier into
+two smaller addends, multiply each part by the other factor to get partial products, and then add the partial products together: a
+× (b + c) = (a × b) + (a × c).
+،يساويه مجموعهم سهلني لجزئني الرقمني من واحد ّم
+ق ،كبري رقمها رضب مسألة تالقي لما :معناها التوزيع خاصية :مسرت يا إيه عىل نركز 🎯
+!الناتجني اجمع اآلخر وفي ،التاني الرقم في جزء كل ارضب
+📐 Area Model & Distributive Propertyللرضب التوزيع وخاصية المساحة نموذج
+Area Model: 24 × 35 = (20 + 4) × (30 + 5)
+30
+5
+20
+4
+600 = 30 × 20
+100 = 5 × 20
+120 = 30 × 4
+20 = 5 × 4
+:Add Partial Products
+20 + 120 + 100 + 600
+840 =
+Key Words & Classroom Terms
+Multiplicand — )الرضب عملية في األول العدد( المرضوب
+.األوىل الطريقة في نقسمه وممكن ،بنكرره اليل األول العدد ده إن ع ّفهم
+Multiplier — )الرضب عملية في الثاني العدد( فيه المرضوب
+يفرقش ما الرتتيب النهاية وفي( .الثانية الطريقة في نقسمه وممكن ،الثاني العدد
+.)الناتج في
+Product — الكيل الرضب ناتج
+.الجزئية الرضب نواتج نجمع ما بعد النهائي الناتج ده
+Partial Products — الجزئية الرضب نواتج
+يبقى ،4+2 إىل 6 قسمنا لو 6×5 في ًمث( نجمعهم ما قبل لوحده قوس كل نواتج
+.)Partial Products الـ هما 20 و 10
+Distributive Property — )الرضب تقسيم( التوزيع خاصية
+.القوس جوه عدد كل يرضب القوس بره اليل العدد :الجمع عىل الرضب نو ّع يعين
+Break up / Split — جزئني إىل العدد ّيف / ّم
+يق
+Split معناها Break up إن يعرف الزم الطالب المعارص؛ أسئلة في السحرية الكلمة
+.العدد نفس مجموعهم لرقمني
+A total of — يساوي الكيل المجموع / بإجمايل
+.يجمعهم الطالب عشان الجزئية النواتج تحت الكتاب رسومات كل في بتظهر
+
+Prepared by Mr. Ali Ashraf • Page 10
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, champions! Suppose we forgot 7 × 8, or we want a
+smart shortcut for 5 × 6. Can we break a big number into two friendly
+smaller numbers? Let's see!
+لو :واسألهم 7 × 8 أو 5 × 6 جدول من بسيط بمثال بتحفزيهم ابدأ 🎯
+إيه؟ نعمل ،الجدول نسينا
+🗣️ Look at 5 × 6. Method 1: Let's break up the multiplicand 5 into 2 +
+3. Now we have two smaller multiplications: (2 × 6) + (3 × 6) = 12 + 18
+= 30!
+أو عمودي بخط ّمه
+وق السبورة عىل مستطيل أو مصفوفة ارسم 🎯
+.دي الجملة واكتب أفقي
+🗣️ Now Method 2: Keep 5 as it is, and break up the multiplier 6 into 2
++ 4. So 5 × (2 + 4) = (5 × 2) + (5 × 4) = 10 + 20 = 30! Different split,
+SAME total!
+عشان التاني للعدد تانية تقسيمة واعمل األوىل التقسيمة امسح 🎯
+.الناتج لنفس بيوصلوا الطريقتني إن تثبت
+🗣️ Remember the golden rule of parentheses: the outside number
+knocks on BOTH doors inside! Multiply first, multiply second, then ADD
+the partial products.
+وعالمة ،بلون القوس بره اليل العدد :باأللوان األقواس قاعدة اكتب 🎯
+.مايتلخبطوش عشان تاني بلون +
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Method 1: Break Up the Multiplicand (First Factor)
+)األول العدد( المرضوب تقسيم :األوىل الطريقة
+Break up the :رصاحة يطلب السؤال لما أو ، 5 أو 2 أو 1 زي سهلة جداول يدينا تقسيمه أو كبري األول العدد يكون لما نستخدمها نستخدمها؟ إمىت
+.multiplicand
+1. Keep the second number (multiplier) unchanged. 2. Split the first
+number (multiplicand) into two smaller numbers that add up to it
+(e.g., 5 = 2 + 3). 3. Multiply each part by the second number to get
+two partial products. 4. Add the two partial products to get the total
+product.
+سهلني لرقمني األول العدد وبنقسم ،هو ما زي التاني العدد بنسيب
+،) 1 + 4 أو( 2 + 3 إىل 5 الـ نقسم 5 × 6 في ًمث .يساويه مجموعهم
+. (2 × 6) + (3 × 6) = 12 + 18 = 30 : 6 الـ في جزء كل نرضب وبعدين
+⚡ Method 2: Break Up the Multiplier (Second Factor)
+)الثاني العدد( فيه المرضوب تقسيم :الثانية الطريقة
+.)Two Different Methods( المسألة لنفس مختلفتني طريقتني يطلب السؤال لما أو ،أسهل تقسيمه اليل هو التاني العدد لما نستخدمها نستخدمها؟ إمىت
+1. Keep the first number (multiplicand) unchanged. 2. Split the
+second number (multiplier) into two smaller addends (e.g., 6 = 2 +
+4). 3. Multiply the first number by each part separately to find the
+partial products. 4. Add the partial products together for the final
+answer.
+5 الـ نثبت 5 × 6 في ًمث .التاني العدد ونقسم األول العدد بنثبت هنا
+. (5 × 2) + (5 × 4) = 10 + 20 = 30 :فتبقى ، 2 + 4 إىل 6 الـ ونقسم
+!الطريقتني في واحد ًدايم النهائي الناتج إن والحظ
+⚡ Method 3: Bracket / Equation Form (Distributive Formula)
+)للتوزيع الرمزية الصيغة( والمعادالت األقواس طريقة
+.)Missing Number( الناقص العدد وإيجاد واألقواس المعادالت مسائل في أساسية نستخدمها؟ إمىت
+1. Rewrite the split factor inside parentheses: a × (b + c). 2.
+Distribute the outside factor to both numbers inside: (a × b) + (a ×
+c). 3. Solve inside each pair of parentheses first. 4. Add the two
+results to find the total.
+المتقسم العدد بنكتب ."اخرت"و "أكمل" أسئلة في بتيجي اليل الطريقة دي
+الت ني عىل بيس ّم القوس بره اليل العدد وبعدين ، (b + c) قوس جوه
+. + عالمة القوسني وبني ،التاني يرضب وبعدين األول يرضب يدخل :بالرضب
+⚡ Method 4: Friendly-Number Mental Splitting (1, 2, 5)
+)5 و 2 و 1( الذهنية "الصديقة األرقام" طريقة
+. 6, 7, 8, 9 جداول في الرضب أخطاء وتقليل الرسيع الذهين للحساب طريقة أفضل نستخدمها؟ إمىت
+1. Look at the harder factor (like 7, 8, or 9). 2. Split it using a
+"friendly" anchor number (5, 2, or 1): e.g., 7 = 5 + 2, 8 = 5 + 3, 9 =
+4 + 5 or 9 = 2 + 7. 3. Compute the friendly products mentally. 4.
+Add them quickly to get the exact answer.
+حافظ "صديقة أرقام" يختار الطالب نع ّم ،عشوائي تقسيم نقسم ما بدل
+هتبقى 5 + 2 لـ 7 الـ قسمنا لو 7 × 8 ًمث . 1 أو 2 أو 5 زي جدولها
+!يغلط ما غري من ثانية في (5 × 8) + (2 × 8) = 40 + 16 = 56
+
+Prepared by Mr. Ali Ashraf • Page 11
+⚡ Method 5: Reverse Splitting / Combining Partial Products
+)باألنماط الربط( الجزئية الرضب نواتج تجميع :العكسية الطريقة
+.األيرس أو األيمن الطرف في الناقص العدد إيجاد ومسائل ،)More than / Less than( األنماط مسائل في نستخدمها؟ إمىت
+1. Spot the common factor repeated in both parentheses: (a × b) +
+(a × c). 2. Pull the common factor outside: a × (b + c). 3. Add the
+two split parts (b + c) back into one factor. 4. Or simply add the
+two given partial products directly (e.g., 27 + 18 = 45).
+أصل ويطلب القوسني أو الجزئية النواتج يديك ،بالعكس بتيجي مسائل في
+(9 × 3) + (9 × 2) = 9 هي اليل 27 + 18 زي ،النهائي المجموع أو المسألة
+لبعضها األجزاء برن ّع . 8 × (7 + 4) يعين (8 × 7) + (8 × 4) أو ،× 5 = 45
+! + بعالمة
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+األساس( فيه المرضوب تقسيم مقابل المرضوب تقسيم .1 💡
+)المفهومي
+Ex
+1
+Find 5 × 6 in two different ways: (A) Break up the
+multiplicand, (B) Break up the multiplier.
+(A) Break up 5 into 1 + 4: (1 × 6) + (4 × 6) = 6 + 24 = 30. (B) Break up
+6 into 2 + 4: (5 × 2) + (5 × 4) = 10 + 20 = 30.
+Answer: 30
+تحقق أحنس ده ؛"A total of 30" يطلع الزم الطريقتني في إن للطالب أكد ⚠️
+.للحل )Self-Check( ذاتي
+Break up in any( الصديقة األرقام باستخدام الحر التقسيم .2 💡
+)way
+Ex
+2
+Find 7 × 8 by breaking up the number 7 in any way.
+Break up 7 into friendly parts 5 + 2: 7 × 8 = (5 + 2) × 8 = (5 × 8) + (2
+× 8) = 40 + 16 = 56.
+Answer: 56
+1 أو 5 + 2 يختاروا شجعهم بس ،برضه صح 3 + 4 لـ 7 قسم طالب لو ⚠️
+.وأرسع أسهل 1و 2و 5 جدول ألن + 6
+Equation( باألقواس التوزيع معادلة في الفراغات ملء .3 💡
+)Form
+Ex
+3
+Complete: 5 × 8 = 5 × (3 + 5) = (5 × 3) + (5 × 5) = 15
++ ___ = ___
+1. Identify the split: 8 = 3 + 5. 2. Compute the first partial product: 5
+× 3 = 15. 3. Compute the second partial product: 5 × 5 = 25. 4. Add: 15
++ 25 = 40.
+Answer: 25, 40 (and 8 = 3 + 5)
+بني يربط عشان "وكام؟ لكام اتقسمت 8 الـ" :يجمع ما قبل الطالب اسأل ⚠️
+.القوسني وبني 3 + 5
+)الختيارات أسئلة( المشرتك العامل / الناقص العدد إيجاد .4 💡
+Ex 4
+Complete / Choose: ___ × (1 + 4) = (9 × 1) + (9 × 4)
+Look at the repeated factor multiplied by both 1 and 4 on the right
+side: it is 9. So the missing number outside the parentheses is 9.
+Answer: 9
+هو القوسني في متكرر اليل الرقم :"القوس بره المتكرر" قاعدة ع ّمهم ⚠️
+.لوحده بره بيتكتب اليل
+Two Different( المسألة لنفس مختلفتني بطريقتني الحل .5 💡
+)Methods
+Ex
+5
+Use the properties of multiplication to find 5 × 9 in two
+different methods.
+First Method (Break up the multiplier 9 = 2 + 7): (5 × 2) + (5 × 7) =
+10 + 35 = 45. Second Method (Break up the multiplicand 5 = 2 + 3): (2
+× 9) + (3 × 9) = 18 + 27 = 45.
+Answer: 45
+ما عشان )التاني وال األول قسمنا( خطوة كل عنوان يكتبوا ًجد مهم ⚠️
+.مرتني العدد نفس تقسيم يكرروش
+)More than / Less than( بـ والربط العكيس التفكري .6 💡
+Ex 6
+(A) Complete the split total: 27 + 18 = ___ (from 9 × 3
++ 9 × 2). (B) (___) × 8 is 4 more than 4 × 7.
+(A) 27 + 18 = (9 × 3) + (9 × 2) = 9 × (3 + 2) = 9 × 5 = 45. (B) 4 × 7 =
+28; 4 more than 28 is 28 + 4 = 32; since 4 × 8 = 32, the missing
+number is 4.
+Answer: 45 (and 4 × 8 = 32 for the pattern link)
+أربعة( 4 × 1 عليها وزودنا 4 × 7 نفسها هي 4 × 8 إن فهمهم ⚠️
+!التوزيع خاصية منطق نفس وده ،)واحدة
+
+Prepared by Mr. Ali Ashraf • Page 12
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Forgetting to distribute to the second addend: 5 × (2 + 4) ≠ (5 × 2) + 4
+الزم القوس بره اليل العدد :نأكد الزم ! 5 × (2 + 4) = (5 × 2) + 4 = 14 يكتب ًمث ،التاني وينىس واحد جزء في األول العدد يرضب :الطلبة عند غلطة أشهر
+.القوس جوه اليل *الرقمني* يرضب
+⭐ Swapping `+` and `×` signs inside and outside the parentheses
+القوسني وبني ، × رضب قوس كل جوه :ثابتة القاعدة . (5 + 2) × (5 + 4) زي ،القوس جوه +و القوسني بني × فيحط العالمات يب ّل ًأحيان الطالب
+. + جمع
+⭐ Splitting a factor into parts whose sum does not equal the original number
+نراجع الزم .)التسهيل فكرة تضيع( 0 + 6 لـ يقسمها أو )!6 مش 5 مجموعهم( 2 + 3 إىل 6 يقسم ممكن الطالب ،"Break up in any way" أسئلة في
+.بالظبط األصيل العدد يساوي الجزئني مجموع إن
+⭐ Confusing which factor was split in "Two Different Methods" problems
+الطريقة في لو :ينتبه الطالب الزم .Second Method و First Method لـ ّم
+مق بيكون السؤال ،)29-28 صفحة( "Two Different Methods" تدريبات في
+بطريقتني العدد نفس ّم
+يق مش ،)األول العدد( Multiplicand الـ ّم
+يق الزم التانية الطريقة في يبقى ،)التاني العدد( Multiplier الـ ّم
+ق األوىل
+!مختلفتني
+⭐ "More than" and "Less than" comparison traps (e.g., 4 more than 4 × 7)
+32 يدينا 8 في يرضب واليل ، 32 يبقى 4 نزيد ، 4 × 7 = 28 هنا . (__) × 8 is 4 more than 4 × 7 :زي ذكية جمل بتيجي )21 صفحة( الدرس تمهيد في
+.بخطوة خطوة والنقصان بالزيادة الرضب برتبط دي .) 3 × 6 هي اليل( 24 - 6 = 18 يعين 6 less than 6 × 4 جملة وكمان . 4 هو
+⭐ Picking the sum of the split parts instead of the repeated common factor in MCQs
+البطل" عىل يدوروا نع ّمهم الزم ! 5 ويختاروا (1 + 4) = 5 القوس بيحسبوا الطلبة بعض ، ___ × (1 + 4) = (9 × 1) + (9 × 4) زي الختيارات أسئلة في
+. 9 وهو التانية الناحية في "المتكرر
+✏️ Note: Big multiplication is never scary: split one factor into two friendly parts, multiply each part, and add the partial products — the total
+is always the same!
+وهتطلع — الناتجني واجمع ،لوحده جزء كل ارضب ،حافظهم صغريين لجزئني عدد أي ّم
+ق !يخ ّفش ما الكبري الرضب :الدرس في ذهبية قاعدة أهم 💡
+!مرة كل في بالظبط اإلجابة نفس

@@ -1,0 +1,72 @@
+{
+ "lesson_title_en": "Where Is It? Spatial Positions & Directions",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "A row has 4 animals. The frog is 2nd from the left. What is its position starting from the right?",
+   "answer_en": "3rd from the right",
+   "caption_ar": "الضفدعة هي التانية من الشمال، بس لو عدينا من اليمين هتكون التالتة!",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "Cat",
+      "Frog",
+      "Dog",
+      "Bird"
+     ],
+     "highlight": 2,
+     "direction": "left"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "There are 8 items in a row. Find the position of the starred item starting from the right.",
+   "answer_en": "3rd from the right",
+   "caption_ar": "ابدأ عد من اليمين للشمال عشان تلاقي ترتيب النجمة من غير لغبطة.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "Apple",
+      "Banana",
+      "Pear",
+      "Orange",
+      "Cherry",
+      "Star",
+      "Grape",
+      "Melon"
+     ],
+     "highlight": 6,
+     "direction": "right"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "What runs but cannot walk? Put each letter in its position: W in 1st, A in 2nd, T in 3rd, E in 4th, R in 5th.",
+   "answer_en": "WATER",
+   "caption_ar": "لما تحط كل حرف في خانته بالترتيب، الكلمة بتظهر لوحدها!",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "1st slot: W",
+      "2nd slot: A",
+      "3rd slot: T",
+      "4th slot: E",
+      "5th slot: R",
+      "Word: W - A - T - E - R"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Hoda lives on the 5th floor from the bottom in a 6-floor building. Which floor does Hoda live on from the top? Choose: Two or 2nd.",
+  "answer_en": "2nd"
+ },
+ "teacher_tip_ar": "فكر الأولاد يعملوا دايرة على اتجاه البداية ويرسموا سهم قبل ما يبدأوا يعدوا عشان ما يتلخبطوش.",
+ "misconception_ar": "الطلاب بيختاروا الرقم العادي 2 بدل الترتيبي 2nd في أسئلة المكان. نبههم الترتيب دايماً آخره حروف."
+}

@@ -1,0 +1,81 @@
+{
+ "lesson_title_en": "Counting Numbers from 1 to 5",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "How many cats are in the group?",
+   "answer_en": "4",
+   "caption_ar": "بنعد القطط واحدة واحدة بصباعنا ونقول: ١، ٢، ٣، ٤. يبقى المجموع ٤!",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 4,
+       "label": "cats"
+      }
+     ],
+     "op": "none",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Color 3 circles out of 5 circles.",
+   "answer_en": "Color 3 circles, leave 2 white",
+   "caption_ar": "بنلون ٣ دوائر بس من الشمال لليمين، ونوقف أول ما نوصل لرقم ٣!",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      3
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Write the missing numbers in order: 1, __, 3, __, 5",
+   "answer_en": "2, 4",
+   "caption_ar": "بنكمل خط الأعداد من الشمال لليمين: بعد ١ نكتب ٢، وبعد ٣ نكتب ٤.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 1,
+     "end": 5,
+     "step": 1,
+     "jumps": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "marks": [
+      1,
+      3,
+      5
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "How many stars are there? ★ ★ ★ ★ ★ Write the number in words.",
+  "answer_en": "five"
+ },
+ "teacher_tip_ar": "علم الولاد يلمسوا كل حاجة مرة واحدة بس بصوابعهم وهم بيعدوا بصوت واطي عشان يتفادوا النسيان أو التكرار.",
+ "misconception_ar": "الطلبة بتعد المربعات الفاضية في إطار الخمسة بدل النقط. نبههم يعدوا النقط الملونة بس."
+}

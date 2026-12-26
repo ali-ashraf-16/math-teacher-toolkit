@@ -1,0 +1,278 @@
+Prepared by Mr. Ali Ashraf • Page 144
+UNIT 7 · MULTIPLICATION & DIVISION
+Lessons 9 & 10
+Book pp. 273–282
+Partial Quotients Algorithm & Standard Division
+Algorithm
+)10 و 9 الدرسان - 7 ةالوحد( ة يالمعيار ةالق سم ة يوارز م
+خ
+و ة ي ئ زالج ةالق سم ج
+ت
+ن وا ة يوارز م
+خ
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+من بنبدأها اليل الوحيدة العملية هي القسمة إن ونوضح )علب 4 عىل كعكة 898 توزيع( حياتية بمسألة نبدأ :)اليسار من البدء( والمفهوم التمهيد .1 .1
+.عليه المقسوم من أصغر يكون الزم الباقي إن وقاعدة )Dividend, Divisor, Quotient, Remainder( القسمة أجزاء ونرشح ،)خانة أكرب( الشمال
+ما لحد )...10× ،100× ،200×( عليه للمقسوم سهلة مضاعفات وطرح الرأيس الخط طريقة نرشح :)Partial Quotients( الجزئية القسمة نواتج خوارزمية .2 .2
+.الناتج لنفس وهيوصل له األسهل المضاعفات يختار يقدر طالب كل إن ونوضح ،للباقي نوصل
+رقمني بني الناتج نحرص عشان عليه المقسوم ومضاعفات )Basic Facts( األساسية بالحقائق القسمة نربط :)Estimating Quotients( القسمة خارج تقدير .3 .3
+.العادي التقريب من هنا أسهل المتناغمة األعداد ليه ونوضح ،)... between ... and(
+Divide, Multiply, Subtract, Compare, Bring( بالرتتيب المطولة القسمة خطوات نقدم :)Standard Algorithm - DMSCB( المعيارية القسمة خوارزمية .4 .4
+.)الناتج وسط في صفر :حالة وأهم ،عليه المقسوم من أصغر رقم أول ،المقسوم في صفر( األصفار ثم ،بباقي ثم ،باقي بدون مسائل من ًبداي )down
+ونع ّد ،المجهول المقسوم إيجاد ومسائل ،)القسمة قبل المجموعات جمع( الخطوات متعددة مسائل نحل :والتحقق والتحديات الكالمية التطبيقات .5 .5
+.Dividend = (Divisor × Quotient) + Remainder :بمعادلة ًدايم التحقق عىل الطلبة
+Rule & Core Focus
+1. Partial Quotients: Repeatedly subtract friendly multiples of the divisor from the dividend (starting from the left) and sum
+the partial quotients on the right. 2. Estimation: Bracket the dividend between two compatible multiples of the divisor using
+basic facts and place-value patterns to find a quotient range. 3. Standard Algorithm (DMSCB): Divide → Multiply → Subtract →
+Compare (remainder < divisor) → Bring down. Repeat until all digits are used. Always place a 0 in the quotient if a brought-down
+digit is less than the divisor. 4. Check Rule: Dividend = (Divisor × Quotient) + Remainder, with 0 ≤ Remainder < Divisor.
+إن وبنتحقق ،)خانة أكرب( الشمال من ًدايم القسمة بنبدأ :والرسعة الفهم بني بتجمع ده الدرس في األساسية القاعدة :مسرت يا إيه عىل نركز 🎯
+وفي ،اليمني عىل األجزاء ونجمع عليه للمقسوم سهلة مضاعفات بنطرح الجزئية القسمة نواتج في .خطوة كل في عليه المقسوم من أصغر الباقي
+.الناتج في الخانة حفظ لصفر التام النتباه مع الثابتة DMSCB بدورة بنميش المطولة القسمة
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+
+Prepared by Mr. Ali Ashraf • Page 145
+Key Words & Classroom Terms
+Dividend — )بيتقسم اليل الكبري العدد( المقسوم
+الصحيحة األعداد في( الناتج يساوي أو من أكرب ًودايم ،القسمة عالمة داخل ُكتب
+.)الموجبة
+Divisor — )عليه بنقسم اليل العدد( عليه المقسوم
+.منه أصغر يكون ًدايم الزم والباقي ،اليسار عىل القسمة عالمة خارج ُكتب
+Quotient — )القسمة ناتج( القسمة خارج
+وفي ،نجيبه عشان اليمني عىل اليل األرقام بنجمع الجزئية القسمة نواتج طريقة في
+.فوق بيتكتب المطولة
+Remainder (R) — القسمة باقي
+.R < Divisor :أسايس ورشط ،)R 2 224 ًمث( R بحرف بنكتبه
+Partial Quotients Algorithm — الجزئية القسمة نواتج خوارزمية
+نوصل ما لحد عليه للمقسوم سهلة مضاعفات طرح عىل بتعتمد مرنة طريقة
+.للباقي
+Standard Division Algorithm — المعيارية القسمة خوارزمية
+)المطولة القسمة(
+.Divide, Multiply, Subtract, Compare, Bring down :متكررة خطوات 5 عىل بتعتمد
+Estimate / Compatible Numbers — األعداد( القسمة خارج تقدير
+)المتناغمة
+للناتج مدى نطلع عشان المقسوم يحرصوا عليه للمقسوم مضاعفني بنختار
+.)between X and Y(
+Compare / Bring down — يقارن / التايل الرقم يّزنل
+.الدور عليه اليل الرقم بتجيب Bring downو ،الغلط من الطالب بتحمي Compare
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are learning two ways to divide big numbers! Remember:
+unlike addition, subtraction, and multiplication, division ALWAYS starts
+from the LEFT. Let's divide 898 by 4 using Partial Quotients. Look at the
+8 hundreds: 4 × 200 = 800. Write 200 on the right, subtract 800, we
+have 98 left!
+نواتج خط وارسم )4 ÷ كعكة 898( الكتاب من حقيقي بمثال ابدأ 🎯
+الشمال من بنقسم إننا يفهموا عشان السبورة عىل الجزئية القسمة
+.األول كبرية مجموعات وبنطرح
+🗣️ Now we have 98. What friendly multiple of 4 is under 98? 4 × 10 =
+40! Subtract 40, we get 58. Do it again: 4 × 10 = 40, we get 18. Now 4 × 4
+= 16, subtract 16, and we have 2 left. Is 2 less than 4? Yes! So 2 is our
+Remainder. Add the right side: 200 + 10 + 10 + 4 = 224 R 2!
+4 أو( مرتني 40 = 10 × 4 ناخد نقدر :الجاية الخطوة في المرونة وريهم 🎯
+عىل أكد .2 فيتبقى 16 ونطرح 18 لـ نوصل ما لحد ،)واحدة مرة 80 = 20 ×
+.4 < 2 إن
+🗣️ Before we do long division, let's estimate 257 ÷ 6. Does 260 divide
+nicely by 6? No! So instead of regular rounding, we use compatible
+multiples of 6. 257 is between 240 and 300. Since 240 ÷ 6 = 40 and 300
+÷ 6 = 50, our quotient is between 40 and 50!
+العادي التقريب وبني بينه الفرق ووضح برسعة للتقدير انتقل 🎯
+.6 ÷ 257 مثال باستخدام
+🗣️ Now let's learn the Standard Division Algorithm! Remember our
+secret code: Don't Make Silly Careless Blunders — Divide, Multiply,
+Subtract, Compare, Bring down! Let's divide 525 ÷ 3 step by step, and
+after EVERY subtract, we MUST compare to make sure the leftover is
+smaller than 3.
+السحرية بالجملة )Standard Algorithm( المطولة القسمة ق ّم هنا 🎯
+طول يراجعوها عشان السبورة جنب عىل عمودي واكتبها DMSCB
+.الحصة
+🗣️ Watch out for this famous trap: 432 ÷ 4! First, 4 ÷ 4 = 1. Next,
+bring down the 3. Can 3 be divided by 4? No, 3 is less than 4! So what
+MUST we write in the quotient before bringing down the 2? A ZERO!
+Then bring down 2 to make 32, and 32 ÷ 4 = 8. The answer is 108, NOT
+18!
+الصفر فخ من تحذرهم عشان 4 ÷ 432 مثال عند درامية وقفة اعمل 🎯
+!الناتج نص في
+All Possible Solution Methods (الممكنة الحل طرق كل)
+
+Prepared by Mr. Ali Ashraf • Page 146
+⚡ Partial Quotients Algorithm
+)الجانيب الخط طريقة( الجزئية القسمة نواتج خوارزمية
+مع أو ،"Solve using two different strategies" مسائل في تانية كطريقة أو "Use the partial quotients algorithm" تطلب المسألة لما ُستخدم نستخدمها؟ إمىت
+.المطولة القسمة في بيتلخبطوا لسه اليل الطلبة
+1. Write the dividend inside and the divisor outside, and draw a
+vertical line on the right. 2. Start from the left (largest place
+value). Ask: "What friendly multiple of the divisor (×1000, ×200,
+×100, ×50, ×10, etc.) is less than or equal to the dividend?" 3. Write
+that partial quotient to the right of the line, write the product
+under the dividend, and subtract. 4. Repeat using friendly multiples
+of the divisor until the remaining number is less than the divisor
+(this is the remainder). 5. Add all the partial quotients on the right
+to get the final quotient.
+،اليمني عىل رأيس خط برنسم !الفهم لبناء وممتازة ًجد مرنة دي الطريقة
+أو 200× زي( عليه للمقسوم سهل مضاعف أكرب إيه :نسأل الشمال من ونبدأ
+تحت الرضب ناتج نكتب المقسوم؟ يساوي أو من أصغر يكون )10× أو 100×
+ما لحد نكرر .الخط يمني عىل فيه رضبنا اليل الجزء ونكتب ،ونطرح المقسوم
+عىل اليل األرقام كل نجمع وبعدين ،عليه المقسوم من أصغر يبقى الباقي
+مرتني 100× استخدم طالب لو إن مزيتها .القسمة خارج نجيب عشان اليمني
+!الصح الناتج لنفس هيوصلوا الت ني ،واحدة مرة 200× استخدم تاني وطالب
+⚡ Standard Division Algorithm (DMSCB)
+)DMSCB - المطولة القسمة( المعيارية القسمة خوارزمية
+.الرسيعة و المتحانات الختيارات مسائل في أو "Use the standard algorithm" تطلب المسألة لما ُستخدم نستخدمها؟ إمىت
+1. Set up the division bracket (dividend inside, divisor outside). 2.
+Follow the 5-step cycle from left to right: - Divide (D): Divide the
+current digits by the divisor. (If the first digit < divisor, put 0 or
+take the first two digits; if a brought-down digit < divisor, MUST put
+0 in the quotient!) - Multiply (M): Multiply the quotient digit by the
+divisor. - Subtract (S): Subtract the product from the current part
+of the dividend. - Compare (C): Check that the difference is strictly
+less than the divisor. - Bring down (B): Bring down the next digit
+and repeat until no digits remain. 3. Any final leftover (< divisor) is
+written as R (Remainder).
+Don't Make :السحرية الجملة الوالد بنح ّظ !والرسمية الرسيعة الطريقة دي
+.)الدور عليه اليل الرقم ن ّل ،قارن ،اطرح ،ارضب ،اقسم( Silly Careless Blunders
+يكون الطرح بعد الباقي الزم :)قارن( Compare هي بينسوها الوالد خطوة أهم
+الزم ،عليه المقسوم من أصغر وطلع رقم ن ّلنا ولو !عليه المقسوم من أصغر
+.بعده اليل الرقم نزنل ما قبل الناتج في فوق 0 نحط
+⚡ Estimating Quotients (Compatible Numbers / Basic Facts)
+)المضاعفات( المتناغمة األعداد باستخدام القسمة خارج تقدير
+.القسمة بعد أو قبل اإلجابة معقولية من للتحقق أو "Estimate the quotient" تقول المسألة لما ُستخدم نستخدمها؟ إمىت
+1. Look at the first 1 or 2 digits of the dividend from the left. 2. Find
+two consecutive friendly multiples of the divisor (using basic facts
++ zeros) that the dividend falls between. 3. Divide both benchmark
+multiples by the divisor mentally. 4. State the range: "The quotient
+is between [lower estimate] and [upper estimate]."
+األعداد بنستخدم !عادي تقريب بنعمل مش Estimate the quotient يطلب لما
+÷ 257 ًمث .)ًذهني نقسمها نعرف اليل عليه المقسوم مضاعفات( المتناغمة
+6 ÷ 240 نقسم .)6 جدول في 30 و 24 ألن( 300 و 240 بني محصورة 257 الـ :6
+.50 و 40 بني محصور الحقيقي الناتج يبقى ،50 = 6 ÷ 300 و 40 =
+⚡ Checking Division (Inverse Operation)
+)العكسية القسمة معادلة( القسمة صحة من التحقق
+.المجهول المقسوم إيجاد مسائل وفي ،الحل من للتأكد قسمة مسألة أي حل بعد ُستخدم نستخدمها؟ إمىت
+1. Multiply the Quotient by the Divisor. 2. Add the Remainder (if
+any). 3. Verify that the result equals the original Dividend: (Divisor
+× Quotient) + Remainder = Dividend.
+× الناتج برضب %100 صح حلنا إن نتأكد نقدر ،قسمة مسألة أي نخلص ما بعد
+كمان دي .بالظبط األصيل المقسوم لنا يطلع الزم ،الباقي + عليه المقسوم
+المقسوم عن بتسأل اليل التحدي مسائل بيها بنحل اليل المعادلة نفس هي
+!المجهول
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)رقم ÷ أرقام 3( باقي مع الجزئية القسمة نواتج 💡
+Ex 1
+Divide 898 ÷ 4 using the partial quotients algorithm.
+1. 898 - 800 = 98 (4 × 200 = 800 → write 200) 2. 98 - 40 = 58 (4 × 10
+= 40 → write 10) 3. 58 - 40 = 18 (4 × 10 = 40 → write 10) 4. 18 - 16 =
+2 (4 × 4 = 16 → write 4) 5. Remainder = 2 (< 4). Quotient = 200 + 10 +
+10 + 4 = 224.
+Answer: 224 R 2
+10 بدل التانية الخطوة في 80 = 20 × 4 اختاروا لو إنهم للطلبة ّح
+و ⚠️
+!224 المجموع نفس وهتدي %100 صح برضه ،مرتني
+)Compatible Numbers( بمدى القسمة خارج تقدير 💡
+Ex 2
+Estimate the quotient of 257 ÷ 6.
+1. Find two multiples of 6 around 257 using basic facts (24 ÷ 6 = 4, 30
+÷ 6 = 5). 2. 257 is between 240 and 300. 3. 240 ÷ 6 = 40 and 300 ÷ 6 =
+50. 4. So, the quotient is between 40 and 50.
+Answer: Between 40 and 50
+بتقبل أرقام بنختار ؛260 لـ العادي التقريب استخدام عدم عىل أكد ⚠️
+.أصفار إضافة مع الرضب جدول من 6 عىل القسمة
+
+Prepared by Mr. Ali Ashraf • Page 147
+عليه المقسوم من أصغر رقم أول :المطولة القسمة 💡
+Ex 3
+Divide 1,765 ÷ 4 using the standard algorithm.
+1. 1 < 4, so write 0 over 1 (or start with 17 ÷ 4 = 4). 4 × 4 = 16, 17 - 16
+= 1 (< 4). 2. Bring down 6 → 16 ÷ 4 = 4. 4 × 4 = 16, 16 - 16 = 0 (< 4). 3.
+Bring down 5 → 5 ÷ 4 = 1. 1 × 4 = 4, 5 - 4 = 1 (< 4). 4. Quotient = 441 R
+1. Check: (441 × 4) + 1 = 1,764 + 1 = 1,765.
+Answer: 441 R 1
+رقم أول مكان في يتلخبطوا خايفني لو األلوف خانة فوق 0 يكتبوا د ّبهم ⚠️
+.مبارشة 7 الـ فوق 17 بـ يبدأوا أو ،الناتج في
+)Zero in Quotient( الناتج وسط في الصفر فخ 💡
+Ex 4
+Divide 432 ÷ 4 using the standard algorithm.
+1. Hundreds: 4 ÷ 4 = 1. 1 × 4 = 4, 4 - 4 = 0. 2. Bring down 3 tens: 3 < 4,
+so write 0 in the tens place of the quotient! 3. Bring down 2 ones → 32
+÷ 4 = 8. 8 × 4 = 32, 32 - 32 = 0. 4. Quotient = 108.
+Answer: 108
+،)72( أل ؟432 = 4 × 18 هل :رسيعة مقارنة اعمل !الحصة في مثال أهم ⚠️
+.ًدايم الصفر يفتكروا بيخليهم ده !432 = 4 × 108 لكن
+)Zero in Dividend( المقسوم داخل صفر وجود 💡
+Ex 5
+Divide 702 ÷ 6 using the standard algorithm.
+1. Hundreds: 7 ÷ 6 = 1. 1 × 6 = 6, 7 - 6 = 1 (< 6). 2. Bring down 0 tens
+→ 10 ÷ 6 = 1. 1 × 6 = 6, 10 - 6 = 4 (< 6). 3. Bring down 2 ones → 42 ÷
+6 = 7. 7 × 6 = 42, 42 - 42 = 0. 4. Quotient = 117.
+Answer: 117
+،المئات خانة من 1 باقي في كان عشان 10 بقى نزل لما هنا الصفر ⚠️
+.بيتجاهل مش عادي فبيتقسم
+قبل المجموعات تجميع( الخطوات متعددة كالمية مسألة 💡
+)القسمة
+Ex
+6
+There are 172 tourists and 8 tour guides in a group. Each
+microbus holds 9 people. How many microbuses will they
+need?
+1. Find total people first: 172 + 8 = 180 people. 2. Divide total people
+by capacity per microbus: 180 ÷ 9 = 20. 3. They need 20 microbuses.
+Answer: 20 microbuses
+لوحدها 172 يقسموش ما عشان لآلخر المسألة يقرأوا إنهم الطلبة نبه ⚠️
+!مرشدين 8 الـ وينسوا
+)الباقي بمعلومية المقسوم إيجاد( العكسية التحدي مسألة 💡
+Ex 7
+Youssef divided a number between 55 and 60 by 5. The
+remainder was 4. What number did Youssef divide?
+1. Find the multiple of 5 in that range: 55 ÷ 5 = 11 (since 5 × 11 = 55).
+2. Add the remainder: Dividend = (5 × 11) + 4 = 55 + 4 = 59. 3. Check:
+59 is between 55 and 60, and 59 ÷ 5 = 11 R 4.
+Answer: 59
+المدى في عليه المقسوم مضاعفات بنستخدم :للمتفوقني ممتازة ⚠️
+.الباقي عليها ونزود المطلوب
+الجزئية القسمة نواتج نموذج واستكمال قراءة 💡
+Ex 8
+From the given partial quotients diagram (divisor 6,
+partial quotients 100, 30, 7; subtractions 600, 180, 42;
+final remainder 1), find the dividend and quotient.
+1. Look at the top number inside the bracket: Dividend = 823 (or add all
+subtracted parts + remainder: 600 + 180 + 42 + 1 = 823). 2. Add the
+partial quotients on the right: Quotient = 100 + 30 + 7 = 137. 3.
+Remainder = 1.
+Answer: Dividend = 823 (Quotient = 137, Remainder = 1)
+والـ Dividend الـ مكان بني يفرقوا د ّبهم !المتحانات في متكرر سؤال ⚠️
+.الرسمة في Quotient والـ Divisor
+
+Prepared by Mr. Ali Ashraf • Page 148
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Zero in the middle of the quotient (432 ÷ 4 = 108, NOT 18)
+عىل 2 الـ ويزنلوا العرشات خانة في 0 يحطوا بينسوا الطلبة .4 < 3 نالقي 3 الـ نزنل ولما ،1 = 4 ÷ 4 بنقسم :4 ÷ 432 زي مسألة في !المتحان في غلطة أشهر
+.)0 نحط يتقسم ماينفعش لو( الناتج في فوق رقم نطلعله الزم المقسوم من بنزنله رقم أي :القاعدة !108 بدل 18 الناتج فيطلع طول
+⭐ Rounding vs. Compatible Numbers in Estimation
+بنستخدم القسمة في إن نوضح الزم !ًذهني 6 عىل القسمة بتتقبل مش 260 و ،260 هتبقى عرشة ألقرب 257 ق ّب طالب لو ،)6 ÷ 257 زي( التقدير في
+.العادي التقريب مش )300 و 240 زي عليه المقسوم مضاعفات( Compatible Numbers
+⭐ Remainder must ALWAYS be strictly less than the Divisor (R < Divisor)
+يبقى ،عليه المقسوم من أكرب أو قد الباقي وطلع طرح المطولة القسمة في طالب لو !منه أكرب أو عليه المقسوم يساوي يكون ينفع ما عمره الباقي
+.)أساسية Compare خطوة كده عشان( يزوده والزم القسمة في صغري رقم اختار
+⭐ Trailing zeros in the dividend (3,650 ÷ 5 = 730, NOT 73)
+الصفر نزنل الزم !اآلحاد خانة في 0 بيتبقى ،3 = 5 ÷ 15 تبقى 5 الـ ونزنل ،1 والباقي 7 = 5 ÷ 36 نقسم ما بعد :5 ÷ 1,500 أو 5 ÷ 3,650 زي مسائل في
+.)73 مش 730( الناتج في ونكتبه 0 = 5 ÷ 0 ونقسم
+⭐ Multi-step word problems: Combine all groups BEFORE dividing (+1 for remainder if needed)
+9 ÷ 172 يقسم ممكن الطالب إن الخدعة ."tourists and 8 tour guides... each microbus holds 9 people 172" :)10 س 280 ص( األتوبيسات مسألة في
+1 نز ّد الزم ،الصناديق أو األتوبيسات مع باقي طلع تانية مسائل في لو وكمان .)20 = 9 ÷ 180 وبعدين ،180 = 8 + 172( !األول مرشدين 8 الـ يجمع وينىس
+.بره يفضل حد مفيش عشان القسمة خارج عىل
+⭐ Reverse Remainder Problem (Finding the hidden Dividend)
+= 11 × 5( نفسه 55 هو 55 بعد 5 للـ مضاعف أول إن يعرف الزم الطالب ."4 والباقي 5 عىل اتقسم 60 و 55 بني عدد" :)13 س 281 ص( التحدي مسألة في
+.)Dividend = Divisor × Quotient + Remainder :القاعدة( .59 = 4 + 55 هو العدد يبقى 4 الباقي نزود ولما ،)55
+⭐ Reading a Partial Quotients Diagram (MCQ trap)
+:الرسمة يقرأ يعرف الطالب الزم .Quotient الـ أو Dividend الـ عن ويسأل جاهزة Partial Quotients رسمة بيجيب ،)1 س 282 ص( الختيارات مسألة في
+Quotient الـ هو اليمني عىل اليل األرقام مجموع ،Divisor (6) الـ هو الشمال عىل بره اليل ،Dividend (823) الـ هو جوه فوق اليل الكبري الرقم
+.Remainder (1) الـ هو خالص تحت رقم وآخر ،(100+30+7=137)
+✏️ Note: Always divide from the left, keep the remainder smaller than the divisor, and never forget the zero placeholder in the quotient when a
+brought-down digit is too small!
+في الخانة لحفظ الصفر وضع ًأبد َتن وال ،عليه المقسوم من أصغر ًدائم يكون أن يجب والباقي ،)مكانية قيمة أكرب( اليسار من ًدائم تبدأ القسمة 💡
+!عليه المقسوم من أصغر رقم نزول عند الناتج

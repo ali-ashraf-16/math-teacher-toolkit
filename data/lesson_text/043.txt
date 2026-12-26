@@ -1,0 +1,209 @@
+Prepared by Mr. Ali Ashraf • Page 47
+CHAPTER 5 · UNITS OF LENGTH
+Lessons 2 & 3
+Book pp. 119–129
+Units of Length (Parts 2 & 3): Millimeter (mm), Meter
+(m) & Conversions
+Chapter 5, Lessons 2 & 3 — ) ة نوالمق ار توالت حوي لا والسن ت ي متر الملي متر( الطول توحدا
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+بني ًعملي ونف ّق ، 1 cm = 10 mm الذهبية القاعدة لنث ّت متساوية أجزاء 10 لـ ّمه
+ونق السبورة عىل 1 cm نرسم :بالمفهوم البرصي التمهيد .١.1
+.)very short / thickness( mm و )short( cm
+1 من األقل الطول حالة نعالج ثم ،) mm الـ رشط ثم ًأو الكاملة cm الـ( 0 الصفر نقطة من ثابتتني خطوتني عىل ند ّبهم :بدقة المسطرة قراءة .٢.2
+.)فقط mm بالـ ُكتب( cm
+/والجمع لعرشات السنتيمرتات بتحويل cm, mm ↔ mm للمر ّب ننتقل ثم ،)صفر حذف أو إضافة( cm ↔ mm بـ نبدأ :والمر ّبة البسيطة التحويالت .٣.3
+.التقسيم
+.والمعكوسة المتشابهة األرقام فخاخ مع "الوحدة توحيد قبل المقارنة ممنوع" قاعدة عىل ند ّبهم :الوحدات وتوحيد المقارنة .٤.4
+. cm الوحدة بكتابة اللفظية الطرح ومسألة A.M./P.M. و ) 6:30 إىل 6:00 ( الزمنية المدة عىل رسيع تمرين :)p.129( الرتاكمية المراجعة ربط .٥.5
+Rule & Core Focus
+1 cm = 10 mm. Use cm for short objects and mm for very short objects (or thickness). To convert cm → mm, add a 0 to the
+right; to convert mm → cm, remove a 0 from the right. Always convert to the same unit before comparing.
+صفر نشيل وللعكس ،اليمني عىل صفر نز ّد mm إىل cm من للتحويل .) 1 cm = 10 mm ( مليمرت 10 = الواحد السنتيمرت :مسرت يا إيه عىل نركز 🎯
+.األول الوحدة نو ّد الزم المقارنة وعند ،فقط mm بالـ نكتبه 1 cm من أصغر الطول لو .اليمني من
+📐 Measuring Length & Broken-Ruler Trickالمكسورة المسطرة وتريكة بالمسطرة الطول قياس
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+Pencil starts at 0 → Length = 7 cm
+!Broken Ruler Trap ⚠️
+From 2 to 9 → 9 − 2 = 7 cm
+!m = 100 cm | 1 cm = 10 mm | Always align at 0 (or Subtract End − Start) 1
+Key Words & Classroom Terms
+Millimeter (mm) — )الدرس في طول قياس وحدة أصغر( مليمرت
+القلم نس زي )very short( ًجد الصغرية لألشياء ده للطلبة ونقول ، mm اختصاره
+.الحرشة أو
+Centimeter (cm) — )مليمرت 10 يساوي( سنتيمرت
+.والكراسة القلم زي )short( القصرية لألشياء ، cm اختصاره
+Thickness — )اليشء ُخن( ُمك
+)موبايل ،عملة ،كراسة ،كتاب( thickness أي !المتحانات في ًجد مفتاحية كلمة
+. mm بالـ بيكون ًغالب
+Pencil tip — القلم طرف / القلم نس
+بالـ بيكون اليل length of a pencil عكس ،)mm 2 ًمث( ًجد صغري مقاسه
+. cm
+Zero point (0) — المسطرة عىل الصفر نقطة
+.السابقة النقطة وال المسطرة حرف مش للقياس؛ الصح البداية
+Respectively — الرتتيب عىل
+قياس كل يكتب الطالب عشان )A, B, and C respectively( النقاط سؤال في بتيجي
+.الصح بالرتتيب
+
+Prepared by Mr. Ali Ashraf • Page 48
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at 1 centimeter on the ruler. When we divide 1 cm into 10
+equal tiny parts, each tiny part is 1 millimeter (1 mm). So, 1 cm = 10
+mm!
+صغرية رشط 10 ّمه
+وق السبورة عىل كبري واحد سنتيمرت برسم ابدأ 🎯
+.mm 10 جواه cm 1 الـ إن بعينهم يشوفوا عشان
+🗣️ We use cm for short objects, like the length of a pencil (14 cm). We
+use mm for very short objects, like a pencil tip (2 mm) or the
+thickness of a notebook (5 mm).
+طول بني الفرق عىل ًفور ور ّز ،very short و short بني الفرق ّح
+و 🎯
+.ُمكه
+و اليشء
+🗣️ To read the ruler: always start from 0. First, count the whole
+centimeters. Then, count the small millimeter ticks. Write it like this: 6
+cm, 8 mm.
+الرشط وبعدين ،األول الكبري الرقم :المسطرة قراءة خطوتني ع ّمهم 🎯
+.الصغرية
+🗣️ What if the object is shorter than 1 cm—before we even reach the
+number 1? Then we write its length in mm ONLY, like 8 mm!
+يكتشفوا عشان تحله ما قبل عايل بصوت ده Think سؤال اسألهم 🎯
+.بنفسهم القاعدة
+🗣️ To change cm to mm, add 0 to the right: 3 cm = 30 mm. So 2 cm, 4
+mm = 20 mm + 4 mm = 24 mm. To go backwards, split Tens and Ones:
+48 mm = 40 mm + 8 mm = 4 cm, 8 mm!
+،Remove 0 و Add 0 :بلو ني السبورة يمني عىل التحويل قاعدة اكتب 🎯
+.مركب رقم عىل وط ّقها
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Place-Value / Add-Zero Method (cm, mm → mm)
+)cm للـ صفر إضافة( بالجمع التحويل :األوىل الطريقة
+.مختلفة بوحدات طولني مقارنة عند أو ،فقط )mm( إىل )mm و cm( من التحويل عند نستخدمها؟ إمىت
+1. Multiply cm by 10 (put a 0 to the right). 2. Add the extra mm to
+the tens value. Example: 3 cm, 5 mm → 30 mm + 5 mm = 35 mm.
+عليه نجمع وبعدين ،يمينه عىل صفر بإضافة لمليمرتات األول السنتيمرت ّبنف
+.الطلبة فيها ومبتغلطش ًجد سهلة .الباقية المليمرتات
+⚡ Tens-and-Ones Split Method (mm → cm, mm)
+)mm → cm, mm( واآلحاد العرشات تقسيم :الثانية الطريقة
+.)cm, mm( إىل )mm( من التحويل عند نستخدمها؟ إمىت
+1. Split the number into Tens + Ones. 2. Remove the 0 from the
+Tens to get cm. 3. Keep the Ones as mm. Example: 48 mm → 40
+mm + 8 mm → 4 cm, 8 mm.
+وخانة ،)الصفر غري من( cm للـ برتوح العرشات خانة وآحاد؛ لعرشات الرقم بنقسم
+.Grade 2 لـ ذهنية طريقة أرسع دي .mm للـ برتوح اآلحاد
+⚡ Two-Step Ruler Counting (Whole cm + Tick Marks)
+)الصغرية الرشط ثم السنتيمرتات( المسطرة عىل ّالع :الثالثة الطريقة
+.المتحان في مرسومة مسطرة قراءة أو بالمسطرة خط أو رسمة طول قياس عند نستخدمها؟ إمىت
+1. Align the object's start with the 0 mark. 2. Read the last whole
+cm number before the end. 3. Count the small mm ticks after that
+number. Example: past 6 cm by 8 small ticks → 6 cm, 8 mm.
+،cm الـ عند ويكتبه ،الجسم له وصل كبري رقم آخر عند بعينه يقف الطالب نع ّم
+.mm الـ عند ويكتبها ده الرقم بعد الصغرية الرشط ّيع وبعدين
+⚡ Same-Unit Conversion for Comparison
+)Longer / Shorter( المقارنة قبل الوحدة توحيد :الرابعة الطريقة
+.)= ,> ,<( أو Circle the longer / shorter أسئلة في نستخدمها؟ إمىت
+1. Convert both lengths to mm (or both to cm, mm). 2. Compare
+the numbers normally. Example: 4 cm vs 3 cm, 7 mm → 40 mm vs
+37 mm → 40 mm is longer.
+)cm, mm الت ني أو( mm الت ني نخيل الزم !مبارشة mm بـ cm نقارن ممنوع
+.عادي األرقام نقارن وبعدين
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 49
+)ُمك
+ال مقابل الطول( المناسبة الوحدة اختيار .١ 💡
+Ex 1
+Write the suitable unit (cm or mm): (a) The width of a
+notebook: 25 ___ (b) The thickness of a notebook: 8
+___
+1. Width of a notebook is a short length (25 is big for notebook
+thickness) → cm. 2. Thickness of a notebook is very thin → mm.
+Answer: (a) cm, (b) mm
+وبعدين ،) cm ( عرضها عىل بإيده يشاور :كراسته يمسك الطالب لخ يّ ⚠️
+.لألبد الفرق بتثبت دي الحركة .) mm ( بصوابعه حافتها يقرص
+)mm و cm( بالمسطرة القياس .٢ 💡
+Ex 2
+A pencil starts at 0 on the ruler and ends 8 small ticks
+after 6. What is its length?
+1. Whole centimeters = 6 cm. 2. Extra small ticks = 8 mm. 3. Write
+together: 6 cm, 8 mm.
+Answer: 6 cm, 8 mm
+0 الـ عىل صباعه يحط وخ ّيه ًفور و ّفه ،0 بدل 1 عند من ّع الطالب لو ⚠️
+.ّالع يبدأ ما قبل
+cm 1 من أقل حالة + الصفر من نقاط قياس .٣ 💡
+Ex 3
+From the zero point on a ruler: A is at 8 small ticks, B is
+at 6 cm + 6 ticks, C is at 9 cm + 8 ticks. Find each
+length.
+1. Point A is before 1 cm → write in mm only: 8 mm. 2. Point B from 0
+→ 6 cm, 6 mm. 3. Point C from 0 → 9 cm, 8 mm.
+Answer: A = 8 mm, B = 6 cm, 6 mm, C = 9 cm, 8 mm
+A وإن ،قبلها اليل النقطة من مش 0 من بتتقاس نقطة كل إن أ ّد ⚠️
+.بس 8 mm فبتتكتب 1 cm من أقل
+التجاهني في المر ّبة التحويالت .٤ 💡
+Ex 4
+Complete: (a) 2 cm, 4 mm = ___ mm (b) 48 mm =
+___ cm, ___ mm
+(a) 2 cm = 20 mm; 20 mm + 4 mm = 24 mm. (b) 48 mm = 40 mm + 8
+mm = 4 cm, 8 mm.
+Answer: (a) 24 mm, (b) 4 cm, 8 mm
+للـ تروح 4 الـ إذن !4 الـ ؟Tens الـ خانة في مني :اسألهم ًدايم (b) في ⚠️
+. mm للـ تروح 8 والـ ، cm
+المتشابهة األرقام فخ( الوحدات بتوحيد المقارنة .٥ 💡
+)والمعكوسة
+Ex
+5
+(a) Which is longer: 10 cm or 10 mm? (b) Which is
+shorter: 5 cm, 4 mm or 45 mm?
+(a) 10 cm = 100 mm. Since 100 mm > 10 mm, 10 cm is longer. (b) 5
+cm, 4 mm = 54 mm. Since 45 mm < 54 mm, 45 mm is shorter.
+Answer: (a) 10 cm is longer, (b) 45 mm is shorter
+،اإلجابة تح ّط ما قبل خفيف بقلم mm بالـ قيمته طول كل فوق اكتب ⚠️
+. 45 و 54 عكس أو 10 برقم يتخدع طالب مفيش عشان
+الطرح ومسألة ،.A.M./P.M ،الوقت( الرتاكمية المراجعة .٦ 💡
+)اللفظية
+Ex
+6
+(1) Duration from 6:00 to 6:30 = ___ (2) Waking up to
+go to school: A.M. or P.M.? (3) A string is 90 cm long.
+Doaa used 82 cm. Find the remaining length.
+(1) From 6:00 to 6:30 is 30 minutes. (2) Waking up for school is in the
+morning → A.M. (3) Remaining = 90 - 82 = 8 cm.
+Answer: (1) 30 minutes, (2) A.M., (3) 90 - 82 = 8 cm
+جنب cm يكتبوا والزم ،) - ( طرح معناها remaining كلمة عىل ن ّه ⚠️
+.النهائية اإلجابة في 8 الـ
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Length/Width vs. Thickness/Tip (Same object, different unit!)
+thickness =( الكراسة ُمك لكن ،)width/length = 25 cm( الكراسة طول :السؤال حسب mm أو cm بـ يتقاس ممكن اليشء نفس !الدرس في فخ أشهر
+!اليشء قبل اليل الكلمة يقرأوا الطالب ن ّه .)pencil tip = 2 mm( القلم نس لكن ،)cm 14( القلم طول .)mm 8 أو 5 mm
+⭐ Shorter than 1 cm → Write in mm ONLY (not 0 cm, 8 mm)
+.)p.121( الكتاب في رصيح Think سؤال ده . 0 cm, 8 mm ومبنكتبش ) 8 mm ( بس mm بالـ نكتبه ،)mm 8 زي( cm 1 من أقل الجسم طول لو
+⭐ Same-Number & Reversed-Digits Comparison Trap (10 cm vs 10 mm / 5 cm, 4 mm vs 45 mm)
+10 إذن 10 cm = 100 mm :نحول الزم !)10( الرقم نفس عشان متساويني ويفتكرهم ّع
+بيت الطالب "?Which is longer: 10 cm or 10 mm" سؤال في
+. 45 mm قصاد ) 54 mm =( 5 cm, 4 mm زي األرقام عكس فخ وكمان .بكتري أطول cm
+⭐ Digit-Order Trap in MCQ: 3 cm, 5 mm = 35 mm (NOT 53 mm!)
+هي mm والـ )الشمال عىل( العرشات هي cm الـ إن نأكد الزم ! 35 جنب 53 اختيار بيح ّلك 3 cm, 5 mm = ___ mm ،)p.128( متعدد من الختيار في
+. 30 + 5 = 35 :)اليمني عىل( اآلحاد
+⭐ Always Start from 0 (for Ruler & for Points A, B, C)
+استخدام عند وكمان !قبلها اليل النقطة من مش ،)"from the zero point"( 0 الصفر من يبدأ قياس كل ،المسطرة عىل )A, B, C( النقاط سؤال في
+.البالستيك المسطرة حرف من مش 0 الـ رشطة من نبدأ ،حقيقية مسطرة
+⭐ Cumulative Traps (p.129): Elapsed Time, A.M./P.M., and Unit in Word Problem
+و )للمدرسة الستيقاظ( A.M. تميزي )2( ، 30 minutes = 6:30 إىل 6:00 من المدة )1( :مهمة امتحان نقط 3 فيها 129 صفحة في الرتاكمية المراجعة
+.)!وحدة غري من بس 8 مش( 90 - 82 = 8 cm :بالوحدة الطرح مسألة )3( ،)للمزنل والعودة الغداء( P.M.
+
+Prepared by Mr. Ali Ashraf • Page 50
+✏️ Note: 1 cm = 10 mm: Never compare different units without converting first, always start from 0 on the ruler, and write mm only when the
+length is shorter than 1 cm.
+قبل الكلمة قراءة عىل ر ّز !توحيدهم قبل مختلفة بوحدات رقمني مقارنة هو الوحيد والممنوع — 1 cm = 10 mm :كله الدرس في قاعدة أهم 💡
+.cm 1 من أصغر الطول لو فقط mm بالـ ِواكت ،)length vs thickness( اليشء

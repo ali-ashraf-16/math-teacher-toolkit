@@ -1,0 +1,105 @@
+{
+ "lesson_title_en": "What Is the Difference?",
+ "visuals": [
+  {
+   "ex": "Hook Example",
+   "problem_en": "There are 9 red balloons and 5 blue balloons. What is the difference?",
+   "answer_en": "4 balloons",
+   "caption_ar": "مقارنة المجموعتين بالرسم بيوضح إن الفرق والزيادة هو 4 بالونات.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Red",
+       "value": 9
+      },
+      {
+       "label": "Blue",
+       "value": 5
+      }
+     ],
+     "unit": "balloons",
+     "difference_label": "Difference: 4"
+    }
+   }
+  },
+  {
+   "ex": "Bar Model",
+   "problem_en": "Find the missing part x where the total is 850 and the known part is 520.",
+   "answer_en": "x = 330",
+   "caption_ar": "لما يكون الجزء ناقص بنطرح الجزء التاني من الكل عشان نلاقيه.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Known",
+       "value": 520
+      },
+      {
+       "label": "x",
+       "value": null
+      }
+     ],
+     "total": 850,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "There are 6 red flowers and 4 white flowers. What is the difference?",
+   "answer_en": "2 flowers",
+   "caption_ar": "العد التصاعدي من الصغير للكبير على خط الأعداد بيجيب الفرق بسرعة.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 8,
+     "step": 1,
+     "jumps": [
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "marks": [
+      4,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Identify and circle the 4th cat from the right.",
+   "answer_en": "The 4th cat from the right",
+   "caption_ar": "لازم نحدد اتجاه اليمين الأول ونعد منه عشان نحدد الترتيب صح.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "Cat",
+      "Cat",
+      "Cat",
+      "Cat",
+      "Cat"
+     ],
+     "highlight": 4,
+     "direction": "right"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 8 red apples and 5 green apples. Choose the correct subtraction sentence to find the difference: (8 - 3 = 5 or 8 - 5 = 3)",
+  "answer_en": "8 - 5 = 3"
+ },
+ "teacher_tip_ar": "خليهم يكرروا دايماً: مين البطل؟ الكبير! عشان يفتكروا يكتبوا الرقم الكبير الأول في جملة الطرح.",
+ "misconception_ar": "الطلبة بيختاروا جملة الطرح اللي فيها الناتج متبدل. فكرهم يختاروا الجملة اللي بتبدأ بالرقمين اللي في القصة."
+}

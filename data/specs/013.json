@@ -1,0 +1,104 @@
+{
+ "lesson_title_en": "Addition with Zero (Additive Identity)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "3 birds are on a tree, and 0 more birds come. Write the addition sentence.",
+   "answer_en": "3 + 0 = 3 birds",
+   "caption_ar": "شجرة عليها ٣ عصافير ومفيش عصافير جديدة جت، المجموع يفضل ٣.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 3,
+       "label": "On Tree"
+      },
+      {
+       "count": 0,
+       "label": "New"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "There are no birds on the tree. 6 birds come. How many birds are on the tree now?",
+   "answer_en": "0 + 6 = 6 birds",
+   "caption_ar": "بدأنا من صفر ونطينا ٦ خطوات، وصلنا للعدد ٦ علطول.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 10,
+     "step": 1,
+     "jumps": [
+      [
+       0,
+       6
+      ]
+     ],
+     "marks": [
+      0,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Karim has 6 apples and 3 oranges. How many fruits does Karim have in total?",
+   "answer_en": "6 + 3 = 9 fruits",
+   "caption_ar": "بنجمع التفاح والبرتقال سوا عشان نطلع العدد الكلي للفاكهة.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 6,
+       "label": "Apples"
+      },
+      {
+       "count": 3,
+       "label": "Oranges"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Find the missing number: 2 + [ ] = 2.",
+   "answer_en": "0",
+   "caption_ar": "المجموع مَزادش وفضل ٢، يبقى الجزء المجهول هو صفر.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Start",
+       "value": 2
+      },
+      {
+       "label": "Added",
+       "value": null
+      }
+     ],
+     "total": 2,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Sarah has 5 candies, and Mona has no candies. How many candies do they have in total?",
+  "answer_en": "5 + 0 = 5 candies"
+ },
+ "teacher_tip_ar": "شبه الصفر بالمراية؛ الرقم لما يبص فيها بينزل زي ما هو، وخليهم يقفلوا إيديهم عشان يفتكروا الصفر.",
+ "misconception_ar": "الطلاب بيتلخبطوا لما يشوفوا كلمة no ويفتكروها ملهاش قيمة، عودهم يترجموها لـ 0 ويكتبوها فوق الكلمة."
+}

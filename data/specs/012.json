@@ -1,0 +1,102 @@
+{
+ "lesson_title_en": "Addition (Part 2): Counting On & Strategies",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "There are 5 chicks. 4 more chicks come. How many chicks are there in all now?",
+   "answer_en": "5 + 4 = 9 chicks",
+   "caption_ar": "بنعد لقدام بعد الـ 5: نقول 6، 7، 8، 9 عشان نجمع الكتاكيت.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 5,
+       "label": "Chicks"
+      },
+      {
+       "count": 4,
+       "label": "More"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "There are 2 big balls and 8 small balls. How many balls are there in total?",
+   "answer_en": "2 + 8 = 10 balls",
+   "caption_ar": "ابدأ بالـ 8 (الكبير) في مخك ونط خطوتين لقدام على خط الأعداد.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 5,
+     "end": 12,
+     "step": 1,
+     "jumps": [
+      [
+       8,
+       9
+      ],
+      [
+       9,
+       10
+      ]
+     ],
+     "marks": [
+      8,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "There are 4 apples on the tree and 4 apples in the basket. How many apples in total?",
+   "answer_en": "4 + 4 = 8 apples",
+   "caption_ar": "استخدم استراتيجية المضاعفة (4 و 4) عشان تحسب بسرعة من غير ما تعد.",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      4
+     ],
+     "added": [
+      4
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "There are 4 bottles of water and 6 bottles of juice. How many bottles in total?",
+   "answer_en": "4 + 6 = 10 bottles",
+   "caption_ar": "النموذج الشريطي بيوضح إن التمييز هو الزجاجات كلها مش المياه ولا العصير.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Water",
+       "value": 4
+      },
+      {
+       "label": "Juice",
+       "value": 6
+      }
+     ],
+     "total": null,
+     "total_label": "Bottles"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 3 blue hats and 7 red hats. How many hats are there in total?",
+  "answer_en": "3 + 7 = 10 hats"
+ },
+ "teacher_tip_ar": "علم أولادك يرسموا دايرة حول الرقم الكبير الأول عشان يبدأوا منه العد التصاعدي بسهولة ومن غير لخبطة.",
+ "misconception_ar": "الطفل ممكن يبدأ يعد من الرقم نفسه (يقول 5، 6، 7 بدل 6، 7، 8). خليه يخبط على راسه ويقول الرقم الكبير جواه الأول."
+}

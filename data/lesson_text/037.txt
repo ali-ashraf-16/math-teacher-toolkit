@@ -1,0 +1,296 @@
+Prepared by Mr. Ali Ashraf • Page 22
+CHAPTER 3 · VERTICAL SUBTRACTION
+Lessons 1 & 2
+Book pp. 60–69
+Vertical Subtraction (Parts 1 & 2): Without Regrouping
+و٢ ١ الدرسان : ثالث ال الف صل — )م ين
+ق
+ر من م
+ق
+ر وطرح ،م ين
+ق
+ر من عدد ين طرح( ج ميع
+لت
+ا ةإعاد بدون يالرأس الطرح
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+بس الكبري الرقم بنمثل إننا بعينه يشوف الطالب عشان اآلحاد ومكعبات العرشات أعمدة باستخدام 32 - 56 بمثال ابدأ :)بالنماذج Part 1( البرصية التهيئة .١.1
+.العرشات وبعدين األول باآلحاد ونبدأ ،الصغري منه ونشطب
+في صفر :الحرجتني الحالتني عىل ًفور ور ّز ،)Tens | Ones( جدول في فقط باألرقام للحل انقلهم :)Zero Rules( الصفر وقاعدة المجرد الرأيس الطرح .٢.2
+.)7 = 61 - 68 زي( ميتكتبش العرشات في وصفر ،)50 = 37 - 87 زي( يتكتب اآلحاد
+الـ تحت مش 6 الـ تحت اآلحاد بيت في يقف الزم )4 - 36 في 4 زي( واحدة خانة أبو الرقم إن ارشح :)Part 2( خانتني من رقم من واحدة خانة من رقم طرح .٣.3
+.)5 - 55 و 5 - 96 زي( بنفسهم لرأيس أفقي من التحويل عىل تدريبهم مع ،3
+الرياضية الجملة ويكتبوا ،)how many more, difference, left, flew away, got off( الطرح كلمات يصطادوا د ّبهم :)Word Problems( الكالمية المسائل .٤.4
+.اإلجابة في التميزي ويكتبوا ،الرأيس الطرح مسودة في ويح ّوا ،األول الكبري بالرقم
+)= و > و <( المقارنة وأسئلة )اآلحاد خانة محاذاة تعديل( "الخطأ اكتشف" بأسئلة اختم :)Quiz & Sheet 6( والمقارنة األخطاء واكتشاف التحدي .٥.5
+.الرتاكمية المراجعة في المخفية الجمع لمسائل وتنبيههم
+Rule & Core Focus
+To subtract vertically without regrouping: 1. Line up the place values: write Ones under Ones and Tens under Tens (a 1-digit
+number MUST go in the Ones place). 2. Always subtract the Ones first, then subtract the Tens. 3. Zero Rule: If the Ones
+difference is 0, write "0" in the Ones place. If the Tens difference is 0, leave the Tens place blank (do not write 0).
+والعرشات اآلحاد تحت اآلحاد( "الصح المكاني الرتتيب" عىل الرتكزي كل :تانية سنة في للطرح األساس حجر هو ده الدرس :مسرت يا إيه عىل نركز 🎯
+الصفر قاعدة ونفهم ،)العرشات( الشمال ثم )اآلحاد( اليمني من ًدايم نبدأ وإننا ،)4 - 36 زي واحدة خانة من رقم نطرح لما ًخصوص ،العرشات تحت
+!ميتكتبش الشمال عىل العرشات صفر ،يتكتب اآلحاد صفر :أوي كويس
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Vertical subtraction — )بعض تحت( الرأيس الطرح
+اليل horizontal عكس ،)وتحت فوق( عمودي واقف معناها vertical إن وضح
+.بالعرض
+Place value — )الرقم مكان( المكانية القيمة
+.بيته في يقف الزم رقم وكل ،Tens للـ التاني والعمود Ones للـ يمني األول العمود
+Ones / Tens — العرشات خانة / اآلحاد خانة
+.مسألة كل بداية في "!Ones first, then Tens" :يرددوا خ ّيهم
+Greater number — )منه المطروح( األكرب الرقم
+.the greater number بـ بنبدأ ًدايم :الكالمية والمسائل النماذج في ًجد مهم
+Difference — )الطرح ناتج( الفرق
+.طرح العملية إن ًفور يعرفوا "?What is the difference" يسمعوا ما أول
+How many more / How much more — )بالطرح للمقارنة( يزيد بكم
+"...How many more... than" !جمع معناها مش هنا more كلمة :مشهورة خدعة
+.طرح يعين فرق معناها
+Left / Remain — )الباقي( المتبقي
+.got off أو flew away ومعاها ،الكالمية المسائل في الطرح عىل دالة كلمات
+Mathematical sentence — الرياضية الجملة
+)19 = 20 - 39 :ًمث( كاملة األفقية الجملة كتابة المطلوب ،الكالمية المسائل في
+.بالتميزي اإلجابة كتابة قبل
+
+Prepared by Mr. Ali Ashraf • Page 23
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are learning Vertical Subtraction! Instead of writing
+numbers side by side, we stack them in their place value houses: Ones
+under Ones, and Tens under Tens.
+عىل الرأيس والطرح بالعرض الطرح بني للفرق انتباههم بجذب ابدأ 🎯
+.Ones و Tens جدول وارسم ،السبورة
+🗣️ Rule number one: Always start from the Ones place, NEVER the
+Tens! Repeat after me: Ones first, then Tens!
+كله الفصل وخيل ،حساب أي تبدأ ما قبل الذهبية القاعدة عىل أكد 🎯
+.عايل بصوت وراك يرددها
+🗣️ When we use a model, we ONLY draw the greater number, 56—that
+is 5 Tens and 6 Ones. Then we cross out 2 Ones first, leaving 4 Ones,
+and cross out 3 Tens, leaving 2 Tens. So 56 minus 32 equals 24!
+إننا ركز ،)والمكعبات العيص( بالنماذج 32 - 56 زي مسألة بترشح وأنت 🎯
+.الصغري وبنشطب بس الكبري برنسم
+🗣️ Watch out for Mr. Zero! Look at 87 minus 37: 7 minus 7 is 0 in the
+Ones place, so we MUST write 0—the answer is 50. Now look at 68 minus
+61: 6 minus 6 is 0 in the Tens place. Do we write 07? No! We leave the
+Tens place blank, so the answer is just 7.
+السبورة عىل بعض قصاد بمثالني الصفر قاعدة وارشح وقف هنا 🎯
+.ًأبد ميتلخبطوش عشان
+🗣️ Careful! Where does the 1-digit number 4 go in 36 minus 4? Does it
+go under the 3 Tens? NO! 4 is 4 Ones, so it MUST sit in the Ones column
+under the 6. 6 minus 4 is 2, and 3 Tens stays 3. The answer is 32!
+غلط 4 الـ حط ،)4 - 36 زي واحدة خانة من رقم طرح( التاني الجزء في 🎯
+!بنفسهم يصلحوها وخليهم ينفع؟ :واسألهم األول 3 الـ تحت
+🗣️ In word problems, when you see 'how many more', 'what is the
+difference', or 'how many left', we subtract! Always put the greater
+number first in your mathematical sentence, and don't forget to write
+the unit in your answer!
+،الطرح بإشارة المفتاحية الكلمات اربط ،الكالمية المسائل في 🎯
+.بالتميزي وفكرهم
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Method (Place Value Alignment)
+)واألهم األشهر( القياسية الرأسية الطريقة
+.الكالمية ومسائل الرأيس الطرح مسائل كل في بيطلبوها و المتحان المنهج اليل األساسية الطريقة دي نستخدمها؟ إمىت
+1. Write the greater number on top and the smaller number below
+it. 2. Line up Ones under Ones and Tens under Tens (put any 1-digit
+number in the Ones column!). 3. Subtract the Ones column first and
+write the answer below the line in the Ones place. 4. Subtract the
+Tens column next and write the answer in the Tens place (if Tens =
+0, leave it blank!).
+اآلحاد تحت اآلحاد حاجة وأهم ،تحته الصغري والرقم فوق الكبري الرقم بنكتب
+.العرشات خانة وبعدين ،األول اآلحاد خانة نطرح نبدأ .العرشات تحت والعرشات
+صفر طلعت العرشات لو لكن ،)50 زي( عادي نكتبه صفر طلعت اآلحاد لو
+.)07 مش 7 نكتب( منكتبوش
+⚡ Place Value Model (Tens Rods & Ones Cubes)
+)والمكعبات العيص( المكانية القيمة ومربعات النماذج طريقة
+.الكتاب في النماذج أسئلة في أو ،الطرح وميتخيلش يغلط الطالب لما أو السبورة عىل البرصي التمهيد في نستخدمها؟ إمىت
+1. Draw/represent ONLY the greater (top) number using Tens rods
+and Ones cubes. 2. Cross out the Ones cubes of the smaller number
+first. 3. Cross out the Tens rods of the smaller number next. 4.
+Count the remaining Ones and Tens to read the final difference.
+بعدين .)لآلحاد صغرية ومكعبات للعرشات أعمدة( بس الكبري الرقم برنسم
+أعمدة وبعدين ،األول اآلحاد مكعبات نشطب :الصغري الرقم منه نشطب
+الحصة بداية في ًجد مفيدة !الناتج هو شطب غري من فاضل اليل .العرشات
+.ًفعلي طرح إيه يعين يفهم الطالب عشان
+⚡ Mental Place-Value Decompositionواآلحاد العرشات بتفكيك الذهين الطرح
+.برسعة ناتجه من يتأكد الطالب عشان )= أو > أو <( الرسيعة والمقارنة )Quiz( الختيارات أسئلة في نستخدمها؟ إمىت
+1. Subtract the Tens from the Tens mentally (e.g., 50 - 30 = 20). 2.
+Subtract the Ones from the Ones mentally (e.g., 6 - 2 = 4). 3.
+Combine the two results: 20 + 4 = 24.
+واآلحاد لوحدها العرشات يفصل :برسعة دماغه في يطرح يقدر الشاطر الطالب
+ات ني ناقص وستة ،عرشين يدي تالتني ناقص خمسني :32 - 56 ًمث .لوحدها
+ألسئلة أو الرسيع للتحقق ممتازة طريقة .24 الناتج يبقى ،أربعة يدي
+.الختيارات
+⚡ Fact Family / Inverse Addition Check
+)العكيس الجمع( الحقائق بعائلة التحقق
+.بنفسه غلطته يكتشف الطالب عشان كالمية مسألة أو طرح مسألة أي بعد مراجعة كمهارة نستخدمها؟ إمىت
+1. After finding the difference (e.g., 45 - 23 = 22), add your answer
+to the smaller number. 2. Check: 22 + 23 = 45. 3. If you get the top
+(greater) number back, your subtraction is 100% correct!
+اليل الناتج يجمع :المتحان في المية في مية صح حله إن يتأكد الطالب عشان
+حله يبقى فوق اليل الكبري الرقم له طلع لو .تحت اليل الصغري الرقم مع طلع
+.)!تمام ،48 = 8 + 40 نجمع :40 = 8 - 48 في ًمث( !صح
+
+Prepared by Mr. Ali Ashraf • Page 24
+⚡ Number Line (Counting Back by Tens & Ones)
+)واآلحاد بالعرشات للخلف العد( األعداد خط
+.)20 - 94 زي( كاملة عرشات نطرح أو )واحدة خانة من( صغري رقم نطرح لما نستخدمها؟ إمىت
+1. Start at the greater number on the right side of the number line.
+2. Jump back by Tens (e.g., -10, -10, -10 for 30). 3. Jump back by
+Ones (e.g., -1, -1 for 2). 4. The landing number is the difference.
+وبعدين بالعرشات كبرية نطات لورا وننط ،اليمني عىل الكبري الرقم عند بنقف
+خانة من رقم لطرح ًجد مناسبة .للناتج نوصل ما لحد باآلحاد صغرية نطات
+.)32 ،33 ،34 ،35 :لورا خطوات 4 نرجع( 4 - 36 زي واحدة
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+الفكرة( والنماذج الرأسية بالطريقة رقمني من عددين طرح .1 💡
+)األساسية
+Ex
+1
+Subtract using the vertical method: 56 - 32
+1. Line up 56 on top and 32 below (6 and 2 in Ones; 5 and 3 in Tens). 2.
+Subtract Ones: 6 - 2 = 4. 3. Subtract Tens: 5 - 3 = 2.
+Answer: 24
+عرشات 3 ثم آحاد 2 واشطب ،آحاد مكعبات 6و عرشات عيص 5 ارسم ⚠️
+.باألرقام الرسم يربطوا عشان
+)!يتكتب الزم( اآلحاد خانة في صفر .2 💡
+Ex 2
+Subtract: 87 - 37
+1. Line up 87 above 37. 2. Subtract Ones: 7 - 7 = 0 (MUST write 0 in
+Ones place). 3. Subtract Tens: 8 - 3 = 5.
+Answer: 50
+يطلع معقول 37 ناقص 87 هل ،5 هيبقى الناتج الصفر نسينا لو :اسألهم ⚠️
+!الخانة بيحفظ اآلحاد صفر إن يقتنعوا عشان ؟5
+)!يتكتب ممنوع( العرشات خانة في صفر .3 💡
+Ex 3
+Subtract: 68 - 61
+1. Line up 68 above 61. 2. Subtract Ones: 8 - 1 = 7. 3. Subtract Tens: 6
+- 6 = 0 (do NOT write anything in the Tens place).
+Answer: 7
+خانة في ومبنكتبوش قيمة ملوش الشمال عىل الصفر ،غلط 07 إن ن ّه ⚠️
+.العرشات
+)Part 2( خانتني من رقم من واحدة خانة من رقم طرح .4 💡
+Ex 4
+Subtract using vertical method: 36 - 4
+1. Write 36 on top. Place 4 in the Ones column under 6 (leave Tens
+under 3 empty). 2. Subtract Ones: 6 - 4 = 2. 3. Bring down Tens: 3 - 0
+= 3.
+Answer: 32
+ألن هي ما زي بتزنل إنها يفهموا عشان لتحت 3 الـ من صغري سهم ارسم ⚠️
+.منها تتطرح عرشات مفيش
+صفر آحاده والناتج واحدة خانة من رقم طرح .5 💡
+Ex 5
+Subtract: 55 - 5
+1. Align 5 in the Ones place under the Ones digit 5. 2. Subtract Ones: 5
+- 5 = 0 (write 0). 3. Bring down Tens: 5.
+Answer: 50
+صفر كتابة + اآلحاد في الواحد الرقم محاذاة :فكرتني بتجمع ذكية مسألة ⚠️
+.اآلحاد
+Horizontal to( الرأيس للشكل األفقي الشكل من التحويل .6 💡
+)Vertical
+Ex
+6
+Write vertically and subtract: 96 - 5
+1. Draw Tens | Ones columns. 2. Write 96 in the top row. 3. Write 5
+under 6 in the Ones column. 4. Ones: 6 - 5 = 1; Tens: 9 stays 9.
+Answer: 91
+بره الشمال عىل )-( العالمة يكتبوا إنهم الفاضية المسودة في د ّبهم ⚠️
+.ميتلخبطوش عشان األعمدة
+)"...How many more... than"( للمقارنة كالمية مسألة .7 💡
+Ex 7
+One basket contains 39 apples, and another basket
+contains 20 apples. How many more apples are in the
+first basket than in the second basket? Write the
+mathematical sentence and the answer.
+1. Spot the clue "How many more... than..." -> Subtraction! 2. Write the
+mathematical sentence starting with the greater number: 39 - 20 =
+19. 3. Solve vertically: 9 - 0 = 9; 3 - 2 = 1. 4. Write the answer with the
+unit: 19 apples.
+Answer: 19 apples
+= 0 - 9 وإن ،جمع مش )طرح( الفرق معناها "How many more" إن أكد ⚠️
+.9
+)"have left"( واحدة خانة طرح مع للمتبقي كالمية مسألة .8 💡
+Ex 8
+Amal has 48 colored sheets. She used 8 of them. How
+many colored sheets does Amal have left? Write the
+mathematical sentence and the answer.
+1. Clue "have left" -> Subtraction. 2. Mathematical sentence: 48 - 8 =
+40. 3. Vertical check: 8 - 8 = 0 in Ones, bring down 4 in Tens -> 40. 4.
+Answer with unit: 40 sheets.
+Answer: 40 sheets
++ الرياضية الجملة :كالمية مسألة أي في ثابتة خطوات 3 بـ فكرهم ⚠️
+.بالتميزي اإلجابة + الرأيس الطرح مسودة
+
+Prepared by Mr. Ali Ashraf • Page 25
+)Error Analysis( وتصحيحه الخطأ اكتشاف .9 💡
+Ex 9
+Find the mistake and correct it: A student wrote 69 - 5
+vertically by placing 5 under 6 (Tens) and got 19.
+1. Identify the error: 5 is a 1-digit number (5 Ones), so placing it
+under 6 Tens turned it into 50! 2. Correct alignment: write 5 under 9
+in the Ones place. 3. Re-calculate: 9 - 5 = 4 (Ones), bring down 6
+(Tens) -> 64.
+Answer: Mistake: 5 was placed in the Tens column instead of
+the Ones column. Correct answer: 64
+ويص ّح المدرس بدور يقوم الطالب لخ يّ :القاعدة لتثبيت ممتاز أسلوب ⚠️
+.بنفسه الغلطة
+)= أو > أو <( حسابيني تعبريين مقارنة .10 💡
+Ex 10
+Compare: 99 - 17 ___ 85 - 3 (A. greater than, B. less
+than, C. equal to)
+1. Calculate the left side vertically: 99 - 17 = 82. 2. Calculate the right
+side vertically: 85 - 3 = 82. 3. Compare 82 and 82 -> they are equal!
+Answer: C. equal to (=)
+الناحيتني نحسب الزم !)أكرب يبقى 85 من أكرب 99( بالعني التخمني ممنوع ⚠️
+.األول
+)Sheet 6( الرتاكمي الجمع فخ + جزأين من مسألة .11 💡
+Ex 11
+(1) Ahmed has 54 pounds. Omar has 41 pounds. Who has
+more money? And what is the difference between them?
+(2) Salwa has 46 candies. Ehab has 29 candies. What is
+the total number of candies they have?
+1. For (1): Compare 54 > 41 -> Ahmed has more. Difference: 54 - 41 =
+13 pounds. 2. For (2): Spot the clue "total number" -> this is ADDITION,
+not subtraction! 46 + 29 = 75 candies.
+Answer: (1) Ahmed has more; 54 - 41 = 13 pounds. (2) 46 + 29
+= 75 candies (Addition!).
+في عشان ًجد كويس السؤال في جملة آخر يقروا إنهم الطلبة ن ّه ⚠️
+!الطرح أسئلة وسط )"total"( جمع سؤال بيدخل الشيت امتحانات
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Aligning a 1-digit subtrahend under the Tens place instead of the Ones place (e.g., writing 4 under 3 in 36 - 4).
+الـ تحت يحطها ما بدل )العرشات في( 3 الـ تحت 4 الـ بيحط ،لرأيس ويح ّلها 5 - 96 أو 4 - 36 زي أفقية مسألة للطالب ييجي لما !كله الدرس في غلطة أشهر
+.اآلحاد خانة في ًدايم مكانه واحدة خانة من المكون الرقم إن تركز الزم !)اآلحاد في( 6
+⭐ Zero in the Ones place vs. Zero in the Tens place (50 vs. 7, never 07).
+في أما !5 مش 50 الناتج عشان 0 الـ نكتب الزم هنا ،0 = 7 - 7 اآلحاد ،37 - 87 زي مسألة في :العرشات في والصفر اآلحاد في الصفر بني الجوهري الفرق
+.بس 7 الناتج ،الشمال عىل الصفر نكتب ممنوع هنا ،0 = 6 - 6 العرشات ،61 - 68
+⭐ Drawing BOTH numbers in the Place Value Model instead of representing only the greater number and crossing out the smaller
+one.
+الكبري الرقم برنسم :الصارمة القاعدة !يتلخبطوا أو يجمعوهم وبعدين الرقمني بريسموا الطالب بعض ،)Tens & Ones blocks( النماذج الطالب يستخدم لما
+.الصغري الرقم منه نشطب وبعدين ،فقط
+⭐ Writing the smaller number first in a subtraction word problem sentence (e.g., 20 - 39 instead of 39 - 20).
+بالرقم نبدأ ًدايم !غلط الرياضية الجملة 39 - 20 كتب الطالب لو ،)كام فاضل اليل أو ،سلة في 39و سلة في تفاحة 20 معايا :زي( الكالمية المسائل في
+.19 = 20 - 39 :الطرح جملة في الكبري
+⭐ Forgetting to write the unit in the word problem answer (e.g., writing "19" instead of "19 apples").
+في درجات بينقص الكالمية المسألة في الناتج بعد )apples, sheets, pounds, candies, coins, toys, birds, balloons( التميزي يكتب ينىس اليل الطالب
+.ناقص تميزي غري من لوحده الرقم إن د ّبهم !التقييم
+⭐ Comparing two expressions without calculating both first (99 - 17 vs. 85 - 3 are equal!), and mixed-operation distractors
+("total" means addition in Sheet 6!).
+في .)= أو < أو >( يختار ما قبل مسودة في األول الطرفني يحسب الزم الطالب ،)3 - 85 بـ مقارنة 17 - 99 زي( Sheet والـ Quiz الـ في المقارنة أسئلة في
+يخترب عشان )!طرح مش جمع = Salwa 46 & Ehab 29: total زي( النص في جمع مسائل بيدخل Sheet 6 في وكمان !82 = 82 طلعوا الطرفني ده المثال
+.الطالب انتباه
+⭐ Two-part comparison word problems asking BOTH "Who has more?" AND "What is the difference?"
+الزم !جزأين من مكون السؤال "?Ahmed has 54 pounds. Omar has 41 pounds. Who has more money? And what is the difference" سؤال في
+.)pounds 13( الفرق يجيب عشان يطرح وبعدين )Ahmed( األول يجاوب الطالب
+
+Prepared by Mr. Ali Ashraf • Page 26
+✏️ Note: Line them up right (Ones under Ones, Tens under Tens), always start with the Ones, keep a 0 in the Ones place, drop a 0 in the Tens
+place, and in word problems always start with the greater number and include the unit!
+العرشات صفر ومتكتبش اآلحاد صفر اكتب ،ًدايم باآلحاد ابدأ ،)عرشات تحت عرشات ،آحاد تحت آحاد( صح ّر :الرأيس الطرح في جنيه المليون قاعدة 💡
+!التميزي واكتب الكبري بالرقم ابدأ كالمية مسألة أي وفي ،الشمال عىل

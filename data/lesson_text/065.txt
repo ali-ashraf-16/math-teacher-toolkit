@@ -1,0 +1,220 @@
+Prepared by Mr. Ali Ashraf • Page 32
+CHAPTER 3 · DIVISION
+Lesson 1
+Book pp. 78–84
+Division Concept & Inverse of Multiplication
+) ةالث الث ةالوحد - الأ ول الدرس( بب الض ر ةالعكسي وعلاق ت ها ةالق سم مف هوم
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+sharing( "بالتساوي توزيع" معناها القسمة إن يفهم الطالب عشان أطفال 3 عىل تفاحة 12 الـ بمثال ابدأ :)القسمة معىن( المحسوس التمهيد .1 .1
+.)الفرد نصيب( Quotient والـ )المجموعات عدد( Divisor والـ )الكل( Dividend الـ بني يويم زّ )equally
+رضبه جدول في وندور )Divisor( ÷ عالمة بعد اليل الرقم عىل نبص ،الرسم بدل ع ّمهم :)عليه المقسوم رضب جدول( الذهين للحل الرسيع النتقال .2 .2
+.الرضب عكس هي القسمة إن بيث ّت ده األوالني؛ الرقم عىل
+=( الصفر قسمة ،)نفسه الرقم =( 1 عىل القسمة ،)الصفر عدا ما 1 =( النفس عىل القسمة :البسيط بالمنطق ارشح :المحظور + التالتة الخاصة الح الت .3 .3
+.مستحيلة 0 عىل القسمة إن األحمر بالخط وأ ّد ،)0
+،) 14 ÷ 2 = 7 → 2 × 7 = 14 ( القسمة بتثبت اليل الرضب جملة يكتبوا د ّبهم :)Fact Family & Missing Dividend( المجهول وإيجاد الرضب عكس .4 .4
+.) □ ÷ 6 = 1 ( الناقص المقسوم ويحلوا ،واحدة رضب مسألة من قسمة مسألتني ويطلعوا
+7 = 28 ÷( المقلوبة الجملة وقراءة ،القسمة مع والجمع الرضب بتخلط اليل ) = , < , > ( والمقارنة ،التوصيل بتمارين اختم :والمقارنات التحديات .5 .5
+.الكالمية المسائل في الصح الرسمة وتميزي ،)4
+Rule & Core Focus
+Division is sharing a total (Dividend) equally into groups (Divisor) to find how many are in each group (Quotient). Because
+division is the inverse of multiplication, `Dividend ÷ Divisor = Quotient` whenever `Divisor × Quotient = Dividend`. Special rules
+(for any non-zero number n): `n ÷ n = 1`, `n ÷ 1 = n`, `0 ÷ n = 0`, and division by `0` is not possible.
+الواحدة المجموعة نصيب نعرف عشان )عليه المقسوم( مجموعات عىل بالتساوي )المقسوم( الكل توزيع هي القسمة :مسرت يا إيه عىل نركز 🎯
+أي عىل 0 ،نفسه = 1 عىل ،1 = نفسه عىل( ذهبية قواعد 3 حفظ مع ،عليه المقسوم رضب بجدول بنحلها :ًتمام الرضب عكس وهي ،)القسمة خارج(
+.)مستحيلة 0 عىل والقسمة ،0 = رقم
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+Key Words & Classroom Terms
+Division — )بالتساوي التوزيع( القسمة
+مفيش ،بالظبط التاني قد ياخد واحد كل يعين — "sharing equally" بكلمة اربطها
+.ظلم
+÷ (divided by) — )عىل مقسوم :ُقرأ( القسمة عالمة
+."Twelve divided by three equals four" :باإلنجلزيي صح ينطقوها د ّبهم
+Dividend — )بيتوزع اليل الكيل العدد( المقسوم
+.)صفر يكون لما عدا ما( ÷ عالمة قبل األول في معانا اليل "الكبري" ده قولهم
+Divisor — )المتساوية المجموعات عدد( عليه المقسوم
+!رضبه جدول في بندور اليل وهو ،ًمبارش ÷ عالمة بعد بيجي اليل ده
+Quotient — )الواحدة المجموعة نصيب( القسمة ناتج / القسمة خارج
+.الواحد الفرد نصيب وبنسميه ،= عالمة بعد اليل اإلجابة هو
+Division Sentence — الرياضية القسمة جملة
+.والعالمات باألرقام بعضها عىل كاملة 4 = 3 ÷ 12 زي
+Times Table — الرضب جدول
+.برسعة قسمة مسألة أي بيه بنفتح اليل السحري المفتاح
+
+Prepared by Mr. Ali Ashraf • Page 33
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ "Division means sharing things equally into groups. Look: we have
+12 apples and 3 children. Let's give 1 apple to each child at a time until
+none remain. Each child gets 4 apples!"
+)أطفال 3و تفاحة 12( السبورة عىل بالرسم رسيعة بقصة ابدأ 🎯
+.أرقام تكتب ما قبل العادل التوزيع معىن يثبت عشان بواحد واحد ووزعهم
+🗣️ "We write this as a Division Sentence: 12 ÷ 3 = 4. We read it: 12
+divided by 3 equals 4. Here, 12 is the Dividend, 3 is the Divisor, and 4 is
+the Quotient."
+اإلنجلزيي باسمه رقم كل عىل وشاور كبري بخط القسمة جملة اكتب 🎯
+.بالرتتيب مصطلحات التالت معاك يردد الفصل وخيل
+🗣️ "How do we find the Quotient fast without drawing? Look in the
+Divisor's Times Table! For 12 ÷ 3, check the 3 Times Table for 12: since
+3 × 4 = 12, then 12 ÷ 3 = 4!"
+شاور مرة؛ كل مريسموش عشان ًفور الرضب بجدول القسمة اربط 🎯
+.12 بيدينا 3 جدول في مني واسألهم Divisor (3) الـ عىل
+🗣️ "Three quick shortcuts! First: 6 apples for 6 people gives 1 each, so
+any number ÷ itself = 1 (except 0). Second: 3 apples for 1 person gives
+all 3, so any number ÷ 1 = the number itself. Third: 0 apples for 10
+people gives 0 each, so 0 ÷ any number = 0. Remember: division by 0 is
+NOT possible!"
+لكل واحدة جملة في رسيعة بقصص الخاصة التالتة القواعد ارشح 🎯
+.مستحيلة صفر عىل القسمة إن عىل وأكد ،قاعدة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Equal Sharing Model (One-at-a-Time Distribution)
+)المجموعات نموذج( بالتساوي العادل التوزيع
+.)التفاح أو الكوكزي مسألة زي( والتوزيع الرسم مسائل ومع ،القسمة لمفهوم التمهيد في نستخدمها؟ إمىت
+1. Identify the total items (Dividend) and number of groups
+(Divisor). 2. Draw circles for the equal groups (the Divisor). 3. Deal
+out 1 item to each group at a time until all items are gone. 4. Count
+how many items are in ONE group — that is the Quotient.
+الطالب عشان والصور الكالمية المسائل في أو الرشح بداية في نستخدمها
+بواحد واحد )المقسوم( الكبري العدد بنوزع :للقسمة الحقيقي المعىن يفهم
+ونصيب ،يخلصوا ما لحد بالتساوي )عليه المقسوم( المجموعات عدد عىل
+.القسمة ناتج هو الواحدة المجموعة
+⚡ Times Table Lookup of the Divisorعليه المقسوم رضب جدول في البحث
+.رسم بدون الحل لرسعة )9 ÷ 63 أو 6 ÷ 18 زي( المبارشة القسمة مسائل كل في نستخدمها؟ إمىت
+1. Look at the Divisor (the number after ÷). 2. Recite or scan that
+number's Times Table. 3. Stop when you hit the Dividend as the
+product. 4. The other factor in that multiplication fact is the
+Quotient.
+اليل( عليه المقسوم عىل بنبص :الكتاب في الرسيعة األساسية الطريقة دي
+الرقم ،نالقيه ما أول .المقسوم عىل رضبه جدول جوه وندور ،)÷ عالمة بعد
+عىل 4 جدول في بندور ،4 ÷ 24 في ًمث .)Quotient( الناتج هو فيه اترضب اليل
+.6 الناتج يبقى ،24 = 6 × 4 نالقي :24
+⚡ Inverse of Multiplication & Fact Family Check
+)المجهول وإيجاد التحقق( الحقائق وعائلة الرضب عكس
+.الحل صحة من وللتحقق ،)Fact Family( الحقائق عائلة وتكوين ,"...Complete because" مسائل في نستخدمها؟ إمىت
+1. Rewrite `Dividend ÷ Divisor = Quotient` as `Divisor × Quotient =
+Dividend`. 2. To find a missing Dividend (`□ ÷ D = Q`), multiply `D ×
+Q`. 3. From one multiplication fact `A × B = C`, write two division
+facts: `C ÷ A = B` and `C ÷ B = A`. 4. Always check your division
+answer by multiplying: `Quotient × Divisor = Dividend`.
+يكون لما )1( :حاجات 3 في بنستخدمها !ًتمام الرضب عكس هي القسمة
+تكوين يطلب لما )2( ،6 = 1 × 6 فنرضب 1 = 6 ÷ □ زي ناقص المقسوم
+الطالب عشان )3( ،45 = 5 × 9 زي واحدة رضب مسألة من قسمة مسألتني
+.يحل ما بعد صح إجابته إن يتأكد
+⚡ Mental Shortcuts for 1, Self, and Zero
+)والصفر ،النفس ،الواحد( الرسيعة الذهنية القواعد
+.واحدة ثانية في للحل المسألة في متشابهني رقمني أو 0 أو 1 يلمح الطالب ما أول نستخدمها؟ إمىت
+1. Same ÷ Same (except 0): `n ÷ n = 1` (e.g., `6 ÷ 6 = 1`). 2. Number
+÷ 1: `n ÷ 1 = n` (e.g., `8 ÷ 1 = 8`). 3. Zero ÷ Number (not 0): `0 ÷ n
+= 0` (e.g., `0 ÷ 10 = 0`). 4. Anything ÷ 0: Impossible / Undefined.
+)الصفر عدا ما( نفسه عىل رقم أي :رضب جدول غري من فورية اختصارات دي
+)الصفر غري( رقم أي عىل وصفر ،نفسه يساوي 1 عىل رقم أي ،1 يساوي
+.فمستحيلة صفر عىل القسمة أما .صفر يساوي
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 34
+القسمة جملة ومكونات بالرسم عادل توزيع 💡
+Ex 1
+Share 12 apples equally among 3 children. Write the
+division sentence and name each part.
+1. Deal 1 apple to each of the 3 children repeatedly until all 12 are used
+(4 rounds). 2. Write: `12 ÷ 3 = 4`. 3. Label: `12` = Dividend, `3` =
+Divisor, `4` = Quotient.
+Answer: 4 apples each; 12 ÷ 3 = 4
+المجموعة جوه اليل يع ّوا وبعدين ،األول )3( المجموعات يع ّوا خليهم ⚠️
+.Quotient والـ Divisor الـ أماكن مايبدلوش عشان )4( الواحدة
+عليه المقسوم رضب بجدول الناتج إيجاد 💡
+Ex 2
+Find the quotient: 63 ÷ 9 = ___
+1. Identify the Divisor: `9`. 2. Scan the 9 Times Table for the product
+`63`. 3. Recall `9 × 7 = 63`, so `63 ÷ 9 = 7`.
+Answer: 7
+يدينا مني ونسأله 9 جدول باب عىل نخبط" :قولهم ÷ 9 يشوفوا ما أول ⚠️
+."؟63
+)الصفر وقسمة ،1 عىل ،النفس عىل القسمة( الخاصة الح الت 💡
+Ex 3
+Find the quotient: (a) 9 ÷ 9 (b) 8 ÷ 1 (c) 0 ÷ 10
+(a) Same ÷ Same (non-zero) → `9 ÷ 9 = 1`. (b) Number ÷ 1 → `8 ÷ 1 =
+8`. (c) Zero ÷ non-zero number → `0 ÷ 10 = 0`.
+Answer: 1, 8, 0
+وتثبت الفخ تكشف عشان "؟1 تبقى 0 ÷ 0 قسمت لو" :شفوي اسألهم ⚠️
+.ًدايم مستحيلة صفر عىل القسمة إن
+جدول في مقلوبة قسمة جملة مكونات استخراج 💡
+Ex 4
+Complete the table for the mathematical sentence: 7 =
+28 ÷ 4 (Find Dividend, Divisor, Quotient).
+1. Locate the `÷` sign: the number before it (`28`) is the Dividend; the
+number after it (`4`) is the Divisor. 2. The number alone on the other
+side of `=` (`7`) is the Quotient.
+Answer: Dividend = 28, Divisor = 4, Quotient = 7
+،شمال أو يمني جه الناتج سواء مزيان؛ كفتني معناها = إن عليهم ن ّه ⚠️
+.Dividend الـ هو ÷ قبل اليل
+العكيس الرضب باستخدام المجهول المقسوم إيجاد 💡
+Ex 5
+Complete: (a) ___ ÷ 6 = 1 because 6 × 1 = ___ (b) ___
+÷ 10 = 0 because 10 × 0 = ___
+(a) Multiply Divisor × Quotient: `6 × 1 = 6`, so `6 ÷ 6 = 1`. (b) Multiply
+Divisor × Quotient: `10 × 0 = 0`, so `0 ÷ 10 = 0`.
+Answer: (a) 6 (b) 0
+اليل الرقمني وارضب عينك اقفل ،) ÷ قبل( األول في الفايض المربع لو ⚠️
+!بعض في باقيني
+الرضب من الحقائق عائلة وتكوين المتكرر بالجمع الربط 💡
+Ex 6
+Use `3 + 3 + 3 + 3` and `9 × 5 = 45` to write related
+division facts.
+1. `3 + 3 + 3 + 3` has four 3s (`4 × 3 = 12`), so `12 ÷ 3 = 4` (and `12 ÷ 4
+= 3`). 2. From `9 × 5 = 45`, put the product `45` first as Dividend to get
+two division facts: `45 ÷ 9 = 5` and `45 ÷ 5 = 9`.
+Answer: 12 ÷ 3 = 4 (and 12 ÷ 4 = 3)
+الرضب ناتج ًدايم :قسمة "بنتني" منه وبنجيب ،الكبري "األب" هو الرضب ⚠️
+!المسألتني في Dividend الـ هو بيبقى
+مختلطة بعمليات المتساوية النواتج وتوصيل المقارنة 💡
+Ex 7
+Compare using >, <, or = : (a) 6 × 1 ___ 27 ÷ 3 (b) 10 ÷
+2 ___ 32 ÷ 8
+(a) Left side: `6 × 1 = 6`. Right side: `27 ÷ 3 = 9`. Since `6 < 9`, write `<`.
+(b) Left side: `10 ÷ 2 = 5`. Right side: `32 ÷ 8 = 4`. Since `5 > 4`, write
+`>`.
+Answer: (a) < (b) >
+الشمال وناتج فوقه اليمني ناتج يكتب الزم !بالنظر العالمة يحط حد ممنوع ⚠️
+.عاديني رقمني يقارن وبعدين ،األول فوقه
+الكالمية للمسألة الصحيح البرصي التمثيل تميزي 💡
+Ex 8
+If we share 15 cookies equally among 3 people, what does
+the correct visual model show?
+1. Total cookies = `15` (Dividend). 2. Number of people = `3` (Divisor =
+3 groups). 3. Cookies per person = `15 ÷ 3 = 5` (Quotient = 5 inside
+each of the 3 groups).
+Answer: 3 equal groups with 5 cookies in each group
+(representing 15 ÷ 3 = 5).
+ده األول؛ )مجموعات 3( األشخاص عدد عىل الختيارات في يدوروا خليهم ⚠️
+!ًفور 3 من مجموعات 5 هيستبعد
+
+Prepared by Mr. Ali Ashraf • Page 35
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ `0 ÷ n = 0` vs `n ÷ 0` is IMPOSSIBLE (and `0 ÷ 0 ≠ 1`)
+الزم كمان .ًأص مستحيلة صفر عىل القسمة ألن 1 بتساوي مش 0 ÷ 0 جه لو .)!الصفر عدا ما( 1 = نفسه ÷ رقم أي :بيقول الكتاب !المتحان في فخ أشهر
+.)عليها أوزع مجموعات مفيش ،مستحيلة( 0 ÷ 10 وبني )0 ياخد واحد كل ،أوالد 10 عىل هوزعهم تفاحة 0 معايا( 0 = 10 ÷ 0 بني نفرق
+⭐ Reversed Division Sentence (`7 = 28 ÷ 4`) in Identification Tables
+الزم !Dividend خانة في بيكتبه )7( الشمال عىل اليل الرقم يشوف ما أول المترسع الطالب . 7 = 28 ÷ 4 :مقلوبة معادلة جايب 82 صفحة جدول في
+بعد لوحده اليل الناتج هو Quotient والـ ،)4( ÷ عالمة بعد اليل هو Divisor والـ ،)28( ÷ عالمة قبل اليل الكبري الرقم هو ًدايم Dividend إن تنبههم
+.)7( الشمال عىل جه لو حىت = عالمة
+⭐ Visual Sharing Distinction: `15 ÷ 3` = 3 groups of 5 (NOT 5 groups of 3)
+الصح الرسمة بس ،األرقام نفس ليهم 15 ÷ 5 = 3 و 15 ÷ 3 = 5 الت ني ."share 15 cookies equally among 3 people" :)84 صفحة( Quiz الـ سؤال في
+كمان !3 واحدة كل في مجموعات 5 مش ،)Quotient = الناتج( كوكزي 5 مجموعة كل جوه )Divisor = األشخاص عدد( مجموعات 3 تكون الزم 15 ÷ 3 لـ
+.متساوية مش مجموعاتها رسمة أي استبعد
+⭐ Mixed Operations inside Comparison Problems (`6 × 1` vs `27 ÷ 3`, `4 + 3` vs `28 ÷ 4`)
+الزم !جمع أو قسمة ويعملهم 1 و 6 بيشوف المترسع الطالب ! 4 + 3 فيها مقارنة Quiz الـ وفي ، 27 ÷ 3 و 6 × 1 بني مقارنة فيه 83 صفحة في
+. = أو < أو > يحط ما قبل الرصاص بالقلم فوقه الناتج ويكتب األول لوحده طرف كل ويحسب ) + وال × وال ÷ ( العالمة في يركز
+⭐ Missing Dividend (`□ ÷ 6 = 1` or `□ ÷ 10 = 0`) requires Multiplication, not Division
+،ناقص اليل هو )Dividend( األول الرقم لو :القاعدة !يرضب ما بدل ويقسم بيتلخبط ساعات الطالب ،)83 صفحة( □ ÷ 10 = 0 أو □ ÷ 6 = 1 مسائل في
+! 10 مش 0 اإلجابة □ ÷ 10 = 0 في :مهم وتنبيه .) 10 × 0 = 0 ، 6 × 1 = 6 ( التانيني الرقمني بنرضب
+⭐ Repeated Addition Bridge (`3 + 3 + 3 + 3 = 12` → `12 ÷ 3 = 4`)
+ومنها ، 4 × 3 = 12 بيساوي مرات أربع 3 للعدد المتكرر الجمع يعين !قسمة مسألة تحت Because: 3 + 3 + 3 + 3 :مهم خفي رابط ظهر 83 صفحة في
+!مرة كام جمع ّويع للمقسوم يوصل ما لحد عليه المقسوم يجمع يقدر الرضب جدول نيس الطالب لو . 12 ÷ 3 = 4 إن نعرف
+✏️ Note: Division is equal sharing and the exact inverse of multiplication: to find `Dividend ÷ Divisor`, ask "Divisor × what = Dividend?" — and
+remember: ÷ 1 keeps it, ÷ itself = 1, 0 ÷ anything = 0, and ÷ 0 is impossible!
+"المقسوم؟ يد ين عشان كام في عليه المقسوم أرضب" نفسك اسأل الناتج تجيب عشان تمام ً؛ الرضب عكس وهي ،بالتساوي التوزيع هي القسمة 💡
+!مستحيلة صفر عىل القسمة لكن ،بصفر رقم أي عىل والصفر ،1 تدي النفس عىل القسمة ،هو ما زي الرقم تسيب 1 عىل القسمة :ًدايم وافتكر —

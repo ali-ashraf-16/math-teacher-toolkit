@@ -1,0 +1,251 @@
+Prepared by Mr. Ali Ashraf • Page 115
+CHAPTER 10 · VERTICAL MULTIPLICATION (PART 1)
+Lessons 4 & 5
+Book pp. 252–266
+Rules of Multiplication (Associative) & Using
+Multiplication
+)2027 المعاصر( ي
+ئ
+الاب ت دا ثالث ال فالص — ةالكلامي المسائل ي
+ف
+ بالض ر واست خ دام ) جالدم( بالض ر واعد
+ق
+ :5و 4 الدرسان
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+شيت من( واحد رقم في لعدد العمودي والرضب )80 = 20 × 4 مثل( 100 والـ 10 الـ مضاعفات رضب مراجعة :)Warm-up( الرسيعة والمراجعة التمهيد .1 .1
+.رقمني دمج بعد سنستخدمها اليت األدوات ألنها )28
+"األقواس" أن الطالب ليكتشف )ًمع رقمني آخر ثم ًمع رقمني أول( بطريقتني 3 × 20 × 4 مثال عرض :)Associative Property( الدمج خاصية اكتشاف .2 .2
+.يتغري ال ثابت النهائي الناتج ولكن ًأو نرضب من تحدد
+6 = 2 × 3 أو ،10 = 2 × 5 مثل( بعضهم بجانب األصدقاء ليضع األرقام ترتيب يبدل كيف الطالب تعليم :)الدمج + اإلبدال( "األصدقاء اصطياد" اسرتاتيجية .3 .3
+.واحد عمودي برضب أو ًذهني يحلها ثم ،)2 × 3 × 135 لتبسيط
+أعداد الثالثة مسائل إىل )الصندوق في ما × الصناديق عدد( الواحدة الخطوة مسائل من النتقال :)Using Multiplication( الكالمية المسائل تطبيقات .4 .4
+.والتميزي الرياضية الجملة كتابة عىل الرتكزي مع ،)طالب كل تربع × الطالب عدد × الفصول عدد(
+باستخدام )= ، < ، >( والمقارنة ،حساب بدون "الناقص العدد أكمل" أسئلة عىل الطالب تدريب :)Tricks & Cumulative Check( والمقارنات المتحان فخاخ .5 .5
+.)one week = 7 days( مثل المخفية األرقام لكلمات وتنبيههم ،الذكي التجميع
+Rule & Core Focus
+Associative Property of Multiplication: When multiplying three or more numbers, changing the grouping (parentheses) of the
+factors does not change the product: (a × b) × c = a × (b × c). Combined with the Commutative Property (reordering), you can
+pair "friendly numbers" (like 5 × 2 = 10) first to multiply faster.
+األقواس مكان تغيري .الثالث العدد في الناتج نرضب ثم ،)قوسني داخل( ًمع عددين أي برضب نبدأ ،أعداد ثالثة رضب عند :مسرت يا إيه عىل نركز 🎯ً
+مع الصغرية األرقام رضب أو 10 = 2 × 5 مثل( السهلة األرقام الصطياد نستخدمهما بل ،ًأبد الرضب ناتج يغري ال )اإلبدال( األعداد ترتيب تبديل أو )الدمج(
+.)ًأو
+Key Words & Classroom Terms
+Associative Property — )التجميع( الدمج خاصية
+وتغيري ،ًأو نرضبهما رقمني يضم الذي "الحنض" مثل األقواس بأن للطالب ارشحها
+.الناتج يغري ال الحنض مكان
+Commutative Property — اإلبدال خاصية
+.أسهل الحساب لنجعل )5 بجانب 2 وضع مثل( األرقام أماكن تبديل
+Parentheses / Brackets — )هاللية( أقواس
+.)!Parentheses first( "!ًأو األقواس" :هي الذهبية القاعدة أن الطالب نبه
+Factor / Product — الرضب ناتج / الرضب عامل
+.Product اسمها النهائية والنتيجة ،Factors اسمها نرضبها اليت األرقام
+Rearrange — التبديل / الرتتيب إعادة
+Rearrange the numbers to make" :الكتاب أسئلة في أساسية كلمة
+."multiplication easier
+Mathematical sentence — الرياضية الجملة
+كتابة قبل الرضب وعالمة باألرقام المعادلة كتابة يجب ،الكالمية المسائل في
+.بالتميزي الجواب
+
+Prepared by Mr. Ali Ashraf • Page 116
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ "Good morning, champions! Today we have a superpower trick for
+multiplying THREE numbers at once! Look at the board: 4 × 20 × 3. Can
+we multiply three numbers in one breath? No! We must pick TWO
+numbers first, hug them with parentheses, and multiply them
+together."
+3 ورضب العادي الرضب بني يربط السبورة عىل تحفزيي بسؤال ابدأ 🎯
+.3 × 20 × 4 واكتب ،أعداد
+🗣️ "Watch this: Method 1 puts parentheses around the first two: (4 ×
+20) × 3 = 80 × 3 = 240. Method 2 puts parentheses around the last two:
+4 × (20 × 3) = 4 × 60 = 240. Did the answer change? NO! That is the
+Associative Property—moving the parentheses never changes the
+product!"
+)والثانية األوىل( جنب إىل ًجنب السبورة عىل الدمج طريقيت اكتب 🎯
+.واحد الناتج أن لهم وأثبت
+🗣️ "Now, let's be Math Detectives! Look at 5 × 741 × 2. Would you
+multiply 5 × 741 first? Too hard! Spot the Friendly Pair: 5 and 2! Let's
+rearrange them: (5 × 2) × 741 = 10 × 741 = 7,410. Boom! Mental math
+in two seconds!"
+2 × 741 × 5 واكتب )العرشة أصدقاء( "الذكية الطريقة" ق ّم اآلن 🎯
+.الحل بسهولة ل ُبهرهم
+🗣️ "In word problems, read like a detective and circle the three
+numbers. Write the mathematical sentence first: 5 × 35 × 2. Before
+multiplying, ask yourself: Can I make a 10 or a small single-digit? Yes!
+(5 × 2) × 35 = 10 × 35 = 350 EGP! Always write the unit at the end."
+وترتيبها الثالثة األرقام استخراج وع ّمهم الكالمية للمسائل انتقل 🎯
+.)جنيه 2 × طالب 35 × فصول 5 مثل( بذكاء
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Method 1: Group the First Two Factors (Left-to-Right Associative)
+)لليمني اليسار من( رقمني أول تجميع :األوىل الطريقة
+.)100 أو 10 مضاعفات مثل( أصفار به ًعدد يعطي أو ًسه رقمني أول رضب يكون عندما ُستخدم نستخدمها؟ إمىت
+Step 1: Put parentheses around the first two numbers: (a × b) × c.
+Step 2: Multiply the numbers inside the parentheses first. Step 3:
+Multiply that result by the third number.
+.الثالث الرقم في الناتج نرضب ثم ،ًأو نرضبهم ،رقمني أول حول قوسني نضع
+4 مثل( ًسه ًرقم أو 10 للـ ًمضاعف رقمني أول ناتج يكون عندما ًجد مفيدة
+.)240 = 3 × 80 ثم ،80 = 20 ×
+⚡ Method 2: Group the Last Two Factors (Right-to-Left Associative)
+)النهاية في األقواس( رقمني آخر تجميع :الثانية الطريقة
+.ًأحادي ًرقم أو 10 يعطيان أو صغريين األخريان والرقمان )ثالثة أو رقمني من( ًكبري األول الرقم يكون عندما ُستخدم نستخدمها؟ إمىت
+Step 1: Keep the first number outside and put parentheses around
+the last two numbers: a × (b × c). Step 2: Multiply inside the
+parentheses first to get a single-digit or easy multiple of 10. Step
+3: Multiply the first number by this result (using Vertical
+Multiplication if needed).
+في الصغريين الرقمني ونرضب ،القوسني خارج )135 مثل( الكبري الرقم نرتك
+رضب لعملية المسألة تتحول بذلك .810 = 6 × 135 = )2 × 3( × 135 :ًأو اآلخر
+!بسيطة واحدة عمودي
+⚡ Method 3: Clever Way — Commutative + Associative ("Friendly
+Pairs")
+أزواج / الدمج + اإلبدال( الذكية الطريقة :الثالثة الطريقة
+)العرشات
+.ًأصفار تعطي متفرقة أرقام أو )24 ،20 ،4 ،2( زوجي عدد مع 5 مثل رقم يوجد عندما واألرسع الذهبية الطريقة هي نستخدمها؟ إمىت
+Step 1: Scan all 3 numbers for a "Friendly Pair" that makes 10, 100,
+or a clean multiple of 10 (e.g., 5 × 2 = 10, 4 × 25 = 100, 2 × 35 =
+70). Step 2: Switch (Commutative) the numbers to put the friendly
+pair next to each other. Step 3: Group (Associative) the friendly
+pair in parentheses, multiply them first, then multiply by the
+remaining number.
+.)25و 4 أو ،2و 5 مثل( 100 أو 10 يصنعون الذين "األصدقاء" عن بعيننا نبحث
+× 5( تصبح 2 × 741 × 5 ًمث :)دمج( قوسني في نضعهم ثم )إبدال( الرتتيب نبدل
+!عمودي رضب بدون واحدة ثانية في 7,410 = 741 × 10 = 741 × )2
+
+Prepared by Mr. Ali Ashraf • Page 117
+⚡ Method 4: Standard Vertical Multiplication with
+Regrouping (Carry Over)
+للمسائل( التسمية إعادة مع العمودي الرضب :الرابعة الطريقة
+)الكبرية والنتائج الكالمية
+.واحد رقم في )خانات 3 أو خانتني من( كبري عدد رضب بل ،100 أو 10 في رضب الدمج عن ينتج ال عندما أخرية كخطوة ُستخدم نستخدمها؟ إمىت
+Step 1: After grouping two small factors into one digit (or in a 2-
+factor word problem), write the larger number on top and the 1-
+digit multiplier below, aligned by Ones. Step 2: Multiply Ones ×
+Multiplier; write the Ones digit and carry over the Tens above the
+Tens column. Step 3: Multiply Tens × Multiplier, then ADD the
+carried-over number. Repeat for Hundreds if 3-digit.
+من رقم في مرضوب ثالث أو خانتني من رقم لدينا بقي إذا ،رقمني دمج بعد
+ونرفع 0 نكتب ،40=8×5( اآلحاد نرضب :ًرأسي نكتبها ،)8 × 135 مثل( واحدة خانة
+= 2 + 8=8×1( المئات ثم ،)2 ونرفع 8 نكتب ،28 = 4 + 24=8×3( العرشات ثم ،)4
+.1,080 الناتج ليكون )10
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)األسايس الدمج مفهوم( رقمني آخر مقابل رقمني أول تجميع 💡Ex 1
+Find the product in two ways: 4 × 20 × 3
+Way 1: (4 × 20) × 3 = 80 × 3 = 240 Way 2: 4 × (20 × 3) = 4 × 60 = 240
+Answer: 240
+األقواس مكان تغيري أن إلثبات الحصة بداية في المثال هذا استخدم ⚠️
+.ًتمام الناتج نفس يعطي
+خانات 3 من عدد مع )10 = 2 × 5( العرشة أزواج اصطياد 💡
+Ex 2
+Rearrange the numbers to find the product: 5 × 741 × 2
+Step 1: Rearrange to put 5 and 2 together: (5 × 2) × 741 Step 2:
+Multiply inside parentheses: 10 × 741 Step 3: Add a zero to 741: 7,410
+Answer: 7,410
+.ًأو 2 و 5 عن تبحث عينه أن د ّبه !ًأبد 741 × 5 يرضب الطالب تجعل ال ⚠️
+)خانات 3( كبري عدد في الرضب لتبسيط الصغريين العاملني دمج 💡Ex 3
+Find the product: 135 × 3 × 2
+Step 1: Group the two small single-digit numbers: 135 × (3 × 2) Step
+2: Multiply inside parentheses: 135 × 6 Step 3: Use vertical
+multiplication: 135 × 6 = 810
+Answer: 810ً
+أو الصغريين الرقمني نرضب !مرتني العمودي الرضب الطالب يج ّب هذا ⚠️
+.واحدة عمودي رضب عملية نجري ثم
+)الكبري الرضب تجنب( 10 للـ مضاعف مع صغريين رقمني دمج 💡
+Ex 4
+Calculate using a clever way: 70 × 3 × 3
+Step 1: Group the single digits: 70 × (3 × 3) Step 2: Multiply inside
+parentheses: 70 × 9 Step 3: Use basic fact 7 × 9 = 63 and place the
+zero: 630
+Answer: 630
+مبارشة الرضب بجدول تتحل الثانية ؛9 × 70 و 3 × 210 بني الفرق توضيح ⚠️
+!الصفر مع
+)رضب بدون( الدمج خاصية باستخدام الناقص العدد أكمل 💡
+Ex 5
+Complete the missing number: (2 × 5) × 89 = 2 × (5 ×
+___)
+Step 1: List the three factors on the left side: 2, 5, 89. Step 2: Check
+the right side: 2 and 5 are already there. Step 3: The missing factor is
+89.
+Answer: 89
+كأنها الكفتني في الثالثة األرقام طابق فقط !تحسب ال :للطالب أكد ⚠️
+.مزيان
+)=( أو )<( أو )>( ثابت بعدد ثالثي رضب تعبري مقارنة 💡
+Ex 6
+Compare using (> , < , or =): 5 × 2 × 43 ___ 600
+Step 1: Group 5 × 2 first: (5 × 2) × 43 Step 2: Calculate: 10 × 43 = 430
+Step 3: Compare: 430 < 600
+Answer: < (430 < 600)
+باستخدام األيرس/األيمن الطرف حساب قبل اإلشارة يخمنوا أال الطالب نبه ⚠️
+.الذكية الطريقة
+one week = 7( مخفي رقم مع واحدة بخطوة كالمية مسألة 💡
+)days
+Ex
+7
+Sarah reads 15 pages of her favorite book every day. How
+many pages will Sarah read in one week?
+Step 1: Translate "one week" into 7 days. Step 2: Mathematical
+sentence: 15 × 7 Step 3: Vertical multiplication: (5 × 7 = 35, carry 3;
+1 × 7 + 3 = 10) -> 105 pages.
+Answer: 105 pages
+"days 7" فوقها ويكتب "one week" كلمة تحت ًخط يضع الطالب اجعل ⚠️
+.البدء قبل
+)2 × 4 × 125( ألوف/مئات بتكوين عوامل 3 من كالمية مسألة 💡Ex 8
+A cake costs 125 EGP. There are 4 cakes in one box. If
+you buy 2 boxes, what is the total cost in EGP?
+Step 1: Mathematical sentence: 125 × 4 × 2 Step 2: Group 125 × 4 =
+500 (or 4 × 2 = 8, then 125 × 8) Step 3: 500 × 2 = 1,000 EGP.
+Answer: 1,000 EGP
+لنفس توصالن )8 × 125 أو 2 × 500( الطريقتني أن يوضح ممتاز مثال ⚠️
+.جنيه 1,000 النتيجة
+
+Prepared by Mr. Ali Ashraf • Page 118
+تسمية وإعادة خانات 3 من عدد مع عوامل 3 من كالمية مسألة 💡
+مرتني
+Ex
+9
+There are 135 sheets of colored paper in one bundle, and
+4 bundles in one box. If you buy 2 boxes, how many
+sheets are there in total?
+Step 1: Mathematical sentence: 135 × 4 × 2 Step 2: Group small
+factors first: 135 × (4 × 2) = 135 × 8 Step 3: Vertical multiplication:
+5×8=40 (carry 4), 3×8+4=28 (carry 2), 1×8+2=10 -> 1,080 sheets.
+Answer: 1,080 sheets
+.النهائي الناتج بعد )sheets( التميزي كتابة نسيان عدم عىل الطالب شجع ⚠️
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Missing Number in Associative Equations: Don't calculate—just match the 3 factors!
+في موجودة الثالثة األرقام نفس :ن ّههم .ترتيبها يغري أو األرقام يرضب ًأحيان الطالب ،)___ × 47( × 2 = 5 × )47 × 2( مثل "الناقص العدد أكمل" مسائل في
+.ًفور الناقص لتعرف المتشابه واشطب الطرفني قارن !فقط األقواس مكان هو تغري ما كل ،الطرفني
+⭐ Hidden Number Words ("one week" = 7 days, "two boxes" = 2, "each" = ×)
+one" كلمة الطالب يرتجم أن يجب !باألرقام مكتوب غري 7 الرقم "?Sarah reads 15 pages every day. How many pages in one week" :مثل سؤال في
+.105 = 7 × 15 ليرضب days 7 إىل "week
+⭐ Comparing Expressions (>, <, =): Use Friendly Pairs before comparing!
+43 × 10 فتصبح ،ًأو 10 = 2 × 5 يرضبوا ع ّمهم .الحساب في ويخطئون ًأو 43 × 5 يرضبون الطالب بعض ،600 ___ )43 × 2 × 5( مثل التعبريات مقارنة في
+.ًجد واضحة )600 < 430( المقارنة تصبح وبذلك ،430 =
+⭐ Zero-Multiplier & Friendly-Pair Shortcuts (5×2=10, 4×25=100, 125×8=1,000)
+2 × )4 × 125( = 2 × 4 × 125 في كذلك .7,410 = 741 × 10 :اآلحاد في صفر وضع بمجرد ُحل )10 = 2 × 5( أن الطالب يدرك ال ،2 × 741 × 5 مثل مسائل في
+.1,000 أو 100 أو 10 تصنع اليت األرقام مالحظة عىل دربهم .)1,000 = 8 × 125 أو( 1,000 = 2 × 500 =
+⭐ Cumulative Sheet Trap (Dividing with Remainder): Round Up vs. State Remainder (R < D)
+صناديق 10 نحتاج إذن ،1 والباقي 9 = 8 ÷ 73 :زجاجات 8 صندوق كل سعة صناديق في زجاجة 73 تعبئة مسألة في )1( :الطالب مع 29 أو 28 شيت راجعت إذا
+هنا( 2 والباقي ،رف كل عىل كتب 4 = 8 ÷ 34 :بالتساوي أرفف 8 عىل ًكتاب 34 توزيع مسألة في أما )2( .)ًصندوق تحتاج المتبقية الزجاجة ألن لألعىل تقريب(
+.)R < D( عليه المقسوم من أصغر يكون أن يجب الباقي :ًدائم تذكر )3( .)هو كما الباقي نكتب بل لألعىل نقرب ال
+⭐ Unit Conversion Zero-Placeholder (6 km, 60 m) & Zero Property (600 × 0 = 0)
+خانة حفظ مع والعرشات اآلحاد في 60 الـ ونضع ،km = 6,000 m 6 إذن ،مرت 1,000 = الكيلومرت .)!m 660 وليس( km, 60 m = 6,060 m 6 :29 شيت في
+.)!600 تكتب ال ،0 = 0 × 600 مثل( 0 = 0 × عدد أي :المراجعة وفي !بصفر المئات
+✏️ Note: Parentheses never change the product in multiplication! Always hunt for a Friendly Pair (like 5 × 2 = 10) and group them first—smart
+math saves hard work!
+— ًأو القوسني داخل واجمعه )100 = 25 × 4 أو 10 = 2 × 5 مثل( "الصديق الزوج" عن ًدائم ابحث !الرضب في ًأبد الناتج يغريان ال القوسان 💡
+!الطويل الرضب عليك توفر الذكية فالرياضيات
+
+Grade 4 · Teacher's Master Prep Edition
+Grade 4 Math Teacher's Master
+Prep
+Every rule, hidden detail, solution method, board script & exam trick
+UNIT 1 · PLACE VALUE
+UNIT 2 · ADDITION & SUBTRACTION STRATEGIES
+UNIT 3 · CONCEPTS OF MEASUREMENT
+UNIT 4 · AREA AND PERIMETER
+UNIT 5 · MULTIPLICATION AS A RELATIONSHIP
+UNIT 6 · FACTORS AND MULTIPLES
+UNIT 7 · MULTIPLICATION & DIVISION
+UNIT 8 · ORDER OF OPERATIONS
+وحدة/درس 37( للمعلم شامل تحضري — )Term 1( البتدائي الرابع الصف — المعلم تحضري مذكرة
+)فكرة أي حذف بدون
+Prepared by Mr. Ali Ashraf

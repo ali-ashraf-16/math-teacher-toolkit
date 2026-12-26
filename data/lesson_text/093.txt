@@ -1,0 +1,249 @@
+Prepared by Mr. Ali Ashraf • Page 27
+UNIT 2 · ADDITION & SUBTRACTION STRATEGIES
+Lesson 2
+Book pp. 62–67
+Addition with Regrouping (Multi-Digit)
+ة يلو
+المعق من ق
+للت حق
+ والت ق دير )الأ رق ام ةمت عدد الأ عداد( ج ميع
+لت
+ا ةإعاد مع لج مع
+ا : ي
+ن
+الث ا الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+الطالب عشان )200 = 100 + 100( 100 ألقرب بالتقريب األول رسيع تقدير ونعمل )97 + 129( فريد مسرت بمثال نبدأ :"التجميع" وفكرة العميل التمهيد .1 .1
+.يحسب ما قبل الناتج يتوقع يتعود
+التجميع إعادة خطوات ونرشح ،)4,117 + 894 مثال( اآلحاد خانة من األرقام رص أهمية نوضح :)للشمال اليمني من( الرأسية الخوارزمية إتقان .2 .2
+.أكرت أو 10 يوصل العمود مجموع لما )Regrouping(
+من وأكرت أكرت يقرب التقدير بيخيل vs 1,000 vs 100 vs 10 10,000 ألقرب المسألة نفس تقريب إزاي نوريهم :)2 مثال( الخانات عرب التقدير دقة مقارنة .3 .3
+.الدقيق الناتج
+وحل ،)= أو < أو >( الجمع نواتج ومقارنة ،)9,999 + 259,111( واألصفار التسعات مع المتتايل الرتحيل عىل نتدرب :المتقدمة والمهارات الخاصة الح الت .4 .4
+.)الناقصة األرقام( التحدي مسائل
+مع )3,312,447 + 1,653,465( الماليني خانة لحد للجمع المفتاحية الكلمات استخراج عىل ندربهم :)Word Problems( الكالمية المسائل في التطبيق .5 .5
+.الناتج معقولية من والتحقق )Unit( التميزي كتابة
+Rule & Core Focus
+To add multi-digit numbers with regrouping: (1) Align digits by place value starting from the Ones place on the right. (2) Add
+column by column from right to left; whenever a column's sum is 10 or more, regroup 10 of that place value as 1 of the next
+higher place value. (3) Use rounding to estimate the sum and check if the exact answer is reasonable—rounding to smaller place
+values (like the nearest 10) gives a closer estimate than larger place values (like the nearest 10,000).
+10 كل تجميع إعادة مع ،بدقة بعضها تحت األرقام رص بعد )اآلحاد( اليمني من ًدائم يبدأ األرقام متعددة األعداد جمع :مسرت يا إيه عىل نركز 🎯
+للناتج أقرب التقدير كان التقريب خانة صغرت وكلما( التقريب باستخدام الناتج معقولية من التحقق ثم ،اليسار عىل التالية الخانة في 1 إىل وحدات
+.)الدقيق
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Addend — )بنجمعها اليل األعداد من عدد كل( ال ُضاف
+Round the" صيغة عشان ًجد مهم ،Addends اسمهم 97 و 129 إن ف ّرهم
+."addends
+Sum — المجموع / الجمع ناتج
+.)+( جمع العملية إن ًفور يعرفوا "Find the sum" يشوفوا ما أول
+Regroup / Regrouping — )بالواحد الطلوع / الرتحيل( التجميع إعادة
+Ones = 10 إن يربطوا عشان Regroup كلمة عىل نأكد ،بس "Carry 1" نقول ما بدل
+.1 Ten
+Estimate — يق ّر / التقدير
+.الدقيق الحل بعد أو قبل الجمع في وسهل قريب رقم نجيب يعين
+Round / Rounding — )...1000 ،100 ،10 ألقرب( التقريب
+.)...Rounding to the nearest( ده الدرس في التقدير بيها بنعمل اليل الوسيلة
+Reasonable — )التقدير من قريب( منطقي / معقول
+".So, the answer is reasonable" :المقارنة بعد الحل نهاية في تتكتب
+Exact Answer — الفعيل / الدقيق الناتج
+.)التقدير( Estimate و )الحقيقي الجمع ناتج( Exact Answer بني لهم نفرق
+
+Prepared by Mr. Ali Ashraf • Page 28
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Mr. Faried has 129 toys and plans to buy 97 more. Let's estimate
+first by rounding to the nearest hundred: 100 plus 100 equals 200. So
+our exact answer should be somewhere around 200!ً
+أفقي المسألة واكتب ،انتباههم تشد عشان فريد مسرت بقصة ابدا 🎯
+.ًرأسي ترصها ما قبل األول
+🗣️ Now let's line them up vertically from the right—Ones under Ones,
+Tens under Tens. Step 1, add the Ones: 9 plus 7 equals 16. Can I write 16
+in the Ones place? No! We regroup 16 ones as 1 ten and 6 ones. Write 6,
+carry 1 ten above the Tens column.
+بصوت اآلحاد خانة عن واسألهم ،اليمني من األرقام محاذاة عىل شدد 🎯
+.عايل
+🗣️ Step 2, add the Tens—don't forget the carried 1! 1 plus 2 plus 9
+equals 12 tens. Regroup 12 tens as 1 hundred and 2 tens. Write 2, carry
+1 hundred. Step 3, add the Hundreds: 1 plus 1 equals 2. The exact sum is
+226. Since 226 is close to our estimate of 200, the answer is
+reasonable!
+في عملناه اليل بالتقدير اربطهم وبعدين والثالثة الثانية الخطوة ارشح 🎯
+.األول
+🗣️ Look at 12,548 + 48,681 = 61,229. If we round to the nearest 10,000,
+we get 60,000—more than 1,200 away! But if we round to the nearest
+10, we get 61,230—only 1 away! Remember: rounding to a smaller place
+value always gives a closer, more reasonable estimate.
+التقريب خانة تأثري يفهموا عشان )63 صفحة( 2 مثال فكرة بنرشح هنا 🎯
+.التقدير دقة عىل
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Algorithm (Vertical Addition with Regrouping)
+)القياسية الخوارزمية( التجميع بإعادة الرأيس الجمع
+.)Exact Answer( الدقيق الناتج إليجاد األرقام متعدد الجمع مسائل كل في نستخدمها؟ إمىت
+1. Line up the addends vertically by place value, starting from the
+Ones place on the right. 2. Add the Ones column. If the sum is 10 or
+more, write the ones digit and regroup (carry) the tens digit above
+the Tens column. 3. Move left column by column (Tens, Hundreds,
+Thousands, ...), always adding any regrouped digit at the top first. 4.
+Write the final sum and place commas every 3 digits from the right.
+تحت األرقام يرص الطالب تخيل حاجة أهم .المنهج في األساسية الطريقة دي
+أو 10 الناتج ولو ،اليمني من الجمع ويبدأ ،)اآلحاد تحت اآلحاد( اليمني من بعض
+وما ،الشمال عىل اليل الخانة فوق بالعرشات ويطلع اآلحاد رقم يكتب أكرت
+.حاجة أول فوق اليل الرقم يجمع ينساش
+⚡ Rounding & Estimation (Checking Reasonableness)الناتج معقولية من للتحقق بالتقريب التقدير
+.Check reasonableness أو Estimate يطلب السؤال لما الدقيق الحل بعد أو قبل نستخدمها؟ إمىت
+1. Round each addend to the given place value (nearest 10, 100,
+1,000, or 10,000) using the midpoint rule (0–4 round down, 5–9
+round up). 2. Add the rounded numbers mentally to get the
+Estimate. 3. Compare the Exact Sum with the Estimate: if they are
+close, write "The answer is reasonable." 4. Note: Rounding to a
+smaller place value (e.g., nearest 10) gives a more accurate
+estimate than rounding to a larger place value (e.g., nearest
+10,000).
+حسب )10,000 أو 1,000 أو 100 أو 10 ألقرب( المطلوبة للخانة عدد كل بنقرب
+الناتج لو .نجمعهم وبعدين ،)كريم 9 لـ 5 ومن بخيل 4 لـ 0 من( التقريب قاعدة
+نقرب ما وكل .)Reasonable( معقولة اإلجابة يبقى التقدير من قريب الفعيل
+.الدقيق للناتج أقرب بيكون التقدير ،)العرشات زي( أصغر لخانة
+⚡ Partial Sums / Expanded Form Addition
+)العميق للفهم( الجزئية المجاميع / الممتدة بالصيغة الجمع
+.المر ّل الرقم قيمة بينسوا اليل الطالب مع أو ،التجميع إعادة معىن لتوضيح التمهيدي الرشح في نستخدمها؟ إمىت
+1. Decompose each addend into its place values (e.g., 129 = 100 + 20
++ 9 and 97 = 90 + 7). 2. Add each place value separately: Ones (9 +
+7 = 16), Tens (20 + 90 = 110), Hundreds (100 + 0 = 100). 3. Add all
+partial sums together: 100 + 110 + 16 = 226.
+"بالواحد نطلع" إيه يعين يفهم الطالب عشان الحصة بداية في ًجد ممتازة
+،المكانية لقيمته رقم كل بنفك .أعمى حفظ يحفظها ما بدل )Regrouping(
+ده .الجزئية النواتج نجمع وبعدين ،لوحدها والعرشات لوحدها اآلحاد نجمع
+!10 الحقيقية قيمته اآلحاد من بيه بنطلع اليل 1 الـ إن بيوضح
+
+Prepared by Mr. Ali Ashraf • Page 29
+⚡ Mental Math Compensation (Make a Friendly Number)
+)1,000 الـ أو 100 الـ إكمال( بالتعويض الذهين الحساب
+.9,999 ،999 ،99 ،97 زي أرقام فيها اليل وأكمل متعدد من الختيار مسائل حل أو الرسيع للتحقق نستخدمها؟ إمىت
+1. Identify an addend that is very close to a multiple of 10, 100,
+1,000, or 10,000 (e.g., 97 or 9,999). 2. Add the missing amount to
+make it a friendly number (e.g., 97 + 3 = 100; 9,999 + 1 = 10,000),
+and subtract the exact same amount from the other addend (129 −
+3 = 126). 3. Add mentally: 126 + 100 = 226.
+أو 1,000 أو 100 من قريبة أرقام فيها اليل للمسائل ورسيعة ذكية طريقة
+لـ نديه 259,111 من 1 ناخد . 259,111 + 9,999 أو 129 + 97 زي 10,000
+ما غري من 259,110 + 10,000 = 269,110 ًفور ونجمع ، 10,000 تبقى 9,999
+!التجميع إعادة سلسلة في نغلط
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+بالتقدير التحقق + التجميع بإعادة األسايس الجمع :1 الفكرة 💡
+Ex 1
+Estimate (round to the nearest 100), then find the exact
+sum: 129 + 97
+1. Estimate (nearest 100): 100 + 100 = 200 2. Ones: 9 + 7 = 16 (write
+6, carry 1 ten) 3. Tens: 1 + 2 + 9 = 12 (write 2, carry 1 hundred) 4.
+Hundreds: 1 + 1 = 2 -> 226
+Answer: Exact sum = 226 toys (Reasonable, close to 200)
+The" جملة كتابة عىل أكد ؛)62 صفحة( الرئ يس التأسيس مثال ده ⚠️
+.200 بـ 226 مقارنة بعد "answer is reasonable
+المختلفة الخانات عرب التقريب دقة مقارنة :2 الفكرة 💡
+Ex 2
+Find the exact sum of 12,548 + 48,681, then estimate by
+rounding to the nearest 10,000, 1,000, 100, and 10. Which
+estimate is closest?
+• Exact: 12,548 + 48,681 = 61,229 • Nearest 10,000: 10,000 + 50,000 =
+60,000 (diff: 1,229) • Nearest 1,000: 13,000 + 49,000 = 62,000 (diff:
+771) • Nearest 100: 12,500 + 48,700 = 61,200 (diff: 29) • Nearest 10:
+12,550 + 48,680 = 61,230 (diff: 1)
+Answer: Exact = 61,229 | Nearest 10 (61,230) is the closest
+and most reasonable estimate.
+؟61,229 من ًجد وقريب 61,230 طلع 10 ألقرب التقريب ليه :الطلبة اسأل ⚠️
+!ًجد صغري المق ّب فالجزء صغرية الخانة عشان
+)أرقام 4 + أرقام 3( مختلفة بأطوال أعداد رص :3 الفكرة 💡
+Ex 3
+Find the sum: 894 + 4,117
+1. Align from the right (Ones under Ones): put 4 under 7, 9 under 1, 8
+under 1, and leave Thousands empty above 4. 2. Ones: 4 + 7 = 11 (write
+1, carry 1) 3. Tens: 1 + 9 + 1 = 11 (write 1, carry 1) 4. Hundreds: 1 + 8 +
+1 = 10 (write 0, carry 1) 5. Thousands: 1 + 4 = 5 -> 5,011
+Answer: 5,011
+.اليمني من المحاذاة نبدأ ًدايم !4 الـ تحت 8 الـ كتابة من حذرهم ⚠️
+)وأصفار تسعات سلسلة( المتتايل الرتحيل :4 الفكرة 💡
+Ex 4
+Complete: 259,111 + 9,999 = ..........
+1. Ones: 1 + 9 = 10 (write 0, carry 1) 2. Tens: 1 + 1 + 9 = 11 (write 1,
+carry 1) 3. Hundreds: 1 + 1 + 9 = 11 (write 1, carry 1) 4. Thousands: 1 +
+9 + 9 = 19 (write 9, carry 1) 5. Ten-Thousands: 1 + 5 = 6; Hundred-
+Thousands: 2 -> 269,110
+Answer: 269,110
+:السحرية التعويض طريقة وريهم ،الرأسية بالطريقة يحلوها ما بعد ⚠️
+!ثانيتني في يتأكدوا عشان 259,110 + 10,000 = 269,110
+)= أو < أو >( الجمع نواتج مقارنة :5 الفكرة 💡
+Ex 5
+Find the sum, then compare using (>, <, or =): 65 + 17 [
+] 38 + 43
+1. Left side: 65 + 17 = 82 2. Right side: 38 + 43 = 81 3. Compare: 82 >
+81
+Answer: 82 > 81 (so 65 + 17 > 38 + 43)
+الفرق لو لكن ،بالضبط نجمع الزم دي زي القريبة المقارنات في إن علمهم ⚠️
+بالتقدير نحسمها نقدر 25,649 + 40,515 مقابل 90,652 + 21,911 زي ضخم
+!)ألف 66 حوايل من أكرب ألف 112 حوايل( ًفور
+الماليني حىت كبرية بأعداد كالمية مسألة :6 الفكرة 💡
+Ex 6
+In the first stage of vaccination, 1,653,465 people were
+vaccinated, and 3,312,447 in the second stage. What is
+the total number of people vaccinated in both stages?
+1. Keyword: "total number ... in both stages" -> Addition. 2. Ones: 5 + 7
+= 12 (write 2, carry 1) 3. Tens: 1 + 6 + 4 = 11 (write 1, carry 1) 4.
+Hundreds: 1 + 4 + 4 = 9 5. Thousands: 3 + 2 = 5; Ten-Thousands: 5 + 1
+= 6; Hundred-Thousands: 6 + 3 = 9; Millions: 1 + 3 = 4 6. Total =
+4,965,912 people.
+Answer: 4,965,912 people
+عشان اليمني من أرقام 3 كل )Commas( الفواصل بيحطوا الطلبة إن تأكد ⚠️
+.اآلخر في people ويكتبوا ،الماليني قراءة في يتلخبطوش ما
+
+Prepared by Mr. Ali Ashraf • Page 30
+بإعادة الجمع في الناقصة األرقام إيجاد( التحدي :7 الفكرة 💡
+)التجميع
+Ex
+7
+Complete the missing digits: 24[?] + 1[?]7 = 383
+1. Ones column: ? + 7 ends in 3. Since 3 < 7, the sum must be 13! So ?
+= 13 − 7 = 6, and we carry 1 to the Tens column. 2. Tens column: 1
+(carried) + 4 + ? = 8 -> 5 + ? = 8 -> ? = 3. 3. Hundreds check: 2 + 1 = 3
+(matches!).
+Answer: Missing top Ones digit = 6; missing bottom Tens digit
+= 3 (Full example: 246 + 137 = 383)
+أو فوقه اليل الرقم من أصغر الناتج لو :67 صفحة تحدي حل مفتاح ده ⚠️
+.)13 أصلها 3 الـ يعين( بعده اليل العمود في استخىب 1 فيه يبقى ،تحته
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Misaligning addends with different digit counts (e.g., 894 + 4,117) from the left instead of the right (Ones place).
+تحت هتيجي اآلحاد ،الشمال من رصهم لو الطالب .)أرقام 4 + أرقام 3 ًمث( مختلفة أطوالهم بعددين أفقية تيجي المسألة لما المتحانات في غلطة أشهر
+.)Ones under Ones( اليمني من ًدايم الرص :نأكد الزم !تبوظ والدنيا العرشات
+⭐ Smaller place-value rounding gives a closer (more reasonable) estimate: Nearest 10 > Nearest 100 > Nearest 1,000 > Nearest
+10,000 in accuracy.
+أقرب بيكون التقدير ما كل ،)Nearest 10,000 بـ مقارنة Nearest 10 زي( أصغر تكون لها بنقرب اليل الخانة ما كل :بتقول القاعدة ،التقدير مسائل في
+.)63 صفحة 2 مثال زي( المتحانات في مبارش أكمل أو فهم سؤال بتيجي دي .الفعيل للناتج وأدق
+⭐ Cascading regrouping with 9s (e.g., 259,111 + 9,999) and sums ending in multiple zeros (e.g., 14,275 + 15,725 = 30,000).
+للخانة الرتحيل يكمل ينىس ممكن الطالب ، 14,275 + 15,725 = 30,000 أو 259,111 + 9,999 = 269,110 زي أصفار ينتج أو تسعات فيهم رقمني يجمع لما
+.اآلخر لحد عمود كل يتابعوا نعلمهم الزم !اآلحاد في اليل الصفر ينىس أو ،بعدها اليل
+⭐ Missing-digit puzzles (Cryptarithms): when a column sum digit is smaller than an addend (e.g., ? + 7 = 3), it represents a
+two-digit sum (13) with a carried 1!
+معناه ده ،) ? + 7 = 3 ًمث( المجموعني الرقمني أحد من أصغر طلع عمود في الناتج لو ،)67 صفحة التحدي( "Complete the missing digits" مسائل في
+اليل العمود بيحل وهو المر ّل 1 الـ يضيف يفتكر الزم وكمان .بعده اليل للعمود اترحل 1 وفيه 6 الناقص الرقم يعين ! 13 معناه ده ،3 يكون مستحيل
+.بعده
+⭐ Rounding midpoint rule (5 rounds UP) & open-ended estimation when no place value is specified.
+.الجمع قبل التقدير في فيه بيتلخبطوا الطلبة من كتري .)Round UP( لفوق الخانة بريفع كريم )2,500 أو 350 أو 55 في زي( 5 الرقم ،التقريب قاعدة في
+نفس يطبق الزم بس 1,000 أو 100 أو 10 أقرب يختار حر الطالب ،)5و 4 سؤال زي( خانة يحدد ما غري من "Round to estimate" يقول السؤال لما كمان
+.قريب يطلع التقدير عشان عدد لكل منطقية خانة أو الخانة
+⭐ Word problem keywords & mandatory units in the final answer.
+, how much ... now , together , total sum , altogether :زي للجمع المفتاحية الكلمات يطلع الطالب الزم ،)67-66 صفحة( الكالمية المسائل في
+. tourists , L.E. , ships , toys زي اآلخر في )Unit( القياس وحدة يكتب ينساش وما ، in both stages , total cost
+✏️ Note: Always align from the right, add from the right, regroup every 10 into the next place value, and remember: the smaller the rounding
+place value, the closer your estimate is to the exact sum!
+كل :التقدير وفي ،بالعرشات واطلع اآلحاد اكتب أكرت أو 10 المجموع لو ،اليمني من اجمع ،اليمني من رص" :السبورة عىل للطلبة الذهبية قاعدتك خيل 💡
+"!أدق يكون تقديرك ،أصغر لخانة تقرب ما

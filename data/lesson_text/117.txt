@@ -1,0 +1,226 @@
+Prepared by Mr. Ali Ashraf • Page 128
+UNIT 7 · MULTIPLICATION & DIVISION
+Lesson 5
+Book pp. 252–257
+Multiply a Two-Digit Number by a Multiple of 10
+)5 الدرس - 7 ةالوحد( 10 للعدد فمض اع ي
+ف
+ م ين
+ق
+ر من مكون عدد بض ر
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+30 × 20 مثل 10 للـ مضاعفني رضب رشح ثم ،)...30 ،20 ،10( 10 الـ مضاعفات لمعىن رسيعة مراجعة :)Basic Fact( األساسية الحقيقة وتنشيط التمهيد .1 .1
+.األصفار ّع قاعدة إبراز مع 600 =
+أن الطالب ليدرك 2,000 = 400 × 5 و 3,000 = 60 × 50 و 1,500 = 50 × 30 مثل ألمثلة ًفور النتقال :األساسية الحقيقة في اإلضافي الصفر فخ كشف .2 .2
+.)3,500 = 70 × ___( مثل المجهول العامل إيجاد في ًعكسي الفكرة تطبيق ثم ،العوامل أصفار إليه ُضاف )30 = 6 × 5( من الناتج الصفر
+10 الـ مضاعف إبقاء مع )آحاد + عرشات( إىل فقط رقمني من المكون العدد تحليل رشح :المساحة بنموذج 10 للـ مضاعف في رقمني من عدد رضب .3 .3
+.التوزيع خاصية مع والربط ،)اإلبدال إلظهار 90 × 48 ثم 25 × 30 مثل( هو كما
+حل ثم ،Error Analysis سؤال في )1,000 من ًبد 100 = 50 × 20( في صفر نسيان مثل شائع خطأ مناقشة :الواقعية بالحياة والربط الخطأ اكتشاف .4 .4
+.اآلحاد في بصفر تبدأ ال اليت الخاطئة الخيارات الستبعاد الطالب وتنبيه )الساعات ،التالميذ عدد ،الكلية التكلفة( الكالمية المسائل
+Rule & Core Focus
+1. Multiplying multiples of 10: Multiply the non-zero digits (Basic Fact), then place the total number of trailing zeroes from
+both factors to the right of the product (keeping any extra zero created by the basic fact itself). 2. Multiplying a 2-digit
+number by a multiple of 10: Decompose the 2-digit number into Tens + Ones (using the Area Model or Distributive Property),
+multiply each part by the multiple of 10, and add the partial products. The ones digit of the final product is always 0.
+أصفار مجموع نضع ثم األساسية الحقيقة نرضب بعضها في 10 الـ مضاعفات رضب عند )1( :ش ّني عىل القاعدة تعتمد :مسرت يا إيه عىل نركز 🎯
+في رقمني من مكون عدد رضب عند )2( .)30 = 6 × 5 مثل( نفسها األساسية الحقيقة من ناتج إضافي صفر أي عىل الحفاظ مع الناتج يمني العاملني
+يكون ًودائم ،الجزئية النواتج نجمع ثم 10 الـ مضاعف في جزء كل ونرضب )التوزيع أو المساحة بنموذج( وآحاد عرشات إىل العدد نحلل 10 للـ مضاعف
+.ًصفر النهائي الناتج في اآلحاد رقم
+Key Words & Classroom Terms
+Multiple of 10 — )... ،30 ،20 ،10( 10 العدد مضاعف
+.اآلحاد خانة في األقل عىل واحد صفر بوجود ًدائم نربطه
+Basic Fact — )أصفار بدون األرقام رضب( األساسية الحقيقة
+× 20 لـ األساسية الحقيقة هي 6 = 3 × 2 ًمث :الذهين الحساب في الرسعة مفتاح
+.30
+Area Model — المستطيل مساحة نموذجً
+كام 10 الـ مضاعف و ُبقي ،وآحاد عرشات إىل رقمني من المكون العدد فيه نحلل
+.اآلخر الضلع عىل
+Partial Products — الجزئية الرضب نواتج
+.النهائي للناتج للوصول جمعهما قبل صغري مستطيل كل ناتج
+Decompose / Expanded Form — العدد تحليل / الممتدة الصيغة
+.الرضب لتسهيل 5 + 20 إىل 25 تحويل
+Distributive Property — التوزيع خاصية
+.)50 × 2( + )50 × 20( = 50 × )2 + 20( :الجمع عىل الرضب توزيع
+Product — الرضب ناتج
+.0 ًدائم آحاده 10 للـ مضاعف في عدد أي رضب ناتج أن الطالب نذ ّر
+
+Prepared by Mr. Ali Ashraf • Page 129
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Today we are multiplying by multiples of 10, like 10, 20, 30, and 40.
+Look at 20 × 30: ignore the zeroes first—what is the basic fact? 2 × 3 =
+6. Now count the zeroes in both factors: one, two. Put 00 on the right,
+so 20 × 30 = 600!
+بالحقيقة اربطها ثم ،10 الـ مضاعفات لمفهوم رسيعة بمراجعة ابدأ 🎯
+.السبورة عىل األساسية
+🗣️ Watch out for the sneaky zero! Look at 50 × 60. Basic fact: 5 × 6 =
+30. That 30 already has a zero! Now attach the two zeroes from 50 and
+60. Total zeroes = 3! So 50 × 60 = 3,000, NOT 300!
+بني الفرق لتوضيح 30 × 20 بجانب 60 × 50 اكتب !الذهيب الفخ هنا 🎯
+.األساسية الحقيقة من الناتج والصفر العوامل من القادم الصفر
+🗣️ Now what if one number is NOT a multiple of 10, like 30 × 25? Keep
+30 on the left side of the rectangle, and break 25 into 20 + 5 on top.
+Multiply each box: 30 × 20 = 600, and 30 × 5 = 150. Add them: 600 +
+150 = 750. Notice the ones digit is ALWAYS 0!
+برسم 10 الـ مضاعف في رقمني من عدد رضب :الثاني للجزء انتقل 🎯
+.فقط الرقمني ذي العدد نحلل أننا ّح
+وو ،السبورة عىل المساحة نموذج
+🗣️ Let's be math detectives! If ___ × 70 = 3,500, ask yourself: 7 ×
+what = 35? 5! Now check zeroes: 3,500 needs two zeroes, 70 gives one,
+so the missing factor needs one zero → 50!
+لتحفزي خطأ اكتشاف مسألة ثم ناقص عامل فيها بمسألة اختم 🎯
+.التدريبات قبل النقدي التفكري
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Basic Fact & Zeroes Strategy (Mental Math)
+)الذهين الحساب( واألصفار األساسية الحقيقة اسرتاتيجية
+.معطى رضب بناتج الستعانة عند أو ،)1,000 أو 100 أو( 10 للـ آخر مضاعف في 10 للـ مضاعف رضب عند نستخدمها؟ إمىت
+1. Ignore the trailing zeroes and multiply the non-zero digits
+(Basic Fact). 2. Count the total number of trailing zeroes in both
+factors. 3. Attach those zeroes to the right of the basic fact
+product. Example: 50 × 60 → Basic fact: 5 × 6 = 30. Total zeroes in
+factors: 2. Result: 3,000.
+رقم في أو بعضها في 1,000 أو 100 أو 10 الـ مضاعفات رضب عند ُستخدم
+نن ّه .الناتج يمني األصفار مجموع نضع ثم ،ًأو أصفار بدون األرقام نرضب .واحد
+نفسها األساسية الحقيقة من إضافي صفر عىل يحتوي قد الناتج أن الطالب
+.30 = 6 × 5 مثل
+⚡ Area Model
+)بالكتاب األساسية الطريقة( المستطيل مساحة نموذج
+.المكانية القيمة لتوضيح أو ًرصاح ذلك السؤال يطلب عندما خاصة ،10 للـ مضاعف في رقمني من عدد أي رضب عند نستخدمها؟ إمىت
+1. Draw a rectangle divided into 2 columns (or 2 rows). 2. Write the
+multiple of 10 on one side (e.g., 60). 3. Decompose the 2-digit
+number into Tens + Ones along the other side (e.g., 17 = 10 + 7). 4.
+Multiply to find each partial product: 60 × 10 = 600 and 60 × 7 =
+420. 5. Add the partial products: 600 + 420 = 1,020.
+مضاعف يظل بينما ،فقط )آحاد + عرشات( إىل رقمني من المكون العدد نحلل
+المستطيل داخل 10 الـ مضاعف في جزء كل نرضب .واحد كضلع هو كما 10 الـ
+.الجمع عند التسمية إلعادة النتباه مع الجزئية النواتج نجمع ثم
+⚡ Distributive Property (Partial Products)
+)ًأفقي الجزئية الرضب نواتج( التوزيع خاصية
+.الخطأ اكتشاف مسائل في طالب خطوات مراجعة عند أو الرسيع الجربي للتعبري نستخدمها؟ إمىت
+1. Expand the 2-digit factor into (Tens + Ones): 48 × 90 = (40 + 8)
+× 90. 2. Distribute the multiple of 10 to each part: (40 × 90) + (8 ×
+90). 3. Compute each product carefully: 3,600 + 720. 4. Add the two
+products: 4,320.
+أسئلة في ممتازة .مستطيل رسم بدون لكن المساحة نموذج فكرة نفس هي
+.المتفوق الطالب لدى الذهنية الرسعة وتن ّي )Error Analysis( األخطاء تحليل
+⚡ Associative Property (Factoring Out 10)
+)10 × بـ التحليل( الدمج خاصية
+.واحد رقم في الرضب يتقنون الذين للطالب أو الناتج من للتحقق رسيعة كطريقة نستخدمها؟ إمىت
+1. Rewrite the multiple of 10 as (digit × 10): 28 × 70 = 28 × (7 ×
+10). 2. Regroup to multiply the 2-digit number by the single digit
+first: (28 × 7) × 10. 3. Calculate 28 × 7 = 196. 4. Multiply by 10
+(attach one zero): 196 × 10 = 1,960.
+واحد رقم في رقمني من المكون العدد فنرضب ،مضاعفها عن 10 الـ نفصل
+رائعة طريقة .10 في نرضب ألننا اآلحاد في ًصفر نضع ثم ،)سابق درس( فقط
+!الحل صحة من للتحقق
+
+Prepared by Mr. Ali Ashraf • Page 130
+⚡ Standard Shortcut (Drop the Zero)
+)نرضب ثم الصفر نزنل( للصفر المخترصة الخوارزمية
+.المساحة نموذج فهم بعد الرسيعة وللمراجعة )MCQ( متعدد من الختيار أسئلة في نستخدمها؟ إمىت
+1. Write the problem vertically, placing the multiple of 10 at the
+bottom: 28 × 70. 2. Bring down the 0 into the ones place of the
+answer immediately. 3. Multiply 28 × 7 using the standard
+algorithm (7 × 8 = 56, write 6 carry 5; 7 × 2 = 14 + 5 = 19) to get
+196 next to the zero → 1,960.
+نكتب ،اآلحاد في بصفر ًدائم يبدأ 10 الـ مضاعف في عدد أي رضب أن بما
+الطالب تساعد .كالمعتاد العرشات رقم في نرضب ثم اآلحاد خانة في ًأو الصفر
+.متعدد من الختيار أسئلة في الرسيع الحل عىل
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+الحقيقة في إضافية أصفار بدون 10 للـ مضاعفني رضب 💡
+األساسية
+Ex
+1
+20 × 30
+Basic fact: 2 × 3 = 6. Total zeroes in factors: 2 zeroes (one in 20, one
+in 30). Attach 00 → 600.
+Answer: 600
+أصفار مجموع + األساسية الحقيقة :القاعدة لتثبيت صورة أبسط ⚠️
+.العاملني
+نفسها األساسية الحقيقة من ناتج إضافي صفر 💡
+Ex 2
+50 × 60
+Basic fact: 5 × 6 = 30 (already has 1 zero). Attach 2 zeroes from 50
+and 60 → 3,000.
+Answer: 3,000
+الحقيقة ناتج تحت خط وضع عىل د ّبهم الطالب؛ فيها يقع نقطة أشهر ⚠️
+.الصفرين إضافة ثم ًأو )30( األساسية
+العاملني في أصفار زيادة مع معطى رضب ناتج توظيف 💡
+Ex 3
+If 3 × 55 = 165, then 30 × 550 = ?
+Use the given basic product: 3 × 55 = 165. Count the new zeroes: 1
+zero in 30 + 1 zero in 550 = 2 zeroes. Attach 00 to 165 → 16,500.
+Answer: 16,500
+المعطى استغالل ع ّمه !الصفر من 550 × 30 يرضب الطالب تجعل ال ⚠️
+.فقط األصفار وإضافةً
+عكسي األصفار ّبع مفقود عامل إيجاد 💡
+Ex 4
+___ × 70 = 3,500
+Basic fact: ? × 7 = 35 → 5. Product 3,500 has 2 zeroes; 70 provides 1
+zero, so the missing factor needs 1 zero → 50.
+Answer: 50
+الحقيقة كانت إذا واحذر أحتاج؟ ًصفر وكم معي ًصفر كم :الطالب اسأل ⚠️
+.بصفر تنتهي نفسها األساسية
+الرتتيب تبديل مع( 10 للـ مضاعف في رقمني من عدد رضب 💡
+)الجمع عند التسمية وإعادة
+Ex
+5
+48 × 90
+Decompose 48 into 40 + 8. Multiply by 90: (40 × 90) + (8 × 90) = 3,600
++ 720 = 4,320.
+Answer: 4,320
+)الثاني هو 10 الـ مضاعف( المعكوس الرتتيب بني يجمع مثال أوضح ⚠️
+.)1,300 = 700 + 600( الجمع في التسمية وإعادة
+)العرشات رضب في صفر نسيان( التوزيع خاصية في الخطأ تحليل 💡Ex 6
+Error Analysis: 22 × 50 = (20 + 2) × 50 = (20 × 50) +
+(2 × 50) = 100 + 100 = 200. Is his answer reasonable?
+Check each partial product: 2 × 50 = 100 (correct), but 20 × 50 =
+1,000 (NOT 100, because 2 × 5 = 10 plus 2 zeroes = 1,000). Correct
+sum: 1,000 + 100 = 1,100.
+Answer: Not reasonable; correct answer is 1,100
+المعقولية فحص !50 × 2 تساوي أن يمكن ال 50 × 20 أن الطالب ع ّم ⚠️
+.الحساب قبل بالمنطق
+)الوحدة سعر × العدد = الكلية التكلفة( كالمية مسألة 💡
+Ex 7
+A group of 52 persons want to travel by bus. Each bus
+ticket costs 40 pounds. How much money do they pay in
+all?
+Multiply 52 × 40. Decompose 52 = 50 + 2. (50 × 40) + (2 × 40) = 2,000
++ 80 = 2,080 pounds.
+Answer: 2,080 pounds
+= صفرين + )20 = 4 × 5( األساسية الحقيقة صفر فيها 40 × 50 :هنا انتبه ⚠️
+.80 نجمع ثم ،2,000
+المشتتات واستبعاد حياتي سياق في 10 في الرسيع الرضب 💡
+Ex 8
+Mina runs 12 hours every week. What is the number of
+running hours in 10 weeks? (Choices: 12, 102, 120, 22)
+Multiply 12 × 10 = 120 hours. Reject 102 and 22 because multiplying
+by 10 shifts digits one place left and puts 0 in the ones place.
+Answer: 120 hours
+في وضعه من ًبد )102( المنتصف في الصفر لصق فخ عىل الطالب ن ّه ⚠️
+.)120( اآلحاد
+
+Prepared by Mr. Ali Ashraf • Page 131
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Extra Zero from the Basic Fact (e.g., 50 × 60 = 3,000, not 300; 5 × 400 = 2,000, not 200)
+من الناتج الصفر :له نؤكد .200 أو 300 فيكتب فقط صفرين الطالب يجمع ،50 × 20 أو 400 × 5 أو 50 × 30 أو 60 × 50 رضب عند !الدرس في فخ أشهر
+.2,000و 3,000 الناتج فيصبح ،العوامل أصفار فوق ُحسب )20 = 4 × 5 أو 30 = 6 × 5( األساسية الحقيقة
+⭐ Dropping a Zero in Distributive Property (20 × 50 = 1,000, NOT 100)
++ )50 × 20( :255 صـ Error Analysis سؤال في ورد كما !فقط ًواحد ًصفر ويضع 10 = 5 × 2 ألن 100 = 50 × 20 أن الطالب يظن ،)50 × 20( مثل أسئلة في
+.1,100 = 100 + 1,000 والصواب 200 = 100 + 100 الطالب كتبها )50 × 2(
+⭐ Concatenation Trap in MCQs (e.g., 7 × 20 ≠ 720, 19 × 30 ≠ 1,930, 12 × 10 ≠ 102)
+عىل ند ّبهم .بعضهما بجانب الرقمني بلصق 102 أو 1,930 أو 720 الطالب بعض يختار ،10 × 12 أو 30 × 19 أو 20 × 7 مثل متعدد من الختيار أسئلة في
+.الرسيع بالتقدير المنطقية غري اإلجابات استبعاد
+⭐ Missing Factor Zero-Counting (___ × 70 = 3,500 → 50, not 500 or 5)
+الناتج أصفار :القاعدة .الناقص العامل أصفار عدد في الطالب يخطئ ،)240 = 4 × ___( أو )1,000 × ___ = 50,000( أو )3,500 = 70 × ___( مثل أسئلة في
+× 50 = 50,000 بينما ،بصفر تنتهي ال 35 هنا 3,500 = 70 × 50 مثل األساسية الحقيقة في صفر هناك كان لو النتباه مع( الموجود العامل أصفار −
+.)1,000
+⭐ Order of Factors in Area Model (60 × 17 vs. 48 × 90)
+كضلع 10 الـ مضاعف نرتك ًدائم ،90 × 48 مثل ًثاني أو 17 × 60 مثل ًأو 10 الـ مضاعف جاء سواء ،)اإلبدال خاصية( الناتج يغري ال العوامل ترتيب تبديل
+.المساحة نموذج في فقط اآلخر العدد ونحلل كامل
+⭐ Ones-Digit Sanity Check (Every product with a multiple of 10 MUST end in 0)
+0 ليس آحاده خيار أي ؛10 الـ مضاعف في الرضب عند 0 ًدائم اآلحاد أن الحظ ،100 × 36 أو 10 × 26 أو 10 × 12 مثل الختيار أو الكالمية المسائل إكمال عند
+!ًفور ُستبعد )13 × 10 في 103 أو 30 × 19 في 273 مثل(
+✏️ Note: Count all trailing zeroes in the factors AND keep any extra zero born inside the basic fact—and remember, the product of any number
+and a multiple of 10 ALWAYS has a 0 in the ones place!
+للـ مضاعف × عدد أي أن ًأبد َتن وال — اآلخر هو ُضاف )30 = 6 × 5 مثل( ًجديد ًصفر األساسية الحقيقة صنعت وإذا ،ًأو ُضاف العوامل أصفار 💡
+!صفر آحاده 10

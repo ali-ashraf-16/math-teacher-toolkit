@@ -1,0 +1,75 @@
+{
+ "lesson_title_en": "Let's Compare Numbers (More, Less, Equal)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Count the items in each group and circle the greater number: 5 stars or 3 stars.",
+   "answer_en": "5 stars (5 is greater than 3)",
+   "caption_ar": "الطفل بيعد النجوم في كل مجموعة ويكتب الرقم تحتها عشان يقارن صح.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 5,
+       "label": "Group A"
+      },
+      {
+       "count": 3,
+       "label": "Group B"
+      }
+     ],
+     "op": "none"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Which is the smaller number: 8 or 2? Use the number line from 1 to 10.",
+   "answer_en": "2 (2 is on the left of 8)",
+   "caption_ar": "الرقم اللي على الشمال في خط الأعداد هو الصغير واللي ع اليمين الكبير.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 1,
+     "end": 10,
+     "step": 1,
+     "jumps": [],
+     "marks": [
+      2,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Put the numbers 3 and 6 in the correct places: ___ is bigger than ___",
+   "answer_en": "6 is bigger than 3",
+   "caption_ar": "المقارنة بأشرطة مرئية بتوضح للطفل ليه الـ 6 أكبر من الـ 3.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "6",
+       "value": 6
+      },
+      {
+       "label": "3",
+       "value": 3
+      }
+     ],
+     "unit": "blocks",
+     "difference_label": "3 more"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Choose the correct number to make the sentence true: ___ is smaller than 5. (Options: 5, 8, 2)",
+  "answer_en": "2"
+ },
+ "teacher_tip_ar": "خلّي الأولاد يمثلوا الأرقام بصوابع إيديهم اليمين والشمال عشان يقرروا بسرعة مين أكتر قبل ما يكتبوا.",
+ "misconception_ar": "الطلبة بتفتكر إن الكلمة الأطول في الحروف هي الأكبر زي 'three' و 'ten'. علّمهم يترجموا الكلمات لأرقام الأول."
+}

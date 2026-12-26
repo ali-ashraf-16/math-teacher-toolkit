@@ -1,0 +1,64 @@
+{
+ "lesson_title_en": "Measuring and Calculating Lengths",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Use a ruler to draw a straight line of length 36 mm.",
+   "answer_en": "3 cm, 6 mm",
+   "caption_ar": "بنحول ٣٦ مللي لـ ٣ سم و ٦ مللي ونرسم من الصفر.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 0,
+     "end": 3.6,
+     "unit": "cm",
+     "label": "36 mm"
+    }
+   }
+  },
+  {
+   "ex": "Broken Ruler Trap",
+   "problem_en": "A pencil starts at 2 cm and ends at 9 cm on a broken ruler. Find its length.",
+   "answer_en": "7 cm",
+   "caption_ar": "المسطرة المكسورة: بنطرح نقطة النهاية ناقص نقطة البداية لتجنب اللخبطة.",
+   "diagram": {
+    "type": "ruler",
+    "params": {
+     "start": 2,
+     "end": 9,
+     "unit": "cm",
+     "label": "Pencil"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Line A is 5 cm. Line B is 5 cm, 7 mm. Which line is longer, and by how much?",
+   "answer_en": "Line B is longer by 7 mm",
+   "caption_ar": "مقارنة الأطوال: بنطرح الصغير من الكبير بعد ما نحسب طول كل خط.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Line A",
+       "value": 5
+      },
+      {
+       "label": "Line B",
+       "value": 5.7
+      }
+     ],
+     "unit": "cm",
+     "difference_label": "7 mm"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Calculate: 12 cm, 4 mm + 6 mm = ......",
+  "answer_en": "13 cm"
+ },
+ "teacher_tip_ar": "علم أولادك يحطوا خط تحت الوحدات المتشابهة (السم مع السم، والمللي مع مللي) قبل ما يجمعوا أو يطرحوا عشان يتجنبوا اللخبطة.",
+ "misconception_ar": "البدء من طرف المسطرة البلاستيك بدل الصفر. فكرهم دايماً إن الصفر هو نقطة البداية الحقيقية للقياس."
+}

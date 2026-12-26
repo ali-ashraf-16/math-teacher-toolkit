@@ -1,0 +1,105 @@
+{
+ "lesson_title_en": "Making Subtraction Stories",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "There are 5 apples. 2 are eaten. How many are left? Solve: 5 - 2 = 3.",
+   "answer_en": "3 apples",
+   "caption_ar": "طريقة الشطب: بنرسم الكل ونشطب على الجزء اللي طار أو اتأكل عشان نعد الباقي.",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 5,
+       "label": "apples"
+      }
+     ],
+     "op": "-",
+     "crossed": 2
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "What is the difference between 9 red flowers and 5 blue flowers? Solve: 9 - 5 = 4.",
+   "answer_en": "4 flowers",
+   "caption_ar": "طريقة المقارنة: بنقارن بين المجموعتين ونشوف الزيادة كام، يعني بنطرح.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Red",
+       "value": 9
+      },
+      {
+       "label": "Blue",
+       "value": 5
+      }
+     ],
+     "unit": "flowers",
+     "difference_label": "difference: 4"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "There are 9 cars. 3 cars leave. How many cars are left?",
+   "answer_en": "6 cars",
+   "caption_ar": "قفز للخلف على خط الأعداد: بنقف عند الكبير 9 ونرجع 3 خطوات لورا.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 10,
+     "step": 1,
+     "jumps": [
+      [
+       9,
+       8
+      ],
+      [
+       8,
+       7
+      ],
+      [
+       7,
+       6
+      ]
+     ],
+     "marks": [
+      9,
+      6
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Find the 3rd car from the front.",
+   "answer_en": "3rd car",
+   "caption_ar": "ترتيب العناصر: دايماً بنبدأ نعد من اتجاه كلمة Front عشان نحدد الترتيب صح.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th"
+     ],
+     "highlight": 3,
+     "direction": "left"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "There are 8 balloons. 3 balloons pop. Write the mathematical sentence and find how many are left.",
+  "answer_en": "The mathematical sentence: 8 - 3 = 5 | The answer: 5 balloons"
+ },
+ "teacher_tip_ar": "علم أولادك يعملوا حركة 'تفتيش الإشارة' بصوت عالي قبل ما يحلوا عشان يفرقوا بين الجمع والطرح وميقعوش في فخ الإشارة.",
+ "misconception_ar": "الطلبة بيتلخبطوا في اتجاه العد الترتيبي. عودهم يشاوروا بإيدهم على كلمة Front ويبدأوا عد من عندها دايماً."
+}

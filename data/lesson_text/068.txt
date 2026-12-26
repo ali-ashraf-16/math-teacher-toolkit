@@ -1,0 +1,236 @@
+Prepared by Mr. Ali Ashraf • Page 43
+CHAPTER 4 · ADDITION AND SUBTRACTION
+Lesson 1
+Book pp. 106–114
+Adding 3- and 4-Digit Numbers (Regrouping & Word
+Problems)
+)2027 المعاصر( ي
+ئ
+الاب ت دا ثالث ال فالص - ) ةالمكان ي ةوالق ي م ج ميع
+لت
+ا ةإعاد( أرق ام 4و 3 من ةالمكون الأ عداد ج مع
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+وكتابة وقراءة ،)tens = 1,000 100 و hundreds = 1,000 10( واأللوف والمئات العرشات بني العالقة مراجعة :)دقائق 5( األلوف وتأسيس التمهيد .1 .1
+.)5,439( بالفاصلة أرقام 4 من العدد
+وفخ ،)0( الصفر قيمة وفخ ،)رقم( Value و )كلمة( Place Value بني الحاسم التفريق :)دقائق 8( الممتدة والصيغة المكانية القيمة أفخاخ اصطياد .2 .2
+.)7,408 = 7,000 + 400 + 8( خانة والناقصة المتلخبطة الممتدة الصيغة
+= 725 + 348( لأللوف يعرب بمثال Carry over 1 الـ فكرة ورشح ،باآلحاد البدء ،اليمني من األرقام رص :)دقيقة 12( التجميع وإعادة الرأيس الجمع رشح .3 .3
+.)5,789 + 420( مختلفة بأطوال مثال ثم ،)1,073
+345( لرأيس أفقي من التحويل ومسائل )6,000 = 3,055 + 2,945( أصفار بتقفل اليل المسائل عىل تدريب :)دقائق 10( واألصفار المتتايل الرتحيل ح الت .4 .4
+.)75 +
+والتقدير اآلحاد فحص مهارة باستخدام Quiz والـ التوصيل ومسائل ،الجمع بعد )= , < , >( المقارنة مسائل :)دقائق 10( الذكية المتحان تطبيقات .5 .5
+.الرسيع لالستبعاد
+Rule & Core Focus
+To add 3- and 4-digit numbers vertically, align digits by place value starting from the Ones place on the right. Add column by
+column from right to left; whenever a column's sum is 10 or more, write its ones digit and carry over 1 to the next place value
+on the left.
+أكرت أو 10 المجموع ولو ،لليسار اآلحاد من اجمع ،)اآلحاد تحت اآلحاد( لليمني اليمني من الخانات ّر :األساسية القاعدة :مسرت يا إيه عىل نركز 🎯
+.ًفور التالية للخانة 1 الـ وارحل اآلحاد رقم اكتب
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Ones / Tens / Hundreds / Thousands — / العرشات / اآلحاد خانة
+األلوف / المئات
+عشان )Ones, Tens, Hundreds, Thousands( اآلخر في s الـ بينطق الطالب إن نأكد
+.المفرد والرقم الخانة بني يفرق
+Place value — )البيت اسم( المكانية القيمة
+."رقم مش كلمة تكون الزم اإلجابة يعين ،البيت = Place" :قولهم
+Value of the digit — )بيته في بكام( الرقم قيمةً
+دايم قيمته الصفر عدا ما ،باألصفار رقم اإلجابة يعين ،الفلوس = Value" :قولهم
+."0
+Vertical method — )بعض تحت( الرأسية الطريقة
+.بدقة بعض فوق الخانات نرص ،العمود زي عمودي = Vertical بكلمة نربطها
+Regrouping / Carry over — )1 معانا( الرتحيل / التجميع إعادة
+الطالب عشان Regrouping مع ارشحه ،Carry over 1 مصطلح بيستخدم الكتاب
+.الت ني يعرف
+Sum / Result — )المجموع( الجمع ناتج
+.والمقارنة الجمع أسئلة كل في المفتاحية الكلمة
+
+Prepared by Mr. Ali Ashraf • Page 44
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, champions! Today we start Chapter 4: Addition and
+Subtraction. Remember: 10 ones make 1 ten, 10 tens make 1 hundred,
+10 hundreds make 1,000, and 100 tens also make 1,000!
+tens 100 والـ hundreds 10 الـ ومراجعة األلوف فكرة بتثبيت ابدأ 🎯
+.الفصل مع ٍعا بصوت
+🗣️ Look at the number 5,439. We read it: five thousand, four hundred
+and thirty-nine. What is the PLACE value of 4? Hundreds! What is the
+VALUE of 4? 400!
+بني وف ّق 5,439 واكتب السبورة عىل المكانية القيمة جدول ارسم 🎯
+.الرقم وقيمة الخانة اسم
+🗣️ Watch out for the zero placeholder! In 8 + 400 + 7,000, there are
+NO tens, so we put 0 in the Tens place to get 7,408. And remember: the
+value of 0 in ANY place is always 0!
+ما قبل الممتدة الصيغة في المتلخبط والرتتيب الصفر فخ من ح ّرهم 🎯
+.الجمع تبدأ
+🗣️ Now let's add using the vertical method: 348 + 725. Step 1: Line up
+Ones under Ones, Tens under Tens, Hundreds under Hundreds. Always
+start from the Ones! 8 + 5 = 13. Write 3, carry over 1 to the Tens! 1 +
+4 + 2 = 7. Then 3 + 7 = 10. Write 0 in Hundreds and carry over 1 to
+Thousands. The sum is 1,073!
+بلون ترحيل خطوة كل وارشح ،السبورة عىل ًرأسي 725 + 348 اكتب 🎯
+.المر ّل 1 للـ مختلف
+🗣️ Tricky one! 420 + 5,789. Where does the 4 go? Under the 5 or under
+the 7? Under the 7, because both are in the Hundreds place! Always
+align from the right!
+وال 5 الـ تحت 4 الـ أحط :واسألهم السبورة عىل 5,789 + 420 اكتب 🎯
+.الشمال من الرص خطأ تمنع عشان ؟7 الـ تحت
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Method (with Regrouping / Carrying Over)
+)التجميع إعادة مع( القياسية الرأسية الطريقة
+.متتالية تجميع إعادة أو )خانات 4 + خانات 3 زي( الخانات عدد في مختلفة أرقام في يكون لما ًخصوص ،واألفقية الرأسية الجمع مسائل كل في نستخدمها؟ إمىت
+1. Line up the digits by place value from right to left (Ones under
+Ones, Tens under Tens, Hundreds under Hundreds, Thousands under
+Thousands). 2. Add the Ones column first. If the sum is 10 or more,
+write the ones digit and carry over 1 to the Tens column. 3. Move
+left to Tens, then Hundreds, then Thousands, adding any carried-
+over 1 at each step.
+األرقام برنص .يتقنها طالب كل الزم واليل المنهج في األساسية الطريقة دي
+من نجمع ونبدأ ،)وهكذا اآلحاد تحت اآلحاد( للشمال اليمني من بعض تحت
+Carry( 1 الـ ونر ّل بس اآلحاد رقم بنكتب ،أكرت أو 10 طلع المجموع لو .اآلحاد
+.معاها ونجمعه الشمال عىل اليل الخانة فوق )over 1
+⚡ Place Value / Expanded Form Method (Decomposing)
+)التفكيك( الممتدة الصيغة / المكانية القيمة طريقة
+.المر ّل 1 الـ يضيفوا بينسوا اليل الطالب مع أو ،Carry Over الـ معىن لتفسري الحصة أول في التأس يس الرشح في نستخدمها؟ إمىت
+1. Expand each number into Thousands, Hundreds, Tens, and Ones
+(e.g., 348 = 300 + 40 + 8 and 725 = 700 + 20 + 5). 2. Add like place
+values together: Ones + Ones, Tens + Tens, Hundreds + Hundreds,
+Thousands + Thousands. 3. Combine the partial sums to get the
+final standard number (1,000 + 60 + 13 = 1,073).
+لما !ًأص 1 الـ برن ّل *ليه* يفهم الطالب عشان الحصة بداية في ًجد ممتازة
+10 فالـ ،3 + 10 يعين 13 = 5 + 8 إن بعينه هيشوف ،ممتدة لصيغة الرقم يفك
+.الحفظ قبل الفهم بتث ّت .عرشة 1 كـ العرشات لخانة برتوح
+⚡ Mental Math / Making Tens & Hundreds (Compensation)
+)والمئات العرشات تكميل( والتعويض الذهين الحساب طريقة
+.متعدد من الختيار أسئلة في الرسيعة للمراجعة أو ،)1,099 أو 499 أو 296 زي( 100 الـ أو 10 الـ مضاعفات من ًجد قريب الرقمني أحد يكون لما نستخدمها؟ إمىت
+1. Look for numbers close to a multiple of 10 or 100 (e.g., 499 + 31
+or 3,408 + 296). 2. Borrow a small amount from one number to
+make the other a friendly round number (e.g., take 1 from 31 and
+give it to 499 -> 500 + 30). 3. Add the friendly numbers mentally:
+500 + 30 = 530.
+"اخرت"و "أكمل" مسائل في عبقري الطالب بتخيل ًجد رسيعة طريقة
+31 الـ من 1 ناخد ،ًرأسي نرصها ما بدل :31 + 499 الكتاب مسألة زي !والمقارنة
+من 4 ناخد 296 + 3,408 وكذلك !ثانية في 530 = 30 + 500 تبقى 499 للـ نديه
+.3,704 = 300 + 3,404 تبقى 3,408
+
+Prepared by Mr. Ali Ashraf • Page 45
+⚡ Front-End Estimation & Units-Digit Check (for MCQs & Matching)
+)والتوصيل الختيار ألسئلة( الرسيع و الستبعاد التقدير طريقة
+.الساذجة األخطاء ومنع الوقت لتوفري "Add, then match the equal results" أو "...Which of the following gives" أسئلة في نستخدمها؟ إمىت
+1. Add the Ones digits first to find the exact last digit of the answer
+(e.g., in 2,078 + 3,027, 8 + 7 = 15 -> ends in 5). 2. Estimate the
+Thousands/Hundreds sum to check the rough size (2,000 + 3,000 =
+5,000). 3. Eliminate any choice that has the wrong ending digit or is
+far from the estimate, then verify the remaining choice vertically.
+4 يحل الطالب ما قبل !الكتاب في والتوصيل Quiz الـ ألسئلة سحري سالح
+عايزين لو ًمث .التقر يب والتقدير األول اآلحاد رقم عىل يبص ،كاملة اختيارات
+6,000 معدي ألوفه مجموع أو 5 بي ّي مش آحاده اختيار أي ،5,105 ناتج
+.للتأكد الصح الختيار نجمع وبعدها ،ًفور نستبعده
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)الصفر فخ( المفقودة الخانة + المتلخبطة الممتدة الصيغة 💡
+Ex 1
+8 + 400 + 7,000 = ______
+1. Identify the highest place: 7,000 -> 7 in Thousands. 2. Hundreds: 400
+-> 4 in Hundreds. 3. Tens: missing -> put 0 as a placeholder. 4. Ones: 8
+-> 8 in Ones. 5. Put together: 7,408.
+Answer: 7,408
+من خانة كل ويمال )_ _ _ , _( فاضية رشطات 4 يرسم الطالب من اطلب ⚠️
+.الحارس الصفر ينساش ما عشان الممتدة الصيغة
+الصفر فخ + Value و Place Value بني الفرق 💡
+Ex 2
+In 9,502, find: (a) the value of 0, and (b) the place value
+of 0.
+1. (a) Value of 0 in any place is always 0. 2. (b) Count places from the
+right: 2 is Ones, 0 is Tens -> Place value is Tens.
+Answer: 0 (Value) / Tens (Place value)
+قيمة إن الفصل عىل أكد !ككمني 100 و 10 حاطط الكتاب في الختياري ⚠️
+.بيته كان مهما ًدايم 0 = الصفر
+األلوف لخانة بيعرب أرقام 3 + أرقام 3 جمع 💡
+Ex 3
+Add vertically: 348 + 725
+1. Ones: 8 + 5 = 13 -> write 3, carry 1. 2. Tens: 1 + 4 + 2 = 7 -> write
+7. 3. Hundreds: 3 + 7 = 10 -> write 0 in Hundreds, carry 1 to Thousands
+-> 1,073.
+Answer: 1,073
+وما ًجد مهم المئات في 0 الـ وإن ،خانات 4 وبقى كرب المجموع إن وضح ⚠️
+.يتشال ينفعش
+)أرقام 4 + أرقام 3( الخانات عدد اختالف 💡
+Ex 4
+420 + 5,789 = ______
+1. Align from the right: 0 under 9, 2 under 8, 4 under 7, leaving
+Thousands empty above 5. 2. Ones: 0 + 9 = 9. 3. Tens: 2 + 8 = 10 ->
+write 0, carry 1. 4. Hundreds: 1 + 4 + 7 = 12 -> write 2, carry 1. 5.
+Thousands: 1 + 5 = 6 -> 6,209.
+Answer: 6,209
+األلوف خانة في خفيف 0 يحط الطالب لخ يّ !الحصة في خطأ أشهر ده ⚠️
+.الرص في بيتلخبط لو )0,420( الصغري للرقم
+)Round Thousands( الكاملة األصفار وناتج المتتايل الرتحيل 💡
+Ex 5
+2,945 + 3,055 = ______
+1. Ones: 5 + 5 = 10 -> write 0, carry 1. 2. Tens: 1 + 4 + 5 = 10 -> write
+0, carry 1. 3. Hundreds: 1 + 9 + 0 = 10 -> write 0, carry 1. 4. Thousands:
+1 + 2 + 3 = 6 -> 6,000.
+Answer: 6,000
+ما لحد جنبها اليل للخانة 1 بزتق 10 كل :"الدومينو لعبة" للطلبة سميها ⚠️
+!لأللوف توصل
+رأسية إىل )رقمني + أرقام 3( أفقية مسألة تحويل 💡
+Ex 6
+345 + 75 = ______
+1. Rewrite vertically from the right: 5 under 5 (Ones), 7 under 4
+(Tens), nothing under 3. 2. Ones: 5 + 5 = 10 -> write 0, carry 1. 3.
+Tens: 1 + 4 + 7 = 12 -> write 2, carry 1. 4. Hundreds: 1 + 3 = 4 -> 420.
+Answer: 420
+!34 الـ تحت مش 45 الـ تحت تتكتب 75 الـ إن فكرهم ًدايم ⚠️
+)= ,< ,>( المقارنة ثم الجمع 💡
+Ex 7
+Compare: 1,235 + 165 [ ? ] 301 + 1,099
+1. Left side: 1,235 + 165 = 1,400. 2. Right side: 301 + 1,099 (mental
+trick: give 1 from 301 to 1,099 -> 300 + 1,100 = 1,400). 3. Compare:
+1,400 = 1,400.
+Answer: = (1,400 = 1,400)
+عالمة يحطوا ما قبل تحتيه واضح بخط طرف كل ناتج يكتبوا الطالب ع ّم ⚠️
+.تخمني يحصلش ما عشان المقارنة
+)الناتج من المسألة تحديد( العكيس الختيار سؤال 💡
+Ex 8
+Which of the following gives 5,105? (A) 2,078 + 3,027
+(B) 5,102 + 1,503 (C) 5,194 + 511 (D) 3,097 + 2,163
+1. Check Ones digit first: we need 5. (D) 7+3=10 (ends in 0 ->
+eliminate). 2. Estimate Thousands: (B) 5,102 + 1,503 > 6,000
+(eliminate); (C) 5,194 + 511 > 5,700 (eliminate). 3. Verify (A): 2,078 +
+3,027 = 5,105 (Exact match!).
+Answer: 2,078 + 3,027
+الـ أسئلة في الطالب وقت من %75 بتوفر رقم وآخر التقدير اسرتاتيجية ⚠️
+!Quiz
+
+Prepared by Mr. Ali Ashraf • Page 46
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Place Value vs. Value of a Digit (and the Zero Value Trap in 9,502)
+عن يسأل لما أما .)Ones, Tens, Hundreds, Thousands( كلمة تكون الزم اإلجابة Place Value عن يسأل لما !التمهيد في الطالب بتلخبط نقطة أكرت دي
+Place( المكانية قيمته لكن ،0 ًدائم هي خانة أي في )Value of 0( الصفر قيمة :الصفر هو األكرب والكمني .)400 أو 5,000( رقم تكون الزم اإلجابة Value
+!0 مش Tens هي 9,502 في )value of 0
+⭐ Hidden Base-10 Equivalence: 10 hundreds = 1,000 AND 100 tens = 1,000
+إن الفكرة !المتحانات في بتيجي بس ،بيفوتوها المدرسني من كتري .tens = 1,000 100 مالحظة جنبها وكاتب hundreds = 1,000 10 جايب الكتاب في
+.عرشة 100 = 10 × 10 يعين ،عرشات 10 فيها مئة وكل ،مئات 10 فيها األلف
+⭐ Scrambled Expanded Form with Missing Place Value (8 + 400 + 7,000 = 7,408)
+رشطات 4 ارسم :الذهبية القاعدة !7,480 أو 847 بيكتبها المترسع الطالب .7,000 + 400 + 8 :زي ،خانة وناقصة الرتتيب متلخبطة ممتدة صيغة بيدي الكتاب
+.)7,408( حارس 0 فيه نحط الفايض والبيت ،بيته في رقم كل وحط ) _ _ _ , _ ( للخانات
+⭐ Misalignment Trap When Adding Numbers of Different Lengths (3-digit + 4-digit or 3-digit + 2-digit)ّ
+ر يبدأ نعوده الزم .بتبوظ الدنيا )!األلوف في 5 الـ تحت 4 الـ يحط( للشمال الشمال من األرقام رص لو الطالب ،75 + 345 أو 5,789 + 420 زي مسائل في
+.وهمي 0 فيها يحط أو فاضية األلوف خانة ويسيب )اآلحاد تحت اآلحاد( اليمني من الرقمني
+⭐ Cascading Zeros / Round Thousands Sum (e.g., 2,945 + 3,055 = 6,000)
+أو ،بعدها اليل للخانة 1 الـ ير ّل وينىس 0 بيكتب الطالب ،10 وتدي بتجمع خانة كل لما ،2,000 = 732 + 1,268 أو 6,000 = 3,055 + 2,945 زي مسائل في
+.األلوف لخانة وصلنا لو حىت 1 وترحل 0 تكتب 10 كل إن نأكد الزم !6,000 بدل 600 يكتب
+⭐ Digit-Transposition Distractors in MCQs (4,595 vs. 4,559 vs. 4,955)
+لالختيار المسودة من اإلجابة نقل في ركزش ما لو الطالب .)4,955 و 4,559 و 4,595 زي( بس رقمني تبديل مع ًجد بعض شبه بتكون الختيارات ،Quiz الـ في
+.بيختار وهو لليمني الشمال من رقم رقم يراجع ع ّمه .المعكوس الرقم هيختار
+✏️ Note: Line up from the right, start from the Ones, carry the 1 to the left, and never drop a zero placeholder!
+!فوق اليل 1 الـ تنىس واوعى ،حارس 0 حط فاضية الخانة ولو ،)اآلحاد تحت اآلحاد( لليمني اليمني من ّر ًدايم :الحل نص هو الصح ّالر ،الجمع في 💡

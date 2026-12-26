@@ -1,0 +1,201 @@
+Prepared by Mr. Ali Ashraf • Page 95
+UNIT 5 · MULTIPLICATION AS A RELATIONSHIP
+Lessons 4 & 5
+Book pp. 182–187
+Commutative, Identity & Zero Properties of
+Multiplication
+1,000و 100و 10 ي
+ف
+ بوالض ر )صف ر ي
+ف
+ بوالض ر يالض رب والمحا يد الإ بدال( بالض ر ة يعمل واص
+خ
+ :5و 4 الدرسان
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+العوامل أماكن تبديل أن الطالب ليدرك )3 × صفوف 2 ثم ،2 × صفوف 3( مصفوفتني ارسم :)Commutative Property( اإلبدال لخاصية البرصي التمهيد .1 .1
+.الرضب ناتج يغري ال
+والصفر )Multiplicative Identity Element = 1( »المراية« الواحد بني الفرق ارشح :)Identity & Zero Properties( والصفر الرضبي المحايد خاصيتا .2 .2
+.0 إىل ناتج أي يحول الذي »المكنسة«
+طرفني تساوي فخ ذلك في بما ،المعادلة شكل من )a, b, m, X( المجهولة القيمة استنتاج عىل الطالب د ّب :التحدي مسائل وحل المجاهيل إيجاد .3 .3
+.)a = a × 73 × 52( مختلفة بعوامل
+× 50 مثل( بأصفار ًأص تنتهي اليت األعداد عىل الرتكزي مع ،)a × 1 = a( األساسية الحقيقة من ًانطالق األصفار نمط ِاب :1,000و 100و 10 في الرضب .4 .4
+.العكسية المقارنة ومسائل )1,000
+مثل األصفار أخطاء وتفنيد متساوية وأعمدة صفوف في الرتتيب مسائل حل :)Writing About Math( األخطاء وتصحيح الكالمية المسائل في التطبيق .5 .5
+.)900 ≠ 1,000 × 9( طارق خطأ
+Rule & Core Focus
+1) Commutative Property: a × b = b × a (order of factors doesn't change the product). 2) Identity Property: a × 1 = 1 × a = a (1
+is the Multiplicative Identity Element). 3) Zero Property: a × 0 = 0 × a = 0. 4) Powers of 10 Pattern: Multiply the non-zero basic
+fact, then append all trailing zeroes (1 zero for ×10, 2 zeroes for ×100, 3 zeroes for ×1,000).
+100و 10 في الرضب عند األصفار بنمط وربطها )0 في والرضب ،1 الرضبي المحايد ،اإلبدال( للرضب الثالث الخواص ترسيخ :مسرت يا إيه عىل نركز 🎯
+.األصلية األصفار ضياع فخ في الوقوع دون 1,000و
+Key Words & Classroom Terms
+Commutative Property of Multiplication — في اإلبدال خاصية
+الرضب
+ال والناتج أماكنها وتب ّل تتحرك األرقام :)يتحرك/يتنقل( "Commute" بكلمة اربطها
+.يتغري
+Identity Property of Multiplication — المحايد العنرص خاصية
+الرضبي
+.الناتج في نفسه يرى 1 في يرضب رقم أي :)Mirror( "المراية" بـ 1 الرقم شبه
+Multiplicative Identity Element — وهو( الرضبي المحايد العنرص
+)1 الواحد
+عن بوضوح ف ّقه متعدد؛ من و الختيار أكمل أسئلة في ًجد مهم امتحان مصطلح
+.)0( الجمعي المحايد
+Zero Property of Multiplication — صفر في الرضب خاصية
+.ًفور 0 إىل ويحوله رقم أي يبلع :)Vacuum( "الكهربائية المكنسة" بـ الصفر شبه
+Factors & Product — الرضب وناتج )المرضوبة األعداد( العوامل
+Changing the order of factors doesn't :القاعدة صياغة في باستمرار استخدمهما
+.change the product
+
+Prepared by Mr. Ali Ashraf • Page 96
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ "Look at these two arrays: 3 rows of 2 gives 6, and 2 rows of 3 also
+gives 6. When we swap the two factors, the product stays the same. We
+call this the Commutative Property!"
+لتثبيت السبورة عىل المصفوفتني وارسم الكتاب من ناتايل بمثال ابدأ 🎯
+.لإلبدال البرصي المعىن
+🗣️ "Think of 1 as a mirror: any number times 1 sees itself! So 1 is the
+Multiplicative Identity Element. Now think of 0 as a vacuum cleaner:
+any number times 0 becomes 0 immediately!"
+يخلط ال حىت والمكنسة المرآة بتشبيه والثالثة الثانية للخاصيتني انتقل 🎯
+.0 و 1 بني الطالب
+🗣️ "Let's use our basic fact 4 × 1 = 4. For 4 × 10, put 1 zero at the end:
+40. For 4 × 100, put 2 zeroes: 400. For 4 × 1,000, put 3 zeroes: 4,000!"
+السبورة عىل ًعمودي 1,000و 100و 10 في الرضب تسلسل اكتب 🎯
+.بأنفسهم األصفار نمط الطالب ليالحظ
+🗣️ "Careful! What about 50 × 1,000? Keep the zero in 50, then add the
+3 zeroes from 1,000. How many zeroes in total? Four zeroes: 50,000!"
+ال حىت 1,000 × 50 مثل بصفر المنتهي العدد حالة عىل ًفور ن ّه 🎯
+.األصيل الصفر الطالب يسقط
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Array Model (Rows × Columns) for Commutative Propertyاإلبدال إلثبات )الشبكات( المصفوفات طريقة
+.)فرق ،سيارات ،أقالم( األشياء لرتتيب طريقتني تطلب اليت الكالمية المسائل في أو مرة ألول اإلبدال خاصية رشح عند نستخدمها؟ إمىت
+1. Draw an array representing the first equation (rows × columns).
+2. Rotate the same array 90° (swap rows and columns). 3. Count the
+total items in both arrays to prove the product stays identical: a ×
+b = b × a.
+4 لتصبح نلفها ثم ،)أقالم 4 صف كل في صفوف 3 ًمث( مصفوفة نرسم
+وهذا ،)ًقلم 12( يتغري لم الكيل العدد أن نالحظ .أقالم 3 صف كل في صفوف
+.3 × 4 = 4 × 3 أن ًبرصي يثبت
+⚡ Basic Fact + Pattern of Zeroes (Powers of 10)
+)1,000و 100و 10 في للرضب( األصفار ونمط األساسية الحقيقة طريقة
+.1,000 أو 100 أو 10 في الرسيع الذهين الرضب عند نستخدمها؟ إمىت
+1. Multiply the non-zero digits using a basic fact (e.g., 4 × 1 = 4, or
+21 × 1 = 21). 2. Count the trailing zeroes in the 10, 100, or 1,000
+factor (1, 2, or 3 zeroes). 3. Count any trailing zeroes already in
+the other factor (e.g., 50 has 1 zero). 4. Write the basic product
+followed by ALL counted trailing zeroes.
+أو 100 أو 10 الـ أصفار نجمع ثم ،ًأو 1 في للرضب األساسية الحقيقة نستخدم
+← 1,000 × 50 :ًمث .األول العدد نهاية في ًأص موجودة أصفار أي مع 1,000
+.50,000 = 1,000 الـ من أصفار 3 + 50 الـ من ًصفر ونضع ،5 = 1 × 5 نرضب
+⚡ Factor-Matching & Property Identification (Missing Value)المجهول وإيجاد العوامل مطابقة طريقة
+.)a, b, X, m( المجهولة الرموز قيمة إليجاد التحدي وأسئلة متعدد من و الختيار أكمل أسئلة في نستخدمها؟ إمىت
+1. Compare both sides of the equals sign. 2. If both sides have the
+same factor appearing twice in swapped order (a × b = b × a),
+match the missing factor directly. 3. If the product equals the
+given factor (a × ? = a), the missing number is 1 (Identity
+Property). 4. If the product is 0 (a × ? = 0), or if two different
+factors are multiplied by the same variable (52 × a = a × 73), the
+variable must be 0 (Zero Property).
+الناقص الرقم نكمل معكوسني الرقمني نفس لو :المعادلة طرفي نقارن
+لو .)الرضبي المحايد( 1 في رضبنا يبقى الرقم نفس طلع الناتج لو .باإلبدال
+a = a × 52 مثل( الرمز نفس في مرضوبني مختلفني رقمني لقينا أو صفر الناتج
+.ًفور 0 قيمته الرمز يبقى )× 73
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 97
+وأعمدة صفوف في برتتيبني اإلبدال تمثيل :كالمية مسألة 💡
+متساوية
+Ex
+1
+Ahmed has 48 toy cars and wants to arrange them in
+equal rows and equal columns. Write an equation using
+the Commutative Property to show two ways he can
+display his cars.
+1. Find a factor pair of 48 (e.g., 6 and 8). 2. Write the two commutative
+arrangements: 6 rows of 8 cars, or 8 rows of 6 cars. 3. Write the
+equation: 6 × 8 = 8 × 6 = 48.
+Answer: 6 × 8 = 8 × 6 = 48 (or 4 × 12 = 12 × 4 = 48, etc.)
+)16×3 أو 12×4 مثل( 48 لـ مختلفة عوامل أزواج باقرتاح للطالب اسمح ⚠️
+.باإلبدال وربطها العوامل إيجاد مهارة لتنشيط
+)عكيس( 10 الـ مضاعفات من مفقود عامل إيجاد 💡
+Ex 2
+If a × 5 = 500, find the value of a.
+1. Compare the basic fact: ? × 5 = 5 gives 1. 2. Count the extra zeroes
+in 500 (2 zeroes). 3. Put 1 followed by 2 zeroes: a = 100. Check: 100 ×
+5 = 500.
+Answer: a = 100
+زادت( 500 أصبحت 5 الـ هنا الطرفني؛ بني األصفار مقارنة عىل الطالب د ّب ⚠️
+.100 هو المجهول العامل إذن )صفرين
+أصيل بصفر ينتهي لعدد 1,000 في الرضب 💡
+Ex 3
+Complete: 50 × 1,000 = ___
+1. Basic fact: 5 × 1 = 5. 2. Count zeroes: 1 zero (from 50) + 3 zeroes
+(from 1,000) = 4 zeroes total. 3. Write 5 followed by 4 zeroes: 50,000.
+Answer: 50,000
+نسيان لمنع السبورة عىل آخر بلون 1,000 الـ وأصفار بلون 50 الـ صفر اكتب ⚠️
+.األصيل الصفر
+)Writing About Math( الريايض الخطأ تحليل 💡
+Ex 4
+Tarek says that 9 × 1,000 equals 900. What would you tell
+Tarek to help correct his mathematical thinking?
+1. Identify the error: 900 only has 2 zeroes, which is 9 × 100. 2. Apply
+the pattern for 1,000: use the basic fact 9 × 1 = 9 and put 3 zeroes at
+the end. 3. Correct answer: 9 × 1,000 = 9,000.
+Answer: Tarek is incorrect because 9 × 1,000 = 9,000 (not
+900).
+الـ صفر ً؛ نسيت أنت" :واضحة بكلمات السبب رشح عىل الطالب شجع ⚠️
+."صفرين وليس أصفار 3 عندها 1,000
+خاصية( مختلفني عاملني مع واحد مجهول :التحدي مسألة 💡
+)الصفر
+Ex
+5
+Challenge: Find the value of a if 52 × a = a × 73.
+1. Notice that 52 ≠ 73, so this cannot be solved by swapping non-zero
+factors. 2. Ask: Which number makes both sides equal when multiplied
+by 52 and 73? 3. Using the Zero Property: 52 × 0 = 0 and 0 × 73 = 0.
+Therefore, a = 0.
+Answer: a = 0
+الذي السحري الرقم ما :"لغز" كـ ارشحها للمتفوقني؛ ممتازة مسألة ⚠️
+!فقط الصفر منه؟ مرة 73 تساوي منه مرة 52 يجعل
+واحدة إبدال معادلة في مجهوالن :التحدي مسألة 💡
+Ex 6
+Challenge: Find the values of a and b if 112 × a = 19 × b.
+1. Apply the Commutative Property pattern: Factor1 × Factor2 =
+Factor2 × Factor1. 2. Match the missing factors across both sides: a =
+19 and b = 112. 3. Check: 112 × 19 = 19 × 112. (Note: a = 0, b = 0 also
+works via Zero Property).
+Answer: a = 19, b = 112 (or a = 0, b = 0)
+،باإلبدال ًفور b = 112 و a = 19 تعطي العوامل مطابقة أن للطالب أرش ⚠️
+!تفكريه عىل فكافئه ًأيض صحيح حل 0 و 0 أن ذكي طالب ذكر وإذا
+)times the number( العرشة بمضاعفات اللفظية المقارنة 💡
+Ex 7
+100,000 is ___ times the number 10,000. (A. 10, B. 100, C.
+1,000, D. 10,000)
+1. Translate into an equation: 100,000 = ___ × 10,000. 2. Count
+zeroes: 100,000 has 5 zeroes, 10,000 has 4 zeroes. 3. Difference is 1
+zero, so the missing factor is 10.
+Answer: A. 10
+ليتجنب )10,000 × ___ =( رضب لمعادلة ًفور اللفظية الجملة ح ّل ⚠️
+.بالخطأ كلها 100,000 الـ أصفار ّع الطالب
+
+Prepared by Mr. Ali Ashraf • Page 98
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Confusing Multiplicative Identity (1) with Additive Identity (0)
+المحايد خاصية اختيارات وسط )3 = 0 + 3( لك يحط ًمث الختيارات في .)1( الرضبي والمحايد )0( الجمعي المحايد بني يتلخبط الطالب :المتحان في فخ أشهر
+.الجمعي المحايد فهو الصفر أما ،1 هو )Multiplicative Identity Element( الرضبي المحايد العنرص :الطالب ن ّه !الرضبي
+⭐ Dropping Original Trailing Zeroes in Multiplying by 10, 100, 1,000
+.)50,000( أصفار 4 بدل )5,000( بس أصفار 3 ويكتب األصيل الصفر بينىس الطالب ،)10 × 600( أو )1,000 × 50( زي بصفر بينتهي ًأص األول العدد يكون لما
+.10/100/1000 الـ أصفار + األول العامل أصفار :الذهبية القاعدة
+⭐ Challenge Trap: Different Factors with Same Unknown (52 × a = a × 73)
+بقوا الطرفني لو إال تتساوى مستحيل فالمعادلة ،73 يساوي ال 52 إن بما !ويحتار إبدال هيفتكرها مركز مش لو الطالب :)a = a × 73 × 52( التحدي مسألة
+.)صفر في الرضب خاصية( a = 0 يعين ،صفر
+⭐ "Times as Many" Comparison with Powers of 10 (100,000 vs 10,000)
+5 عندها 100,000 الـ :األصفار عدد يطرح إنه الصح !غلط إجابة ويختار )أصفار 5( 100,000 الـ أصفار بيعد الطالب :)is ___ times 10,000 100,000( زي سؤال
+.10 في رضبنا يعين ،واحد صفر الفرق ،أصفار 4 عندها 10,000 والـ أصفار
+⭐ The 1 × 0 Conflict (Identity vs. Zero Property)
+لو 1 حىت أو ًكبري كان مهما رقم أي — الرضب في رقم أي من أقوى الصفر :عليهم أكد .1 = 1 × 0 أو ،)1 الـ شاف ألنه( 1 = 0 × 1 أن يظن ًأحيان الطالب
+.0 الناتج 0 في اترضب
+✏️ Note: "Swap = Commutative, Mirror = Identity (1), Vacuum = Zero (0) — and when multiplying by 10, 100, or 1,000, keep every original zero
+and add the new ones!"
+— »!المكنسة هو والصفر ،المراية هو الواحد ،الكرايس تبديل مثل اإلبدال« :الممتع التشبيه بهذا الثالث الخواص يتذكرون الطالب اجعل ،عيل أستاذ 💡
+.»!صفر أي َتن وال ،ًمع الرقمني أصفار عد« :األصفار قاعدة معهم واضبط

@@ -1,0 +1,97 @@
+{
+ "lesson_title_en": "Mental Math Strategies: Grouping & Making 10",
+ "visuals": [
+  {
+   "ex": "Ex 3",
+   "problem_en": "Use parentheses ( ) to find the sum: 6 + 17 + 13",
+   "answer_en": "36",
+   "caption_ar": "بنجمع الأرقام اللي جنب بعض الأول عشان نكون 30، فالحساب يبقى أسهل بكتير.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "6 + 17 + 13",
+      "= 6 + (17 + 13)",
+      "= 6 + 30",
+      "= 36"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Use parentheses ( ) to find the sum: 28 + 7 + 12",
+   "answer_en": "47",
+   "caption_ar": "بدلنا الأماكن عشان نجيب 12 جنب 28 ونعمل 40، وبعدين نزود الـ 7 بسهولة.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 28,
+     "end": 48,
+     "step": 2,
+     "jumps": [
+      [
+       28,
+       40
+      ],
+      [
+       40,
+       47
+      ]
+     ],
+     "marks": [
+      28,
+      40,
+      47
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "A fruit basket has 10 oranges and 16 bananas. 4 more bananas were added. Find the total fruits.",
+   "answer_en": "30",
+   "caption_ar": "تجميع المكونات بيسهل الجمع: جمعنا الموز الأول (16 + 4 = 20) وبعدين البرتقال.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Oranges",
+       "value": 10
+      },
+      {
+       "label": "Bananas",
+       "value": 16
+      },
+      {
+       "label": "Added",
+       "value": 4
+      }
+     ],
+     "total": 30,
+     "total_label": "Total Fruits"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "The exam starts at 10:00 A.M. and lasts for 40 minutes. What time does it end?",
+   "answer_en": "10:40 A.M.",
+   "caption_ar": "بداية الامتحان والوقت المستغرق لحد ما يخلص على الساعة 10:40.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "10:00",
+     "end": "10:40"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the sum using mental math and show your grouping: 98 + 5 + 2",
+  "answer_en": "(98 + 2) + 5 = 100 + 5 = 105"
+ },
+ "teacher_tip_ar": "خلّي الأولاد دايماً يبصوا على خانة الآحاد، ويصطادوا الرقمين اللي مجموعهم 10 عشان يسهلوا المسألة قبل ما يجمعوا.",
+ "misconception_ar": "الطلبة ساعات بيحسبوا ناتج الأقواس بس (زي 98+2 = 100) ويقفوا. فكرهم دايماً يجمعوا الرقم التالت اللي برة القوس."
+}

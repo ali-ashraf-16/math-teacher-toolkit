@@ -1,0 +1,261 @@
+Prepared by Mr. Ali Ashraf • Page 120
+UNIT 7 · MULTIPLICATION & DIVISION
+Lessons 1 & 2
+Book pp. 234–241
+The Area Model Strategy & The Distributive Property
+التوز ي ع ة يو خ اص المست طيل ةمساح جنموذ
+ ة ي جيت
+استرا :٢ و ١ الدرسان · ٧ ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+التجميع إعادة فكرة نوضح ثم ،المتكرر بالجمع الرضب لربط )12 × 4( مازن بمسألة نبدأ :)الرسيع الرسم / 10 األساس مكعبات( المحسوس التمهيد .١.1
+.أكرت أو 10 توصل اآلحاد لما )13 × 5( في )Regrouping(
+بالقيمة الكبري العدد ونفكك مستطيل فرنسم ،الكبرية األعداد في متعب الرسيع الرسم إن نوضح :)Area Model( المستطيل مساحة لنموذج النتقال .٢.2
+.)530 و 407 زي الصفر حالة مع ،أرقام ٤ لحد رقمني من( الصغرية المربعات مساحات ونجمع ،فقط )Place Value( المكانية
+،a × (b + c) = (a × b) + (a × c) :التوزيع خاصية في بقوس المساحة نموذج في مربع كل نربط :)Distributive Property( التوزيع خاصية إىل الرسمة ترجمة .٣.3
+.)14,000 = 2,000 × 7 و 1,000 = 200 × 5 زي( األصفار فخ عىل ونركز
+،الكالمية والمسائل ،)MCQs & Complete( المساحة نموذج في الناقصة القيمة إيجاد مسائل نحل :)األخطاء وتحليل العكسية األسئلة( والعمق التم ّن .٤.4
+.)Place Value( المكانية وقيمته )Digit( الرقم بني الفرق نثبت عشان )8 × 36( الخطأ تحليل بمسألة نختم ثم
+Rule & Core Focus
+To multiply a 1-digit number by a multi-digit number: 1. Area Model: Put the 1-digit factor on the shorter side, decompose the
+multi-digit factor by place value along the longer side (skipping zeros), find the area of each smaller rectangle (partial
+product), and add them. 2. Distributive Property: a × (b + c + ...) = (a × b) + (a × c) + ... — multiply the 1-digit factor by each
+place-value addend, then add the products.
+في نرضبها نقدر سهلة ألجزاء )Place Value( المكانية القيمة حسب الكبري العدد بنكرس إننا هي ببساطة الدرسني فكرة :مسرت يا إيه عىل نركز 🎯
+Distributive( واحد سطر عىل أقواس في كتبناها أو )Area Model( لمربعات وقسمناه مستطيل رسمنا سواء .النواتج نجمع وبعدين ،الصغري الرقم
+!الجزئية الرضب نواتج ونفس الناتج نفس بيطلعوا الت ني ،)Property
+📐 Area Model & Distributive Propertyللرضب التوزيع وخاصية المساحة نموذج
+Area Model: 24 × 35 = (20 + 4) × (30 + 5)
+30
+5
+20
+4
+600 = 30 × 20
+100 = 5 × 20
+120 = 30 × 4
+20 = 5 × 4
+:Add Partial Products
+20 + 120 + 100 + 600
+840 =
+Key Words & Classroom Terms
+Area Model — المستطيل مساحة نموذج
+تربطها عشان Area = length × width :جواه واكتب السبورة عىل مستطيل ارسم
+.الرابعة بالوحدة
+Distributive Property — التوزيع خاصية
+.القوس جوه رقم كل عىل بالرضب "بيس ّم" القوس بره اليل الرقم بإن ش ّهها
+Decompose — العدد تحليل / تفكيك
+أي مش )المكانية القيمة( Place Value بالـ يكون الزم هنا Decompose الـ إن أ ّد
+.وخالص رقمني
+Place Value — المكانية القيمة
+.)300 أو 30 زي قيمته( Value و )3 زي نفسه الرقم( Digit بني للوالد ف ّق
+Expanded Form — الممتدة الصيغة
+.الطريقتني في خطوة أول ودي ،4 + 20 + 300 = 324 :األوىل الوحدة فكرة نفس
+Partial Products — الجزئية الرضب نواتج
+.نجمعها ما قبل المساحة نموذج في مربع كل جوه بتطلع اليل النواتج هي
+Regroup — )الحمل/الستالف( التجميع إعادة
+في 10 كل فنجمع أكرت أو 10 تبقى اآلحاد لما واآلحاد العرشات مكعبات في بتظهر
+.واحد عرشة عمود
+Base-Ten Blocks / Quick Draw — / عرشة األساس مكعبات
+الرسيع الرسم
+.One (1) بيمثل الصغري المربع أو والنقطة Ten (10) بيمثل العمود
+
+Prepared by Mr. Ali Ashraf • Page 121
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ "Mazen has 4 boxes of crayons, and each box holds 12 crayons. How
+many crayons does he have in all? We need to multiply 4 × 12. Let's draw
+12 as 1 ten-rod and 2 ones-dots, and repeat it 4 times. Count with me: 4
+tens = 40, and 8 ones = 8. So 40 + 8 = 48 crayons!"
+وارسم ،الموقف يتخيلوا الوالد عشان األلوان وعلب مازن بسؤال ابدأ 🎯
+.)Quick Draw( ونقط أعمدة برسعة السبورة عىل
+🗣️ "What about 5 × 13? We draw 5 groups of 1 ten and 3 ones. That
+gives us 5 tens (50) and 15 ones. Wait—15 ones is 10 or more! So we
+regroup 10 ones into 1 new ten. Now we have 6 tens and 5 ones, which
+equals 65!"
+× 5 مثال في )Regrouping( التجميع إعادة مع الرسيع للرسم انتقل 🎯
+.لعرشة بيتحولوا آحاد 10 إن تفهمهم عشان 13
+🗣️ "Drawing dots takes too long for big numbers! Let's use the Area
+Model. Remember: Area of a rectangle = length × width. Put the 1-digit
+number (4) on the shorter side. Put 12 on the longer side, and
+decompose it by place value into 10 + 2. Now find the area of each box: 4
+× 10 = 40, and 4 × 2 = 8. Add them: 40 + 8 = 48!"
+،المساحة نموذج ترشح عشان لمستطيل 12 × 4 مسألة نفس ح ّل 🎯
+.كده قبل أخدوها اليل المستطيل بمساحة واربطه
+🗣️ "Important rule! Can I decompose 23 into 17 + 6 in an area model?
+No! Even though 17 + 6 = 23, in the area model we MUST decompose
+using place value: 20 + 3."
+تانية طريقة بأي الرقم تفكيك من ح ّرهم :الرشح في لحظة أهم دي 🎯
+.المكانية القيمة غري
+🗣️ "Now watch the magic! Let's write our area model boxes as one
+math sentence—this is the Distributive Property: 4 × 12 = 4 × (10 + 2)
+= (4 × 10) + (4 × 2) = 40 + 8 = 48. The 4 visits each number inside the
+parentheses!"
+عىل اللحظة نفس في مبارشة التوزيع بخاصية المساحة نموذج اربط 🎯
+.واحدة حاجة إنهم يحسوا عشان السبورة
+🗣️ "Watch out for zeros! First, in 5 × 407, 407 = 400 + 7, so we only
+need 2 boxes—skip the zero tens! Second, what is 5 × 200? Multiply 5 ×
+2 = 10 first, THEN add the two zeros from 200: 1,000! Don't lose a
+zero!"
+باللون التحذير واكتب ،200 × 5 و 407 × 5 في األصفار عند وقف 🎯
+.السبورة عىل األحمر
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Base-Ten Blocks / Quick Draw Model
+)الرسيع الرسم( واآلحاد العرشات بمكعبات التمثيل
+."Use base-ten blocks" أو "Use a quick draw" يطلب السؤال لما أو ،المتكرر بالجمع الرضب لربط الرشح بداية في نستخدمها؟ إمىت
+1. Model the 2-digit number using tens rods (|) and ones
+dots/squares (•). 2. Repeat this model as many times as the 1-digit
+factor. 3. Count total tens and total ones. 4. Regroup every 10 ones
+into 1 ten if needed, then add tens + ones.
+مربعات أو ونقط )|( عرشات أعمدة هيئة عىل رقمني من المكون العدد برنسم
+أو ٠١ وصلت اآلحاد لقينا لو .الصغري الرقم مرات بعدد الرسمة ونكرر ،)•( آحاد
+نجمع وبعدين )Regrouping( جديد عرشة عمود في آحاد ٠١ كل بنجمع ،أكرت
+.الصغرية واألعداد الحصة لتمهيد ًجد مناسبة .واآلحاد العرشات
+⚡ The Area Model Strategyالمستطيل مساحة نموذج اسرتاتيجية
+.)Missing value in the area model( الناقصة المربعات إكمال أسئلة في أو "Draw an area model" يطلب السؤال لما نستخدمها؟ إمىت
+1. Draw a rectangle; put the 1-digit factor on the shorter side
+(width). 2. Decompose the multi-digit factor by place value along
+the longer side (length), skipping any 0-digit place. 3. Split the
+rectangle into smaller boxes and multiply the width by each place-
+value part. 4. Add all partial products inside the boxes to get the
+final answer.
+الكبري العدد ونفكك ،القصري الضلع عىل المفرد الرقم نحط ،مستطيل برنسم
+خانة في صفر فيه ولو( الطويل الضلع فوق )Place Value( المكانية بالقيمة
+فوقه جزء كل في بره اليل الرقم نرضب ،لمربعات المستطيل نقسم .)بنطنشها
+أهم دي .الجزئية النواتج كل نجمع اآلخر وفي ،مربع كل جوه الناتج ونكتب
+.المتحان عليها وبريكز الدرس في طريقة
+
+Prepared by Mr. Ali Ashraf • Page 122
+⚡ The Distributive Propertyالتوزيع خاصية
+.الرضب لعملية المكافئ الريايض التعبري عن بتسأل اليل الختياري أسئلة في أو "Use the distributive property" يطلب السؤال لما نستخدمها؟ إمىت
+1. Rewrite the multi-digit factor in expanded form inside
+parentheses: a × (b + c + ...). 2. Distribute the 1-digit factor to
+each addend inside the parentheses: (a × b) + (a × c) + ... 3.
+Multiply each pair (watch trailing zeros carefully). 4. Add the
+resulting products to find the total.
+وبعدين ،أقواس جوه )Expanded Form( ممتدة لصيغة الكبري العدد بنح ّل
+عملية لكل قوس نفتح :بالرضب القوس جوه رقم كل عىل المفرد الرقم نوزع
+،األصفار في الرتكزي مع قوس كل ناتج نطلع .)+( عالمة بينهم ونحط رضب
+سطر في مكتوبة بس المساحة نموذج بالضبط هي .النواتج نجمع وبعدين
+.رسم غري من جربي
+⚡ Partial Products / Standard Algorithm (Quick Check)
+)الرسيع للتحقق( المعيارية الخوارزمية / )ًرأسي( الجزئية الرضب نواتج طريقة
+.)أرقام ٤ أو ٣( الكبرية األعداد في ًخصوص ،التوزيع خاصية أو المساحة بنموذج المسألة حل بعد النهائي الناتج من الرسيع للتحقق نستخدمها؟ إمىت
+1. Multiply the 1-digit factor by the ones value, then the tens value,
+then the hundreds/thousands value. 2. Line up each partial product
+by place value and add them vertically. 3. Alternatively, check
+mentally using standard right-to-left multiplication with carrying.
+كل برضب التوزيع أو المساحة نموذج ناتج صحة من يتحقق الطالب ممكن
+المعتاد بالرضب أو ،)Partial Products( وجمعهم ًرأسي المفرد الرقم في خانة
+أو جمع غلطة مفيش إن يتأكد عشان )Carrying( الحمل مع لليسار اليمني من
+.والطالب للمدرس رسيعة تأكيد أداة دي .أصفار
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)Regrouping( التجميع إعادة مع الرسيع بالرسم الرضب تمثيل 💡
+Ex 1
+Use base-ten blocks (quick draw) to find: 5 × 13
+Draw 5 groups of (1 ten-rod + 3 ones-dots). Total tens = 5 tens (50).
+Total ones = 15 ones. Regroup 10 ones into 1 ten → 6 tens (60) + 5
+ones (5). 60 + 5 = 65.
+Answer: 65
+قدام جديد عرشة لعمود بسهم وح ّلهم آحاد نقط 10 حوالني دائرة ارسم ⚠️
+.Regrouping الـ مفهوم يثبت عشان الطلبة
+digit × 1--2( واحد رقم × رقمني من عدد لرضب المساحة نموذج 💡
+)digit
+Ex
+2
+Draw an area model to find: 39 × 8
+Put 8 on the shorter side. Decompose 39 by place value: 30 + 9. Box 1:
+8 × 30 = 240. Box 2: 8 × 9 = 72. Add partial products: 240 + 72 = 312.
+Answer: 312
+المسألة في جه لو حىت القصري الضلع عىل )8( المفرد الرقم بنحط إننا ن ّه ⚠️
+.التاني الرقم هو
+فخ + )Zero-Placeholder( آخره أو العدد وسط في صفر وجود 💡
+400 × 5 الـ أصفار
+Ex
+3
+Use the distributive property to solve: 5 × 407
+Decompose 407 by place value: 400 + 7 (skip the 0 tens). 5 × (400 + 7)
+= (5 × 400) + (5 × 7). 5 × 4 = 20, then add two zeros → 2,000. 5 × 7 =
+35. 2,000 + 35 = 2,035.
+Answer: 2,035
+= 4 × 5 ًثاني ،بصفر عشان العرشات خانة طنشنا ًأو :حاجتني عىل هنا ركز ⚠️
+!200 مش 2,000 فتبقى صفرين وبزنود 20
+)digit × 1-digit-4( أرقام 4 من مكون لعدد التوزيع خاصية 💡
+Ex 4
+Use the distributive property to solve: 7 × 2,915
+7 × (2,000 + 900 + 10 + 5) = (7 × 2,000) + (7 × 900) + (7 × 10) + (7 ×
+5) = 14,000 + 6,300 + 70 + 35 = 20,405.
+Answer: 20,405
+في ميغلطوش عشان جنب عىل ًرأسي الكبرية األعداد يجمعوا الطلبة لخ يّ ⚠️
+.األفقي الجمع
+MCQ( جاهز مساحة نموذج داخل الناقص التعبري أو القيمة إيجاد 💡
+)/ Complete
+Ex
+5
+1) To multiply 64 × 9 using an area model with 9 on the
+side and (60, 4) on top, what expression goes in box A
+under 60? 2) In an area model for 4 × 620 with 4 on the
+side and (600, 20) on top, box 1 is 2,400. Find the
+missing value b in box 2.
+1) Box A is at the intersection of row 9 and column 60 → A = 9 × 60.
+2) Box b is at the intersection of row 4 and column 20 → b = 4 × 20 =
+80.
+Answer: A = 9 × 60 (or 540); b = 80
+وال )60 × 9( الرضب عملية عايز هل :الختيارات في المطلوب يقرأوا د ّبهم ⚠️
+؟)540( الناتج
+الختياري في التوزيع بخاصية المكافئ التعبري تميزي 💡
+Ex 6
+Which expression represents 35 × 6 using the distributive
+property?
+Decompose 35 by place value: 30 + 5. Distribute × 6 to both parts: (30
+× 6) + (5 × 6).
+Answer: (30 × 6) + (5 × 6)
+،5 بدل 50 يحط أو القوس جوه )+( بعالمات بيلخبطهم الختياري في ⚠️
+.لالختيارات يبصوا ما قبل األول العدد يفككوا فخليهم
+
+Prepared by Mr. Ali Ashraf • Page 123
+المساحة نموذج باستخدام )Word Problem( كالمية مسألة 💡
+Ex 7
+The route that the river bus travels is 58 kilometers long.
+How many kilometers does it travel if it follows this
+route 9 times daily? (Use an area model)
+Operation: 58 × 9. Decompose 58 = 50 + 8. 9 × 50 = 450; 9 × 8 = 72.
+450 + 72 = 522 km.
+Answer: 522 kilometers
+times 9" :زي الكالمية المسائل في المفتاحية الرضب كلمات ع ّفهم ⚠️
+."daily"، "in all"، "all together"، "per day / in 5 days
+وقيمته الرقم بني الخلط — )Error Analysis( الخطأ تحليل 💡
+المكانية
+Ex
+8
+A student solved 36 × 8 as: 3 × 8 = 24, 6 × 8 = 48, 48 +
+24 = 72. Identify what was right, what was wrong, and
+solve correctly.
+Correct: Multiplied 8 by the ones digit (6 × 8 = 48) and added the two
+partial products. Incorrect: Decomposed 36 by its digits (3 and 6)
+instead of place value (30 and 6). Correct solution: 30 × 8 = 240; 6 × 8
+= 48; 240 + 48 = 288.
+Answer: Correct answer: 288 (Student decomposed 36 as 3
+and 6 instead of 30 and 6)
+What is :نقاط ٣ في يجاوب الطالب ع ّم !مضمونة امتحان مسألة دي ⚠️
+.right / What is wrong / Correct solution
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Decomposing by Digits or Non-Place-Value Pairs (e.g., 36 → 3 + 6, or 23 → 17 + 6)
+القاعدة !المساحة نموذج في غلط لكنه ،الجمع في صح ًرياضي وده ،)6 + 17( أو )13 + 10( إىل 23 يفكك ممكن الطالب !المنهج في ًجد مشهور فخ
+.واختياري "Error Analysis" أسئلة في كتري بتيجي .بس 3 + 20 يعين )Place Value( المكانية بالقيمة يكون التفكيك الزم :الصارمة
+⭐ The "Extra Zero" Trap in Multiples of 10, 100, 1,000 (e.g., 5 × 200 = 1,000, NOT 100)
+:للوالد القاعدة !1,000 بدل 100 فيكتب 200 الـ صفرين من واحد هو 10 الـ بتاع الصفر إن يفتكر وبعدين 10 = 2 × 5 بيحسب الطالب ،200 × 5 نرضب لما
+.1,400 مش 14,000 = 2,000 × 7 في الفكرة نفس ."1,000 فيبقى )00( المسألة أصفار ز ّد وبعدين ،)10( كامل ناتجهم واكتب األول الرقمني ارضب"
+⭐ Zero-Placeholder Skipping (e.g., 5 × 407 and 530 × 7)
+إىل 407 بنفكك التوزيع؛ خاصية في )0 ×( قوس وال المساحة نموذج في 0 بقيمة مربع بنعمله مش ،1,280 أو 530 أو 407 زي صفر العدد في يكون لما
+× 5 مش 407 × 5 بيمثل ده إن يعرف الزم الطالب ،)7 × 5( + )400 × 5( فيه مكتوب اختياري سؤال في جه ولو .بس )30 + 500( إىل 530و ،بس )7 + 400(
+!47
+⭐ Missing Box Value vs. Total Product vs. Expression in Area Model MCQs
+= 42 + 490 :ًمث( كله للنموذج الكيل الرضب ناتج يطلب ًوأحيان ،)18 = 2 × 9 :ًمث( نفسه الناقص المربع قيمة يطلب ًأحيان ،)MCQ( الختياري أسئلة في
+!يختار ما قبل كويس السؤال رأس يقرأ الطالب الزم .)A = 9 × 60 :ًمث( الناتج مش المربع جوه الريايض التعبري يطلب ًوأحيان ،)532
+⭐ Forgetting to Regroup 10 Ones into 1 Ten in Quick Draw Models
+الجديدة العرشة يجمع ينىس أو ،15 و 50 يكتب 13 × 5 في ًفمث ،عرشة عمود إىل آحاد 10 كل يح ّل بينىس الطالب ،)Base-Ten Blocks( الرسيع الرسم في
+."!ones or more? Regroup into 1 ten 10" :نأكد الزم .العرشات عىل
+✏️ Note: Area Model and Distributive Property are the exact same thinking—one is a picture (boxes) and one is a math sentence (parentheses).
+Always decompose by place value, multiply each part carefully (count the original zeros AFTER writing the basic fact), and add the partial
+products!
+نرضب ،المكانية بالقيمة الكبري العدد بنفكك :الفكرة نفس هما والتوزيع المساحة نموذج" :للطلبة واحدة جملة في دي الحصة نجاح رس ،عيل مسرت يا 💡
+،10 الـ عند من زيادة صفر بتطلع 200 × 5 وإن ،األقواس نفسها هي المربعات إن فهم الطالب لو ."!نجمع وبعدين ،األصفار في الرتكزي مع لوحده جزء كل
+.كلها السابعة الوحدة في النهائية الدرجة ضمن يبقى

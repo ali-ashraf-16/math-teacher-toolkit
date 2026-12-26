@@ -1,0 +1,261 @@
+Prepared by Mr. Ali Ashraf • Page 103
+UNIT 6 · FACTORS AND MULTIPLES
+Lessons 1 & 2
+Book pp. 200–209
+Identifying Factors of Whole Numbers & Prime vs.
+Composite
+ة يالأ ول ير
+و غ ة يالأ ول والأ عداد ةالصحي ح الأ عداد عوامل ت حد يد
+ :2 و 1 الدرسان — توالمض اعف ا العوامل : ةالسادس ةالوحد
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+6( العوامل عدد بني الفرق وتميزي ،12 مثل بسيط مثال باستخدام )factor × factor = product( بالرضب وعالقته )Factor( العامل بمفهوم التمهيد .1 .1
+.Factor Rainbow والـ Factor T-Chart الـ رسم مع )factor pairs 3( العوامل أزواج وعدد )factors
+العامل ُكتب حيث )6 × 6 = 36( المربع العدد حالة عىل التنبيه مع ،48و 36 مثل أكرب أعداد عىل "التكرار عند والتوقف المنظم البحث خوارزمية" تعليم .2 .2
+.القائمة في فقط واحدة مرة المكرر
+Is X a factor of Y?( أسئلة في ًلفظي اإلجابة تربير عىل الطالب وتدريب )10 ,9 ,6 ,5 ,4 ,3 ,2 ,1 لـ Divisibility Hints( "الرسيعة المساعدة قواعد" تقديم .3 .3
+.)Explain how you know
+2 والعدد ،أويل غري وال أويل ال 1 العدد :السبورة عىل الذهبية القواعد ترسيخ مع ،العوامل ّع بعد )Prime vs. Composite( األعداد تصنيف إىل النتقال .4 .4
+.فردي أويل عدد أصغر هو 3 بينما ،الزوجي والوحيد أويل عدد أصغر هو
+)Sieve of Eratosthenes( 100 تحت األولية األعداد وتصفية ،)?What's the Error( األخطاء واكتشاف ،)Factor Riddles( األلغاز عىل المتدرج التطبيق .5 .5
+.أولية كأعداد ًخط الفردية األعداد حفظ عدم لضمان
+Rule & Core Focus
+• A factor is a whole number multiplied by another whole number to get a product (factor × factor = product). • To find all
+factors, list factor pairs in order starting with 1 × n and STOP when factors repeat. • Prime number: a whole number with
+EXACTLY two different factors (1 and itself). • Composite number: a whole number with MORE than two factors. • Special cases:
+1 is NEITHER prime NOR composite (only 1 factor); 2 is the smallest prime and the ONLY even prime.
+بالرتتيب نبحث العوامل كل وإليجاد ،)factor × factor = product( ناتج عىل لنحصل آخر عدد في نرضبه عدد أي هو العامل :مسرت يا إيه عىل نركز 🎯
+.أويل غري وال ًأولي ليس 1 والعدد ،عاملني من أكرث له األويل غري بينما ،)ونفسه 1( فقط مختلفان عامالن له األويل والعدد التكرار؛ عند ونتوقف 1 من
+Key Words & Classroom Terms
+Factor — )ناتج عىل للحصول آخر في ُرضب الذي العدد( عامل
+أو من أصغر ًدايم العامل أن ونوضح ،factor × factor = product :بجملة نربطها
+.الناتج يساوي
+Factor pair — عوامل زوج
+3 = عوامل 6 أن نبه .)12 للعدد 4 و 3 مثل( العدد يدونا بعض في يترضبوا رقمان
+.عوامل أزواج
+Factor rainbow / Factor T-chart — جدول / للعوامل قزح قوس
+)T حرف( العوامل
+األزواج يرص T-chart والـ ،للداخل األطراف يربط القوس :العوامل لتنظيم طريقتان
+.عمودين في
+Skip counting — بالقفز العد
+العدد؟ مضاعفات في موجود الناتج هل :9 والـ 4 والـ 3 الـ قواعد في ُستخدم
+Prime number — أويل عدد
+1 :بالضبط مختلفان عامالن( "exactly two DIFFERENT factors" كلمة الزم
+.)ونفسه
+Composite number — )العوامل متعدد( أويل غري عدد
+.)6 و 9 و 4 زي ،أكرت أو عوامل 3 يعين( عاملني من أكرت
+Neither prime nor composite — غري وال ًأولي ليس( ذاك وال هذا ال
+)أويل
+.فقط ًواحد ًعام له ألن 1 للعدد ًخصيص ُقال
+
+Prepared by Mr. Ali Ashraf • Page 104
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ A factor is a number multiplied by another number to get a
+product: factor × factor = product. For 12, we can make 1 × 12, 2 × 6,
+and 3 × 4. So 12 has 6 factors or 3 factor pairs!
+:الرضب بجدول واربطه ،السبورة عىل بسيط بمثال العامل بتعريف ابدأ 🎯
+.للناتج عوامل هما بعض في يترضبوا رقمني كل
+🗣️ Let's find all factors of 36 in order: 1 × 36, 2 × 18, 3 × 12, 4 × 9, skip
+5, and 6 × 6. Since 6 repeats itself, we STOP! Remember: in our factor
+list, we write 6 only ONCE.
+T- الـ طريقة وعرفهم ،العوامل بنجيب وإحنا بحث نوقف إمىت ارشح 🎯
+العامل فكرة يالحظوا عشان )36( المثال نفس عىل Rainbow والـ Chart
+.)6 × 6( المتكرر
+🗣️ Use your Helpful Hints! Is 6 a factor of 48? Check two things: first,
+48 is even (so 2 works); second, 4 + 8 = 12, which is in skip-counting by
+3s (so 3 works). Both work, so YES, 6 is a factor of 48!
+إزاي :واسألهم )Helpful Hints( الرسيعة القسمة قابلية قواعد راجع 🎯
+.)رشطني الزم( 6 الـ قاعدة عىل ًجد وركز نقسم؟ ما غري من نعرف
+🗣️ A Prime number has EXACTLY two different factors: 1 and itself,
+like 5 or 13. A Composite number has MORE than two factors, like 6 or
+9. Watch out: 1 has only ONE factor, so 1 is NEITHER prime nor
+composite! And 2 is the smallest prime and the ONLY even prime!
+واكتب ،رسيع مقارنة بجدول )أويل غري وال أويل( التاني للجزء انتقل 🎯
+.السبورة عىل األحمر باللون 2 الـ وفخ 1 الـ فخ
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Organized Multiplication List (Stop-at-Repeat Method)
+)التكرار عند التوقف طريقة( المنظمة الرضب قائمة
+.عوامل زوج أي نسيان بدون )48 أو 36 مثل الكبرية األعداد ًخصوص( عدد أي عوامل جميع إيجاد ُطلب عندما نستخدمها؟ إمىت
+1. Always start with 1 × the number itself. 2. Test 2, 3, 4, 5, 6... in
+order using divisibility hints. 3. Ignore numbers that do not divide
+evenly. 4. STOP as soon as a factor repeats (e.g., 6 × 8 then 8 × 6).
+5. List all unique factors from least to greatest.
+1 بـ بنبدأ :عامل أي ينساش ما الطالب إن بتضمن اليل األساسية الطريقة دي
+× 6 زي( اتكرر عامل نالقي ما وأول ،بالرتتيب ...5 ،4 ،3 ،2 نجرب وبعدين ،العدد ×
+.للكبري الصغري من العوامل وبرنتب ،ًفور بنوقف )6 × 8 وبعدها 8
+⚡ Factor T-Chartللعوامل T حرف جدول
+."Create a factor T-chart" أسئلة في أو الطالب كراسة في مرتب وبشكل برسعة العوامل أزواج لتنظيم نستخدمها؟ إمىت
+1. Draw a large 'T' and write the target number at the top. 2. Write
+each factor pair side-by-side in the two columns (smaller factor on
+the left, larger on the right). 3. Continue in order until factors
+repeat. 4. Read down the left column, then up the right column to
+list factors in order.
+:عمودين في العوامل أزواج ونرص ،فوق العدد ونكتب كبري T حرف برنسم
+فوق من بنزنل ،بالرتتيب العوامل نقرأ نيجي لما .يمني والكبري شمال الصغري
+!اليمني العمود في لفوق تحت من نطلع وبعدين ،الشمال العمود في لتحت
+.)النهائية القائمة في واحدة مرة بنكتبه ،6 × 6 زي متكرر عامل فيه ولو(
+⚡ Factor Rainbowللعوامل قزح قوس
+."Create a factor rainbow" السؤال يطلب وعندما ،)المربعة األعداد في إال( رشيك له عامل كل أن والتأكد العوامل أزواج بني البرصي للربط نستخدمها؟ إمىت
+1. List the factors in order from least to greatest on a horizontal
+line. 2. Draw an arc connecting the first factor (1) and the last
+factor (the number itself). 3. Draw arcs moving inward to connect
+each remaining factor pair. 4. For square numbers (like 36 = 6 × 6),
+the middle factor stands alone or loops to itself.
+زوج كل ونوصل ،للكبري الصغري من واحد سطر عىل مرتبة العوامل بنكتب
+.وهكذا ...األخري قبل مع التاني ،األخري مع األول :لجوه بره من بقوس عوامل
+6 × 6 ألن لوحده بيفضل )6( النص في اليل الرقم ،36 زي كامل مربع العدد لو
+.واحدة مرة بيتكتب
+⚡ Divisibility Hints (Mental Factor Tests for 1, 2, 3, 4, 5, 6, 9, 10)
+)العوامل إليجاد مساعدة قواعد( القسمة قابلية اختبارات
+.الرضب جدول كتابة قبل الكبرية األعداد لفحص أو "عرفت كيف ارشح ص؟ للعدد عامل س هل" أسئلة عىل الرسيعة لإلجابة نستخدمها؟ إمىت
+• 1: Always a factor of every whole number. • 2: Ones digit is even
+(0, 2, 4, 6, 8). • 3: Sum of digits is in skip-counting by 3s. • 4:
+Number appears when skip-counting by 4s. • 5: Ones digit is 0 or 5.
+• 6: Number is EVEN AND 3 is a factor. • 9: Sum of digits is in skip-
+counting by 9s. • 10: Ones digit is 0.
+بدل ."Is X a factor of Y? Explain how you know" أسئلة لحل طريقة أرسع دي
+،3 لـ( األرقام بنجمع أو )10 ،5 ،2 لـ( اآلحاد عىل بنبص ،مطولة قسمة نقسم ما
+!ًفور ليه عامل 6 يبقى 3 عىل وبيقبل زوجي العدد ولو ،)9
+
+Prepared by Mr. Ali Ashraf • Page 105
+⚡ Prime vs. Composite Classification & 100-Chart Elimination
+(Sieve)
+الـ لوحة( إراتوستينس وغربال )أويل غري أم أويل( األعداد تصنيف
+)100
+.)100 و 1 بني مثل( معني نطاق في األولية األعداد جميع استخراج أو ،أويل غري أو أويل إىل عدد أي تصنيف عند نستخدمها؟ إمىت
+1. Count the number of factors: - Exactly 2 different factors (1 and
+itself) → Prime. - More than 2 factors → Composite. - Only 1
+factor (the number 1) → Neither prime nor composite. 2. On a
+100-chart: cross out 1 (neither), circle 2 and cross out multiples of
+2; circle 3 and cross out multiples of 3; repeat for 5 and 7. All
+remaining numbers are prime!
+= فقط مختلفان عامالن :عوامله بنعد ،أويل غري أم أويل العدد هل لتحديد
+فقط واحد عامل فله 1 الـ أما ،Composite = عاملني من أكرت ،Prime
+ونشطب 2 نحاوط وبعدين ،1 بنستبعد ،100 الـ لوحة وعىل .)neither(
+تحت األولية األعداد كل لنا فبتظهر ،7و 5و 3 مع الكالم ونفس ،مضاعفاتها
+.)عدد 25 وعددهم( 100
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+عدم( Rainbow والـ T-Chart بالـ كامل مربع عدد عوامل إيجاد 💡
+)العامل تكرار
+Ex
+1
+Find all factors of 36 and create a factor rainbow and
+factor T-chart.
+1. List pairs in order: 1×36, 2×18, 3×12, 4×9, 6×6 (STOP, 6 repeats). 2.
+T-chart columns: (1|36), (2|18), (3|12), (4|9), (6|6). 3. List factors once
+each: 1, 2, 3, 4, 6, 9, 12, 18, 36. Connect outer pairs in the rainbow.
+Answer: Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36 (9 factors, 5
+factor pairs).
+من فردي عدد( فقط عوامل 9 لكن عوامل أزواج 5 فيها 36 إن الطلبة نبه ⚠️
+.القائمة في ُكرر ال 6 الـ ألن )العوامل
+)التربير مع( القسمة قابلية قواعد باستخدام العامل إثبات 💡
+Ex 2
+a. Is 3 a factor of 29? Explain how you know. b. Is 6 a
+factor of 48? Explain how you know.
+a. Add digits of 29: 2 + 9 = 11. 11 does not appear when skip-counting
+by 3s. b. Check 2: 48 ends in 8 (even). Check 3: 4 + 8 = 12 (in skip-
+counting by 3s). Both pass, so 6 is a factor.
+Answer: a. No, because 2 + 9 = 11 (not in skip-counting by 3s).
+b. Yes, because 48 is even AND 4 + 8 = 12 (in skip-counting by
+3s).
+،الريايض السبب يكتب الطالب الزم "?How do you know" سؤال في ⚠️
+.)even + sum of digits divisible by 3( الرشطني يذكر الزم 6 الـ مع ًخصوص
+العوامل تكرار عند والتوقف المنظمة القائمة 💡
+Ex 3
+Find all the factors of 48 using an organized list of
+multiplication sentences.
+48 = 1 × 48 48 = 2 × 24 (even) 48 = 3 × 16 (4+8=12) 48 = 4 × 12 (skip-
+counting by 4s) (skip 5: ends in 8) 48 = 6 × 8 (even and 3 works) (skip
+7) 8 × 6 → STOP! Repeat!
+Answer: Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 (5 factor
+pairs).
+في ظهر بعده اليل الرقم يشوف ما أول STOP عالمة يحط الطالب علم ⚠️
+.يكررش وما وقت يوفر عشان ،اليمني العمود
+تساوي فخ( "is not a factor of" أو "is a factor of" بـ إكمال 💡
+)العددين
+Ex
+4
+Complete with "is a factor of" or "is not a factor of": i.
+19 ___ 19 ii. 14 ___ 52
+i. Every number has a factor pair of 1 and itself (19 × 1 = 19), so 19 is
+a factor of 19. ii. 14 × 3 = 42 and 14 × 4 = 56, so 14 does not divide 52
+evenly.
+Answer: 19 is a factor of 19. 14 is not a factor of 52.
+.)is a factor of 19 19( لنفسه عامل هو عدد أي أن يفهم الطالب أن تأكد ⚠️
+)Factor Riddles( الرشوط متعددة العوامل ألغاز 💡
+Ex 5
+Guess the number: b. Even number between 20 and 30.
+Some factors include 1, 2, 4, 7, and 14. d. Two-digit
+number, has 3 as a factor, tens digit < ones digit, one
+factor pair is 4 and 6.
+b. Multiples of 14 between 20 and 30 → 28 (check: even, factors
+include 1, 2, 4, 7, 14). d. Use the given factor pair: 4 × 6 = 24. Check
+conditions: two-digit (yes), 3 is a factor (2+4=6, yes), tens digit 2 <
+ones digit 4 (yes).
+Answer: b. 28 d. 24
+العدد نجيب ًفور بعض في نرضبهم ،"factor pair is A and B" فيه اللغز لو ⚠️
+!الرشوط باقي من نتأكد وبعدين ،)24 = 6 × 4(
+)ذاك وال هذا ال / أويل غري / أويل( األعداد تصنيف 💡
+Ex 6
+Check whether 9, 13, and 1 are prime, composite, or
+neither.
+• 9 = 1 × 9, 3 × 3 → factors: 1, 3, 9 (more than 2 factors) →
+Composite. • 13 = 1 × 13 → factors: 1, 13 (exactly 2 different factors)
+→ Prime. • 1 = 1 × 1 → factor: 1 (only 1 factor) → Neither prime nor
+composite.
+Answer: 9 → Composite (3 factors) 13 → Prime (2 factors) 1 →
+Neither prime nor composite (1 factor)
+1 والعدد .)3 × 3 عشان( أويل غري لكنه فردي ألنه فخ أشهر هو 9 العدد ⚠️
+.ًتمام التصنيف خارج
+
+Prepared by Mr. Ali Ashraf • Page 106
+الختيار أسئلة( األولية األعداد ونطاقات رسيعة حقائق 💡
+)واألكمل
+Ex
+7
+Answer: a. The smallest prime number is ___. b. The
+smallest odd prime number is ___. c. The prime number
+between 44 and 50 is ___. d. The prime numbers
+between 60 and 70 are ___. e. The 2-digit prime number
+less than 13 is ___.
+a. 2 (only even prime, smallest overall). b. 3 (skip 2 because it is
+even). c. Check 45 (÷5), 46 (even), 47 (prime), 48 (even), 49 (7×7) →
+47. d. Check odd numbers 61 (prime), 63 (÷3,9), 65 (÷5), 67 (prime),
+69 (÷3) → 61, 67. e. Two-digit numbers < 13 are 10 (even), 11 (prime),
+12 (even) → 11.
+Answer: a. 2 b. 3 c. 47 d. 61, 67 e. 11
+واليل الزوجية األعداد بنستبعد ،"prime between X and Y" أسئلة في ⚠️
+.7 والـ 3 الـ بقاعدة الباقي نفحص وبعدين ،ًفور 5 آخرها
+)?What's the Error( األولية األعداد قائمة في الخطأ اكتشاف 💡
+Ex 8
+Ashraf listed the first five prime numbers as 2, 3, 7, 11,
+and 13. Describe his error and write the correct answer.
+Check numbers in order starting from 2: • 2 (prime) • 3 (prime) • 4
+(composite: 1, 2, 4) • 5 (prime: 1, 5) — Ashraf missed 5! • 7 (prime), 11
+(prime).
+Answer: Error: Ashraf skipped 5 (which has only 2 factors: 1
+and 5). Correct first five prime numbers: 2, 3, 5, 7, 11.
+وما )11 ,7 ,5 ,3 ,2( البداية من بالرتتيب األولية األعداد يعد الطالب نعود ⚠️
+.5 الـ فوق ويقفز يترسعش
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The number 1 is NEITHER prime NOR composite.
+أويل غري وليس ًأولي ليس 1 لذلك ،"مختلفني عاملني" يشرتط األويل العدد وتعريف ،)نفسه( فقط واحد عامل له 1 الرقم !المتحانات في فخ أشهر
+.)Neither prime nor composite(
+⭐ Smallest prime = 2 (the ONLY even prime) vs. Smallest ODD prime = 3.
+الوحيد الزوجي األويل العدد وهو )Smallest prime( أويل عدد أصغر هو 2 :نأكد الزم !أويل عدد 2 إن فبينىس ،فردية األولية األعداد كل إن بيحفظ الطالب
+.)Smallest odd prime( فردي أويل عدد أصغر هو 3 بينما ،)Only even prime(
+⭐ Square numbers have an ODD number of factors (e.g., 36 = 6 × 6 → list 6 only ONCE).
+األعداد كده عشان !العوامل قائمة في بس واحدة مرة بيتكتب المتكرر العامل ،)7 × 7( 49 أو )5 × 5( 25 أو )6 × 6( 36 زي مربع عدد عوامل نكتب لما
+.)25 ,5 ,1 :عوامل 3 له 25 ًمث( العوامل من فردي عدد ليها ًدايم المربعة
+⭐ Direction & Equality trap: "19 ___ 19" and "factor of" vs. "multiple of".
+:الرتتيب في يركز الطالب الزم وكمان .)is a factor of 19 19( لنفسه عامل هو عدد أي :"Complete with is a factor of / is not a factor of" أسئلة في
+.)is NOT a factor of 5 20 لكن ،is a factor of 20 5 :ًمث( الكبري هو الناتج/والمضاعف ،)المساوي أو( الصغري هو العامل
+⭐ The rule for 6 requires BOTH conditions (Even AND divisible by 3).
+.3 عىل القسمة يقبل أرقامه مجموع + زوجي :بعض مع الرشطني الزم !)20 أو 14 زي( ليه عامل 6 يكون عشان كفاية مش لوحده ده ،زوجي العدد لو
+⭐ Not all odd numbers are prime (e.g., 9, 15, 21, 49, 51, 91), and don't skip 5 in the first primes!
+3 الـ قاعدة يجربوا نعلمهم !5 بـ بتنتهي ومش فردية ألنها أولية وبتفتكرها 91 ،57 ،51 ،39 ،27 ،21 زي الكبرية الفردية األعداد في بتغلط الطلبة بعض
+,7 ,5 ,3 ,2( أولية أعداد خمس أول في 5 ينىس ممكن الطالب ،"?What's the Error" سؤال في وكمان .)13 × 7 = 91 ًمث( 7 الـ وقاعدة )األرقام مجموع(
+.)11
+✏️ Note: Factors are the building blocks we multiply to make a product: always pair from 1 and stop when factors repeat; a Prime has exactly 2
+different factors, 1 is neither, and 2 is the only even prime!
+مختلفان عامالن له األويل العدد التكرار؛ عند وتوقف العدد × 1 بـ ًدائم ابدأ :)factor × factor = product( العدد لبناء ُرضب اليت القطع هي العوامل 💡
+!الوحيد الزوجي البطل هو 2 والـ ،)أويل غري وال أويل ال( المنافسة خارج 1 والعدد ،فقط

@@ -1,0 +1,235 @@
+Prepared by Mr. Ali Ashraf • Page 14
+CHAPTER 2 · VERTICAL ADDITION
+Lessons 3 & 4
+Book pp. 42–50
+Vertical Addition (Parts 3 & 4): With Regrouping (Carry
+Over)
+)2027 المعاصر( ي
+ئ
+الاب ت دا ي
+ن
+الث ا فالص — )الترحيل / لحمل
+ا( ج ميع
+لت
+ا ةب إعاد يالرأس لج مع
+ا
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+)25 + 18 زي( 9 من أكرب اآلحاد مجموع فيها مسألة نعرض وبعدين ،)13 + 24 زي( حمل بدون رأيس جمع مسألة ًرسيع نراجع :)Hook( والمقارنة التمهيد .1 .1
+.»أكرت؟ أو 10 وتوصل تتميل اآلحاد خانة لما إيه نعمل« :الطالب ونسأل
+الخطوات وننفذ ،عرشة عمود 1 بـ بيتبدلوا آحاد مكعبات 10 إن )Regrouping( التجميع إعادة فكرة نرشح :)Concept & Rule( والقاعدة البرصي التأسيس .2 .2
+.»العرشات فوق الصغري المربع في المحمول 1 الـ كتابة« عىل التأكيد مع Tens | Ones جدول عىل الثالثة
+،)1 بالـ ونطلع اآلحاد في 0 نكتب( بالظبط 10 يساوي اآلحاد مجموع لما )أ( :الكتاب في ًجد مهمني حالتني عىل نركز :)Edge Cases( وحرجة خاصة ح الت .3 .3
+.اآلحاد تحت اآلحاد محاذاة نظبط عشان )68 + 6 أو 9 + 57 زي( واحد رقم + رقمني من عدد جمع )ب(و
+الرياضية الجملة ويستخرجوا ،بأنفسهم لرأسية األفقية المسألة يحولوا الطالب ندرب :)Application( الكالمية والمسائل لرأيس أفقي من التحويل .4 .4
+.الكالمية المسائل في والتميزي )Mathematical Sentence(
+إعادة بتحتاج اليل المسألة ومعرفة ،)Find the mistake( »الخطأ اكتشف« بمسائل نختم :)Reasoning & Traps( األخطاء واكتشاف النقدي التفكري .5 .5
+.البياني بالرسم والربط والمقارنة ،لآلحاد النظر بمجرد تجميع
+Rule & Core Focus
+When adding two numbers vertically, add the Ones first. If the sum of the Ones is 10 or more, regroup 10 ones as 1 ten: write the
+remaining Ones digit in the Ones place (write 0 if the sum is 10), carry 1 ten to the top of the Tens place, and then add all the
+Tens together.
+!اآلحاد خانة في رقمني نكتب مانقدرش ،أكرت أو 10 طلع اآلحاد مجموع لو دايم ً؛ باآلحاد بنبدأ« :للدرس الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+.»ر ّلناه اليل 1 الـ مع العرشات كل نجمع وبعدين ،العرشات خانة فوق عرشة 1 الـ ونر ّل تحت اآلحاد بنسيب
+📐 Vertical Regrouping & Borrowing Across Zeroالصفر عرب ب الستالف والطرح بالحمل الجمع
+Addition: Carry Over (+1)
+¹
+8 6 2
+7 4 1 +
+5 1 4
+!Subtraction: Borrow Across Zero
+12 9 3
+2 0 4
+7 5 1 −
+5 4 2
+Key Words & Classroom Terms
+Vertical Addition — الرأيس الجمع
+تحت والعرشات اآلحاد تحت اآلحاد :بدقة بعض فوق األرقام كتابة عىل نأكد
+.العرشات
+Regrouping (Carry Over) — )الرتحيل / الحمل( التجميع إعادة
+.عرشة 1 لـ ويتحولوا بعض مع بيتجمعوا آحاد 10 :التبديل زي إنها نرشحها
+Ones Place / Tens Place — العرشات خانة / اآلحاد خانة
+.الخطوات ترتيب يثبت عشان بيحل وهو باإلنجلزيي ينطقهم الطالب الزم
+Sum / Total — الجمع ناتج / مجموع
+.Find the sum :المبارشة واألسئلة الكالمية المسائل في المفتاحية الكلمة
+Mathematical Sentence — )المعادلة( الرياضية الجملة
+Answer يكتب ما قبل 83 = 49 + 34 ًمث :بالعالمات المسألة يكتب معناها
+.بالتميزي
+
+Prepared by Mr. Ali Ashraf • Page 15
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Good morning, Grade 2! Last time we learned vertical addition
+without regrouping. Today, we have a super exciting upgrade: Vertical
+Addition WITH Regrouping!
+اليل الحصتني في خدوه باليل الجديد الدرس واربط حماسية بتحية ابدأ 🎯
+.)حمل بدون الرأيس الجمع( فاتوا
+🗣️ Look at 18 + 25. First, align Ones under Ones and Tens under Tens.
+Where do we start? Always start with the Ones! What is 8 + 5? It's 13!
+،السبورة عىل Tens | Ones جدول في 25 + 18 المسألة اكتب 🎯
+.م ني نبدأ واسألهم
+🗣️ Whoa! Stop right there! Can we write 13 in the Ones place? NO! The
+Ones house only fits ONE digit! So we regroup 13 ones into 3 ones and 1
+ten. Write 3 in the Ones place, and carry 1 ten up to the Tens box!
+تتكتب ينفعش ما 13 الـ ليه تفهمهم عشان تمثيلية وقفة اعمل هنا 🎯
+.اآلحاد خانة في كلها
+🗣️ Now let's add the Tens—and don't forget our little visitor at the
+top! 1 + 1 + 2 = 4 Tens. So 18 + 25 = 43!
+.ينساه محدش عشان العرشات فوق اليل 1 الـ حوالني دايرة حط 🎯
+🗣️ What if the Ones add up to 10, like in 33 + 37? 3 + 7 = 10. Write 0
+in the Ones place, and carry 1 ten to the Tens place. Then 1 + 3 + 3 = 7.
+Answer: 70!
+عشان )بالظبط 10 = اآلحاد مجموع( الصفر لحالة ًفور انتقل 🎯
+.فيها مايتلخبطوش
+🗣️ Watch out for this trap! In 6 + 68, where does the 6 go? Under the
+Ones! Never put a single digit under the Tens!
+.68 + 6 بمثال السبورة عىل الواحد الرقم فخ ّح
+و 🎯
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Standard Vertical Algorithm (with Carry Over)
+)التجميع إعادة / الحمل مع( القياسية الرأسية الطريقة
+.ب المتحان الحل خطوات في المعتمدة الطريقة وهي ،تجميع إعادة فيها اليل واألفقي الرأيس الجمع مسائل كل في نستخدمها؟ إمىت
+1. Align digits by place value (Ones under Ones, Tens under Tens).
+2. Add the Ones column first. 3. If Ones sum ≥ 10: write the Ones
+digit of the sum below the Ones column, and carry the 1 ten to the
+small box above the Tens column. 4. Add all Tens (including the
+carried 1 ten).
+تحت اآلحاد برنص .و المتحانات المعارص كتاب في اليل األساسية الطريقة دي
+بنسيب أكرت أو 10 طلع ولو ،األول اآلحاد نجمع ،العرشات تحت والعرشات اآلحاد
+العرشات عمود نجمع وبعدين ،العرشات فوق عرشة 1 الـ ونطلع تحت اآلحاد
+.فوق اليل 1 الـ مع كله
+⚡ Place Value Blocks (Tens Rods & Ones Cubes)
+)واألعمدة المكعبات( المكانية القيمة نماذج طريقة
+.للعرشات برتوح 10 الـ ليه فاهم مش أو المحمول 1 الـ يجمع بينىس لسه اليل الطالب مع أو السبورة عىل البرصي التمهيد في نستخدمها؟ إمىت
+1. Draw Tens rods and Ones cubes for both numbers. 2. Combine all
+Ones cubes together. 3. Circle 10 Ones cubes and trade them for 1
+new Tens rod (move it to the Tens side). 4. Count the remaining
+Ones cubes and the total Tens rods.
+:ًفعلي "حمل" إيه يعين يفهم الطالب عشان الحصة بداية في ًجد ممتازة
+بنح ّط ،10 ويع ّوا اآلحاد نجمع ولما ،اآلحاد ومكعبات العرشات أعمدة برنسم
+يفضل والباقي ،العرشات خانة نو ّيه جديد عرشة بعمود ونب ّلهم مكعبات 10
+.اآلحاد في
+⚡ Mental Compensation (Make a Ten)
+)التعويض / الذهين الحساب( عرشة ألقرب التكملة
+.ًذهني 7+ أو 8+ أو 9+ نجمع لما أو )Find the sum, then match( الرسيع والتوصيل الختياري مسائل في نستخدمها؟ إمىت
+1. Look at the number closer to a multiple of 10 (e.g., 57 + 9 or 67 +
+9). 2. Borrow 1 (or needed amount) from the other number to make
+a friendly ten (e.g., 9 + 1 = 10, or 57 + 3 = 60). 3. Add the
+remaining amount mentally: 56 + 10 = 66, or 60 + 6 = 66.
+زي( واحد رقم + رقمني من عدد جمع في لألطفال ومحبوبة ًجد ذكية طريقة
+1 فناخد ،10 تبقى عشان 1 محتاجة 9 الـ ،صوابعنا عىل نعد ما بدل :)8+ أو 9+
+!ثانية في 66 = 10 + 56 ونجمع ،56 تبقى 57 الـ من
+⚡ Decomposing (Break Apart into Tens & Ones)
+)اآلحاد ثم العرشات جمع / الممتدة الصيغة( التجزئة
+.الذهين الحساب في المتمزيين للطالب بديلة كطريقة أو الكالمية المسائل في الحل صحة من للتأكد نستخدمها؟ إمىت
+1. Break each number into Tens + Ones (e.g., 35 = 30 + 5, 27 = 20
++ 7). 2. Add Tens + Tens (30 + 20 = 50). 3. Add Ones + Ones (5 + 7
+= 12). 4. Combine: 50 + 12 = 62.
+وبعدين ،لوحدها واآلحاد لوحدها العرشات نجمع :وآحاد لعرشات رقم كل بنفك
+إنه ويتأكد الرأسية الطريقة في إجابته عىل يراجع الطالب بتساعد .الناتجني نضم
+.غلطش ما
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 16
+)10 > اآلحاد مجموع( عادية تجميع بإعادة الرأيس الجمع 💡
+Ex 1
+Add using vertical method: 18 + 25 = ___
+1. Align 18 over 25 (8 and 5 in Ones; 1 and 2 in Tens). 2. Ones: 8 + 5 =
+13 → write 3 in Ones, carry 1 to Tens. 3. Tens: 1 + 1 + 2 = 4.
+Answer: 43
+Tens | Ones جدول جوه ارسمه ؛)42 ص( الدرس في األسايس المثال ده ⚠️
+.مختلف بلون المحمول 1 الـ وحدد
+بالظبط 10 يساوي اآلحاد مجموع :الصفر حالة 💡
+Ex 2
+Add vertically: 33 + 37 = ___
+1. Align 33 over 37. 2. Ones: 3 + 7 = 10 → write 0 in Ones, carry 1 to
+Tens. 3. Tens: 1 + 3 + 3 = 7.
+Answer: 70
+ماينفعش ،الخانة يحفظ عشان اآلحاد خانة في يتكتب الزم 0 الـ إن أ ّد ⚠️
+.فاضية نسيبها
+)المحاذاة ضبط( رقمني من عدد + واحد رقم من عدد 💡
+Ex 3
+Add using vertical method: 6 + 68 = ___
+1. Write 6 under the Ones column (above 8), leaving Tens empty (or
+0). 2. Ones: 6 + 8 = 14 → write 4 in Ones, carry 1 to Tens. 3. Tens: 1 +
+0 + 6 = 7.
+Answer: 74
+بوضوح فايض العرشات مكان يسيبوا أو تحتها 6و فوق 68 يكتبوا خ ّيهم ⚠️
+.العرشات تحت 6 الـ مايحطوش عشان
+)بالتميزي اإلجابة + الرياضية الجملة كتابة( كالمية مسألة 💡
+Ex 4
+Sara has 34 coins, and Ahmed has 49 coins. What is the
+total number of coins they have? Write the
+mathematical sentence and the answer.
+1. Keyword "total" tells us to add: 34 + 49. 2. Workspace (vertical):
+Ones 4 + 9 = 13 (write 3, carry 1); Tens 1 + 3 + 4 = 8. 3. Write the
+mathematical sentence and include the unit "coins" in the answer.
+Answer: Mathematical sentence: 34 + 49 = 83 | Answer: 83
+coins
+،والناتج بالجمع الجملة يعين "Mathematical sentence" إن ن ّههم ⚠️
+.)coins هنا( "number of" بعد اليل الكلمة + الرقم يعين "Answer"و
+)المحمول 1 الـ نسيان( وصححه الخطأ اكتشف 💡
+Ex 5
+Find the mistake in 38 + 12 = 40, then correct it.
+1. Check Ones: 8 + 2 = 10 → 0 in Ones, carry 1 ten. 2. Check Tens: 1
+(carried) + 3 + 1 = 5 Tens, not 4! 3. Corrected answer: 50.
+Answer: Correct sum: 50 (Mistake: forgot to add the carried 1
+ten)
+:حاجة أول ويدوروا )Math Detective( "أخطاء محقق" كـ يشتغلوا د ّبهم ⚠️
+اتنىس؟ وال العرشات مع اتجمع 1 الـ هل
+فقط لآلحاد بالنظر تجميع إعادة تحتاج اليت المسألة تحديد 💡
+Ex 6
+Which of the following problems requires regrouping? A.
+27 + 12 B. 71 + 24 C. 37 + 59 D. 82 + 3
+1. Check Ones of each choice: - A: 7 + 2 = 9 (< 10, no) - B: 1 + 4 = 5 (<
+10, no) - C: 7 + 9 = 16 (≥ 10, YES!) - D: 2 + 3 = 5 (< 10, no)
+Answer: C. 37 + 59
+اآلحاد نجمع ،المسائل نحل الزم مش :الختياري في الطالب وقت و ّر ⚠️
+.Regrouping محتاج يبقى 9 الـ يعدي واليل فقط
+)الجمع نواتج مقارنة( األكرب الناتج ح ّط ثم اجمع 💡
+Ex 7
+Add, then circle the greater sum: (56 + 27) vs (37 + 24)
+1. Solve first: 56 + 27 → Ones: 6+7=13 (3, carry 1); Tens: 1+5+2=8 →
+83. 2. Solve second: 37 + 24 → Ones: 7+4=11 (1, carry 1); Tens:
+1+3+2=6 → 61. 3. Compare: 83 > 61, so circle 56 + 27 (or 83).
+Answer: 83 is greater (56 + 27 = 83 > 37 + 24 = 61)
+،األكرب يختاروا ما قبل تحتيه ويكتبوه األول قوس كل ناتج يطلعوا ف ّرهم ⚠️
+.بالشكل ومايترسعوش
+)الطرح/الجمع ثم البيانات قراءة( البياني بالرسم الربط 💡
+Ex 8
+Observe the "Seasons of the Year" graph, complete the
+chart, then answer: (1) Most preferred? (2) Equal
+seasons? (3) How many more prefer winter than
+summer? (4) Total who prefer summer and autumn?
+1. Count the circles/symbols in each column carefully and write the
+numbers in the table. 2. Compare counts for (1) largest and (2) equal
+values. 3. For "How many more" (3), subtract the smaller from the
+larger. 4. For "Total" (4), add the two counts together.
+Answer: Depends on reading exact dot counts from the graph;
+(3) uses Subtraction (Winter - Summer), (4) uses Addition
+(Summer + Autumn)
+،عمود كل فوق الرقم ويكتبوا بنقطة نقطة بالقلم الدواير يع ّوا خليهم ⚠️
+!جمع مش )طرح( الفرق معناها "How many more" إن ون ّههم
+
+Prepared by Mr. Ali Ashraf • Page 17
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Misaligning a 1-Digit Addend Under Tens (e.g., 6 + 68 or 9 + 71)
+الزم !60 كأنها بيخليها وده )68 في 6 الـ تحت( العرشات تحت 6 الـ بيحطوا كتري طالب ،)71 + 9( أو )68 + 6( زي األول مكتوب واحدة خانة من رقم يكون لما
+.)وهمي 0 بنحط أو( فايض Tens الـ في ومكانه ،اليمني عىل Ones الـ عمود في بيتكتب ًدايم الوحيد الرقم إن نأكد
+⭐ Ones Sum Equals Exactly 10 (Writing 0 in Ones, Carrying 1 Ten)
+:الحاسمة القاعدة !1 ويكتب 0 الـ يكتب ينىس أو اآلحاد تحت كلها 10 يكتب ًأحيان الطالب ،)5 + 5 أو 4 + 6 أو 7 + 3 زي( بالظبط 10 يطلع اآلحاد مجموع لما
+.Tens الـ فوق 1 بالـ ونطلع Ones الـ خانة في 0 نكتب
+⭐ Forgetting to Add the Carried 1 Ten (e.g., 38 + 12 = 40 instead of 50)
+وينىس األصلية العرشات يجمع مستعجل وهو وبعدين ،العرشات فوق الصغري 1 الـ ويكتب صح تجميع إعادة يعمل الطالب إن المتحان في خطأ أشهر
+.الجمع بيه ونبدأ فوق اليل 1 الـ عىل دايرة نعمل :الحل .)50 بدل 40 يكتبها 12 + 38 ًمث( فوق اليل 1 الـ يجمع
+⭐ Checking Regrouping Without Full Calculation (Quiz Q4)
+بعض تحت الرقمني كتب أو ،ير ّل نيس والطالب حمل فيها يكون أو ،ًأص حمل فيها يكونش ما المسألة ممكن :"Find the mistake" أسئلة في فخ أكرب
+اليل :اآلحاد خانة عىل بس يبص كاملني؛ مسائل 4 الـ يحل محتاج مش الطالب ،)49 ص( "?Which problem requires regrouping" سؤال وفي .غلط
+.Regrouping محتاج اليل هو أكرت أو 10 مجموعهم
+⭐ Mixed Regrouping & Non-Regrouping in Comparison Problems
+و 30 + 9 زي( Regrouping مفيهاش مسائل مع Regrouping فيها مسائل خالط الكتاب ،)50 ص( "Add, then circle the greater sum" المقارنة سؤال في
+!عمياني ير ّلوا ما قبل أل وال 10 وصل اآلحاد هل يركزوا الطالب ن ّه .)15 + 66 و 19 + 12 جنب 20 + 50
+⭐ Missing Units in Word Problems & Mixed Operations in Graph Questions
+وفي .التصحيح في بتنقص )coins, flowers, children, candies, students, pencils, balls, pages, cars, items( تميزي غري من اإلجابة ،الكالمية المسائل في
+.)!جمع ده( "total" بيقول )4( والسؤال )!جمع مش طرح ده( "...How many more" بيقول )3( السؤال ،)50 ص( البياني الرسم سؤال
+✏️ Note: "Ones stay below, Tens go up—and NEVER forget to add the carried 1!"
+عرشة 1 الـ ونبعت تحت اآلحاد نسيب لوحده؛ يقعد ماينفعش ،ع ّاها أو 10 وصل اآلحاد لو« :للوالد كلمتني في دي الحصة نجاح رس ،عيل مسرت يا 💡
+.العرشات تحت مش ،اآلحاد تحت واحدة خانة من اليل الصغري الرقم يحطوا ًدايم وخليهم — »!تجمعه تنىس وأوعى ،فوق

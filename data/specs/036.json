@@ -1,0 +1,71 @@
+{
+ "lesson_title_en": "Commutative Property of Addition",
+ "visuals": [
+  {
+   "ex": "Ex 6",
+   "problem_en": "Write two addition sentences using the commutative property for the number bond: Total = 17, Parts = 12 and 5.",
+   "answer_en": "12 + 5 = 17 and 5 + 12 = 17",
+   "caption_ar": "مخطط الجزء والكل بيوضح إن ترتيب الأجزاء مش بيغير الكل.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Part 1",
+       "value": 12
+      },
+      {
+       "label": "Part 2",
+       "value": 5
+      }
+     ],
+     "total": 17,
+     "total_label": "Whole"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Find the sum of 75 + 9, then write another vertical addition problem showing the commutative property.",
+   "answer_en": "75 + 9 = 84, and 9 + 75 = 84",
+   "caption_ar": "حط الآحاد تحت الآحاد بالظبط لما تجمع رأسي عشان تجمع صح.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 75,
+     "b": 9,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Mohamed has 15 apples, and Ahmed has 36 apples. What is the total number of apples they have altogether?",
+   "answer_en": "Method 1: 15 + 36 = 51, Method 2: 36 + 15 = 51",
+   "caption_ar": "جمع التفاح بطريقتين بيدينا نفس الناتج لأن الترتيب مش بيأثر.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Mohamed",
+       "value": 15
+      },
+      {
+       "label": "Ahmed",
+       "value": 36
+      }
+     ],
+     "total": 51,
+     "total_label": "Total"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete without calculating: 63 + 19 = 19 + ___. Then find the sum.",
+  "answer_en": "63, Sum = 82"
+ },
+ "teacher_tip_ar": "علم أولادك حركة تبديل اليدين عشان يفتكروا كلمة Commutative وأكد إننا بنبدل نفس الأرقام بالظبط بدون تغيير قيمتها.",
+ "misconception_ar": "الطلبة بتفتكر أي مسألتين ليهم نفس الناتج إبدال، زي 20+21 و 25+16. أكد إن الإبدال لازم يكون لنفس الأرقام."
+}

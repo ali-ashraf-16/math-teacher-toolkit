@@ -1,0 +1,230 @@
+Prepared by Mr. Ali Ashraf • Page 136
+UNIT 7 · MULTIPLICATION & DIVISION
+Lesson 7
+Book pp. 263–267
+Patterns in Division (Dividing Multiples of 10, 100, 1000)
+7 الدرس ،7 ةالوحد — )1,000 والـ 100 والـ 10 الـ تمض اعف ا ةسم
+ق
+( ةالق سم أ نماط
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+بناء ثم ،2 = 3 ÷ 6 زي بسيطة حقيقة باستخدام )Dividend ÷ Divisor = Quotient( القسمة معادلة أجزاء عىل رسيعة مراجعة :األجزاء وتسمية التمهيد .1 .1
+.)3 ÷ 6,000 ،3 ÷ 600 ،3 ÷ 60( المكانية بالقيمة النمط
+المقسوم من أصغر رقم أول يكون لما رقمني أول ياخد يتعود الطالب عشان 3 ÷ 2,400 و 5 ÷ 150 زي لح الت النتقال :رقمني من األساسية الحقيقة .2 .2
+.1,100 = 5 ÷ 5,500 زي حالة وكمان ،عليه
+يمزي الطالب عشان )5 ÷ 30 و 4 ÷ 20( األساسية الحقيقة حول بدائرة 5 ÷ 3,000 و 4 ÷ 2,000 زي أمثلة رشح :"األساسية الحقيقة جوه الصفر فخ" كرس .3 .3
+.المتبقية واألصفار المستهلكة األصفار بني
+40 = ? ÷ 280 زي( الناقص عليه المقسوم أو المقسوم إليجاد العكيس الرضب استخدام عىل الطالب تدريب :الكالمية والوحدات الناقص العدد مسائل .4 .4
+.قياسية ألرقام )tens / hundreds( الكلمات وتحويل ،)6,000 = 7 ÷ ? و
+الخطوات متعددة المرتو ومسألة )9 = 50 ÷ 450( المتقابلة األصفار بشطب 10 الـ مضاعفات عىل القسمة مسائل حل :الحياتية والمسائل التحدي .5 .5
+.)90 ÷ 8,100(
+Rule & Core Focus
+1) Find the Basic Fact first. 2) Count the remaining zeroes in the dividend (outside the basic fact) and put them in the quotient.
+3) Check: Quotient × Divisor = Dividend.
+في *المتبقية* األصفار نعد وبعدين ،األول الرضب جدول من "األساسية الحقيقة" بنطلع :للدرس الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+ده فالصفر )5 = 4 ÷ 20 زي( صفر فيها األساسية الحقيقة لو إلن النتباه مع ،الناتج في ونزنلها )األساسية الحقيقة جوه دخلتش ما اليل( المقسوم
+!تاني بيتعد ومش خالص اتاخد
+📐 Division with Remainder & Inverse Checkبالرضب والتحقق بباقي القسمة
+Group 1
+Group 2
+Group 3
+Remainder (R = 2)
+!R2 | Check: (3 × 4) + 2 = 14 | Golden Rule: R < Divisor Always 3 = 4 ÷ 14
+Key Words & Classroom Terms
+Dividend — )بيتقسم اليل الكبري العدد( المقسوم
+الكل وهو )÷ عالمة قبل( األول العدد هو بيكون ًدايم Dividend الـ إن للطلبة أكد
+.بيتوزع اليل
+Divisor — )المجموعة حجم أو المجموعات عدد( عليه المقسوم
+.عليه بنقسم واليل ،مبارشة ÷ عالمة بعد اليل العدد
+Quotient — )الناتج( القسمة خارج
+مش اليل )الباقي( Remainder الـ وبني بينه يمزي الطالب والزم ،= عالمة بعد الناتج
+.النهاردة درس في موجود
+Basic Fact (Related Fact) — حقيقة( األساسية الحقيقة
+)المرتبطة القسمة
+الكبرية األعداد نحل بتساعدنا اليل الرضب جدول من الصغرية القسمة مسألة هي
+.)3 ÷ 6,000 لحل 2 = 3 ÷ 6 زي(
+Pattern — )األصفار تكرار قاعدة( النمط
+وجود عدم برشط( المقسوم في صفر زاد ما كل الناتج في صفر زيادة بيه بنالحظ
+.)األساسية الحقيقة جوه صفر
+Place Value — )ألوف / مئات / عرشات( المكانية القيمة
+.thousands ÷ 3 = 2 thousands 6 معناها 3 ÷ 6,000 إن بيها برنبط
+
+Prepared by Mr. Ali Ashraf • Page 137
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at 6 ÷ 3 = 2. The first number, 6, is the dividend. The number
+we divide by, 3, is the divisor. And the answer, 2, is the quotient!
+سؤال ده عشان السبورة عىل القسمة مسألة أجزاء بتسمية ابدأ 🎯
+.)Label the parts جدول( المدرسة كتاب في أسايس
+🗣️ If 6 ÷ 3 = 2, then 6 tens ÷ 3 = 2 tens, which is 20. 6 hundreds ÷ 3
+= 2 hundreds, which is 200. So 6,000 ÷ 3 = 2 thousands, which is 2,000!
+العمالت قصة باستخدام السبورة عىل بالنمط المكانية القيمة اربط 🎯
+.)3 ÷ 6,000( المعدنية
+🗣️ Wait! Can I do 2 ÷ 3? No, 2 is too small! So take the first TWO
+digits together: 24 ÷ 3 = 8. Now how many zeroes are left? Two zeroes!
+So the answer is 800.
+2,400 زي( عليه المقسوم من األصغر األول الرقم فخ من الطلبة ح ّر 🎯
+.)5 ÷ 1,500 أو 3 ÷
+🗣️ Careful! Look at 2,000 ÷ 4. Can we do 2 ÷ 4? No! So our basic fact
+is 20 ÷ 4 = 5. Notice we ALREADY used one zero inside 20! How many
+zeroes are left outside the circle? Only TWO zeroes! So 2,000 ÷ 4 =
+500, NOT 5,000!
+بصوت )األساسية الحقيقة جوه الصفر فخ( الدرس في فخ أهم ارشح 🎯
+.السبورة عىل بدائرة 20 الـ وح ّط عايل
+🗣️ Division and multiplication are best friends! To check your
+quotient, multiply it back by the divisor: 500 × 4 = 2,000. Correct!
+الناقص الرقم مسائل لحل العكيس الرضب قاعدة ع ّمهم 🎯
+.والمراجعة
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Basic Fact & Remaining Zeroes Method
+)Basic Fact & Remaining Zeroes( المتبقية األصفار ّوع األساسية الحقيقة طريقة
+.)12 ÷ 120 زي سهلني رقمني أو( واحد رقم من مكون عدد عىل 1,000 والـ 100 والـ 10 الـ مضاعفات قسمة مسائل كل مع ُستخدم نستخدمها؟ إمىت
+1. Underline the smallest number at the front of the dividend that
+can be divided by the divisor (the Basic Fact). 2. Solve the Basic
+Fact first. 3. Count ONLY the remaining zeroes in the dividend (do
+NOT count a zero that was used inside the basic fact!). 4. Attach
+those remaining zeroes to the right of the basic fact's quotient.
+ينفعش ما :4 ÷ 2,000 في ًمث .الدرس في واألرسع األساسية الطريقة دي
+الـ بره صفر كام اتبقى .)األساسية الحقيقة دي( 5 = 4 ÷ 20 فبناخد ،4 ÷ 2 ناخد
+= 3 ÷ 6 األساسية الحقيقة :3 ÷ 6,000 في أما .500 الناتج يبقى !صفرين ؟20
+.2,000 الناتج يبقى ،أصفار 3 واتبقى ،2
+⚡ Place Value Unit Method
+)Place Value Units( المكانية القيمة طريقة
+.)tens / hundreds / thousands( الكالمية الوحدات مسائل وفي ،الفهم لبناء الرشح بداية في ُستخدم نستخدمها؟ إمىت
+1. Rewrite the dividend using place value words (tens, hundreds,
+thousands). 2. Divide the number of units by the divisor. 3. Convert
+the resulting unit back to standard form. Example: 1,800 ÷ 9 = 18
+hundreds ÷ 9 = 2 hundreds = 200.
+مجرد مش الناتج في بتظهر األصفار "ليه" يفهم الطالب عشان ًجد ممتازة
+tens ÷ 63 :زي بالكلمات بتيجي اليل المتحانات أسئلة في ًجد ومهمة ،حفظ
+.7 = 9 tens = 90
+⚡ Inverse Multiplication (Fact Family) Method
+)Inverse Multiplication / Missing Number( بالرضب العكسية العملية طريقة
+.)Missing Divisor أو Missing Dividend( المسألة في ناقص رقم وجود عند ُستخدم نستخدمها؟ إمىت
+1. Rewrite the division equation with a missing number as a
+multiplication equation. 2. For missing dividend (? ÷ 7 = 6,000):
+multiply 7 × 6,000 = 42,000. 3. For missing divisor (280 ÷ ? = 40):
+ask "? × 40 = 280". Using basic fact ? × 4 = 28, ? = 7. (Notice the
+zero is already in 40!).
+Complete( "الناقص العدد أكمل" مسائل في اللخبطة لعدم طريقة أفضل
+)األول( المقسوم لو :لرضب القسمة بيح ّل الطالب .)the missing number
+)النص في اليل( عليه المقسوم ولو ،بعض في الرقمني نرضب ناقص اليل هو
+المقسوم؟ يد ين الناتج × كام :نسأل ناقص اليل هو
+⚡ Canceling Matching Zeroes Method
+)Canceling Matching Zeroes( المتقابلة األصفار شطب طريقة
+.)200 ÷ 2,000 أو 50 ÷ 450 زي( 100 الـ أو 10 الـ مضاعفات عىل القسمة عند ُستخدم نستخدمها؟ إمىت
+1. When BOTH the dividend and the divisor end in zeroes (e.g., 450 ÷
+50), cross out one zero from the dividend for every one zero in the
+divisor. 2. Divide the remaining numbers: 45 ÷ 5 = 9. 3. Note: If you
+cross out all matching zeroes, do NOT add extra zeroes back!
+الـ مضاعفات( األول في صفر فيه يكون كمان عليه المقسوم لما ُستخدم
+صفر بنشطب .90 ÷ 8,100 المرتو مسألة أو 50 ÷ 450 التحدي مسألة زي ،)10
+وبعدين ،)المقسوم من صفر يطري عليه المقسوم في صفر كل( صفر قصاد
+.90 = 9 ÷ 810 و ،9 = 5 ÷ 45 :ًجد عادي الباقي نقسم
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+
+Prepared by Mr. Ali Ashraf • Page 138
+الحقيقة في واحد رقم( المكانية والقيمة األسايس النمط 💡
+)األساسية
+Ex
+1
+6,000 ÷ 3 = ___
+Basic fact: 6 ÷ 3 = 2. Remaining zeroes in 6,000: three zeroes. Attach
+3 zeroes to 2 → 2,000.
+Answer: 2,000
+.thousands ÷ 3 = 2 thousands 6 :يقرأها الطالب لخ يّ ⚠️
+المقسوم من أصغر رقم أول( رقمني من األساسية الحقيقة 💡
+)عليه
+Ex
+2
+1,500 ÷ 5 = ___
+1 ÷ 5 is not enough, so take 15 ÷ 5 = 3. Remaining zeroes: two zeroes
+→ 300.
+Answer: 300
+.كلها 15 الـ ياخدوا ينفعش؛ ما ويقولوا 1 الـ عند يقفوش ما نبههم ⚠️
+)الدرس في فكرة أهم( األساسية الحقيقة داخل الصفر فخ 💡
+Ex 3
+2,000 ÷ 4 = ___
+Basic fact: 20 ÷ 4 = 5 (one zero is used inside 20!). Remaining zeroes
+outside 20: two zeroes → 500. Check: 500 × 4 = 2,000.
+Answer: 500
+صفرين فاضل إن بعينه يشوف عشان 2,000 في 20 الـ عىل دائرة ارسم ⚠️
+!الدائرة بره بس
+)باقي بدون( رقمني ناتجها األساسية الحقيقة 💡
+Ex 4
+5,500 ÷ 5 = ___
+Basic fact: 55 ÷ 5 = 11. Remaining zeroes: two zeroes → 1,100.
+Answer: 1,100
+عىل كلها 55 الـ نقسم فكرهم بس؛ رقم ألول بيبصوا اليل الطلبة بتلخبط ⚠️
+.5
+)الناتج في صفر وجود مع( الناقص عليه المقسوم إيجاد 💡
+Ex 5
+280 ÷ ___ = 40
+Use inverse multiplication: ? × 40 = 280. Basic fact: 7 × 4 = 28. Since
+40 already has the zero, the missing divisor is 7.
+Answer: 7
+7 الناتج يبقى !غلط وده 2,800 = 40 × 70 هيبقى ،70 حطينا لو :اسألهم ⚠️
+.بس
+)العكيس بالرضب( الناقص المقسوم إيجاد 💡
+Ex 6
+___ ÷ 7 = 6,000
+To find the missing dividend, multiply: 7 × 6,000 = 42,000. Check: 42 ÷
+7 = 6, plus three zeroes → 6,000.
+Answer: 42,000
+.بنرضب الكبري نجيب وعشان ،"الكبري الكل" هو المقسوم بإن اربطها ⚠️
+)Word Form( المكانية الكلمات بصيغة القسمة 💡
+Ex 7
+63 tens ÷ 7 = ___
+Divide the numbers: 63 ÷ 7 = 9. Keep the unit: 9 tens = 90. (Or convert
+first: 630 ÷ 7 = 90).
+Answer: 90
+.يقسم وبعدين )630( باألرقام tens 63 يكتب خليه ،اتلخبط الطالب لو ⚠️
+)10 مضاعف عىل 10 مضاعف أو( مختلفتني وحدتني قسمة 💡
+Ex 8
+2,000 ÷ 20 tens = ___
+Convert 20 tens to standard form: 20 × 10 = 200. Now divide: 2,000 ÷
+200. Cancel two matching zeroes from both → 20 ÷ 2 = 10.
+Answer: 10
+أي بيمنع Standard Form لـ التحويل ؛267 ص اختيارات في موجودة ⚠️
+.لخبطة
+)المتقابلة األصفار شطب( 10 الـ مضاعف عىل القسمة :التحدي 💡Ex 9
+A class wants to plant 450 flowers in 50 equal rows. How
+many flowers are in each row?
+450 ÷ 50 = ?. Cross out one matching zero from each number → 45 ÷
+5 = 9 flowers. Check: 9 × 50 = 450.
+Answer: 9 flowers
+.المقسوم من صفر "بياكل" عليه المقسوم في صفر كل إن ارشحها ⚠️
+)المرتو تحدي( الخطوات متعددة حياتية مسألة 💡
+Ex 10
+8,100 people want to take a metro with 9 cars. Each car
+fits 90 people. Can all take the same metro? Explain.
+Total capacity of 1 metro = 9 × 90 = 810 people. Compare: 810 < 8,100,
+so No. (Alternatively: 8,100 ÷ 90 = 90 cars needed, which is more than
+9 cars).
+Answer: No; 9 × 90 = 810 people < 8,100 people (or they need
+8,100 ÷ 90 = 90 cars).
+عدد إليجاد بالقسمة أو للمقارنة بالرضب( بالطريقتني يحلوها الطلبة شجع ⚠️
+.)المطلوب العربات
+
+Prepared by Mr. Ali Ashraf • Page 139
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ The "Zero Inside the Basic Fact" Trap (e.g., 2,000 ÷ 4 = 500, NOT 5,000)
+الحقيقة جوه اس ُهلك األول الصفر إن نن ّه الزم .بالغلط 5,000 الناتج فبيكتب 2,000 في أصفار 3 بيعد الطالب 4 ÷ 2,000 في !الدرس في غلطة أشهر
+.600 = 5 ÷ 3,000 في الفكرة نفس .)500 → صفرين( فقط *المتبقية* األصفار هو الناتج في بيتحط واليل ،)5 = 4 ÷ 20( األساسية
+⭐ Taking Only the First Digit Instead of Two Digits (e.g., 2,400 ÷ 3)
+أول ياخد ًفور ع ّمه ."!تنفعش ما 3 ÷ 2" ويقول بيقف الطالب ،)5 ÷ 1,500 أو 3 ÷ 2,400 زي( عليه المقسوم من أصغر الشمال عىل رقم أول يكون لما
+.800 → الصفرين يحط وبعدين )8 = 3 ÷ 24( بعض مع رقمني
+⭐ Two-Digit Basic Fact Quotient (e.g., 5,500 ÷ 5 = 1,100 and 550 ÷ 5 = 110)
+→ الصفرين ونزنل ،1 = 5 ÷ 5 ،1 = 5 ÷ 5 :رقم رقم نقسمها أو )!التانية الخمسة وتنىس 1 = 5 ÷ 5 مش( 11 = 5 ÷ 55 هي األساسية الحقيقة ،5 ÷ 5,500 في
+.110 = 5 ÷ 550 زي المحافظات امتحانات في كتري بتتكرر .1,100
+⭐ Adding an Extra Zero to a Missing Divisor (e.g., 280 ÷ ___ = 40 → 7, NOT 70)
+= 40 × 70 :بالرضب يتأكد الزم !70 فيكتب ناقص صفر فيه إن ويفتكر 7 = 4 ÷ 28 بيشوف الطالب ،40 = ___ ÷ 280 زي الناقص عليه المقسوم مسائل في
+.40 الـ في ًأص موجود الصفر .)!صح( 280 = 40 × 7 لكن ،)!غلط( 2,800
+⭐ Mixed Place-Value Word Units (e.g., tens vs. hundreds in MCQs)
+قياسية ألرقام طرف كل نحول الزم !مختلفة الكلمات ووحدات نقسم ينفعش ما ، 20 hundreds ÷ 20 tens أو 2,000 ÷ 20 tens زي الختياري أسئلة في
+.) 200 tens ÷ 20 tens = 10 أو( 2,000 ÷ 200 = 10 وبعدين ، 20 tens = 200 :األول الوحدة لنفس أو )Standard Form(
+⭐ Zeroes in BOTH Dividend and Divisor (e.g., 450 ÷ 50 = 9)
+أقل أصفار فيه بيكون فالناتج ،)عليه المقسوم من صفر مع المقسوم من صفر( بعضها قصاد بتتكنسل األصفار ، 8,100 ÷ 90 أو 450 ÷ 50 مسألة في
+. 9 × 50 = 450 :بالرضب يراجع ًجد مهم !المقسوم من
+✏️ Note: Always ask: "What is my Basic Fact, and how many zeroes are LEFT OVER outside it?" — then check your answer backwards by
+multiplying!
+المقسوم × الناتج( العكيس بالرضب إجابتك راجع ًودايم — "األساسية؟ الحقيقة *بره* اتبقوا صفر وكام األساسية؟ الحقيقة إيه" :ًدايم نفسك اسأل 💡
+!)المقسوم = عليه

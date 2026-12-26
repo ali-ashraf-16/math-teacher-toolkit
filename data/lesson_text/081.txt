@@ -1,0 +1,228 @@
+Prepared by Mr. Ali Ashraf • Page 95
+CHAPTER 9 · NUMBERS BIGGER THAN 10,000
+Lesson 2
+Book pp. 215–221
+The Structure of Big Numbers (Expanded, Standard &
+Word Form)
+)ةالكب ير الأ عداد وطرح وج مع الأ عداد خ ط( ةالكب ير الأ عداد ةب ن ي : ي
+ن
+الث ا الدرس
+:السبورة عىل الدرس لرشح الذكي الرتتيب 🧭
+في الدخول قبل الكبرية األعداد وتكوين )0 ًدايم الصفر قيمة إن ًخصوص( Value و Place Value بني بالفرق رسيع تذكري :)Sheet 23( رسيعة مراجعة .1 .1
+.الجديد الدرس
+يخيل متساوية أجزاء 10 إىل 10,000 مسافة تقسيم إن واكتشاف ،لليسار وتقل لليمني بتكرب األعداد إن توضيح :الكبرية لألعداد األعداد خط استكشاف .2 .2
+.)وأكرت 100,000 لـ وصلنا لو حىت( 1,000 بـ رشطة كل
+األصفار تخبئة فكرة لرتسيخ ) 90,000 - 50,000 و 8,000 + 5,000 ( األصفار متساوية سهلة بأمثلة البدء :)األصفار عدد نفس( الذهين والطرح الجمع .3 .3
+.وإرجاعها
+) 720,000 - 16,000 و , 80,000 - 7,000 , 5,000 + 30,000 ( متساوية غري أصفار فيها ألمثلة النتقال :)و الستالف األصفار عدد اختالف( الفخ كرس .4 .4
+!فقط مشرتك أصفار عدد أقل نشيل :قاعدة عىل والتأكيد
+الجملة كتابة مع للطرح left over / withdrew و للجمع total كلمات ترجمة عىل الطالب تدريب :المتحان واختيارات الكالمية المسائل تطبيقات .5 .5
+.Quiz الـ أفكار وحل ،الوحدة + الرياضية
+Rule & Core Focus
+1) On a number line where a distance of 10,000 is divided into 10 equal parts, each consecutive scale equals 1,000 (numbers
+increase to the right and decrease to the left). 2) To add or subtract large numbers mentally, temporarily remove the EXACT
+SAME number of trailing zeros from both numbers, add or subtract the remaining numbers, then restore the same number of
+zeros.
+أجزاء 10 تتقسم والتانية 10,000 كل بني المسافة لما ،األعداد خط عىل )1( :حاجتني ده الدرس في الذهبية القاعدة :مسرت يا إيه عىل نركز 🎯
+نفس بنخيب ،ًذهني الكبرية األعداد طرح أو لجمع )2( .الشمال ناحية وتقل اليمني ناحية بتكرب واألرقام ، 1,000 بتساوي صغرية رشطة كل ،متساوية
+.خ ّيناه اليل األصفار عدد نفس نر ّع وبعدين ،الباقية األرقام نطرح أو نجمع ،)أقل وال أكرت مش( الرقمني من بالظبط األصفار عدد
+📐 Place Value Blocks (H · T · O)واآلحاد والعرشات بالمئات المكانية القيمة تمثيل
+Hundreds (100s)
+200
+Tens (10s)
+Ones (1s)
+Hundreds + 3 Tens + 5 Ones = 200 + 30 + 5 2 = 235
+
+Prepared by Mr. Ali Ashraf • Page 96
+Key Words & Classroom Terms
+Number line — األعداد خط
+كل وبتقل ) increase to the right ( يمني مشينا ما كل بتكرب األرقام إن عىل أكد
+.) decrease to the left ( شمال رجعنا ما
+Scale — )األعداد خط عىل رشطة أو( تدريج / مقياس
+.كبار رقمني بني المقسم التدريج أو الرشط بمعىن بتيجي scale كلمة الكتاب في
+Consecutive — )مبارشة بعض ورا( متتايل
+خط عىل بعض ورا رشطتني يعين two consecutive scales في بنستخدمها
+.األعداد
+Increase / Decrease — )للخلف / لألمام العد( يقل / يزداد
+ب التجاه Decrease و ) counting forward ( لليمني ب التجاه Increase اربط
+.لليسار
+Sum / Total — الجمع ناتج / مجموع
+كلمة مع الكالمية المسائل وفي Find each sum السؤال رأس في بتظهر
+. total
+Difference / Left over — المتبقي / الفرق
+left مع الكالمية المسائل وفي Find each difference السؤال رأس في بتظهر
+.)البنك من سحب( withdrew أو over
+Mathematical sentence — الرياضية الجملة
+Mathematical sentence سطر في كاملة المعادلة يكتبوا الزم إنهم الطالب نبه
+. Answer سطر قبل
+Teacher's English Board Script (التوجيه + السبورة على إيه تقول)
+🗣️ Look at this number line from 30,000 to 40,000. Numbers increase
+as we go to the right. The distance of 10,000 is divided into 10 equal
+parts—so each small scale is 1,000! Let's count together by thousands:
+31,000, 32,000...
+،أجزاء 10 مقسم 40,000 لـ 30,000 من بسيط أعداد خط برسم ابدأ 🎯
+1,000 إنها يكتشفوا عشان الواحدة الرشطة قيمة عن واسألهم
+.لوحدهم
+🗣️ Now, how do we add 8,000 + 5,000 fast in our heads? Cover the
+same number of zeros in both numbers—3 zeros! 8 + 5 = 13. Now put
+the 3 zeros back: 13,000!
+3 نخيب إزاي وو ّيهم األصفار عدد نفس فيها جمع مسألة اكتب 🎯
+.السبورة عىل تاني بقلم أو بإيدينا أصفار
+🗣️ Watch out! What about 5,000 + 30,000 or 80,000 - 7,000? One
+number has 3 zeros and the other has 4 zeros. Can we remove 4 zeros?
+NO! We must remove the SAME number of zeros—only 3 zeros! So 80 -
+7 = 73, then put 3 zeros back: 73,000!
+اكتبها .أصفار 4 مع أصفار 3 فيها مسألة :الحصة في حتة أهم هنا 🎯
+.زيادة أصفار ويشيلوا ميتلخبطوش عشان بلو ني
+🗣️ In word problems, always write two lines: first, the Mathematical
+sentence (like 80,000 - 52,000 = 28,000), and second, the Answer WITH
+the unit (28,000 EGP). Never forget the unit!
+للجملة سطر :منظم بشكل الكالمية المسألة كتابة عىل دربهم 🎯
+.المتحان في مطلوب ده عشان ،بالوحدة لإلجابة وسطر الرياضية
+All Possible Solution Methods (الممكنة الحل طرق كل)
+⚡ Equal-Zeros Removal Method (Mental Shortcut)
+)بالكتاب األساسية الطريقة( ًمؤقت األصفار عدد نفس حذف طريقة
+.ًذهني 100,000 والـ 10,000 والـ 1,000 الـ مضاعفات وطرح جمع في واألساسية الرسيعة الطريقة نستخدمها؟ إمىت
+1. Count the trailing zeros in BOTH numbers. 2. Temporarily
+remove the SAME number of zeros from both (choose the smaller
+count of zeros). 3. Add or subtract the remaining numbers. 4. Put
+the exact same number of zeros back at the end of the result.
+األصفار من العدد نفس ونخيب ،الرقمني في اليمني عىل اليل األصفار بنعد
+نطرح أو نجمع .)بيحكمنا اليل هو األصفار في األقل الرقم يعين( الت ني في
+.الناتج في تاني األصفار عدد نفس نر ّع وبعدين ،ًجد عادي اتبقت اليل األرقام
+، 80 - 7 = 73 فتبقى الت ني من أصفار 3 نخيب : 80,000 - 7,000 في ًمث
+. 73,000 تبقى أصفار 3 الـ ونرجع
+⚡ Thousands-Unit Grouping Method
+)المكانية القيمة قراءة( اآلالف بوحدة التجميع طريقة
+. 5,000 + 30,000 زي مختلفة أصفار أعداد فيها اليل المسائل في الحل من وللتأكد الرشح بداية في الفهم لتأسيس نستخدمها؟ إمىت
+1. Rewrite both numbers in terms of "thousands" (replace the last 3
+zeros with the word "thousands"). 2. Add or subtract the counts of
+thousands. 3. Convert the word "thousands" back into 3 zeros
+(,000).ً
+مث . thousands لكلمة أصفار 3 آخر بنحول ،كتري أصفار مع نتعامل ما بدل
+يعين 8 thousands + 5 thousands = 13 thousands تبقى 8,000 + 5,000
+مجرد ومش المعىن يفهم الطالب عشان ًجد ممتازة دي الطريقة . 13,000
+.األصفار حذف قاعدة يحفظ
+
+Prepared by Mr. Ali Ashraf • Page 97
+⚡ Standard Vertical Alignment Method
+)الخانات ترتيب( الرأيس والطرح الجمع
+.الكبرية الكالمية المسائل في الناتج صحة من للتحقق أو مختلفة خانات عرب استالف وجود عند نستخدمها؟ إمىت
+1. Write the two numbers vertically, aligning Ones under Ones, Tens
+under Tens, up to Hundred Thousands. 2. Bring down the common
+trailing zeros. 3. Add or subtract column by column from right to
+left (borrowing when needed).
+لحد العرشات تحت والعرشات اآلحاد تحت اآلحاد بحيث بعض تحت الرقمني برنص
+اليمني من عمود عمود نطرح أو ونجمع المشرتكة األصفار بنزنل .األلوف مئات
+األمان شبكة دي .) 720,000 - 16,000 زي( احتجنا لو الستالف مع للشمال
+.ًذهني اتلخبط لو للطالب
+⚡ Number Line Scale & Counting Method
+)الرشطة قيمة تحديد( األعداد خط مقياس طريقة
+.األعداد خط عىل المجهولة األعداد قراءة مسائل كل في نستخدمها؟ إمىت
+1. Find the difference between two consecutive major labeled
+numbers (e.g., 40,000 - 30,000 = 10,000). 2. Count the equal parts
+between them (10 parts), so each small tick = 1,000. 3. Count
+forward (to the right) from the left label, or backward (to the left)
+from the right label, by 1,000s.
+لـ 30,000 من ًمث( مكتوبني كبار رقمني كل بني المسافة بنعرف األول
+أجزاء 10 نالقيها الصغرية المسافات ونعد ،) 10,000 المسافة 40,000
+من لألمام نعد بعدها . 1,000 بزتيد صغرية رشطة كل يبقى ،متساوية
+للخلف نرجع الكبري الرقم من قريبة النقطة لو أو ،باآلالف لليمني الشمال
+.باآلالف
+Unique Lesson Ideas & Examples (تكرار بدون نمط لكل واحدة فكرة)
+)1,000 مقياس( لألمام بالعد األعداد خط قراءة 💡
+Ex 1
+Example 1: Find the numbers at 5 ticks after 30,000 and
+6 ticks after 50,000 on a number line where each 10,000
+is divided into 10 equal parts.
+1. Distance between 30,000 and 40,000 is 10,000, divided into 10 equal
+parts -> each tick = 1,000. 2. Start at 30,000 and count 5 ticks
+forward: 31,000, 32,000, 33,000, 34,000, 35,000. 3. Start at 50,000 and
+count 6 ticks forward: 56,000.
+Answer: 35,000 and 56,000
+عشان نفسها النقطة مش )المسافات( الرشط يعد الطالب عود ⚠️
+.ناقصة أو زيادة 1,000 بـ ميغلطش
+ألفية المئات في للخلف العد أو األعداد خط عىل نقطتني قراءة 💡Ex 2
+Exercise (p.219): Find a scale 1 tick before 90,000
+(between 80,000 and 90,000) and a scale 2 ticks after
+110,000 (between 110,000 and 120,000).
+1. Each small scale is still 1,000 (since 90,000 - 80,000 = 10,000 and
+120,000 - 110,000 = 10,000, each divided into 10 parts). 2. 1 tick
+before 90,000: 90,000 - 1,000 = 89,000. 3. 2 ticks after 110,000:
+110,000 + 2,000 = 112,000.
+Answer: 89,000 and 112,000 (example pattern)
+،)90,000 جنب 89,000 زي( اليمني الرقم من قريبة تكون النقطة لما ⚠️
+.لقدام خطوات 9 عد من وأضمن أرسع لورا خطوة يرجعوا ع ّمهم
+ألف المئة يتجاوز األصفار متساوية أعداد جمع 💡
+Ex 3
+Exercise (p.219): 90,000 + 140,000 = ?
+1. Both numbers have 4 trailing zeros. 2. Temporarily remove 4 zeros
+from both: 9 + 14 = 23. 3. Restore the 4 zeros: 230,000.
+Answer: 230,000
+أرقام 6 بيبقى الناتج أصفار 4 نرجع ولما ،رقمني 9 + 14 = 23 إن انتبه ⚠️
+.أرقام 5 عن يكرب العدد لما بيخافوا الطالب بعض ؛) 230,000 (
+)متساوية غري أصفار إزالة فخ( األصفار مختلفة أعداد جمع 💡
+Ex 4
+Example 2: 5,000 + 30,000 = ?
+1. 5,000 has 3 zeros; 30,000 has 4 zeros. 2. Remove the SAME number
+of zeros (3 zeros): 5 + 30 = 35. 3. Restore the 3 zeros: 35,000.
+Answer: 35,000
+نخبيه نقدر اليل "األقىص الحد" هي 5,000 في أصفار 3 الـ كأن ارشحها ⚠️
+.الناحيتني من
+مئات من الباقي حساب( األصفار متساوية كبرية أعداد طرح 💡
+)األلوف
+Ex
+5
+Exercise (p.219): 300,000 - 250,000 = ?
+1. Both numbers have 4 trailing zeros (don't remove 5 zeros from
+300,000!). 2. Remove 4 zeros from both: 30 - 25 = 5. 3. Restore 4
+zeros: 50,000.
+Answer: 50,000
+4 عند نوقف فالزم ،أصفار 5 فيها 300,000 ألن ًجد مهم مثال ده ⚠️
+.أصفار 4 فيها 250,000 عشان فقط أصفار
+)التدريبات في فكرة أقوى( و الستالف األصفار اختالف مع طرح 💡Ex 6
+Word Problem (p.220): Gehad saved 720,000 EGP and
+withdrew 16,000 EGP. How much is left?
+1. Mathematical sentence: 720,000 - 16,000. 2. 16,000 has 3 zeros,
+720,000 has 4 zeros -> remove 3 zeros from both: 720 - 16 = 704. 3.
+Restore 3 zeros: 704,000. 4. Answer: 704,000 EGP.
+Answer: 704,000
+مع الطرح + فقط أصفار 3 إزالة :بعض مع حاجتني بتخترب دي المسألة ⚠️
+. EGP الوحدة كتابة + ) 720 - 16 = 704 ( الصفر
+
+Prepared by Mr. Ali Ashraf • Page 98
+والوحدة الرياضية الجملة مع الجمع عىل كالمية مسألة 💡
+Ex 7
+Example 3: One library has 4,000 stories and another has
+15,000 stories. Find the total number of stories.
+1. Keyword "total" means addition. 2. Mathematical sentence: 4,000 +
+15,000 = 19,000 (remove 3 zeros: 4 + 15 = 19 -> 19,000). 3. Answer:
+19,000 stories.
+Answer: 19,000 stories
+total number كلمة بعد( نفسه السؤال من الوحدة يطلع الطالب ع ّد ⚠️
+.) stories الوحدة بتيجي of
+Exam Tricks & Hidden Details (الطلبة وأخطاء الخفية التريكات)
+⭐ Unequal Zeros Trap (e.g., 4,000 + 50,000 or 720,000 - 16,000)
+4 + 5 = 9 فيطلع التاني من أصفار 4و األول من أصفار 3 بيشيل الطالب ، 720,000 - 16,000 أو 4,000 + 50,000 زي مسألة في !الدرس في فخ أشهر
+الرقمني من بالظبط األصفار عدد نفس بنشيل :الصارمة القاعدة .)!2 سؤال Quiz في الموجود الغلط الختيار بالظبط وده( 90,000 أو 9,000 ويكتب
+.)أقل أصفاره اليل الرقم قد عىل(
+⭐ Miscounting Restored Zeros in MCQs (3,500 vs 35,000 / 3,600 vs 36,000)
+مقابل 3,600 أو ، 35,000 مقابل 3,500 :فقط واحد صفر في بتفرق ًجد متشابهة أرقام بيحط ،)5و 3و 1 سؤال Quiz زي( الختيارات أسئلة في
+.بالظبط ويرجعها خباها اليل األصفار يعد الطالب الزم . 300,000 مقابل 30,000 مقابل 3,000 أو ، 36,000
+⭐ Place-Value Misalignment (280,000 + 70,000 ≠ 287,000)
+عىل األلوف عرشات جمع ألنه غلط وده 287,000 فيطلع الصفر مكان 7 الـ بيحط المترسع الطالب ،)4 سؤال Quiz( 280,000 + 70,000 زي مسألة في
+. 350,000 فتبقى 28 + 7 = 35 :الت ني من أصفار 4 نشيل الصح !اآلالف
+⭐ Number Line Scale & Direction Trap
+. 1,000 بـ رشطة كل إن يتأكد عشان ) 10 ( األجزاء عدد عىل ويقسمهم ) 10,000 ( األعداد خط عىل الكبار الرقمني فرق من ًدايم يتأكد الطالب الزم
+. 80,000 من رشط 9 يعد ما بدل 89,000 للخلف يعد األسهل ،)برشطة 90,000 قبل زي( برشطة الكبري الرقم قبل النقطة لو وكمان
+⭐ Missing Mathematical Sentence or Unit in Word Problems
+،)النهائية اإلجابة( Answer و )الرياضية الجملة( Mathematical sentence :ًرصاح حاجتني بيطلب السؤال ،)والتدريبات 4و 3 أمثلة( الكالمية المسائل في
+الرياضية الجملة أو الوحدة نسيان .) flowers , eggs , EGP , visitors , stories زي( Remember to include the unit in the answer :بينبه والكتاب
+.درجات بين ّص
+⭐ Review Trap (Sheet 23): Place Value vs. Value of Digit 0
+0 للـ Value عن سأل لو أما ، Ten Thousands اإلجابة 0 للـ Place value عن سأل لو ، 203,814 زي رقم في :األول الدرس عىل Sheet 23 مراجعة في
+!خانته كانت مهما 0 ًدايم فاإلجابة
+✏️ Note: Remove the EXACT same number of zeros from both numbers, do the math, then put those exact zeros back—and on a 10-part
+10,000s number line, every single step is 1,000!
+،أجزاء 10 مقسمة 10,000 كل بني األعداد خط وعىل — تاني األصفار نفس ور ّع الباقي؛ اطرح أو اجمع بالظبط؛ الرقمني من األصفار عدد نفس شيل 💡
+!1,000 تساوي خطوة كل

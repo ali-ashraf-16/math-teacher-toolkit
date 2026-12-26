@@ -1,0 +1,74 @@
+{
+ "lesson_title_en": "Numbers from 6 to 10",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Complete the drawing to get 10 stars. You already have 6 stars.",
+   "answer_en": "Draw 4 more stars",
+   "caption_ar": "بنكمل عد من بعد الـ 6 ونرسم لحد ما نوصل 10",
+   "diagram": {
+    "type": "ten_frame",
+    "params": {
+     "counts": [
+      6
+     ],
+     "added": [
+      4
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Write the number of raised fingers: One full hand of 5 fingers and 2 more fingers.",
+   "answer_en": "7",
+   "caption_ar": "بنبدأ من الـ 5 كاملة ونعد بعدها: 6، 7",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 5,
+       "label": "Full Hand"
+      },
+      {
+       "count": 2,
+       "label": "Extra"
+      }
+     ],
+     "op": "+",
+     "crossed": 0
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Count the dots on the card and write the number in words.",
+   "answer_en": "nine",
+   "caption_ar": "عدينا 9 نقط ولازم نكتبها بالحروف 'nine' مش بالرمز",
+   "diagram": {
+    "type": "objects",
+    "params": {
+     "groups": [
+      {
+       "count": 5,
+       "label": "Row 1"
+      },
+      {
+       "count": 4,
+       "label": "Row 2"
+      }
+     ],
+     "op": "none",
+     "crossed": 0
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Complete drawing to get 8 circles. You already have 5 circles.",
+  "answer_en": "Draw 3 more circles"
+ },
+ "teacher_tip_ar": "علمهم يخبوا الـ 5 الكاملة في دماغهم ويعدوا فوقيها عشان يسرعوا العد على صوابعهم أو في إطار العشرة.",
+ "misconception_ar": "الطلاب بيكتبوا الرقم بالرمز لما السؤال يطلب 'in words'. دربهم يحطوا خط تحتها ويكتبوا حروف الكلمة."
+}
