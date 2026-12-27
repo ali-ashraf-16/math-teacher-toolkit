@@ -29,5 +29,6 @@ for i,l in enumerate(L,1):
     if i in hs:
         toc.append([3,f"Illustrated Board Card {i:03d}",l['end']+shift+1]); shift+=1
 out.set_toc(toc)
-out.save(OUT,garbage=4,deflate=True,deflate_fonts=True)
+out.subset_fonts()  # keeps the file under GitHub API upload size
+out.save(OUT,garbage=4,deflate=True,deflate_fonts=True,use_objstms=1)
 print('pages',out.page_count,'cards',sum(1 for r in report if r[1]=='ok'),'missing',[r for r in report if r[1]!='ok'])

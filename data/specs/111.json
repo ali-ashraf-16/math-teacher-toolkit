@@ -1,0 +1,73 @@
+{
+ "lesson_title_en": "Factors, Prime & Composite",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find all factors of 36 using a factor rainbow.",
+   "answer_en": "1, 2, 3, 4, 6, 9, 12, 18, 36",
+   "caption_ar": "نوقف لما العوامل تتكرر؛ ٦ في ٦ هي آخر زوج.",
+   "diagram": {
+    "type": "factor_pairs",
+    "params": {
+     "n": 36
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find all the factors of 48 using an organized list.",
+   "answer_en": "1, 2, 3, 4, 6, 8, 12, 16, 24, 48",
+   "caption_ar": "جرّب الأعداد بالترتيب من ١، واكتب كل زوج قصاد بعض.",
+   "diagram": {
+    "type": "factor_pairs",
+    "params": {
+     "n": 48
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Is 9, 13 or 1 prime, composite or neither?",
+   "answer_en": "9 composite, 13 prime, 1 neither",
+   "caption_ar": "العدد الأولي له عاملين بس، والواحد له عامل واحد.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "9: factors 1, 3, 9 → Composite",
+      "13: factors 1, 13 → Prime",
+      "1: factor 1 → Neither"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Ashraf listed the first five primes as 2, 3, 7, 11, 13. Find his error.",
+   "answer_en": "He skipped 5: 2, 3, 5, 7, 11",
+   "caption_ar": "امشي على الأعداد بالترتيب وما تنطّش أي عدد.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 12,
+     "step": 1,
+     "marks": [
+      2,
+      3,
+      5,
+      7,
+      11
+     ],
+     "label_marks": false
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Is 4 a factor of 30? Explain.",
+  "answer_en": "No, 4 × 7 = 28 and 4 × 8 = 32"
+ },
+ "teacher_tip_ar": "ارسم قوس العوامل على السبورة: كل قوس بيربط عاملين ناتج ضربهم العدد.",
+ "misconception_ar": "الطالب بيقول إن الواحد عدد أولي. ذكّره إن الأولي لازم يكون له عاملين مختلفين."
+}

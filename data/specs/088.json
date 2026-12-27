@@ -1,0 +1,64 @@
+{
+ "lesson_title_en": "Many Forms to Write Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Write \"5 milliard, 5 thousand and 5\" in standard form.",
+   "answer_en": "5,000,005,005",
+   "caption_ar": "كل عيلة فاضية بنملاها أصفار، عشان الرقم ميصغرش.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 5000005005
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Write in standard form: 4 + 500 + 800,000",
+   "answer_en": "800,504",
+   "caption_ar": "رتب القيم حسب خانتها، والخانات الفاضية تاخد صفر.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 800504
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Compose: (7 × 1,000,000) + (9 × 100,000) + (8 × 1,000) + (2 × 10) + (5 × 1)",
+   "answer_en": "7,908,025",
+   "caption_ar": "الصفر بيرجع في خانة عشرات الألوف والمئات لما نجمّع الرقم.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 7908025
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Write 16 ten thousands + 5 thousands + 64 tens in standard form.",
+   "answer_en": "165,640",
+   "caption_ar": "حوّل كل جزء لقيمته الأول، وبعدين اجمعهم عمودي.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "16 ten thousands = 160,000",
+      "5 thousands = 5,000",
+      "64 tens = 640",
+      "160,000 + 5,000 + 640 = 165,640"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Write 3 million, 40 thousand, 7 in standard form.",
+  "answer_en": "3,040,007"
+ },
+ "teacher_tip_ar": "ارسم بيوت العائلات على السبورة قبل أي تمرين، وخلي الطلبة يملوا كل أوضة فاضية بصفر بلون مختلف.",
+ "misconception_ar": "الطالب بيكتبها 5,005,005 وينسى عيلة الملايين. ذكّره إن كل عيلة لازم تبقى ٣ أرقام."
+}

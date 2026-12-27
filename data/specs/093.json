@@ -1,0 +1,76 @@
+{
+ "lesson_title_en": "Adding Multi-Digit Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find the sum: 894 + 4,117",
+   "answer_en": "5,011",
+   "caption_ar": "رصّ الأرقام من اليمين، الآحاد تحت الآحاد، وما تنساش الحمل.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 4117,
+     "b": 894,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Complete: 259,111 + 9,999",
+   "answer_en": "269,110",
+   "caption_ar": "كل خانة فيها حمل ١ للخانة اللي بعدها لحد الآلاف.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 259111,
+     "b": 9999,
+     "op": "+"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "1,653,465 people were vaccinated in stage 1 and 3,312,447 in stage 2. How many in total?",
+   "answer_en": "4,965,912 people",
+   "caption_ar": "كلمة total يعني بنجمع الجزأين عشان نعرف الكل.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Stage 1",
+       "value": 1653465
+      },
+      {
+       "label": "Stage 2",
+       "value": 3312447
+      }
+     ],
+     "total": null,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 1",
+   "problem_en": "Estimate (nearest 100), then find the exact sum: 129 + 97",
+   "answer_en": "226 (estimate 200)",
+   "caption_ar": "التقدير ٢٠٠ قريب من ٢٢٦، يبقى الإجابة منطقية.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 129,
+     "b": 97,
+     "op": "+"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the sum: 38,476 + 5,839",
+  "answer_en": "44,315"
+ },
+ "teacher_tip_ar": "اكتب الحمل بلون أحمر فوق الخانة، وخلي الطالب يقدّر الأول عشان يحكم على إجابته.",
+ "misconception_ar": "الطالب بيرصّ الأرقام من الشمال لما عدد الأرقام مختلف. ارسم جدول الخانات وابدأ دايمًا من الآحاد."
+}

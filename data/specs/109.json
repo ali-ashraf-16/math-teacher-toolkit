@@ -1,0 +1,76 @@
+{
+ "lesson_title_en": "Commutative Property & Multiplying by 10s",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Ahmed arranges 48 toy cars in equal rows. Show two ways using the Commutative Property.",
+   "answer_en": "6 × 8 = 8 × 6 = 48",
+   "caption_ar": "لفّ المصفوفة: ٦ صفوف من ٨ هي نفسها ٨ صفوف من ٦.",
+   "diagram": {
+    "type": "array",
+    "params": {
+     "rows": 6,
+     "cols": 8
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Complete: 50 × 1,000 = ___",
+   "answer_en": "50,000",
+   "caption_ar": "اضرب الحقيقة الأساسية، وبعدين حط كل الأصفار اللي في العاملين.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 50000
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Tarek says 9 × 1,000 equals 900. Help correct him.",
+   "answer_en": "9 × 1,000 = 9,000",
+   "caption_ar": "الألف فيه ٣ أصفار، وتسعمية فيها صفرين بس.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Tarek: 900",
+       "value": 900
+      },
+      {
+       "label": "Correct",
+       "value": 9000
+      }
+     ],
+     "unit": "",
+     "difference_label": "9 × 1,000 = 9,000"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "100,000 is ___ times the number 10,000.",
+   "answer_en": "10",
+   "caption_ar": "الفرق صفر واحد، يعني عشر مرات.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "100,000 → 5 zeros",
+      "10,000 → 4 zeros",
+      "5 − 4 = 1 zero",
+      "× 10"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "If a × 7 = 700, find a.",
+  "answer_en": "a = 100"
+ },
+ "teacher_tip_ar": "غطّي الأصفار بإيدك، اضرب الأرقام اللي فاضلة، وبعدين رجّع الأصفار كلها.",
+ "misconception_ar": "الطالب بينسى صفر لما الحقيقة الأساسية نفسها فيها صفر، زي ٦ في ٥٠٠."
+}

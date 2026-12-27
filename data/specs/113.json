@@ -1,0 +1,77 @@
+{
+ "lesson_title_en": "Multiples & Common Multiples",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Skip-count on the number line from 0 to find the multiples of 2 up to 20.",
+   "answer_en": "0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20",
+   "caption_ar": "كل نطة قدها ٢، والأرقام اللي بنقف عليها هي المضاعفات.",
+   "diagram": {
+    "type": "skip_count",
+    "params": {
+     "start": 0,
+     "step": 2,
+     "count": 10
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Find the multiples of 4 and 6 up to 50, then the common multiples.",
+   "answer_en": "0, 12, 24, 36, 48",
+   "caption_ar": "اكتب القائمتين تحت بعض، والأرقام اللي في الاتنين هي المشتركة.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "4: 0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48",
+      "6: 0, 6, 12, 18, 24, 30, 36, 42, 48",
+      "Common: 0, 12, 24, 36, 48"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Nagwa visits her grandparents every fourth day in May, starting May 4. How many visits in May?",
+   "answer_en": "7 times",
+   "caption_ar": "مايو ٣١ يوم، والزيارات على مضاعفات ٤ لحد ٢٨.",
+   "diagram": {
+    "type": "skip_count",
+    "params": {
+     "start": 0,
+     "step": 4,
+     "count": 7
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Tahani's bus stops every 4 km. She lives 18 km from school. How far does she walk from the last stop?",
+   "answer_en": "2 km",
+   "caption_ar": "آخر محطة قبل البيت هي ١٦، والباقي ٢ كم مشي.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 0,
+     "end": 20,
+     "step": 2,
+     "marks": [
+      4,
+      8,
+      12,
+      16,
+      18
+     ],
+     "label_marks": false
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "List the first five multiples of 6, starting at 0.",
+  "answer_en": "0, 6, 12, 18, 24"
+ },
+ "teacher_tip_ar": "لوّن مضاعفات ٩ و١٠ على لوحة المية، وخلي الطلبة يوصفوا الشكل اللي طلع.",
+ "misconception_ar": "الطالب بيخلط بين العوامل والمضاعفات. العوامل بتصغّر جوه العدد، والمضاعفات بتكبر بعده."
+}

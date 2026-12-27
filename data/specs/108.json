@@ -1,0 +1,98 @@
+{
+ "lesson_title_en": "Comparison Equations",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Write an equation and solve: 24 is 4 times a number. What is the number?",
+   "answer_en": "h = 6",
+   "caption_ar": "المجهول عامل، فبنقسم الناتج على العامل المعروف.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "h",
+       "value": null
+      },
+      {
+       "label": "h",
+       "value": null
+      },
+      {
+       "label": "h",
+       "value": null
+      },
+      {
+       "label": "h",
+       "value": null
+      }
+     ],
+     "total": 24,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Farmer Wael has 20 sheep, twice the number of sheep Sameh has. How many sheep does Sameh have?",
+   "answer_en": "s = 10 sheep",
+   "caption_ar": "كلمة مرتين يعني ضرب في ٢، ووائل هو الكبير.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Wael",
+       "value": 20
+      },
+      {
+       "label": "Sameh",
+       "value": 10
+      }
+     ],
+     "unit": "sheep",
+     "difference_label": "20 = 2 × s"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "There are 4 bicycles and 14 times as many cars. How many cars are there?",
+   "answer_en": "c = 56 cars",
+   "caption_ar": "فكّ ١٤ لعشرة وأربعة، واضرب كل جزء في ٤.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "c = 14 × 4",
+      "= (10 × 4) + (4 × 4)",
+      "= 40 + 16",
+      "= 56 cars"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Bassem sold 9 bars. Marwan sold 3 times as many. Esslam sold 9 fewer than Marwan. How many did Esslam sell?",
+   "answer_en": "18 bars",
+   "caption_ar": "خطوتين: الأول ضرب للمقارنة بالمرات، وبعدين طرح للمقارنة بالفرق.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Marwan: m = 3 × 9 = 27",
+      "Esslam: e = 27 − 9 = 18",
+      "Esslam sold 18 bars"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Write an equation and solve: 35 is 5 times a number.",
+  "answer_en": "35 = 5 × n, n = 7"
+ },
+ "teacher_tip_ar": "خلي الطلبة يترجموا الجملة كلمة كلمة: هو يبقى يساوي، ومرات يبقى ضرب، والعدد المجهول حرف.",
+ "misconception_ar": "الطالب بيضرب ٢٠ في ٢ في مسألة الخرفان. اسأله الأول: مين عنده أكتر؟"
+}

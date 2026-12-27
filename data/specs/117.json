@@ -1,0 +1,81 @@
+{
+ "lesson_title_en": "Multiplying by Multiples of 10",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "20 × 30",
+   "answer_en": "600",
+   "caption_ar": "اضرب ٢ في ٣، وضيف الصفرين اللي في العاملين.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "2 × 3 = 6",
+      "Zeros: 1 + 1 = 2",
+      "20 × 30 = 600"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "48 × 90",
+   "answer_en": "4,320",
+   "caption_ar": "فكّ ٤٨ لأربعين وتمانية، واضرب كل جزء في ٩٠.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      40,
+      8
+     ],
+     "side": [
+      90
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Error analysis: 22 × 50 = (20 × 50) + (2 × 50) = 100 + 100 = 200. Is it reasonable?",
+   "answer_en": "Not reasonable; 1,100",
+   "caption_ar": "عشرين في خمسين ألف مش مية؛ ٢ في ٥ عشرة وبعدها صفرين.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      20,
+      2
+     ],
+     "side": [
+      50
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "52 people travel by bus. Each ticket costs 40 pounds. How much do they pay in all?",
+   "answer_en": "2,080 pounds",
+   "caption_ar": "فكّ ٥٢ لخمسين واتنين، واضرب كل جزء في ٤٠.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      50,
+      2
+     ],
+     "side": [
+      40
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "___ × 70 = 3,500",
+  "answer_en": "50"
+ },
+ "teacher_tip_ar": "غطّي الأصفار، اضرب الحقيقة الأساسية، وبعدين اكشف الأصفار وضيفها.",
+ "misconception_ar": "في خمسين في ستين، الطالب بيكتب ٣٠٠. ذكّره إن ٥ في ٦ فيها صفر لوحدها."
+}

@@ -1,0 +1,75 @@
+{
+ "lesson_title_en": "Order of Operations",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "6 − 2 ÷ 2 = ?",
+   "answer_en": "5",
+   "caption_ar": "القسمة قبل الطرح، فسارة غلطت لما طرحت الأول.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "6 − 2 ÷ 2",
+      "= 6 − 1",
+      "= 5"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Compare: a) 15 + 24 ÷ 8 − 2 and b) 15 + 24 ÷ (8 − 2)",
+   "answer_en": "16 vs. 19",
+   "caption_ar": "الأقواس بتغيّر الترتيب، فبتغيّر الناتج.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "a) 15 + 3 − 2 = 16",
+      "b) 15 + 24 ÷ 6",
+      "   = 15 + 4 = 19"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "86 people were on the pitch; 9 were coaches. The rest played in teams of 11. How many teams?",
+   "answer_en": "7 teams",
+   "caption_ar": "لازم أقواس عشان نطرح المدربين قبل ما نقسم.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "(86 − 9) ÷ 11",
+      "= 77 ÷ 11",
+      "= 7 teams"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Ashraf rides 27 min and walks 12 min to work. How many minutes in a 5-day week?",
+   "answer_en": "195 minutes",
+   "caption_ar": "نجمع رحلة اليوم الواحد جوه أقواس، وبعدين نضرب في ٥.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "(27 + 12) × 5",
+      "= 39 × 5",
+      "= 195 minutes"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "73 − 60 + 15 ÷ 3 = ?",
+  "answer_en": "18"
+ },
+ "teacher_tip_ar": "اكتب الترتيب على السبورة: الأقواس، بعدين الضرب والقسمة من الشمال لليمين، بعدين الجمع والطرح.",
+ "misconception_ar": "الطالب بيضرب قبل القسمة دايمًا. ذكّره إن الضرب والقسمة نفس المستوى، وبنمشي من الشمال لليمين."
+}

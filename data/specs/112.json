@@ -1,0 +1,74 @@
+{
+ "lesson_title_en": "Common Factors & G.C.F.",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find all the common factors and the G.C.F. of 18 and 24.",
+   "answer_en": "Common: 1, 2, 3, 6 | G.C.F. = 6",
+   "caption_ar": "اكتب عوامل كل عدد، ولوّن العوامل المشتركة؛ أكبرها هو العامل المشترك الأكبر.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "18: 1, 2, 3, 6, 9, 18",
+      "24: 1, 2, 3, 4, 6, 8, 12, 24",
+      "Common: 1, 2, 3, 6",
+      "G.C.F. = 6"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Find the common factors and G.C.F. of 7 and 11.",
+   "answer_en": "Common factor: 1 | G.C.F. = 1",
+   "caption_ar": "العددين أوليين، فمفيش بينهم غير الواحد.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "7: 1, 7",
+      "11: 1, 11",
+      "Common: 1",
+      "G.C.F. = 1"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Find the G.C.F. of 45 and 60.",
+   "answer_en": "G.C.F. = 15",
+   "caption_ar": "طريقة سريعة: جرّب عوامل العدد الأصغر من الأكبر للأصغر.",
+   "diagram": {
+    "type": "factor_pairs",
+    "params": {
+     "n": 45
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "40 girls and 32 boys form equal teams. What is the greatest number of teams? How many girls and boys in each?",
+   "answer_en": "8 teams; 5 girls and 4 boys each",
+   "caption_ar": "أكبر عدد فرق هو العامل المشترك الأكبر لعدد البنات والولاد.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "40: 1, 2, 4, 5, 8, 10, 20, 40",
+      "32: 1, 2, 4, 8, 16, 32",
+      "G.C.F. = 8 teams",
+      "40 ÷ 8 = 5 girls, 32 ÷ 8 = 4 boys"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the G.C.F. of 12 and 20.",
+  "answer_en": "4"
+ },
+ "teacher_tip_ar": "استخدم جدول بعمودين على السبورة، ولوّن العوامل المشتركة بلون واحد.",
+ "misconception_ar": "الطالب بيختار أكبر عامل في عدد واحد بس. ذكّره إن العامل لازم يكون في القائمتين."
+}

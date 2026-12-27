@@ -1,0 +1,89 @@
+{
+ "lesson_title_en": "Missing Sides from Area & Perimeter",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "A garden has an area of 35 m² and a length of 7 m. Find its width.",
+   "answer_en": "w = 5 m",
+   "caption_ar": "العرض = المساحة ÷ الطول.",
+   "diagram": {
+    "type": "rectangle",
+    "params": {
+     "width": 7,
+     "height": 5,
+     "unit": "m",
+     "show": "area",
+     "unknown": "height"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "A rectangle has a perimeter of 28 cm and a width of 6 cm. Find its length.",
+   "answer_en": "l = 8 cm",
+   "caption_ar": "نص المحيط هو الطول والعرض مع بعض، فنطرح العرض منه.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "width",
+       "value": 6
+      },
+      {
+       "label": "length",
+       "value": null
+      }
+     ],
+     "total": 14,
+     "total_label": "Half perimeter"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Mai walked once around a square playground, a distance of 40 m. What is its area?",
+   "answer_en": "A = 100 m²",
+   "caption_ar": "اللفة حوالين الملعب هي المحيط؛ نقسمه على ٤ نجيب الضلع.",
+   "diagram": {
+    "type": "rectangle",
+    "params": {
+     "width": 10,
+     "height": 10,
+     "unit": "m",
+     "show": "both",
+     "unknown": null
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Two pictures each have an area of 36 cm²: a rectangle with length 9 cm and a square. Which has the greater perimeter?",
+   "answer_en": "The rectangle (26 cm > 24 cm)",
+   "caption_ar": "نفس المساحة مش معناها نفس المحيط.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Rectangle",
+       "value": 26
+      },
+      {
+       "label": "Square",
+       "value": 24
+      }
+     ],
+     "unit": "cm",
+     "difference_label": "26 cm > 24 cm"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A square has a perimeter of 32 cm. Find its area.",
+  "answer_en": "64 cm²"
+ },
+ "teacher_tip_ar": "اكتب على السبورة: المساحة تجيب ضلع بالقسمة، والمحيط يجيب ضلع بنص المحيط والطرح.",
+ "misconception_ar": "الطالب بيقسم المحيط على ٢ بس ويقول ده الطول. ذكّره يطرح العرض بعد كده."
+}

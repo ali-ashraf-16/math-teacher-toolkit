@@ -1,0 +1,94 @@
+{
+ "lesson_title_en": "Measurement Word Problems",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Two fish have a total mass of 8,250 g. Giovanni's fish is 3 kg, 530 g. What is the mass of Ali's fish?",
+   "answer_en": "4,720 g (4 kg, 720 g)",
+   "caption_ar": "حوّل كله لجرام، وبعدين الكل ناقص الجزء المعروف.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Giovanni",
+       "value": 3530
+      },
+      {
+       "label": "Ali",
+       "value": null
+      }
+     ],
+     "total": 8250,
+     "total_label": "Total (g)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Sameh has 63 m of ribbon. He cuts 56 m, 21 cm. What length is left?",
+   "answer_en": "6 m, 79 cm (679 cm)",
+   "caption_ar": "حوّل الاتنين لسنتيمتر واطرح؛ الباقي ٦٧٩ سم.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 6300,
+     "b": 5621,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Ahmed studied from 3:15 to 4:45. Sarah studied from 4:30 to 6:15. Who studied longer and by how much?",
+   "answer_en": "Sarah, by 15 min",
+   "caption_ar": "احسب مدة كل واحد بالدقايق، وبعدين قارن.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Ahmed",
+       "value": 90
+      },
+      {
+       "label": "Sarah",
+       "value": 105
+      }
+     ],
+     "unit": "min",
+     "difference_label": "105 − 90 = 15 min"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Potatoes weigh 2 kg, 920 g. Onions weigh 1,075 g less. What is the total weight of both?",
+   "answer_en": "4,765 g (4 kg, 765 g)",
+   "caption_ar": "الخطوة المستخبية: نحسب البصل الأول، وبعدين نجمع الاتنين.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Potatoes",
+       "value": 2920
+      },
+      {
+       "label": "Onions",
+       "value": 1845
+      }
+     ],
+     "unit": "g",
+     "difference_label": "2,920 + 1,845 = 4,765 g"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A rope is 5 m long. 2 m, 40 cm is cut off. How much is left?",
+  "answer_en": "2 m, 60 cm (260 cm)"
+ },
+ "teacher_tip_ar": "علّم الطلبة يحوّلوا لأصغر وحدة قبل أي جمع أو طرح، وبعدين يرجّعوا الإجابة لوحدتين.",
+ "misconception_ar": "الطالب بيطرح الأمتار بس وينسى السنتيمترات. علّمه يستلف متر ويحوّله ١٠٠ سم."
+}

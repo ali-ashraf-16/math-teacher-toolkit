@@ -1,0 +1,84 @@
+{
+ "lesson_title_en": "Ordering Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Order from greatest to least: 450,528 ; 5,452,718 ; 5,510,876 ; 10,058,942",
+   "answer_en": "10,058,942 > 5,510,876 > 5,452,718 > 450,528",
+   "caption_ar": "الرقم اللي أرقامه أكتر هو الأكبر، ولو متساويين قارن من الشمال.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "10,058,942",
+       "value": 10058942
+      },
+      {
+       "label": "5,510,876",
+       "value": 5510876
+      },
+      {
+       "label": "5,452,718",
+       "value": 5452718
+      },
+      {
+       "label": "450,528",
+       "value": 450528
+      }
+     ],
+     "unit": "",
+     "difference_label": "Greatest to least"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Write in ascending order: 321,405 ; 342,150 ; 504,321 ; 450,321 ; 540,312",
+   "answer_en": "321,405 < 342,150 < 450,321 < 504,321 < 540,312",
+   "caption_ar": "رتّب حسب رقم مئات الألوف، ولو اتساووا بص على عشرات الألوف.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "321,405",
+      "342,150",
+      "450,321",
+      "504,321",
+      "540,312"
+     ],
+     "highlight": 1,
+     "direction": "left"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Which digit makes the sentence true? 785 > 7□5 > 755",
+   "answer_en": "6 or 7",
+   "caption_ar": "الرقم المجهول لازم يقع بين ٥ و٨ على خط الأعداد.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 750,
+     "end": 790,
+     "step": 10,
+     "jumps": [],
+     "label_marks": true,
+     "marks": [
+      755,
+      765,
+      775,
+      785
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Order from least to greatest: 62,105 ; 61,250 ; 62,051",
+  "answer_en": "61,250 < 62,051 < 62,105"
+ },
+ "teacher_tip_ar": "خلي الطلبة يكتبوا كل الأرقام فوق بعض بمحاذاة الآحاد قبل الترتيب، عشان المقارنة تبقى خانة بخانة.",
+ "misconception_ar": "الطلبة بتخلط بين تصاعدي وتنازلي. افتكر: تصاعدي يعني بنطلع السلم من الأصغر للأكبر."
+}

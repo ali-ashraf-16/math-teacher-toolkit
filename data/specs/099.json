@@ -1,0 +1,93 @@
+{
+ "lesson_title_en": "Metric Units of Capacity",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "47,665 mL = ___ L, ___ mL",
+   "answer_en": "47 L, 665 mL",
+   "caption_ar": "آخر ٣ أرقام ملّي، واللي قبلهم لترات.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "47 L",
+       "value": 47000
+      },
+      {
+       "label": "665 mL",
+       "value": 665
+      }
+     ],
+     "total": 47665,
+     "total_label": "Whole (mL)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "A truck used 1 L, 560 mL of gas in hour 1 and 1 L, 840 mL in hour 2. Find the total.",
+   "answer_en": "3 L, 400 mL",
+   "caption_ar": "الملّي لما يعدّي ١٠٠٠ بنحوّل ١٠٠٠ منهم للتر.",
+   "diagram": {
+    "type": "containers",
+    "params": {
+     "items": [
+      {
+       "label": "Hour 1",
+       "amount": 1560,
+       "max": 2000
+      },
+      {
+       "label": "Hour 2",
+       "amount": 1840,
+       "max": 2000
+      }
+     ],
+     "unit": "mL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "A 10 L fish tank contains 5 L, 245 mL of water. How much more water is needed to fill it?",
+   "answer_en": "4 L, 755 mL",
+   "caption_ar": "حوّل الاتنين لملّي واطرح؛ الناقص ٤٧٥٥ ملّي.",
+   "diagram": {
+    "type": "containers",
+    "params": {
+     "items": [
+      {
+       "label": "Tank",
+       "amount": 5245,
+       "max": 10000
+      }
+     ],
+     "unit": "mL"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "8 liters − 4,000 milliliters = ___ liters",
+   "answer_en": "4 liters",
+   "caption_ar": "الأربع آلاف ملّي هما ٤ لتر، فبنطرح ٤ لتر من ٨.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "4,000 mL = 4 L",
+      "8 L − 4 L",
+      "= 4 L"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "6 L, 50 mL = ___ mL",
+  "answer_en": "6,050 mL"
+ },
+ "teacher_tip_ar": "استخدم زجاجة لتر وكوباية ٢٥٠ ملّي، وخلي الطلبة يعدّوا كام كوباية تملا الزجاجة.",
+ "misconception_ar": "الطالب بيكتب ١٣ لتر و١٣ ملّي كده ١٣١٣ ملّي. ذكّره إن الملّي ليه ٣ خانات، فالصح ١٣٠١٣."
+}

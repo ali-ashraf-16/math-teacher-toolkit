@@ -1,0 +1,100 @@
+{
+ "lesson_title_en": "Multiplicative Comparison",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Complete for the tape diagram of six 8s: ___ is ___ times the number 8.",
+   "answer_en": "48 is 6 times the number 8",
+   "caption_ar": "عدد المربعات هو عدد المرات، وقيمة كل مربع ٨.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "8",
+       "value": 8
+      },
+      {
+       "label": "8",
+       "value": 8
+      },
+      {
+       "label": "8",
+       "value": 8
+      },
+      {
+       "label": "8",
+       "value": 8
+      },
+      {
+       "label": "8",
+       "value": 8
+      },
+      {
+       "label": "8",
+       "value": 8
+      }
+     ],
+     "total": 48,
+     "total_label": "6 times 8"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Compare 28 and 7: 28 is ___ times the number 7.",
+   "answer_en": "4",
+   "caption_ar": "اسأل نفسك: ٧ في كام تدّي ٢٨؟",
+   "diagram": {
+    "type": "skip_count",
+    "params": {
+     "start": 0,
+     "step": 7,
+     "count": 4
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Hanan has 40 photos. She has 5 times as many photos as Hany. How many does Hany have?",
+   "answer_en": "8 photos",
+   "caption_ar": "هنان عندها ٥ مربعات قد هاني، فنقسم ٤٠ على ٥.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Hanan",
+       "value": 40
+      },
+      {
+       "label": "Hany",
+       "value": 8
+      }
+     ],
+     "unit": "photos",
+     "difference_label": "40 = 5 × 8"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "The number ___ is 7 times as many as the number 8.",
+   "answer_en": "56",
+   "caption_ar": "٧ مرات قد ٨ يعني نضرب ٧ في ٨.",
+   "diagram": {
+    "type": "array",
+    "params": {
+     "rows": 7,
+     "cols": 8
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Sara has 9 stickers. Omar has 3 times as many. How many does Omar have?",
+  "answer_en": "27 stickers"
+ },
+ "teacher_tip_ar": "ارسم شريط صغير للكمية الصغيرة، وكرّره بعدد المرات للكمية الكبيرة.",
+ "misconception_ar": "الطالب بيضرب في مسألة هنان بدل ما يقسم. اسأله: مين اللي عنده أكتر؟ الكبير هو اللي بيتقسم."
+}

@@ -1,0 +1,81 @@
+{
+ "lesson_title_en": "Metric Units of Length",
+ "visuals": [
+  {
+   "ex": "Ex 2a",
+   "problem_en": "Complete: 8 km = ___ dm",
+   "answer_en": "80,000 dm",
+   "caption_ar": "من الكيلو للمتر نضرب في ١٠٠٠، ومن المتر للديسيمتر نضرب في ١٠.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "8 km = 8 × 1,000 m = 8,000 m",
+      "8,000 m = 8,000 × 10 dm",
+      "= 80,000 dm"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "12 km, 12 m = ___ m",
+   "answer_en": "12,012 m",
+   "caption_ar": "الـ ١٢ متر تقعد في آخر ٣ خانات، فلازم صفر في المئات.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 12012
+    }
+   }
+  },
+  {
+   "ex": "Ex 5a",
+   "problem_en": "Split into compound units: 29,603 m = ___ km, ___ m",
+   "answer_en": "29 km, 603 m",
+   "caption_ar": "آخر ٣ أرقام أمتار، واللي قبلهم كيلومترات.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "29 km",
+       "value": 29000
+      },
+      {
+       "label": "603 m",
+       "value": 603
+      }
+     ],
+     "total": 29603,
+     "total_label": "Whole (m)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "List in ascending order: 8 m, 8,000 cm, 8 km, 8 mm",
+   "answer_en": "8 mm, 8 m, 8,000 cm, 8 km",
+   "caption_ar": "حوّل كله لوحدة واحدة الأول، وبعدين رتّب.",
+   "diagram": {
+    "type": "position_row",
+    "params": {
+     "items": [
+      "8 mm",
+      "8 m",
+      "8,000 cm",
+      "8 km"
+     ],
+     "highlight": 1,
+     "direction": "left"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "5 km, 40 m = ___ m",
+  "answer_en": "5,040 m"
+ },
+ "teacher_tip_ar": "ارسم سلم الوحدات من الكيلومتر لحد المليمتر؛ النزول للوحدة الأصغر ضرب، والطلوع للأكبر قسمة.",
+ "misconception_ar": "الطالب بيكتب ١٢ كيلو و١٢ متر كده ١٢١٢ متر. ذكّره إن الأمتار ليها ٣ خانات، فالصح ١٢٠١٢."
+}

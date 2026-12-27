@@ -1,0 +1,103 @@
+{
+ "lesson_title_en": "Bar Models for Addition & Subtraction",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Solve using a bar model: 74,562 + m = 125,708",
+   "answer_en": "m = 51,146",
+   "caption_ar": "المجموع هو الكل فوق، والمجهول جزء، فبنطرح عشان نلاقيه.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "74,562",
+       "value": 74562
+      },
+      {
+       "label": "m",
+       "value": null
+      }
+     ],
+     "total": 125708,
+     "total_label": "Whole"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "In b − 4,358 = 3,422, find b.",
+   "answer_en": "b = 7,780",
+   "caption_ar": "في الطرح الرقم الأول دايمًا هو الكل، فبنجمع الجزأين.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "4,358",
+       "value": 4358
+      },
+      {
+       "label": "3,422",
+       "value": 3422
+      }
+     ],
+     "total": null,
+     "total_label": "b"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "You have 225 L.E. and buy soccer socks for 90 L.E. How much is left?",
+   "answer_en": "135 L.E.",
+   "caption_ar": "تجاهل الحاجات اللي ما اشتريناهاش، وركّز على الكل والجزء المعروف.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Socks",
+       "value": 90
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": 225,
+     "total_label": "225 L.E."
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "A hive has 5,526 bees. 3,491 are males. How many are females?",
+   "answer_en": "2,035 females",
+   "caption_ar": "الكل ٥٥٢٦ والذكور جزء، فالإناث = الكل − الذكور.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Males",
+       "value": 3491
+      },
+      {
+       "label": "Females",
+       "value": null
+      }
+     ],
+     "total": 5526,
+     "total_label": "All bees"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve: x − 2,640 = 5,180",
+  "answer_en": "x = 7,820"
+ },
+ "teacher_tip_ar": "ارسم الشريط الكبير فوق والأجزاء تحت، واسأل: المجهول الكل ولا جزء؟ الكل نجمع، الجزء نطرح.",
+ "misconception_ar": "الطلبة بتطرح أول ما تشوف علامة الطرح. وضّح إن المجهول قبل علامة الطرح هو الكل، فلازم نجمع."
+}

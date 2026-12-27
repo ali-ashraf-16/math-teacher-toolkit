@@ -1,0 +1,83 @@
+{
+ "lesson_title_en": "Rounding Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Round 2,181 to the nearest thousand using the midpoint strategy.",
+   "answer_en": "2,000",
+   "caption_ar": "٢١٨١ قبل نقطة المنتصف ٢٥٠٠، يبقى أقرب لـ ٢٠٠٠.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 2000,
+     "end": 3000,
+     "step": 100,
+     "jumps": [],
+     "label_marks": true,
+     "marks": [
+      2181,
+      2500
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Round 9,360 to the nearest hundred.",
+   "answer_en": "9,400",
+   "caption_ar": "٩٣٦٠ بعد المنتصف ٩٣٥٠، فبنقرّب لفوق لـ ٩٤٠٠.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 9300,
+     "end": 9400,
+     "step": 10,
+     "jumps": [],
+     "label_marks": true,
+     "marks": [
+      9350,
+      9360
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Round 700,500 to the nearest hundred thousand.",
+   "answer_en": "700,000",
+   "caption_ar": "المنتصف هنا ٧٥٠٠٠٠ مش ٧٠٠٥٠٠، فالرقم بيقرّب لتحت.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 700000,
+     "end": 800000,
+     "step": 10000,
+     "jumps": [],
+     "label_marks": true,
+     "marks": [
+      700500,
+      750000
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Round 34,089 to the nearest ten thousand.",
+   "answer_en": "30,000",
+   "caption_ar": "الجار ٤ أقل من ٥، فالـ ٣ تفضل زي ما هي واللي بعدها أصفار.",
+   "diagram": {
+    "type": "place_value",
+    "params": {
+     "number": 34089
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Round 46,512 to the nearest thousand.",
+  "answer_en": "47,000"
+ },
+ "teacher_tip_ar": "علّم قاعدة: دايرة على الخانة المطلوبة وخط تحت جارها اليمين؛ ٥ أو أكتر نزوّد واحد.",
+ "misconception_ar": "الطالب بيبص على آخر رقم في اليمين بدل الجار مباشرة. خليه يحط خط تحت الجار بس."
+}

@@ -1,0 +1,85 @@
+{
+ "lesson_title_en": "Multiplying by 1-Digit Numbers (Area Model)",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Use base-ten blocks to find: 5 × 13",
+   "answer_en": "65",
+   "caption_ar": "٥ مجموعات، كل واحدة عشرة و٣ آحاد، وبنجمع العشرات مع بعض.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      10,
+      3
+     ],
+     "side": [
+      5
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Draw an area model to find: 39 × 8",
+   "answer_en": "312",
+   "caption_ar": "فكّ ٣٩ حسب القيمة المكانية، واضرب كل جزء في ٨.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      30,
+      9
+     ],
+     "side": [
+      8
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Use the distributive property to solve: 7 × 2,915",
+   "answer_en": "20,405",
+   "caption_ar": "كل خانة بتتضرب لوحدها، وبعدين نجمع النواتج الجزئية.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      2000,
+      900,
+      10,
+      5
+     ],
+     "side": [
+      7
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "A student solved 36 × 8 as 24 + 48 = 72. Find the error and solve correctly.",
+   "answer_en": "288",
+   "caption_ar": "الطالب فكّ ٣٦ لـ ٣ و٦، والصح ٣٠ و٦.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      30,
+      6
+     ],
+     "side": [
+      8
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Use an area model: 58 × 9",
+  "answer_en": "522"
+ },
+ "teacher_tip_ar": "ارسم المستطيل وقسّمه على حسب خانات العدد، وخلي كل طالب يحسب مربع.",
+ "misconception_ar": "الطالب بيفكّ العدد لأرقام بدل قيم مكانية. ذكّره إن التلاتة في ٣٦ قيمتها ٣٠."
+}

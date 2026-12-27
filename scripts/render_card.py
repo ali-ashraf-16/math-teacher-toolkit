@@ -50,8 +50,10 @@ def d_number_line(ax,p):
         ax.plot([v,v],[-.15,.15],color=INK,lw=1.2)
         if (k%lab_every==0 and (v==b or b-v>=lab_every*st*0.75)) or v==b:
             ax.text(v,-.5,f"{v:,}",ha='center',va='top',fontsize=7 if big or n>20 else 8,color=INK)
+    jl=bool(p.get('jumps')) or not p.get('label_marks')
     for m in p.get('marks',[]) or []:
         ax.plot([m],[0],'o',ms=7,color=ORANGE,zorder=5)
+        if not jl: ax.text(m,.32,f"{m:,}" if float(m)==int(m) else str(m),ha='center',va='bottom',fontsize=7.5,fontweight='bold',color=PURPLE)
     top=0.6
     for k,(f,t) in enumerate(p.get('jumps',[]) or []):
         f,t=float(f),float(t); c=GREEN if t>f else RED
@@ -138,11 +140,11 @@ def d_base_ten(ax,p):
     ax.set_xlim(-.3,max(x,3)); ax.set_ylim(-1.4,3)
 
 def d_place_value(ax,p):
-    n=int(p.get('number',0)); s=str(abs(n)); names=['Ones','Tens','Hundreds','Thousands','Ten Th.','Hund. Th.','Millions','Ten M.','Hund. M.'][:max(len(s),1)][::-1]
+    n=int(p.get('number',0)); s=str(abs(n)); names=(['Ones','Tens','Hundreds','Thousands','Ten Th.','Hund. Th.','Millions','Ten M.','Hund. M.','Milliards'] if len(s)<=7 else ['O','T','H','Th','TTh','HTh','M','TM','HM','Mlrd'])[:max(len(s),1)][::-1]
     k=len(names); cols=[GREEN,ORANGE,BLUE]
     for i,(nm,dg) in enumerate(zip(names,s)):
         c=cols[(k-1-i)%3]
-        ax.add_patch(Rectangle((i*1.6,1),1.6,.8,fc=c,ec='white',lw=1.5)); ax.text(i*1.6+.8,1.4,nm,ha='center',va='center',color='white',fontsize=7 if k>5 else 8,fontweight='bold')
+        ax.add_patch(Rectangle((i*1.6,1),1.6,.8,fc=c,ec='white',lw=1.5)); ax.text(i*1.6+.8,1.4,nm,ha='center',va='center',color='white',fontsize=(6 if k>8 else 7) if k>5 else 8,fontweight='bold')
         ax.add_patch(Rectangle((i*1.6,0),1.6,1,fc='white',ec=c,lw=1.5)); ax.text(i*1.6+.8,.5,dg,ha='center',va='center',fontsize=16,fontweight='bold',color=INK)
     ax.text(k*.8,-.45,f"{n:,}",ha='center',va='top',fontsize=10,fontweight='bold',color=PURPLE)
     ax.set_xlim(-.2,k*1.6+.2); ax.set_ylim(-1.2,2.0)
@@ -179,7 +181,7 @@ def d_elapsed_time(ax,p):
 def fmt(v):
     if v is None: return '?'
     try:
-        f=float(v); return str(int(f)) if f==int(f) else str(f)
+        f=float(v); return (f"{int(f):,}" if abs(f)>=1000 else str(int(f))) if f==int(f) else str(f)
     except Exception: return str(v)
 
 def d_bar_model(ax,p):
@@ -188,7 +190,7 @@ def d_bar_model(ax,p):
         try: vals.append(float(q.get('value')) if q.get('value') is not None else None)
         except Exception: vals.append(None)
     known=[v for v in vals if v]; avg=(sum(known)/len(known)) if known else 1
-    widths=[(v if v else avg) for v in vals]; tot=sum(widths) or 1
+    widths=[(v if v else avg) for v in vals]; mw=max(widths) if widths else 1; widths=[max(w,.3*mw) for w in widths]; tot=sum(widths) or 1
     x=0; cols=['#bfe3ff','#ffd9a8','#b9efc9','#e2d8ff','#ffc9c9']
     for i,(q,w) in enumerate(zip(parts,widths)):
         W=10*w/tot
@@ -228,6 +230,11 @@ def d_vertical_op(ax,p):
         for i in range(max(len(sa),len(sb))):
             s=int(sa[i]) if i<len(sa) else 0; s+=int(sb[i]) if i<len(sb) else 0; s+=c; c=s//10
             if c: ax.text(W-1-(i+1),3.0,'1',ha='center',fontsize=9,color=RED,fontweight='bold')
+    if op=='x' and 0<b<10:
+        sa=str(a)[::-1]; c=0
+        for i in range(len(sa)-1):
+            c=(int(sa[i])*b+c)//10
+            if c: ax.text(W-1-(i+1),3.0,str(c),ha='center',fontsize=9,color=RED,fontweight='bold')
     if op=='-' and a>=b:
         sa=list(map(int,str(a)[::-1])); sb=list(map(int,str(b)[::-1]))+[0]*10; da=sa[:]
         for i in range(len(sa)):
@@ -363,6 +370,30 @@ def d_steps(ax,p):
         ax.text(0,-i,f"{i+1}.",fontsize=9,fontweight='bold',color=ORANGE,va='center')
         ax.text(.6,-i,l[:60],fontsize=9,color=INK,va='center',fontweight='bold' if i==len(lines)-1 else 'normal')
     ax.set_xlim(-.3,12); ax.set_ylim(-len(lines)+.4,.6); ax.set_aspect('auto')
+
+def d_area_model(ax,p):
+    """Area model: top parts (place-value split) x side parts; shows partial products and their sum."""
+    top=[float(v) for v in (p.get('top') or [10,3])]; side=[float(v) for v in (p.get('side') or [5])]
+    hide=set(p.get('hide') or [])  # box indexes "r,c" to show as '?'
+    tw=sum(top); ws=[max(.22,v/tw) for v in top]; k=sum(ws); ws=[w/k*6.4 for w in ws]
+    sh=sum(side); hs=[max(.3,v/sh) for v in side]; k=sum(hs); hs=[h/k*(1.5 if len(side)==1 else 2.6) for h in hs]
+    cols=['#cfe6ff','#ffe1bf','#d3f2dc','#e6dcff','#ffd6d6']
+    y=sum(hs); prods=[]
+    for r,(sv,h) in enumerate(zip(side,hs)):
+        y-=h; x=0
+        for c,(tv,w) in enumerate(zip(top,ws)):
+            pr=sv*tv; prods.append(pr)
+            ax.add_patch(Rectangle((x,y),w,h,fc=cols[(c+r)%5],ec=INK,lw=1.5))
+            q=f"{r},{c}" in hide
+            ax.text(x+w/2,y+h/2,'?' if q else fmt(pr),ha='center',va='center',fontsize=10 if w>1 else 8,fontweight='bold',color=RED if q else INK)
+            if r==0: ax.text(x+w/2,sum(hs)+.15,fmt(tv),ha='center',va='bottom',fontsize=9,fontweight='bold',color=PURPLE)
+            x+=w
+        ax.text(-.15,y+h/2,fmt(sv),ha='right',va='center',fontsize=9,fontweight='bold',color=PURPLE)
+    if p.get('note'):
+        ax.text(3.2,-.35,str(p['note']),ha='center',va='top',fontsize=9,fontweight='bold',color=GREEN)
+    elif p.get('show_sum',True):
+        ax.text(3.2,-.35,' + '.join(fmt(v) for v in prods)+f" = {fmt(sum(prods))}",ha='center',va='top',fontsize=9,fontweight='bold',color=GREEN)
+    ax.set_xlim(-1,6.8); ax.set_ylim(-1,sum(hs)+.6)
 
 R={k[2:]:v for k,v in globals().items() if k.startswith('d_')}
 

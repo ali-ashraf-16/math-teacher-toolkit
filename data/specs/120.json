@@ -1,0 +1,88 @@
+{
+ "lesson_title_en": "Division Using Area Models",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Bassem's family drove 615 km in 3 days. How many km per day?",
+   "answer_en": "205 km per day",
+   "caption_ar": "فكّ ٦١٥ لأجزاء بتتقسم على ٣، والأطوال اللي فوق هي خارج القسمة.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      200,
+      5
+     ],
+     "side": [
+      3
+     ],
+     "note": "600 + 15 = 615 → 200 + 5 = 205"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "Amir shares 92 stickers equally among 4 friends. How many does each get?",
+   "answer_en": "23 stickers each",
+   "caption_ar": "ما نفكّش ٩٢ لتسعين واتنين؛ نختار ٨٠ لأنها من مضاعفات ٤.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      20,
+      3
+     ],
+     "side": [
+      4
+     ],
+     "note": "80 + 12 = 92 → 20 + 3 = 23"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Solve using an area model: 1,596 ÷ 3",
+   "answer_en": "532",
+   "caption_ar": "١ أصغر من ٣، فنبدأ بـ ١٥٠٠ مرة واحدة.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      500,
+      30,
+      2
+     ],
+     "side": [
+      3
+     ],
+     "note": "1,500 + 90 + 6 = 1,596 → 532"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "An area model has divisor 5, boxes 500 and 45, and top lengths 100 and 9. What is the division problem?",
+   "answer_en": "545 ÷ 5 = 109",
+   "caption_ar": "المقسوم مجموع المساحات جوه، وخارج القسمة مجموع الأطوال فوق.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      100,
+      9
+     ],
+     "side": [
+      5
+     ],
+     "note": "545 ÷ 5 = 109"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Use an area model: 848 ÷ 4",
+  "answer_en": "212"
+ },
+ "teacher_tip_ar": "ابدأ بأكبر جزء سهل من المقسوم، واكتب الطول تحت كل مستطيل وانت ماشي.",
+ "misconception_ar": "الطالب بيفكّ المقسوم حسب القيمة المكانية حتى لو الجزء مش بيتقسم. علّمه يختار مضاعفات المقسوم عليه."
+}

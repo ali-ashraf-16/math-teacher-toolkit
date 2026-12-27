@@ -1,0 +1,74 @@
+{
+ "lesson_title_en": "Perimeter",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Omar's farm is 60 m long and 40 m wide. What is the length of the fence around it?",
+   "answer_en": "P = 200 m",
+   "caption_ar": "المحيط هو اللفة كلها حوالين المزرعة: طولين وعرضين.",
+   "diagram": {
+    "type": "rectangle",
+    "params": {
+     "width": 60,
+     "height": 40,
+     "unit": "m",
+     "show": "perimeter",
+     "unknown": null
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "A square frame has sides of 63 mm. What is its perimeter?",
+   "answer_en": "P = 252 mm",
+   "caption_ar": "المربع أضلاعه الأربعة زي بعض، فالمحيط = ٤ × الضلع.",
+   "diagram": {
+    "type": "rectangle",
+    "params": {
+     "width": 63,
+     "height": 63,
+     "unit": "mm",
+     "show": "perimeter",
+     "unknown": null
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "An ant walked a perimeter of 100 cm. Draw a rectangle that could represent its walk.",
+   "answer_en": "e.g. 30 cm × 20 cm",
+   "caption_ar": "نص المحيط هو الطول والعرض مع بعض، يعني ٥٠؛ اختار أي رقمين مجموعهم ٥٠.",
+   "diagram": {
+    "type": "rectangle",
+    "params": {
+     "width": 30,
+     "height": 20,
+     "unit": "cm",
+     "show": "perimeter",
+     "unknown": null
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "A rectangle is 5 m long and 2 m wide. Find its perimeter.",
+   "answer_en": "14 m",
+   "caption_ar": "عدّ الوحدات حوالين الشبكة كلها، هتلاقيهم ١٤.",
+   "diagram": {
+    "type": "area_grid",
+    "params": {
+     "width": 5,
+     "height": 2,
+     "unit": "m",
+     "show": "perimeter"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the perimeter of a rectangle 12 cm long and 7 cm wide.",
+  "answer_en": "38 cm"
+ },
+ "teacher_tip_ar": "خلي طالب يمشي على حدود الفصل وهو بيعد الخطوات، عشان يحس إن المحيط مسافة حوالين الشكل.",
+ "misconception_ar": "الطالب بيضرب الطول في العرض ويقول ده المحيط. ذكّره إن الضرب للمساحة، والمحيط جمع الأضلاع."
+}

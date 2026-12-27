@@ -1,0 +1,78 @@
+{
+ "lesson_title_en": "Associative Property of Multiplication",
+ "visuals": [
+  {
+   "ex": "Ex 2",
+   "problem_en": "Place parentheses in two different ways: 5 × 4 × 2",
+   "answer_en": "40 both ways",
+   "caption_ar": "التجميع بيغيّر مين نضربه الأول، لكن الناتج واحد.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "(5 × 4) × 2 = 20 × 2 = 40",
+      "5 × (4 × 2) = 5 × 8 = 40",
+      "Same product: 40"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Show Farouk an easier way to find 2 × 7 × 4.",
+   "answer_en": "56",
+   "caption_ar": "بدّل وجمّع عشان توصل لحقيقة أساسية سهلة.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "2 × 7 × 4",
+      "= 2 × 4 × 7  (commutative)",
+      "= (2 × 4) × 7  (associative)",
+      "= 8 × 7 = 56"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Use decomposing and the Associative Property: 4,000 × 6",
+   "answer_en": "24,000",
+   "caption_ar": "فكّ ٤٠٠٠ لألف في ٤، وجمّع ٤ في ٦ الأول.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "4,000 × 6",
+      "= (1,000 × 4) × 6",
+      "= 1,000 × (4 × 6)",
+      "= 1,000 × 24 = 24,000"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Marwan saves L.E. 2 each school day, 5 days a week, for 10 weeks. How much does he save?",
+   "answer_en": "L.E. 100",
+   "caption_ar": "الخطوة المستخبية: الحصّالة فيها الفرق بين اللي أخده واللي صرفه.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Save per day: 5 − 3 = 2",
+      "2 × 5 × 10",
+      "= (2 × 5) × 10",
+      "= 10 × 10 = L.E. 100"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find using properties: 5 × 9 × 2",
+  "answer_en": "90"
+ },
+ "teacher_tip_ar": "دوّر دايمًا على الأزواج الصديقة اللي ناتجها ١٠ أو ٢٠ وجمّعهم الأول.",
+ "misconception_ar": "الطالب فاكر إن تغيير مكان الأقواس بيغيّر الناتج. خليه يحسب الطريقتين ويقارن."
+}

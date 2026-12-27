@@ -1,0 +1,92 @@
+{
+ "lesson_title_en": "Multiplying & Dividing Measurements",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Wael cuts a 20 m piece of wood into 4 equal lengths. How long is each piece in m and cm?",
+   "answer_en": "5 m ; 500 cm",
+   "caption_ar": "بنقسم الكل على ٤ أجزاء متساوية، وكل جزء ٥ متر.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Piece",
+       "value": null
+      },
+      {
+       "label": "Piece",
+       "value": null
+      },
+      {
+       "label": "Piece",
+       "value": null
+      },
+      {
+       "label": "Piece",
+       "value": null
+      }
+     ],
+     "total": 20,
+     "total_label": "20 m"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "4 people each ran 3,000 m in a relay. John ran 15 km. Who ran farther and by how much?",
+   "answer_en": "John, by 3 km",
+   "caption_ar": "الفريق كله جري ١٢ كم، وجون لوحده جري ١٥ كم.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Relay team",
+       "value": 12
+      },
+      {
+       "label": "John",
+       "value": 15
+      }
+     ],
+     "unit": "km",
+     "difference_label": "15 − 12 = 3 km"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Ayman drinks 500 mL of water 4 times a day. How many liters is that in 1 week?",
+   "answer_en": "14 L",
+   "caption_ar": "كل يوم ٤ كوبايات يعني ٢ لتر، وفي الأسبوع ١٤ لتر.",
+   "diagram": {
+    "type": "equal_groups",
+    "params": {
+     "groups": 7,
+     "per_group": 4,
+     "label": "500 mL cups"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Mostafa shares 32 L of soda equally between himself and 7 friends. How much does each person get?",
+   "answer_en": "4 L",
+   "caption_ar": "خلي بالك: مصطفى نفسه معاهم، يعني ٨ أشخاص مش ٧.",
+   "diagram": {
+    "type": "long_division",
+    "params": {
+     "dividend": 32,
+     "divisor": 8
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Each box has a mass of 250 g. What is the mass of 8 boxes in kg?",
+  "answer_en": "2 kg"
+ },
+ "teacher_tip_ar": "اسأل دايمًا: الوحدة في الإجابة المطلوبة إيه؟ واكتبها جنب السؤال قبل الحل.",
+ "misconception_ar": "الطالب بيقسم على ٧ في مسألة مصطفى وينسى يعدّه. خليه يرسم كل شخص كدايرة الأول."
+}

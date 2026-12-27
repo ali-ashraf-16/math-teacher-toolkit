@@ -1,79 +1,82 @@
 {
- "lesson_title_en": "Units of Time & Elapsed Time",
+ "lesson_title_en": "Time: Units & Elapsed Time",
  "visuals": [
   {
-   "ex": "Ex 1",
-   "problem_en": "Write the time '10 to 11' in digital format.",
-   "answer_en": "10:50",
-   "caption_ar": "العقرب الصغير قرب من 11 وعقرب الدقائق على 10، يعني الساعة 10:50 مش 11:50!",
+   "ex": "Ex 1b",
+   "problem_en": "Write the time 7:55 in two different ways.",
+   "answer_en": "7:55 or 5 to 8",
+   "caption_ar": "عقرب الساعات قرّب من ٨ بس لسه ما وصلش، فبنقول ٨ إلا ٥.",
    "diagram": {
     "type": "clock",
     "params": {
-     "hour": 10,
-     "minute": 50,
-     "label": "10 to 11"
+     "hour": 7,
+     "minute": 55,
+     "label": "5 to 8"
     }
    }
   },
   {
-   "ex": "Ex 2",
-   "problem_en": "Convert 5 days to hours using the Distributive Property.",
-   "answer_en": "120 hours",
-   "caption_ar": "بنفك الـ 24 لـ (20 + 4) عشان نسهل الضرب بالتوزيع ذهنياً.",
-   "diagram": {
-    "type": "steps",
-    "params": {
-     "lines": [
-      "5 days = 5 x 24 hours",
-      "5 x 24 = 5 x (20 + 4)",
-      "= (5 x 20) + (5 x 4)",
-      "= 100 + 20",
-      "= 120 hours"
-     ]
-    }
-   }
-  },
-  {
-   "ex": "Ex 4",
-   "problem_en": "Convert 'A week, 3 days' into total days.",
-   "answer_en": "10 days",
-   "caption_ar": "كلمة أسبوع بنعوض عنها بـ 7 أيام، ونجمع عليها الـ 3 أيام الباقية.",
+   "ex": "Ex 3",
+   "problem_en": "Complete: 50 hours = ___ days, ___ hours",
+   "answer_en": "2 days, 2 hours",
+   "caption_ar": "كل ٢٤ ساعة بيعملوا يوم؛ يومين فيهم ٤٨ ساعة والباقي ساعتين.",
    "diagram": {
     "type": "bar_model",
     "params": {
      "parts": [
       {
-       "label": "1 Week",
-       "value": 7
+       "label": "1 day",
+       "value": 24
       },
       {
-       "label": "3 Days",
-       "value": 3
+       "label": "1 day",
+       "value": 24
+      },
+      {
+       "label": "hours",
+       "value": 2
       }
      ],
-     "total": 10,
-     "total_label": "Total Days"
+     "total": 50,
+     "total_label": "50 hours"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Yasser arrived at 7:50 A.M. The show begins at 9:30 A.M. How long will he wait?",
+   "answer_en": "1 hour, 40 minutes",
+   "caption_ar": "من ٧:٥٠ لـ ٨:٥٠ ساعة، ومن ٨:٥٠ لـ ٩:٣٠ أربعين دقيقة.",
+   "diagram": {
+    "type": "elapsed_time",
+    "params": {
+     "start": "7:50",
+     "end": "9:30"
     }
    }
   },
   {
    "ex": "Ex 7",
-   "problem_en": "Find the elapsed time from 11:40 A.M. to 1:20 P.M. bridging at noon.",
+   "problem_en": "Find the elapsed time from 11:40 A.M. to 1:20 P.M.",
    "answer_en": "1 hour, 40 minutes",
-   "caption_ar": "بنط من 11:40 لحد الظهر 12:00 ثم لـ 1:20 لحساب الوقت المنقضي بسهولة.",
+   "caption_ar": "اقفز لحد ١٢ الظهر الأول، وبعدين كمّل لحد الساعة ١:٢٠.",
    "diagram": {
-    "type": "elapsed_time",
+    "type": "steps",
     "params": {
-     "start": "11:40",
-     "end": "13:20"
+     "lines": [
+      "11:40 → 12:00 = 20 min",
+      "12:00 → 1:20 = 1 hr 20 min",
+      "20 min + 1 hr 20 min",
+      "= 1 hr 40 min"
+     ]
     }
    }
   }
  ],
  "quick_check": {
-  "question_en": "Calculate the elapsed time from 8:45 A.M. to 10:15 A.M.",
-  "answer_en": "1 hour, 30 minutes"
+  "question_en": "Calculate: 3:45 + 30 minutes = ___",
+  "answer_en": "4:15"
  },
- "teacher_tip_ar": "ارسم سلم التحويلات ع السبورة: من كبير لصغير نضرب، ومن صغير لكبير نقسم، وفكرهم دايماً إن الساعة 60 دقيقة.",
- "misconception_ar": "الطلاب بيستلفوا 10 أو 100 في الساعات. فكرهم إن الاستلاف في الوقت بـ 60 دقيقة مش 100!"
+ "teacher_tip_ar": "ارسم خط زمن على السبورة، واقفز لأقرب ساعة كاملة الأول وبعدين كمّل.",
+ "misconception_ar": "الطالب بيطرح الدقايق كأن الساعة فيها ١٠٠ دقيقة. ذكّره إن الساعة ٦٠ دقيقة بس وهو بيستلف."
 }

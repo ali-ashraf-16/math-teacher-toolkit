@@ -1,0 +1,108 @@
+{
+ "lesson_title_en": "Multi-Step Word Problems",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "A book has 290 pages. Amgd reads 96 pages in week 1 and 129 in week 2. How many pages are left?",
+   "answer_en": "65 pages",
+   "caption_ar": "الكتاب كله فوق، واللي اتقرا أجزاء، والباقي هو المجهول.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Week 1",
+       "value": 96
+      },
+      {
+       "label": "Week 2",
+       "value": 129
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": 290,
+     "total_label": "290 pages"
+    }
+   }
+  },
+  {
+   "ex": "Ex 2",
+   "problem_en": "A library had 473,590 books and sold 25,325, 19,712 and 28,119 in three weeks. How many are left?",
+   "answer_en": "400,434 books",
+   "caption_ar": "السؤال المستخبي: اتباع كام كتاب؟ اجمعهم الأول وبعدين اطرح.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Sold: 25,325 + 19,712 + 28,119 = 73,156",
+      "Left: 473,590 − 73,156",
+      "= 400,434 books"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "A factory sold 6,580, 7,214 and 5,975 toys in 3 months. The goal is 25,000. How many toys in month 4?",
+   "answer_en": "5,231 toys",
+   "caption_ar": "الهدف هو الكل، والشهور التلاتة أجزاء معروفة، والشهر الرابع هو المجهول.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Month 1",
+       "value": 6580
+      },
+      {
+       "label": "Month 2",
+       "value": 7214
+      },
+      {
+       "label": "Month 3",
+       "value": 5975
+      },
+      {
+       "label": "Month 4",
+       "value": null
+      }
+     ],
+     "total": 25000,
+     "total_label": "Goal"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Ahmed ate 340, 190, 85 and 255 calories. His daily limit is 2,000. How many more can he eat?",
+   "answer_en": "1,130 calories",
+   "caption_ar": "اجمع السعرات اللي أكلها، واطرحها من الحد اليومي.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Limit",
+       "value": 2000
+      },
+      {
+       "label": "Eaten",
+       "value": 870
+      }
+     ],
+     "unit": "cal",
+     "difference_label": "2,000 − 870 = 1,130"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Omar had 500 L.E. He spent 135 L.E. and 240 L.E. How much is left?",
+  "answer_en": "125 L.E."
+ },
+ "teacher_tip_ar": "قبل الحل اسأل: إيه السؤال المستخبي؟ واكتبه بلون مختلف فوق المسألة.",
+ "misconception_ar": "الطالب بيحل خطوة واحدة ويقف. خليه يرسم الشريط كامل ويتأكد إن المجهول هو المطلوب فعلًا."
+}

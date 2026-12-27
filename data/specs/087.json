@@ -56,10 +56,9 @@
     "type": "steps",
     "params": {
      "lines": [
-      "750 hundreds",
-      "= 750 + 00 (hundreds adds 2 zeros)",
+      "750 hundreds = 750 × 100",
       "= 75,000",
-      "Convert to thousands (drop 3 zeros)",
+      "75,000 = 75 × 1,000",
       "= 75 thousands"
      ]
     }

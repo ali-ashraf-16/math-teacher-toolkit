@@ -1,0 +1,67 @@
+{
+ "lesson_title_en": "Partial Quotients & Standard Division",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Divide 898 ÷ 4 using the partial quotients algorithm.",
+   "answer_en": "224 R 2",
+   "caption_ar": "اطرح مضاعفات سهلة من المقسوم، واجمع الخوارج الجزئية.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "898 − 800 = 98  → 200",
+      "98 − 80 = 18  → 20",
+      "18 − 16 = 2  → 4",
+      "200 + 20 + 4 = 224 R 2"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Divide 1,765 ÷ 4 using the standard algorithm.",
+   "answer_en": "441 R 1",
+   "caption_ar": "١ أصغر من ٤، فنبدأ بـ ١٧ ونكمّل خانة خانة.",
+   "diagram": {
+    "type": "long_division",
+    "params": {
+     "dividend": 1765,
+     "divisor": 4
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Divide 432 ÷ 4 using the standard algorithm.",
+   "answer_en": "108",
+   "caption_ar": "٣ أصغر من ٤، فلازم نكتب صفر في خانة العشرات.",
+   "diagram": {
+    "type": "long_division",
+    "params": {
+     "dividend": 432,
+     "divisor": 4
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "172 tourists and 8 guides ride microbuses holding 9 people each. How many microbuses?",
+   "answer_en": "20 microbuses",
+   "caption_ar": "الخطوة المستخبية: نجمع السياح والمرشدين الأول.",
+   "diagram": {
+    "type": "long_division",
+    "params": {
+     "dividend": 180,
+     "divisor": 9
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Divide: 702 ÷ 6",
+  "answer_en": "117"
+ },
+ "teacher_tip_ar": "علّق على السبورة خطوات القسمة: اقسم، اضرب، اطرح، نزّل، وكرّر.",
+ "misconception_ar": "الطالب بينسى الصفر في خارج القسمة لما الرقم النازل أصغر من المقسوم عليه، فيكتب ١٨ بدل ١٠٨."
+}

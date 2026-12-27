@@ -1,0 +1,72 @@
+{
+ "lesson_title_en": "Factors & Multiples Together",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "If 3 × 8 = 24, then 3 and 8 are ___ of 24, and 24 is ___ of each of 3 and 8.",
+   "answer_en": "factors; a multiple",
+   "caption_ar": "العددين اللي بنضربهم عوامل، والناتج مضاعف ليهم.",
+   "diagram": {
+    "type": "array",
+    "params": {
+     "rows": 3,
+     "cols": 8
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "A number between 10 and 20 is a multiple of 4 and a factor of 24. What is it?",
+   "answer_en": "12",
+   "caption_ar": "مضاعفات ٤ هنا ١٢ و١٦، والـ١٢ بس هي اللي عامل لـ ٢٤.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 10,
+     "end": 20,
+     "step": 1,
+     "marks": [
+      12,
+      16
+     ],
+     "label_marks": false
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "An even number between 20 and 30 has factors 1, 2, 7 and 14. What is it?",
+   "answer_en": "28",
+   "caption_ar": "لو ١٤ عامل، يبقى العدد من مضاعفات ١٤.",
+   "diagram": {
+    "type": "factor_pairs",
+    "params": {
+     "n": 28
+    }
+   }
+  },
+  {
+   "ex": "Ex 10",
+   "problem_en": "A number has only two factors, and their sum is 8. What is it?",
+   "answer_en": "7",
+   "caption_ar": "عاملين بس يعني عدد أولي، وعوامله الواحد والعدد نفسه.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "Only two factors → prime",
+      "Factors: 1 and p",
+      "1 + p = 8",
+      "p = 7"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Is 0 a multiple of 5? Is 20 a factor of 5?",
+  "answer_en": "Yes; No"
+ },
+ "teacher_tip_ar": "اكتب جملتين لكل زوج أعداد: واحدة بكلمة عامل، وواحدة بكلمة مضاعف.",
+ "misconception_ar": "الطالب بيقول إن ٢٤ عامل لـ ٨ لأنهم مرتبطين. ذكّره إن العامل لازم يكون أصغر من العدد أو بيساويه."
+}

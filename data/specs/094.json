@@ -1,0 +1,89 @@
+{
+ "lesson_title_en": "Subtracting Multi-Digit Numbers",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Find 531 − 278 and check by rounding to the nearest ten.",
+   "answer_en": "253 (estimate 250)",
+   "caption_ar": "الآحاد ١ أصغر من ٨، فبنستلف من العشرات، وبعدين من المئات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 531,
+     "b": 278,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find 542,302 − 281,976",
+   "answer_en": "260,326",
+   "caption_ar": "العشرات صفر، فبنستلف من المئات الأول وبعدين ننزل للآحاد.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 542302,
+     "b": 281976,
+     "op": "-"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "There are 20,000 ants. 1,500 went out to find food. How many did not leave?",
+   "answer_en": "18,500 ants",
+   "caption_ar": "الكل ٢٠٠٠٠، والجزء اللي خرج ١٥٠٠، والباقي هو المجهول.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Went out",
+       "value": 1500
+      },
+      {
+       "label": "Stayed",
+       "value": null
+      }
+     ],
+     "total": 20000,
+     "total_label": "All ants"
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Mohamed has 15,000 L.E. He buys a computer for 7,250 L.E. and a mobile for 4,750 L.E. What is left?",
+   "answer_en": "3,000 L.E.",
+   "caption_ar": "اجمع المصروف الأول، وبعدين اطرحه من الفلوس اللي معاه.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Computer",
+       "value": 7250
+      },
+      {
+       "label": "Mobile",
+       "value": 4750
+      },
+      {
+       "label": "Left",
+       "value": null
+      }
+     ],
+     "total": 15000,
+     "total_label": "15,000 L.E."
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find 60,000 − 2,345",
+  "answer_en": "57,655"
+ },
+ "teacher_tip_ar": "في الأرقام اللي فيها أصفار، علّم طريقة: اطرح واحد من الرقمين الأول، فيبقى الطرح من غير استلاف.",
+ "misconception_ar": "الطالب بيطرح الصغير من الكبير في كل خانة مهما كان مكانه. ذكّره إن الرقم اللي فوق هو اللي بيستلف."
+}

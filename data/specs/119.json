@@ -1,0 +1,80 @@
+{
+ "lesson_title_en": "Dividing Multiples of 10, 100 & 1,000",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "6,000 ÷ 3 = ___",
+   "answer_en": "2,000",
+   "caption_ar": "٦ آلاف على ٣ تبقى ٢ آلاف.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "6 ÷ 3 = 2",
+      "6 thousands ÷ 3 = 2 thousands",
+      "6,000 ÷ 3 = 2,000"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "2,000 ÷ 4 = ___",
+   "answer_en": "500",
+   "caption_ar": "٢ على ٤ مش كفاية، فناخد ٢٠ ونقسمها على ٤.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "20 ÷ 4 = 5",
+      "Zeros left: 2",
+      "2,000 ÷ 4 = 500",
+      "Check: 500 × 4 = 2,000"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "450 flowers are planted in 50 equal rows. How many flowers in each row?",
+   "answer_en": "9 flowers",
+   "caption_ar": "شيل صفر من كل عدد، فتبقى ٤٥ على ٥.",
+   "diagram": {
+    "type": "array",
+    "params": {
+     "rows": 5,
+     "cols": 9
+    }
+   }
+  },
+  {
+   "ex": "Ex 10",
+   "problem_en": "8,100 people want a metro with 9 cars of 90 people each. Can all ride?",
+   "answer_en": "No, only 810 people fit",
+   "caption_ar": "احسب سعة المترو كله، وقارنها بعدد الناس.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "People",
+       "value": 8100
+      },
+      {
+       "label": "Seats",
+       "value": 810
+      }
+     ],
+     "unit": "",
+     "difference_label": "810 < 8,100"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "3,600 ÷ 9 = ___",
+  "answer_en": "400"
+ },
+ "teacher_tip_ar": "اقرأ العدد بالوحدة: ٣٦ مية على ٩ تبقى ٤ مية، وده بيفهّم الطالب ليه الأصفار بتفضل.",
+ "misconception_ar": "الطالب بيشيل كل الأصفار حتى اللي جوه الحقيقة الأساسية، زي ٢٠ على ٤."
+}

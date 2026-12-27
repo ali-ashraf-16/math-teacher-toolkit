@@ -1,0 +1,90 @@
+{
+ "lesson_title_en": "Properties of Addition",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Complete and name the property: 42 + ___ = 18 + 42",
+   "answer_en": "18; Commutative property",
+   "caption_ar": "نفس الرقمين بس اتبدّلوا أماكنهم، والمجموع ما اتغيرش.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "42",
+       "value": 42
+      },
+      {
+       "label": "18",
+       "value": 18
+      }
+     ],
+     "total": 60,
+     "total_label": "42 + 18 = 18 + 42"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "Solve and name the properties: 92 + 321 + 8",
+   "answer_en": "421 (Commutative & Associative)",
+   "caption_ar": "بدّل مكان ٣٢١ و٨، وبعدين جمّع ٩٢ و٨ عشان يعملوا ١٠٠.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "92 + 321 + 8",
+      "= 92 + 8 + 321  (Commutative)",
+      "= (92 + 8) + 321  (Associative)",
+      "= 100 + 321 = 421"
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 7",
+   "problem_en": "Find the sum of 24, 35, 105 and 66 in an easy way.",
+   "answer_en": "230",
+   "caption_ar": "دوّر على الأرقام الصحاب اللي بتعمل أرقام سهلة: ٢٤ و٦٦، و٣٥ و١٠٥.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "24 + 66",
+       "value": 90
+      },
+      {
+       "label": "35 + 105",
+       "value": 140
+      }
+     ],
+     "total": 230,
+     "total_label": "Total"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "Does the associative property apply to subtraction? Test (5 − 3) − 2 and 5 − (3 − 2).",
+   "answer_en": "No, 0 ≠ 4",
+   "caption_ar": "لما غيّرنا مكان القوسين الناتج اتغيّر، يبقى الخاصية مش شغالة في الطرح.",
+   "diagram": {
+    "type": "steps",
+    "params": {
+     "lines": [
+      "(5 − 3) − 2 = 2 − 2 = 0",
+      "5 − (3 − 2) = 5 − 1 = 4",
+      "0 ≠ 4"
+     ]
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Solve in an easy way: 37 + 45 + 63",
+  "answer_en": "145"
+ },
+ "teacher_tip_ar": "لوّن الرقمين الصحاب اللي مجموعهم ١٠ أو ١٠٠ بنفس اللون قبل ما تبدأ الجمع.",
+ "misconception_ar": "الطالب بيفتكر إن الإبدال من غير أقواس اسمه تجميع. فهّمه: تبديل أماكن = إبدال، تحريك أقواس = تجميع."
+}

@@ -1,0 +1,68 @@
+{
+ "lesson_title_en": "Estimate, Divide & Check",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "736 crayons are packed 4 in each box. How many boxes? Estimate, divide and check.",
+   "answer_en": "184 boxes",
+   "caption_ar": "التقدير بين ١٠٠ و٢٠٠، والناتج ١٨٤ معقول.",
+   "diagram": {
+    "type": "number_line",
+    "params": {
+     "start": 100,
+     "end": 200,
+     "step": 10,
+     "marks": [
+      184
+     ],
+     "label_marks": true
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Which has a quotient with fewer digits than the dividend: 834 ÷ 3 or 346 ÷ 5?",
+   "answer_en": "346 ÷ 5 (69 R 1)",
+   "caption_ar": "لو أول رقم أصغر من المقسوم عليه، خارج القسمة بيبدأ من العشرات.",
+   "diagram": {
+    "type": "long_division",
+    "params": {
+     "dividend": 346,
+     "divisor": 5
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Solve and check: 3,021 ÷ 3",
+   "answer_en": "1,007",
+   "caption_ar": "خلي بالك من الصفرين في خارج القسمة.",
+   "diagram": {
+    "type": "long_division",
+    "params": {
+     "dividend": 3021,
+     "divisor": 3
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "Solve 2,748 ÷ 9 and write the expression used to check.",
+   "answer_en": "305 R 3; (305 × 9) + 3 = 2,748",
+   "caption_ar": "التأكد: اضرب خارج القسمة في المقسوم عليه وضيف الباقي.",
+   "diagram": {
+    "type": "long_division",
+    "params": {
+     "dividend": 2748,
+     "divisor": 9
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "37 oranges are shared equally on 5 plates. How many are left?",
+  "answer_en": "2 oranges"
+ },
+ "teacher_tip_ar": "خلي التقدير خطوة إجبارية قبل كل قسمة، والتأكد بالضرب خطوة إجبارية بعدها.",
+ "misconception_ar": "الطالب بيكتب الباقي كأنه خانة في خارج القسمة. ذكّره إن الباقي بيتكتب لوحده بعد حرف R."
+}

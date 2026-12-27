@@ -1,0 +1,119 @@
+{
+ "lesson_title_en": "Metric Units of Mass",
+ "visuals": [
+  {
+   "ex": "Ex 3",
+   "problem_en": "4 kg, 63 g = ___ g",
+   "answer_en": "4,063 g",
+   "caption_ar": "الكيلو = ١٠٠٠ جرام، والصفر يقعد في خانة المئات.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "4 kg",
+       "value": 4000
+      },
+      {
+       "label": "63 g",
+       "value": 63
+      }
+     ],
+     "total": 4063,
+     "total_label": "Total (g)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Convert 27,027 g into kg and g using a bar model.",
+   "answer_en": "27 kg, 27 g",
+   "caption_ar": "قسّم الشريط: أول ٢٧ ألف جرام بيعملوا ٢٧ كيلو، والباقي ٢٧ جرام.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "27 kg",
+       "value": 27000
+      },
+      {
+       "label": "27 g",
+       "value": 27
+      }
+     ],
+     "total": 27027,
+     "total_label": "Whole (g)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 6",
+   "problem_en": "An oat bag has a mass of 250 g. Dalia bought 6 bags. Find the total mass in kg and g.",
+   "answer_en": "1 kg, 500 g",
+   "caption_ar": "كل شنطة ٢٥٠ جرام، والست شنط مع بعض كيلو و٥٠٠ جرام.",
+   "diagram": {
+    "type": "bar_model",
+    "params": {
+     "parts": [
+      {
+       "label": "Bag",
+       "value": 250
+      },
+      {
+       "label": "Bag",
+       "value": 250
+      },
+      {
+       "label": "Bag",
+       "value": 250
+      },
+      {
+       "label": "Bag",
+       "value": 250
+      },
+      {
+       "label": "Bag",
+       "value": 250
+      },
+      {
+       "label": "Bag",
+       "value": 250
+      }
+     ],
+     "total": 1500,
+     "total_label": "Total (g)"
+    }
+   }
+  },
+  {
+   "ex": "Ex 9",
+   "problem_en": "A basketball is 616 g and a baseball is 145 g. Are 2 basketballs and 2 baseballs more or less than 2 kg?",
+   "answer_en": "Less than 2 kg (1,522 g)",
+   "caption_ar": "اجمع الكتل بالجرام وقارنها بـ ٢٠٠٠ جرام.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "2 kg",
+       "value": 2000
+      },
+      {
+       "label": "4 balls",
+       "value": 1522
+      }
+     ],
+     "unit": "g",
+     "difference_label": "1,522 g < 2,000 g"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "3 kg, 9 g = ___ g",
+  "answer_en": "3,009 g"
+ },
+ "teacher_tip_ar": "هات كيس سكر كيلو وشنطة صغيرة ٢٥٠ جرام، وخلي الطلبة يحسّوا الفرق بإيديهم.",
+ "misconception_ar": "الطالب بيقارن الأرقام بس وينسى الوحدة، فيفتكر ٩٥٠ جرام أكبر من ٩٥ كيلو. وحّد الوحدة الأول."
+}

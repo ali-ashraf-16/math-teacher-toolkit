@@ -1,0 +1,73 @@
+{
+ "lesson_title_en": "Partial Products & the Standard Algorithm",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "Use the partial products algorithm to solve: 1,352 × 6",
+   "answer_en": "8,112",
+   "caption_ar": "اضرب كل خانة في ٦ لوحدها، وبعدين اجمع النواتج الجزئية.",
+   "diagram": {
+    "type": "area_model",
+    "params": {
+     "top": [
+      1000,
+      300,
+      50,
+      2
+     ],
+     "side": [
+      6
+     ]
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Multiply using the standard algorithm: 2,194 × 7",
+   "answer_en": "15,358",
+   "caption_ar": "ابدأ من الآحاد، واكتب الحمل فوق الخانة اللي بعدها.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 2194,
+     "b": 7,
+     "op": "x"
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Solve using the standard algorithm: 305 × 7",
+   "answer_en": "2,135",
+   "caption_ar": "صفر في ٧ بصفر، بس ما تنساش تضيف الحمل ٣.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 305,
+     "b": 7,
+     "op": "x"
+    }
+   }
+  },
+  {
+   "ex": "Ex 8",
+   "problem_en": "Three students solved 328 × 2 and got 646, 656 and 746. Who is correct?",
+   "answer_en": "Student 2 (656)",
+   "caption_ar": "الحمل ١ بيروح لخانة العشرات، مش المئات.",
+   "diagram": {
+    "type": "vertical_op",
+    "params": {
+     "a": 328,
+     "b": 2,
+     "op": "x"
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "A factory makes 4,256 toys each month. How many toys in 3 months?",
+  "answer_en": "12,768 toys"
+ },
+ "teacher_tip_ar": "قبل الحل، خلي الطلبة يقدّروا الناتج بالتقريب، وبعد الحل يقارنوا.",
+ "misconception_ar": "الطالب بيضيف الحمل قبل ما يضرب. ذكّره: اضرب الأول وبعدين ضيف الحمل."
+}

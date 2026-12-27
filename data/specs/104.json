@@ -1,0 +1,77 @@
+{
+ "lesson_title_en": "Area of Rectangles & Squares",
+ "visuals": [
+  {
+   "ex": "Ex 1",
+   "problem_en": "A table measures 8 m by 6 m. What area of glass is needed to cover it?",
+   "answer_en": "A = 48 m²",
+   "caption_ar": "المساحة عدد المربعات اللي بتغطي السطح: ٦ صفوف في كل صف ٨.",
+   "diagram": {
+    "type": "area_grid",
+    "params": {
+     "width": 8,
+     "height": 6,
+     "unit": "m",
+     "show": "area"
+    }
+   }
+  },
+  {
+   "ex": "Ex 3",
+   "problem_en": "Find the area and perimeter of a square with side 10 mm.",
+   "answer_en": "A = 100 mm², P = 40 mm",
+   "caption_ar": "المساحة بوحدة مربعة، والمحيط بوحدة طول عادية.",
+   "diagram": {
+    "type": "rectangle",
+    "params": {
+     "width": 10,
+     "height": 10,
+     "unit": "mm",
+     "show": "both",
+     "unknown": null
+    }
+   }
+  },
+  {
+   "ex": "Ex 4",
+   "problem_en": "Which is greater: a 7 cm × 5 cm rectangle or a square with side 6 cm?",
+   "answer_en": "The square (36 cm² > 35 cm²)",
+   "caption_ar": "احسب مساحة كل شكل لوحده وبعدين قارن.",
+   "diagram": {
+    "type": "compare_bars",
+    "params": {
+     "bars": [
+      {
+       "label": "Rectangle",
+       "value": 35
+      },
+      {
+       "label": "Square",
+       "value": 36
+      }
+     ],
+     "unit": "cm²",
+     "difference_label": "36 > 35"
+    }
+   }
+  },
+  {
+   "ex": "Ex 5",
+   "problem_en": "A rectangle has area 12 m². Find possible dimensions and the perimeter of each.",
+   "answer_en": "1×12 (P 26), 2×6 (P 16), 3×4 (P 14)",
+   "caption_ar": "أزواج عوامل ١٢ بتدينا كل المستطيلات الممكنة.",
+   "diagram": {
+    "type": "factor_pairs",
+    "params": {
+     "n": 12
+    }
+   }
+  }
+ ],
+ "quick_check": {
+  "question_en": "Find the area of a rectangle 9 cm long and 4 cm wide.",
+  "answer_en": "36 cm²"
+ },
+ "teacher_tip_ar": "خلي الطلبة يرسموا المستطيل على ورق مربعات ويعدّوا المربعات، وبعدين يكتشفوا قانون الطول في العرض.",
+ "misconception_ar": "الطالب بيكتب وحدة المساحة متر بس. ذكّره إن المساحة دايمًا بوحدة مربعة."
+}
